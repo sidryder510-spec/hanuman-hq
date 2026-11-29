@@ -1,0 +1,24 @@
+{
+  "_note": "Edited by the strategists. youtube_queries: searched daily (about 100 searches/day free, keep the total small). ig_hashtags: Instagram allows 30 unique hashtags per rolling 7 days per account, so keep this list short and stable. ig_accounts: business/creator usernames to benchmark.",
+  "amm": {
+    "youtube_queries": ["how to save money on low income", "credit card interest explained", "car loan 72 months", "how ETFs work"],
+    "region": "US",
+    "language": "en",
+    "ig_hashtags": [],
+    "ig_accounts": []
+  },
+  "mira-noir": {
+    "youtube_queries": [],
+    "region": "US",
+    "language": "en",
+    "ig_hashtags": ["ootdfashion", "milanfashionweek", "aimodel"],
+    "ig_accounts": []
+  },
+  "yugyogii": {
+    "youtube_queries": ["sanatan dharma shorts", "hindu mythology story hindi", "mahabharat facts hindi"],
+    "region": "IN",
+    "language": "hi",
+    "ig_hashtags": ["sanatandharma", "mahadev", "hindumythology"],
+    "ig_accounts": []
+  }
+}

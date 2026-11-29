@@ -31,6 +31,11 @@ cadence and audience are different for each channel and live in each team file.
 6. Hanuman writes `reports/YYYY-MM-DD.md` and sends Sid **one** short message (format at the end).
 7. Each team appends to its ledger (`ledgers/<channel>.md`): the hypothesis behind today's piece and how it will be judged.
 
+## Studying a link Sid sends
+Add it to `tools/scout/inbox.txt` (Instagram post links need `@username` after them) and commit; the scout writes
+`data/scout/links-<date>.md` within a few minutes. It reads metadata, numbers, captions and top comments, not other
+people's transcripts or visuals. For a full frame-by-frame study, ask Sid for the video file.
+
 ## Disagreement and clarification
 
 - An agent stuck or disagreeing with its brief asks its strategist.

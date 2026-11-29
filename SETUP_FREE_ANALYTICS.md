@@ -14,6 +14,7 @@ Secret names must match exactly:
 | `YT_REFRESH_TOKEN_YUGYOGII` | Part A step 6, signed in as ancientwisdomwanderer@gmail.com (YugYogii) |
 | `META_PAGE_TOKEN_MIRA` | Part B step 5, the "Mira Noir" Page token |
 | `META_PAGE_TOKEN_YUGYOGI` | Part B step 5, the "YugYogi" Page token |
+| `YT_API_KEY` | Part A step 8 (free trend scout) |
 
 ---
 
@@ -37,6 +38,8 @@ Secret names must match exactly:
    Copy the **Refresh token** into the secret `YT_REFRESH_TOKEN_AMM`.
 7. Repeat step 6 in a fresh tab (or after **Revoke**/sign-out), signed in as **ancientwisdomwanderer@gmail.com** with the YugYogii channel,
    and save the refresh token as `YT_REFRESH_TOKEN_YUGYOGII`.
+
+8. **Trend scout key:** in the same Google project, **Credentials → Create credentials → API key**. Tap the new key → **API restrictions → Restrict key → YouTube Data API v3** → Save. Copy it into the secret `YT_API_KEY`.
 
 These are read-only permissions: they can read stats, not upload, edit or delete anything.
 

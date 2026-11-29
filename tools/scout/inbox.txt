@@ -1,0 +1,2 @@
+# One link per line. For Instagram post/reel links add the account: <link> @username
+# Committing this file runs the link analysis; results land in data/scout/links-<date>.md

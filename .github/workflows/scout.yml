@@ -1,0 +1,44 @@
+name: Trend scout (free, official APIs)
+
+on:
+  schedule:
+    - cron: "22 2 * * *"   # 07:52 IST, before the 08:13 IST huddle
+  push:
+    branches: [main]
+    paths: ["tools/scout/inbox.txt"]   # drop links here to have them analysed
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-writers
+  cancel-in-progress: false
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet requests
+      - name: Run scout
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          META_PAGE_TOKEN_MIRA: ${{ secrets.META_PAGE_TOKEN_MIRA }}
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            python tools/scout/scout.py links
+          else
+            python tools/scout/scout.py daily
+          fi
+      - name: Commit results
+        run: |
+          git config user.name "hanuman-scout"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/scout
+          git diff --cached --quiet || git commit -m "scout: $(TZ=Asia/Kolkata date +%F)"
+          git pull --rebase -q && git push

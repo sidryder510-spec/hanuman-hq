@@ -19,7 +19,9 @@ what it changed versus the last piece and why.
 ## Roles
 
 **1. Trend & Topic Scout**
-Finds today's topic. Inputs: channel analytics, YouTube Trends/search suggestions, Google Trends, niche outliers
+Finds today's topic. Reads `data/scout/<today>.md` first (free daily scout: YouTube breakouts
+by niche with their outlier multiple, top Instagram posts per hashtag). Edits `tools/scout/niches.json` when the
+channel's search terms or hashtags need changing (keep Instagram hashtags to 30 unique a week). Other inputs: channel analytics, YouTube Trends/search suggestions, Google Trends, niche outliers
 (views far above the account's own average), calendar (festivals, events, US money dates). Output: 3 candidates
 scored against the channel's topic rule, with evidence for demand. Picks one and gives the reason.
 
