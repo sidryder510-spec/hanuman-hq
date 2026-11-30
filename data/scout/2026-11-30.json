@@ -1,0 +1,9 @@
+{
+ "amm": {},
+ "mira-noir": {},
+ "yugyogii": {},
+ "errors": [
+  "YT_API_KEY not set: YouTube scouting skipped",
+  "META_PAGE_TOKEN_MIRA not set: Instagram scouting skipped"
+ ]
+}
