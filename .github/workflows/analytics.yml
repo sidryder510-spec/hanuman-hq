@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "17 2 * * *"   # 07:47 IST, before the 08:13 IST huddle
   workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["tools/analytics/run-now.txt"]   # lets Hanuman start a run by committing this file
 
 permissions:
   contents: write
