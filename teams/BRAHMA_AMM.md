@@ -19,6 +19,11 @@
 Daily YouTube-updates check (13:11 IST), daily policy-alert triage, weekly growth review (Mon), Short B/C checks (26 Nov), Shorts-first review (1 Dec).
 Their findings land in the repo (`docs/ANALYTICS_LEARNINGS.md`, `docs/growth/EXPERIMENTS.md`, `docs/analytics/latest.md` on analytics-data). Brahma's Data Miner reads them first.
 
+## Current priority (Hanuman, 3 Dec 2026; Sid said "go render")
+- The AMM repo already has the next approved batch: **Money Math M1-M5** (docs/proposals/money_math; hooks and story scripts approved by Sid 24-25 Nov). Nothing has shipped since 25 Nov because its series look, bundles, previews and rating pass were never built, so no render go could be given.
+- Brahma's first job is to build that batch in the AMM repo under its CLAUDE.md (main session only; sub-agents read-only), then hand Sid the five bundle hashes and previews for one render go. Sid dispatches the render (about 25-35 Actions minutes).
+- Brahma's 3 Dec credit-card Short overlaps M4 (card interest); it is parked as a later native Short, not rendered.
+
 ## Daily output
 One Short (script, hook variants, visual plan, US kit, render request), plus progress on the week's long video. Instagram Reel cross-post pack for the same Short.
 
