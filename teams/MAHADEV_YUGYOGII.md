@@ -15,7 +15,8 @@
 - Zero tool budget: free Kaggle GPU for images; no card, no top-ups.
 - One Short/Reel every day, posted to YouTube, Instagram and Facebook (after Sid's approval).
 - Publishing route: **Buffer free plan** (YugYogii's YouTube, Instagram and Facebook = its 3 free channels; 10 queued posts per channel). Queue only after Sid approves. If Buffer isn't connected yet, deliver the file and posting pack to Sid.
-- **Character series from the week of 30 Nov 2026**, opening with an intro video announcing the series. Character not yet chosen: Mahadev proposes 3 with evidence (search demand, festival timing, story depth for 7+ episodes), Hanuman picks, and Sid is told (not asked) in the report.
+- **Current series: Ravana (running, per Sid 3 Dec 2026).** Continue it to its planned end before starting a new one. Its Shorts lifted views (+27% week on week) but likes fell and comments dropped to zero, so every episode must end on a question that invites comments and a hook into the next episode.
+- **Next series (queued): Hanuman, "हनुमान: अनसुनी कथाएँ"**, picked 3 Dec as the best-converting character; episode 1 draft is in teams/yugyogii/drafts/2026-12-03/pack.md. Re-time its finale once Ravana's end date is known (Hanumad Vratam is 22 Dec).
 
 ## First run tasks
 1. Inventory: list the 18 existing videos (Windsor), find the top 3 by engaged views and like rate, and work out what they share.

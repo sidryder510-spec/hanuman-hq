@@ -12,7 +12,7 @@ Lesson: what we keep, drop or test next (with source link if learned from resear
 ## 2026-12-03 — Series pick: Hanuman, 'हनुमान: अनसुनी कथाएँ'
 Hypothesis: Hanuman is our best converter (72.9% viewed, 12.8 likes per 100 views) and leads niche breakouts; a 9-episode series ending on Hanumad Vratam (22 Dec) builds return viewers. Episode 1 hook: 'देवराज इंद्र ने एक नन्हे बालक पर वज्र क्यों चलाया?' (Valmiki Ramayana, Kishkindha 66, Uttara 35-36).
 RCA: topics chosen for curiosity not devotion, and endings give no reason to comment or return; the Ravana Shorts brought views (+27%) but likes fell 54% and comments went to zero.
-Hanuman decision: Hanuman series confirmed. 90-second test (Ep 7) goes to Sid, since the under-1-minute rule is his.
+Correction (Sid, 3 Dec 21:49): the Ravana series is still running, so Hanuman is queued as the NEXT series, not started now. Hanuman decision: Hanuman confirmed as next. 90-second test (Ep 7) goes to Sid, since the under-1-minute rule is his.
 Result: pending (Sid's approval; voice and visuals not yet rendered).
 
 ## 2026-11-25 — Baseline (Windsor, last 30 days)
