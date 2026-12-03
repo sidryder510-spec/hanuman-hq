@@ -810,11 +810,784 @@
      }
     }
    }
+  },
+  "yugyogii": {
+   "errors": [],
+   "channel": {
+    "id": "UCrCXXY4hrZnEMtEknk4fMYQ",
+    "title": "YugYogi ",
+    "viewCount": 10343,
+    "subscriberCount": 42,
+    "videoCount": 23
+   },
+   "last_7d": {
+    "columns": [
+     "views",
+     "engagedViews",
+     "estimatedMinutesWatched",
+     "averageViewDuration",
+     "averageViewPercentage",
+     "likes",
+     "comments",
+     "shares",
+     "subscribersGained",
+     "subscribersLost"
+    ],
+    "rows": [
+     [
+      2912,
+      1593,
+      675,
+      23,
+      49.77,
+      65,
+      0,
+      0,
+      2,
+      0
+     ]
+    ]
+   },
+   "prior_7d": {
+    "columns": [
+     "views",
+     "engagedViews",
+     "estimatedMinutesWatched",
+     "averageViewDuration",
+     "averageViewPercentage",
+     "likes",
+     "comments",
+     "shares",
+     "subscribersGained",
+     "subscribersLost"
+    ],
+    "rows": [
+     [
+      2289,
+      953,
+      513,
+      30,
+      59.040000000000006,
+      141,
+      4,
+      3,
+      4,
+      0
+     ]
+    ]
+   },
+   "last_28d": {
+    "columns": [
+     "views",
+     "engagedViews",
+     "estimatedMinutesWatched",
+     "averageViewDuration",
+     "averageViewPercentage",
+     "likes",
+     "comments",
+     "shares",
+     "subscribersGained",
+     "subscribersLost"
+    ],
+    "rows": [
+     [
+      5205,
+      2550,
+      1198,
+      26,
+      53.459999999999994,
+      206,
+      4,
+      3,
+      6,
+      0
+     ]
+    ]
+   },
+   "daily_28d": {
+    "columns": [
+     "day",
+     "views",
+     "engagedViews",
+     "estimatedMinutesWatched",
+     "averageViewDuration",
+     "averageViewPercentage",
+     "likes",
+     "comments",
+     "shares",
+     "subscribersGained",
+     "subscribersLost"
+    ],
+    "rows": [
+     [
+      "2026-11-05",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-06",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-07",
+      1,
+      1,
+      9,
+      553,
+      88.06,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-08",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-09",
+      1,
+      1,
+      0,
+      10,
+      3.74,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-10",
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-11",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-12",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-13",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-14",
+      1,
+      1,
+      0,
+      10,
+      20.39,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-15",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-16",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-17",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-18",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-19",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-20",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-21",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-22",
+      1461,
+      644,
+      308,
+      26,
+      52.6,
+      59,
+      0,
+      2,
+      2,
+      0
+     ],
+     [
+      "2026-11-23",
+      549,
+      217,
+      142,
+      37,
+      72.05,
+      52,
+      3,
+      0,
+      1,
+      0
+     ],
+     [
+      "2026-11-24",
+      207,
+      78,
+      52,
+      38,
+      75.47,
+      27,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      "2026-11-25",
+      72,
+      14,
+      9,
+      28,
+      58.93999999999999,
+      3,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-26",
+      126,
+      30,
+      20,
+      35,
+      66.1,
+      12,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-27",
+      269,
+      146,
+      79,
+      31,
+      62.8,
+      5,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-28",
+      1720,
+      999,
+      414,
+      22,
+      48.71,
+      30,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      "2026-11-29",
+      175,
+      102,
+      39,
+      21,
+      44.14,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-30",
+      622,
+      316,
+      121,
+      20,
+      46.58,
+      17,
+      0,
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "top_videos_28d": {
+    "columns": [
+     "video",
+     "views",
+     "engagedViews",
+     "estimatedMinutesWatched",
+     "averageViewDuration",
+     "averageViewPercentage",
+     "likes",
+     "comments",
+     "shares",
+     "subscribersGained",
+     "subscribersLost"
+    ],
+    "rows": [
+     [
+      "OiIngE82Dwo",
+      1581,
+      683,
+      331,
+      26,
+      52.839999999999996,
+      61,
+      0,
+      3,
+      2,
+      0
+     ],
+     [
+      "HNqozZM-tck",
+      1420,
+      805,
+      323,
+      21,
+      47.26,
+      22,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "RyNNGSxhSJ0",
+      795,
+      476,
+      226,
+      27,
+      54.69,
+      16,
+      0,
+      0,
+      2,
+      0
+     ],
+     [
+      "BXiZt1uToGM",
+      586,
+      241,
+      159,
+      37,
+      72.85,
+      75,
+      4,
+      0,
+      2,
+      0
+     ],
+     [
+      "X81Ozu0dAwY",
+      543,
+      273,
+      99,
+      19,
+      45.04,
+      14,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "FiA3W8Wl6Yw",
+      149,
+      27,
+      17,
+      34,
+      73.21,
+      3,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "IbIPY9JfUEg",
+      58,
+      22,
+      15,
+      38,
+      65.24,
+      6,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "mKTh-aWvEeU",
+      40,
+      10,
+      7,
+      39,
+      88.83,
+      6,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "oLCZSQqMJSc",
+      25,
+      7,
+      7,
+      62,
+      105.5,
+      3,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "BG0RB-Uhuf8",
+      1,
+      1,
+      0,
+      10,
+      20.39,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "GARmz_mdbCw",
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "KgkKoH2D0WE",
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "QnV3mBdJ7mI",
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "UDTwr2qiDhM",
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "_adxPZUlx7U",
+      1,
+      1,
+      0,
+      10,
+      3.74,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "iCCRfxMeiR8",
+      1,
+      1,
+      9,
+      553,
+      88.06,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "mhdeqp0IrRY",
+      1,
+      1,
+      0,
+      14,
+      38.95,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "video_meta": {
+     "OiIngE82Dwo": {
+      "title": "\u0926\u0947\u0935\u0924\u093e \u0926\u0940\u0935\u093e\u0932\u0940 15 \u0926\u093f\u0928 \u092c\u093e\u0926 \u0915\u094d\u092f\u094b\u0902 \u092e\u0928\u093e\u0924\u0947 \u0939\u0948\u0902? \ud83e\ude94 Dev Deepawali Story",
+      "published": "2026-11-22T12:45:37Z",
+      "duration": "PT51S"
+     },
+     "HNqozZM-tck": {
+      "title": "\u0930\u093e\u0935\u0923 \u0928\u0947 \u0928\u094c \u092c\u093e\u0930 \u0938\u093f\u0930 \u0915\u093e\u091f\u093e, \u092b\u093f\u0930 \u0915\u094d\u092f\u093e \u0939\u0941\u0906? | Ravana Brahma Boon",
+      "published": "2026-11-28T14:00:07Z",
+      "duration": "PT46S"
+     },
+     "RyNNGSxhSJ0": {
+      "title": "Ravana,\u0930\u093e\u0935\u0923 \u0915\u093e \u0905\u0938\u0932\u0940 \u0928\u093e\u092e \u0915\u094d\u092f\u093e \u0925\u093e? | Ravana ka asli naam",
+      "published": "2026-11-27T17:25:24Z",
+      "duration": "PT50S"
+     },
+     "BXiZt1uToGM": {
+      "title": "\u0939\u0928\u0941\u092e\u093e\u0928 \u091c\u0940 \u0906\u091c \u092d\u0940 \u091c\u0940\u0935\u093f\u0924 \u0939\u0948\u0902, \u0915\u093f\u0938\u0915\u0947 \u0935\u0930\u0926\u093e\u0928 \u0938\u0947? \ud83d\udea9 Hanuman Chiranjeevi",
+      "published": "2026-11-23T14:40:19Z",
+      "duration": "PT52S"
+     },
+     "X81Ozu0dAwY": {
+      "title": "\u0930\u093e\u0935\u0923 \u0928\u0947 \u092d\u093e\u0908 \u0915\u0941\u092c\u0947\u0930 \u0915\u0940 \u0932\u0902\u0915\u093e \u0915\u0948\u0938\u0947 \u0932\u0940? | Ravana Kubera Lanka",
+      "published": "2026-11-30T13:59:08Z",
+      "duration": "PT43S"
+     },
+     "FiA3W8Wl6Yw": {
+      "title": "\u0932\u0915\u094d\u0937\u094d\u092e\u0940 \u091c\u0940 \u0938\u094d\u0935\u0930\u094d\u0917 \u091b\u094b\u0921\u093c\u0915\u0930 \u0915\u094d\u092f\u094b\u0902 \u0917\u0908\u0902? \ud83e\udeb7 Samudra Manthan Story",
+      "published": "2026-11-24T14:25:07Z",
+      "duration": "PT47S"
+     },
+     "IbIPY9JfUEg": {
+      "title": "\u091c\u093f\u0938 \u091a\u093e\u0901\u0926 \u0938\u0947 \u0915\u0932\u0902\u0915 \u0932\u0917\u0924\u093e \u0939\u0948, \u0909\u0938\u0940 \u0915\u0940 \u092a\u0942\u091c\u093e \u0915\u094d\u092f\u094b\u0902? \ud83c\udf15 Sankashti Chaturthi Katha",
+      "published": "2026-11-26T15:05:26Z",
+      "duration": "PT59S"
+     },
+     "mKTh-aWvEeU": {
+      "title": "\u0939\u092e \u092e\u093e\u0928\u0935 \u0915\u094d\u092f\u094b\u0902 \u0915\u0939\u0932\u093e\u0924\u0947 \u0939\u0948\u0902? \ud83d\udc1f Matsya Avatar Story",
+      "published": "2026-11-26T14:00:14Z",
+      "duration": "PT45S"
+     },
+     "oLCZSQqMJSc": {
+      "title": "\u092c\u094d\u0930\u0939\u094d\u092e\u093e \u091c\u0940 \u0915\u0947 \u092a\u093e\u0901\u091a \u092e\u0941\u0916 \u0925\u0947, \u0905\u092c \u091a\u093e\u0930 \u0915\u094d\u092f\u094b\u0902 \u0939\u0948\u0902? \ud83d\udd31 Kalabhairav Story",
+      "published": "2026-11-23T02:30:20Z",
+      "duration": "PT59S"
+     },
+     "BG0RB-Uhuf8": {
+      "title": "Garud Puran:  Yamraj Calling #shorts #religion #Hindu",
+      "published": "2023-09-29T17:06:06Z",
+      "duration": "PT51S"
+     },
+     "GARmz_mdbCw": {
+      "title": "Matsya Avatar and Manu Meet #vishnu #matsyapuran #shorts #religion #hindu",
+      "published": "2023-10-11T13:47:21Z",
+      "duration": "PT56S"
+     },
+     "KgkKoH2D0WE": {
+      "title": "Who was Rishi Vishwamitra, the man who challenged the Gods!  #shorts#vishwamitra #sanatandharma",
+      "published": "2023-09-25T15:10:38Z",
+      "duration": "PT45S"
+     },
+     "QnV3mBdJ7mI": {
+      "title": "Matsya avatar story #shorts #religion #hindu",
+      "published": "2023-10-29T15:41:32Z",
+      "duration": "PT54S"
+     },
+     "UDTwr2qiDhM": {
+      "title": "\"Vamana's Three Steps: King Mahabali's Ultimate Sacrifice\" #shorts #religion  #vamanavatar",
+      "published": "2023-10-01T03:37:57Z",
+      "duration": "PT38S"
+     },
+     "_adxPZUlx7U": {
+      "title": "Hanuman Chalisa Slow +Reverb",
+      "published": "2024-02-03T02:43:36Z",
+      "duration": "PT4M53S"
+     },
+     "iCCRfxMeiR8": {
+      "title": "Shiv Tandav Strotram",
+      "published": "2024-05-19T04:00:58Z",
+      "duration": "PT10M28S"
+     },
+     "mhdeqp0IrRY": {
+      "title": "Karma and reincarnation #religion #hinduwisdom #spirituality #meditation #fact #spiritual #astrology",
+      "published": "2023-09-17T15:55:51Z",
+      "duration": "PT38S"
+     }
+    }
+   }
   }
  },
  "meta": {},
  "skipped": [
-  "youtube yugyogii (no YT_REFRESH_TOKEN_YUGYOGII or Google client)",
   "meta mira-noir (no META_PAGE_TOKEN_MIRA)",
   "meta yugyogii (no META_PAGE_TOKEN_YUGYOGI)"
  ],
