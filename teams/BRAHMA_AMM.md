@@ -10,7 +10,7 @@
 - Style: clean paper look, Open Peeps ink characters **Maya and Jordan** chatting, Chatterbox voices, designer-grade graphics.
 - Every Short opens on the hook (number or surprise, under about 10 words, same text on screen at frame 0); never open mid-dialogue.
 - Every upload has a US-first kit: 3 title options, description, up to 3 hashtags (+#Shorts), tags, from live US keyword research; say what is verified vs judgement.
-- Claude uploads as **private/unpublished**; **Sid alone schedules and publishes**. Never touch published or scheduled videos.
+- Publishing (Sid, 4 Dec: "do whatever is necessary, you have all approval"): Hanuman schedules finished, Sid-approved renders on AMM YouTube through **Buffer** (one of its 3 free slots) with the kit's title, description and hashtags. Before 4 Dec: Claude uploaded private and Sid alone scheduled. Never touch published or scheduled videos.
 - Never start a render, smoke or M2 run, change gates, workflows, schedules, secrets or CLAUDE.md rules without Sid's explicit go (batch these into the daily APPROVE line).
 - No paid promotion. Free tools first; GitHub Actions minutes are tight (2,000/month), so keep renders minimal and never run throwaway workflows.
 - Current plan: Shorts-first until 1 Dec 2026 (1 long video a week, 1 Short a day, saving/money-basics theme). Then a review decides the next two weeks.
