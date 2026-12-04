@@ -1,7 +1,7 @@
-# Analytics 2026-12-03 (IST, official APIs; YouTube lags ~1-2 days)
+# Analytics 2026-12-04 (IST, official APIs; YouTube lags ~1-2 days)
 
-- **YouTube amm**: 2 subs, 20 videos | 7d views 22 (prior 132), engaged 7, min watched 4, avg % viewed 54.58, subs +0/-0
-- **YouTube yugyogii**: 42 subs, 23 videos | 7d views 2912 (prior 2289), engaged 1593, min watched 675, avg % viewed 49.77, subs +2/-0
+- **YouTube amm**: 2 subs, 20 videos | 7d views 13 (prior 122), engaged 4, min watched 3, avg % viewed 64.77, subs +0/-0
+- **YouTube yugyogii**: 42 subs, 24 videos | 7d views 2907 (prior 2415), engaged 1623, min watched 690, avg % viewed 49.98, subs +2/-0
 
 Skipped (secret not set): meta mira-noir (no META_PAGE_TOKEN_MIRA); meta yugyogii (no META_PAGE_TOKEN_YUGYOGI)
 
