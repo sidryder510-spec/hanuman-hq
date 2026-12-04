@@ -74,7 +74,7 @@ the pipeline. Each strategist owns a **reach plan** in their team file and must,
 aimed at distribution, not just production. Examples: a reply-to-comment video, a collab or remix target, comment drafts on
 top niche accounts for Sid to post, testing a hook variant, a trend tie-in that fits the channel, or a series format that brings viewers back.
 
-## Message to Sid (format, under about 250 words, IST times)
+## Message to Sid (format, IST times; the actionables section is mandatory, Sid 4 Dec 2026)
 
 ```
 HANUMAN HUDDLE — <date> IST
@@ -86,4 +86,5 @@ MAHADEV (YUGYOGII): same
 DECISIONS I MADE: disagreements settled and why
 REALITY CHECK: one blunt line on where we really stand
 APPROVE: links or files for anything waiting on Sid
+SID'S ACTIONABLES (always, at the end of the minutes): per channel (AMM, Mira Noir, YugYogii), numbered step-by-step what Sid must do today, with times, or "nothing today"
 ```
