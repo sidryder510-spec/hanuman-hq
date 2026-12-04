@@ -11,7 +11,7 @@ Lesson: what we keep, drop or test next (with source link if learned from resear
 
 ## 2026-12-04 — Ravana ep 5: Vali carries Ravana round the four oceans (Valmiki, Uttara Kanda 34)
 Hypothesis: ending on a direct choice question ('दोस्ती या बदला?') plus a finale tease lifts comments, which fell to zero on eps 1-4.
-Hanuman decision: Ravana ep 5 takes today's slot; the Utpanna Ekadashi Short is dropped (one Short a day). Ep 4's topic not yet confirmed (analytics lag); Mahadev must not repeat it.
+Hanuman decision: Ravana ep 5 takes today's slot; the Utpanna Ekadashi Short is dropped (one Short a day). Ep 4 was Mandodari (Sid, 4 Dec), so ep 5 (Vali) does not repeat it.
 Result: pending (Sid's approval, render).
 
 ## 2026-12-03 — Series pick: Hanuman, 'हनुमान: अनसुनी कथाएँ'
