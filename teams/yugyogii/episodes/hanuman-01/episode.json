@@ -1,0 +1,361 @@
+{
+ "id": "hanuman-01",
+ "title": "इंद्र ने बाल हनुमान पर वज्र क्यों चलाया? 🚩 Hanuman Name Story | Ep 1",
+ "series": "हनुमान: अनसुनी कथाएँ",
+ "source_pack": "teams/yugyogii/drafts/2026-12-03/pack.md (script) + teams/yugyogii/research/2026-12-05-visual-10x.md section 4 (re-cut)",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+0%",
+ "pitch": "+0Hz",
+ "music": "drone",
+ "hook_text": "इंद्र ने बालक पर वज्र क्यों चलाया?",
+ "badge": "हनुमान: अनसुनी कथाएँ | एपिसोड 1",
+ "description": "देवराज इंद्र ने एक नन्हे बालक पर वज्र क्यों चलाया? और उसी चोट से कैसे बना \"हनुमान\" नाम?\nनई सीरीज़ \"हनुमान: अनसुनी कथाएँ\" का एपिसोड 1। अगला एपिसोड: हनुमान जी अपनी शक्ति क्यों भूल गए?\n\nस्रोत: वाल्मीकि रामायण, किष्किंधा कांड सर्ग 66; उत्तर कांड सर्ग 35-36.\n(राहु और ऐरावत का प्रसंग उत्तर कांड में आता है।)\n\nकमेंट में लिखिए: जय बजरंगबली 🚩\nदृश्य AI द्वारा बनाए गए चित्र हैं; कथा शास्त्र-आधारित है।\n\n#हनुमान #Hanuman #ValmikiRamayana #SanatanDharma #Shorts",
+ "image_spec": {
+  "how": "Full prompt = style_prefix with [CHARACTER BLOCK] replaced by characters[shot.character] (or removed if the shot has no character) + ', ' + shot.prompt. Use negative_prompt. 9:16, at least 864x1536, PNG, saved as images/<shot.image>. Build Hanuman shots from the model-sheet reference when it exists (research 3a). Never reuse an image or a crop of one.",
+  "model": "Z-Image-Turbo (apache-2.0) via the free Hugging Face tool",
+  "style_prefix": "cinematic 3D render, divine Hindu epic, [CHARACTER BLOCK], volumetric god rays, warm golden key light from upper left, deep indigo shadows, shallow depth of field, ultra detailed, 9:16 vertical, centred subject in middle third, empty top 15% and bottom 25%, no text, no letters, no writing, no watermark",
+  "negative_prompt": "text, letters, writing, devanagari, calligraphy, logo, watermark, extra limbs, extra fingers, gore, blood, injury, modern objects, cartoon, flat illustration, film actor likeness",
+  "characters": {
+   "bal": "Bal Hanuman: small vanara child, golden-orange fur, round face, bright eyes, small gold kundal, red tilak, saffron loincloth, tail visible, no crown",
+   "adult": "Hanuman: muscular vanara, golden-orange fur with reddish tone, dignified simian face, gold mukut with a single crest, gold kundal, armlets and anklets, saffron dhoti, sacred thread, red tilak, gada with gold head and dark shaft, calm devoted eyes",
+   "indra": "Indra, king of the devas: regal, golden crown, rich blue and gold garments, holding the vajra (double-ended thunderbolt)"
+  },
+  "palette": "saffron #FF9933, sindoor #C1272D, temple gold #D4AF37, indigo shadow #1B1F3B, dawn sky #F6C177, teal accent #2A6F77 (shadows only)"
+ },
+ "lines": [
+  {
+   "id": "1",
+   "beat": "hook",
+   "text": "देवराज इंद्र ने एक नन्हे बालक पर वज्र क्यों चलाया?",
+   "emphasis": [
+    "वज्र"
+   ],
+   "source": "Kishkindha 66 vv. 23-24; Uttara 35",
+   "shots": [
+    {
+     "image": "01a.png",
+     "character": "indra",
+     "prompt": "close-up of Indra among storm clouds, arm raised, the vajra crackling with lightning, foreground wisps of cloud",
+     "motion": "impact",
+     "fx": [
+      "sparks",
+      "rays"
+     ],
+     "transition": "flash",
+     "sfx": "bell"
+    },
+    {
+     "image": "01b.png",
+     "character": "bal",
+     "prompt": "a tiny child silhouette far away against a giant blazing red-orange sun, wide sky, foreground clouds",
+     "motion": "push",
+     "fx": [
+      "dust",
+      "rays"
+     ],
+     "transition": "cut",
+     "light": [
+      0.5,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "beat": "hook",
+   "text": "और उसी चोट से बना वो नाम, जिसे आज करोड़ों भक्त जपते हैं।",
+   "source": "Kishkindha 66 v. 24",
+   "shots": [
+    {
+     "image": "02.png",
+     "prompt": "close-up of devotees' hands (no faces) holding a rudraksha mala beside a lit brass diya on red cloth, warm bokeh of many diyas behind",
+     "motion": "drift",
+     "fx": [
+      "embers"
+     ],
+     "transition": "cut",
+     "light": [
+      0.5,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "beat": "build",
+   "text": "वाल्मीकि रामायण के अनुसार, माता अंजना और वायु देव के पुत्र ने बचपन में उगता हुआ लाल सूरज देखा…",
+   "emphasis": [
+    "अंजना",
+    "वायु"
+   ],
+   "source": "Kishkindha 66 vv. 8-9, 17-18, 21",
+   "shots": [
+    {
+     "image": "03a.png",
+     "character": "bal",
+     "prompt": "Mother Anjana in a serene forest hermitage at dawn holding her infant son, mist between tall trees, a hut and ferns in the foreground, respectful and modest",
+     "motion": "drift",
+     "fx": [
+      "dust",
+      "rays"
+     ],
+     "transition": "cut"
+    },
+    {
+     "image": "03b.png",
+     "character": "bal",
+     "prompt": "extreme close-up of an infant vanara's wide bright eyes reflecting a huge red rising sun",
+     "motion": "push",
+     "fx": [
+      "dust"
+     ],
+     "transition": "cut"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "beat": "build",
+   "text": "…और उसे पका फल समझकर आकाश में छलांग लगा दी।",
+   "emphasis": [
+    "फल"
+   ],
+   "source": "Kishkindha 66 v. 21",
+   "shots": [
+    {
+     "image": "04.png",
+     "character": "bal",
+     "prompt": "infant Hanuman mid-leap upward into the sky, arms reaching toward a giant red sun shaped like a ripe fruit, clouds rushing below",
+     "motion": "rise",
+     "fx": [
+      "sparks",
+      "rays"
+     ],
+     "transition": "whip"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "beat": "build",
+   "text": "उत्तर कांड कहता है, उसी दिन राहु सूर्य को ग्रसने आया था। बालक को देखकर राहु डर गया, और इंद्र से शिकायत करने पहुँचा।",
+   "emphasis": [
+    "राहु"
+   ],
+   "source": "Uttara 35",
+   "shots": [
+    {
+     "image": "05a.png",
+     "prompt": "Rahu as a giant shadowy head made of dark smoke, recoiling in fear from a small glowing child near the sun, no body, dramatic rim light",
+     "motion": "orbit_left",
+     "fx": [
+      "embers"
+     ],
+     "transition": "cut"
+    },
+    {
+     "image": "05b.png",
+     "prompt": "Indra's shining palace on top of vast clouds, golden towers, god rays through the clouds, clouds in the foreground",
+     "motion": "drift",
+     "fx": [
+      "dust",
+      "rays"
+     ],
+     "transition": "cut"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "beat": "build",
+   "text": "इंद्र ऐरावत पर आए… और बालक ने ऐरावत को भी फल समझ लिया!",
+   "emphasis": [
+    "ऐरावत"
+   ],
+   "source": "Uttara 35",
+   "shots": [
+    {
+     "image": "06a.png",
+     "character": "indra",
+     "prompt": "Indra riding the white six-tusked celestial elephant Airavata through the sky, gold ornaments on the elephant, clouds around",
+     "motion": "orbit",
+     "fx": [
+      "dust",
+      "rays"
+     ],
+     "transition": "cut"
+    },
+    {
+     "image": "06b.png",
+     "character": "bal",
+     "prompt": "a small vanara child's hand reaching toward the huge white six-tusked elephant Airavata in the sky, playful, curious",
+     "motion": "push",
+     "fx": [
+      "sparks"
+     ],
+     "transition": "cut"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "beat": "build",
+   "text": "तब इंद्र ने वज्र चलाया। बालक पर्वत पर गिरा, और उसका बायाँ जबड़ा टूट गया।",
+   "emphasis": [
+    "वज्र"
+   ],
+   "source": "Kishkindha 66 vv. 23-24; Uttara 35",
+   "shots": [
+    {
+     "image": "07a.png",
+     "prompt": "a jagged bolt of divine lightning cutting diagonally across a dark storm sky, the vajra glowing at its origin",
+     "motion": "impact",
+     "fx": [
+      "sparks"
+     ],
+     "transition": "flash"
+    },
+    {
+     "image": "07b.png",
+     "character": "bal",
+     "prompt": "a small distant figure falling toward a rocky mountain peak, dust and clouds, impact implied only, no injury shown",
+     "motion": "pull",
+     "fx": [
+      "dust"
+     ],
+     "transition": "whip"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "beat": "build",
+   "text": "पुत्र की ये दशा देखकर वायु देव ने तीनों लोकों में वायु रोक दी। सबकी साँसें थमने लगीं।",
+   "emphasis": [
+    "वायु"
+   ],
+   "source": "Kishkindha 66 v. 25; Uttara 35",
+   "music_cut": true,
+   "shots": [
+    {
+     "image": "08a.png",
+     "character": "bal",
+     "prompt": "Vayu the wind god, ethereal and sorrowful, holding the unconscious child gently inside a dark cave, rim light from the cave mouth",
+     "motion": "push",
+     "fx": [
+      "dust"
+     ],
+     "transition": "cut"
+    },
+    {
+     "image": "08b.png",
+     "prompt": "a frozen world: a still river, trees with no movement, birds stopped mid-air over a valley, eerie calm, muted light",
+     "motion": "still",
+     "fx": [],
+     "transition": "cut",
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "beat": "build",
+   "text": "तब देवता मनाने आए। ब्रह्मा जी ने वर दिया, कोई अस्त्र इसे मार नहीं सकेगा। इंद्र ने वर दिया, मृत्यु इसकी अपनी इच्छा से ही आएगी।",
+   "emphasis": [
+    "ब्रह्मा",
+    "वर"
+   ],
+   "source": "Kishkindha 66 vv. 26-28",
+   "shots": [
+    {
+     "image": "09a.png",
+     "prompt": "Brahma with four faces seated on a lotus, radiant golden light streaming toward a cave entrance, divine and benevolent",
+     "motion": "drift",
+     "fx": [
+      "dust",
+      "rays"
+     ],
+     "transition": "cut"
+    },
+    {
+     "image": "09b.png",
+     "character": "indra",
+     "prompt": "Indra lowering his vajra and extending an open palm in blessing, soft golden light, humble expression",
+     "motion": "push",
+     "fx": [
+      "embers",
+      "rays"
+     ],
+     "transition": "cut"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "beat": "curiosity cut",
+   "text": "पर असली रहस्य तो नाम में छुपा है…",
+   "pause": 0.5,
+   "music_cut": true,
+   "source": "(transition)",
+   "shots": [
+    {
+     "fx_text": "हनु",
+     "transition": "fade",
+     "fx": [
+      "sparks"
+     ],
+     "sfx": "impact"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "beat": "punch",
+   "text": "संस्कृत में जबड़े को कहते हैं \"हनु\"। जिस हनु पर वज्र लगा, उसी से नाम पड़ा, हनुमान।",
+   "emphasis": [
+    "हनु",
+    "हनुमान"
+   ],
+   "source": "Kishkindha 66 v. 24; Uttara 36",
+   "shots": [
+    {
+     "image": "11.png",
+     "character": "bal",
+     "prompt": "young Hanuman's face in profile, a faint mark on the left jaw, saffron glow behind, determined serene eyes",
+     "motion": "push",
+     "fx": [
+      "embers",
+      "rays"
+     ],
+     "transition": "flash"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "beat": "CTA + series hook",
+   "text": "पर इतने वरदानों के बाद भी हनुमान जी अपनी ही शक्ति कैसे भूल गए? एपिसोड 2 में। कमेंट में लिखिए, जय बजरंगबली।",
+   "emphasis": [
+    "एपिसोड",
+    "जय",
+    "बजरंगबली"
+   ],
+   "source": "Uttara 36 (sets up Ep 2)",
+   "shots": [
+    {
+     "image": "12.png",
+     "character": "adult",
+     "prompt": "darshan frame: adult Hanuman seated in meditation on an ocean cliff at golden hour, eyes closed, calm and majestic, centred, waves below",
+     "motion": "orbit",
+     "fx": [
+      "embers",
+      "rays"
+     ],
+     "transition": "cut"
+    }
+   ]
+  }
+ ]
+}

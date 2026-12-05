@@ -1,0 +1,103 @@
+name: YugYogii render (free, CPU)
+
+# Renders one Short from teams/yugyogii/episodes/<id>/ (episode.json + images/), runs QA, keeps the MP4 as an
+# artifact and puts it on the `media` branch for Buffer. Never posts or schedules: Sid approves before Buffer.
+# Trigger: Actions tab (episode id), or commit teams/yugyogii/episodes/<id>/render.txt.
+# Estimated time: about 8-10 min per 55 s Short (setup 1-2, TTS + depth under 1, frames about 5-6, QA under 1).
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode id (folder under teams/yugyogii/episodes)"
+        required: true
+  push:
+    branches: [main]
+    paths: ["teams/yugyogii/episodes/*/render.txt"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: yugyogii-render
+  cancel-in-progress: false
+
+env:
+  FONT_URL: https://raw.githubusercontent.com/notofonts/notofonts.github.io/1849072fd17c2f59a818adde39331cddbbf77bec/fonts/NotoSansDevanagari/hinted/ttf/NotoSansDevanagari-Black.ttf
+  FONT_SHA256: 87c9bca2725d469878a724e74bb03cf61e8613358cb515b0236d52fa9d0ab284
+  DEPTH_URL: https://huggingface.co/onnx-community/depth-anything-v2-small/resolve/4472b7362082ad9968fee890ca0f1e5aca36b93d/onnx/model.onnx
+  DEPTH_SHA256: afb6a5c28f3b6bf1618c6e43f02073ef9dfdc70e937502d51603e57b0a1df10c
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Pick episode
+        id: ep
+        env:
+          INPUT_EP: ${{ github.event.inputs.episode }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ -n "$INPUT_EP" ]; then ep="$INPUT_EP"; else
+            git fetch -q --depth=1 origin "$BEFORE" 2>/dev/null || true
+            ep=$(git diff --name-only "$BEFORE" HEAD 2>/dev/null || git diff --name-only HEAD~1 HEAD)
+            ep=$(echo "$ep" | sed -n 's#^teams/yugyogii/episodes/\([^/]*\)/render.txt$#\1#p' | head -1)
+          fi
+          [[ "$ep" =~ ^[a-z0-9-]+$ ]] || { echo "bad episode id: '$ep'"; exit 1; }
+          [ -f "teams/yugyogii/episodes/$ep/episode.json" ] || { echo "no episode.json for $ep"; exit 1; }
+          echo "id=$ep" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: tools/yugyogii/requirements.txt
+
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libfribidi0 >/dev/null
+          pip install --quiet -r tools/yugyogii/requirements.txt
+
+      - name: Cache font and depth model
+        uses: actions/cache@v4
+        with:
+          path: ~/yy-assets
+          key: yy-assets-${{ env.FONT_SHA256 }}-${{ env.DEPTH_SHA256 }}
+
+      - name: Fetch font (OFL) and depth model (Apache-2.0), verify hashes
+        run: |
+          mkdir -p ~/yy-assets && cd ~/yy-assets
+          [ -f font.ttf ] || curl -sSfL -o font.ttf "$FONT_URL"
+          [ -f depth.onnx ] || curl -sSfL -o depth.onnx "$DEPTH_URL"
+          echo "$FONT_SHA256  font.ttf" | sha256sum -c
+          echo "$DEPTH_SHA256  depth.onnx" | sha256sum -c
+
+      - name: Render
+        run: |
+          python tools/yugyogii/render.py "teams/yugyogii/episodes/${{ steps.ep.outputs.id }}" \
+            --out "out/${{ steps.ep.outputs.id }}.mp4" --font ~/yy-assets/font.ttf --depth-model ~/yy-assets/depth.onnx
+
+      - name: QA
+        shell: bash  # pipefail, so a QA FAIL stops the job despite tee
+        run: python tools/yugyogii/qa.py "out/${{ steps.ep.outputs.id }}.mp4" "teams/yugyogii/episodes/${{ steps.ep.outputs.id }}" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: yugyogii-${{ steps.ep.outputs.id }}
+          path: out/
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Host on media branch for Buffer (QA passed only)
+        run: |
+          # host.sh clones into a temp dir; give that clone the checkout's push credentials
+          h=$(git config --includes --get http.https://github.com/.extraheader)
+          git config --global http.https://github.com/.extraheader "$h"
+          url=$(bash tools/media/host.sh add yugyogii "out/${{ steps.ep.outputs.id }}.mp4")
+          echo "Buffer URL (post only after Sid approves): $url" | tee -a "$GITHUB_STEP_SUMMARY"
