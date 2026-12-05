@@ -22,3 +22,9 @@ Result: pending (Sid's approval; voice and visuals not yet rendered).
 
 ## 2026-11-25 — Baseline (Windsor, last 30 days)
 Set up by Hanuman. See teams/ file for the baseline numbers. No pieces logged yet under the Tridev system.
+
+## 2026-12-05 — Ravana ep 6 (finale): three curses (Valmiki, Uttara Kanda 16, 17, 26)
+Hypothesis: a one-number comment question (1, 2 or 3) with a pinned comment finally produces comments; a Hanuman tease at the end moves viewers to the next series.
+Judged at 48 h: 3+ comments, 30+ likes per 1,000 views, 50%+ viewed (sample under about 100 views is not evidence).
+Hanuman decision: held as draft (self-score 8.5 is below the 9/10 rule); Vedavati-as-Sita clause cut as unverified; Nalakubara beat needs verse check.
+Result: pending.
