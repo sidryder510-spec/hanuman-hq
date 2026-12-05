@@ -17,3 +17,9 @@ Result: pending (needs Sid's go to render).
 
 ## 2026-11-25 — Baseline (Windsor, last 30 days)
 Set up by Hanuman. See teams/ file for the baseline numbers. No pieces logged yet under the Tridev system.
+
+## 2026-12-05 — Money Math M1 (inflation) as first Short after the 9-day gap
+Hypothesis: approved question hook "Did your pay keep up with prices?" + frame-0 motion + BLS +29.6% beats the 10-24% held baseline.
+Judged at 7d: 40+ views, 25%+ held, 1+ comment (under 100 views is direction only).
+RCA of the gap: PR #437 merged 4 Dec; batch waits on Kokoro seed run and the render go (both Sid's).
+Result: pending (render not started).
