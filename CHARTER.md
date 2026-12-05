@@ -43,6 +43,14 @@ people's transcripts or visuals. For a full frame-by-frame study, ask Sid for th
   Sid's approval time), goes to Hanuman. **Hanuman decides inside the run, with data, and logs the decision and the reason in the report.**
 - Sid is **not** asked about routine questions, topic choice, hooks, styles or scheduling times.
 
+## Where the work lives (Sid, 5 Dec 2026)
+- This chat is Sid <-> Hanuman only: huddle minutes, decisions, escalations. No working notes, render checks or drafts here.
+- Each team works in its own folder, topic to final render:
+  - Brahma (AMM): the AMM repo `sidryder510-spec/american-money-mechanics` (scripts, bundles, renders, kits) + `teams/amm/`.
+  - Vishnu (Mira Noir): `teams/mira-noir/`.
+  - Mahadev (YugYogii): `teams/yugyogii/` (moves to its own repo once Sid creates it).
+- Background checks (render queues, post checks) report into their team folder or the next huddle, not this chat.
+
 ## Escalate to Sid only for
 
 1. **Money**: any spend, paid plan, credits top-up, card entry, paid promotion. Never spend without his explicit yes.
