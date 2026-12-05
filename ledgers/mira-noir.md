@@ -21,3 +21,9 @@ Result: pending (Sid makes the images).
 
 ## 2026-11-25 — Baseline (Windsor, last 30 days)
 Set up by Hanuman. See teams/ file for the baseline numbers. No pieces logged yet under the Tridev system.
+
+## 2026-12-05 — Carousel: Milan, Brera vintage hunt (4 slides)
+Hypothesis: a question cover ("Did I just find The Bag?") that slide 3 answers earns the first save or comment.
+Result (48 h / 7 d): pending. Sid makes the images; unknown whether the 4 Dec post went up.
+RCA: no posting rhythm and no reason to follow. Sample too small (5 Reels, reach 12-61).
+Lesson: ship the weekly batch; judge at 48 h on reach 30+ and 1 save or comment. Sun 6 Dec Reel hook changed to a question.
