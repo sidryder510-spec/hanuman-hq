@@ -34,3 +34,8 @@ Self-score ≥ 9/10 against: hook in the first 2 s, steady voice speed, no repea
 
 ## Current numbers (25 Nov 2026, last 30 days)
 YouTube: 1,465 views, 647 engaged, 317 min watched, 59 likes, +2 subs (40 total, 18 videos). Facebook: 0 followers, 306 impressions, 80 video views.
+
+## Open (5 Dec): Hanuman Ep 1 images
+3 of 18 stills done (01a weak: redo; 01b ok; 02 good). The free Hugging Face GPU quota ran out on 03a. Resume the 15 pending images
+(list in episodes/hanuman-01/images/PROVENANCE.md, with the stronger Bal Hanuman prompt) at the next huddle once the quota
+refills, then the first render. Lasting fix: Kaggle free GPU (30 h/week) needs Sid's one-time Kaggle API key as a repo secret.
