@@ -1,6 +1,6 @@
 # YugYogii pack — Sat 5 Dec 2026: Ravana ep 6 (finale), "रावण को अंत का शाप किसने दिया?"
-STATUS: DRAFT. Not rendered, not approved, nothing queued. Strategist self-score 8.5 (rule: no live run below 9).
-Sources: Valmiki Ramayana, Uttara Kanda: Nandi sarga 16 (verified in the 4 Dec pack), Vedavati sarga 17 (gist verified, verse check pending), Nalakubara sarga 26 (UNVERIFIED; sarga numbers vary by edition).
+STATUS: APPROVED by Sid 5 Dec 16:10 IST. Verse check done 5 Dec (Hanuman): Vedavati = Uttara 17 (vows rebirth for his destruction, enters fire); Nalakubara = Uttara 26, sloka 7-26-56 (head splits into seven if he forces an unwilling woman). Not yet rendered. Strategist self-score 8.5 (rule: no live run below 9).
+Sources: Valmiki Ramayana, Uttara Kanda: Nandi sarga 16 (verified in the 4 Dec pack), Vedavati sarga 17 (gist verified, verse check pending), Nalakubara sarga 26 (verified, 7-26-56).
 Hanuman QA edits: line 10 no longer says Vedavati came as Sita (unverified); it says only that the vanaras reached Lanka. Any clause that fails the verse check is cut, not softened.
 
 Hook (pick, on screen from frame 0): "रावण को अंत का शाप किसने दिया?"  Alts: "रावण पर कौन से तीन शाप लगे थे?"; "जिसका रावण ने मज़ाक उड़ाया, उसी ने क्या कहा?"
@@ -31,4 +31,4 @@ Facebook caption: same hook, source line, the 1/2/3 question, Hanuman tease, AI 
 Posting time (after Sid approves): 19:30 IST (20:00 if approved after 19:15).
 
 ## Before it can go to Sid as "ready"
-[ ] verse check of sarga 16, 17, 26 wording  [ ] render + per-line speed  [ ] 12 images visually unique  [ ] re-score 9+
+[x] verse check of sarga 16, 17, 26 wording (5 Dec)  [ ] render + per-line speed  [ ] 12 images visually unique  [ ] re-score 9+
