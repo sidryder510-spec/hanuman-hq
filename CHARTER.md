@@ -105,5 +105,12 @@ MAHADEV (YUGYOGII): same
 DECISIONS I MADE: disagreements settled and why
 REALITY CHECK: one blunt line on where we really stand
 APPROVE: links or files for anything waiting on Sid
-SID'S ACTIONABLES (always, at the end of the minutes): per channel (AMM, Mira Noir, YugYogii), numbered step-by-step what Sid must do today, with times, or "nothing today"
+SID'S ACTIONABLES (always the LAST block, Sid 4 and 5 Dec 2026), per channel (AMM, Mira Noir, YugYogii),
+  grouped and in time order for the next 24 h, each with the IST time and the exact text or file:
+  📌 PIN: which video, when it goes live, the comment text to paste and pin
+  🎨 CREATE: what to make by hand (e.g. Mira images), by when, with the prompt link
+  ⬆️ UPLOAD/POST: anything Buffer or Metricool cannot do, with caption and file
+  ✅ APPROVE: one-word replies Hanuman needs
+  End with: "Manual time today: about N min" and one line on what Hanuman will automate next to cut it.
+  "Nothing today" when there is nothing. Every manual step is a defect: each huddle checks whether it can be removed.
 ```
