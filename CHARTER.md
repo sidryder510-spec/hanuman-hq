@@ -51,6 +51,17 @@ people's transcripts or visuals. For a full frame-by-frame study, ask Sid for th
   - Mahadev (YugYogii): `teams/yugyogii/` (moves to its own repo once Sid creates it).
 - Background checks (render queues, post checks) report into their team folder or the next huddle, not this chat.
 
+## Hosting, privacy and GitHub minutes (Sid, 5 Dec 2026: no manual work, stay under 2,000 min/month)
+- Videos for Buffer go on the `media` branch with `tools/media/host.sh add <channel> <file>`, never on main.
+  The branch keeps one commit with only unposted videos; `host.sh drop` once Buffer shows the post as sent. Main stays small.
+- Mira's prompts and look are never committed here (this repo is public). They go in Sid's private Claude page.
+- Minutes: this repo is public, so its Actions are free. Only private repos use the 2,000 free minutes; AMM is the
+  one that matters. Measured: Nov 2026 about 1,680 min (renders 910, PR regression 527 in 158 runs, M2 offline 94,
+  smoke 67, analytics 39, policy 30); Dec 1-5 about 100 min. Budget per month: renders 450 (Shorts about 6 min each,
+  long video about 30), PR regression 200 (batch fixes, draft PRs skip it), analytics and policy 60, smokes 50,
+  headroom about 1,200. The huddle reports month-to-date AMM minutes; at 1,500 Brahma stops non-essential runs and
+  renders only what is already approved for posting.
+
 ## Escalate to Sid only for
 
 1. **Money**: any spend, paid plan, credits top-up, card entry, paid promotion. Never spend without his explicit yes.
