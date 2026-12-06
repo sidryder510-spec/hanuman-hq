@@ -28,3 +28,9 @@ Hypothesis: a one-number comment question (1, 2 or 3) with a pinned comment fina
 Judged at 48 h: 3+ comments, 30+ likes per 1,000 views, 50%+ viewed (sample under about 100 views is not evidence).
 Hanuman decision: held as draft (self-score 8.5 is below the 9/10 rule); Vedavati-as-Sita clause cut as unverified; Nalakubara beat needs verse check.
 Result: pending.
+
+## 2026-12-06 — Ravana ep 6 held again; Hanuman Ep 1 no-go for 8 Dec as it stands
+Hypothesis: numbered answer (1/2/3) plus pinned legend and Hanuman tease finally earns comments; hook "रावण का अंत किसने लिखा?".
+Result (48 h / 7 d): pending (not rendered; nothing posted 5 or 6 Dec).
+RCA: single-point image pipeline (free HF GPU quota out, no Kaggle key), zero banked episodes. YouTube flat (2,658 vs 2,684), Facebook down.
+Lesson: bank finished episodes before the series starts; Ep 1 needs trim to about 130 words and a 5-word hook, and Sid's OK on length. Verify Nalakubara (Uttara 26) and Vedavati setting before any render.
