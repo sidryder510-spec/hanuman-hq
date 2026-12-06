@@ -27,3 +27,9 @@ Hypothesis: a question cover ("Did I just find The Bag?") that slide 3 answers e
 Result (48 h / 7 d): pending. Sid makes the images; unknown whether the 4 Dec post went up.
 RCA: no posting rhythm and no reason to follow. Sample too small (5 Reels, reach 12-61).
 Lesson: ship the weekly batch; judge at 48 h on reach 30+ and 1 save or comment. Sun 6 Dec Reel hook changed to a question.
+
+## 2026-12-06 — Reel: "Is Milan better at night?" (12 s loop)
+Hypothesis: question hook, frame-0 movement and a day-or-night Stories poll lift reach above 30 and earn 1+ save or comment (current: reach 1 in 7d).
+Result (48 h / 7 d): pending (Sid makes images). Judge Tue 8 Dec ~20:00 IST.
+RCA: no weekly batch; one slipped day became 13. 5 Dec carousel unconfirmed.
+Lesson: Metricool best-time data is all zeros, so post time is judgement until there is data. Prompts stay private (public repo).
