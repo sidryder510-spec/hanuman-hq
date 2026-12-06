@@ -1,0 +1,63 @@
+name: YugYogii stills (Kaggle free GPU)
+
+# Makes the missing stills of one episode on Kaggle (Z-Image-Turbo, free T4) and commits them to
+# teams/yugyogii/episodes/<id>/images/. Never posts, schedules or renders. Manual only (Actions tab).
+# Actions minutes: this repo is public, so free; the job mostly waits for Kaggle (up to about 2 h).
+# Kaggle cost: free GPU quota (about 30 h/week); expect about 1 h for 16 stills (unmeasured).
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode id (folder under teams/yugyogii/episodes)"
+        required: true
+      kaggle_user:
+        description: "Kaggle username (public, not a secret). Blank = repo variable KAGGLE_USERNAME"
+        required: false
+      redo:
+        description: "Stills to remake even if present, comma list, e.g. 01a,03b"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: yugyogii-stills
+  cancel-in-progress: false
+
+jobs:
+  stills:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Kaggle CLI
+        run: pip install --quiet "kaggle>=1.8.0"
+      - name: Make stills on Kaggle
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          EP: ${{ inputs.episode }}
+          KUSER: ${{ inputs.kaggle_user || vars.KAGGLE_USERNAME }}
+          REDO: ${{ inputs.redo }}
+        run: |
+          [[ "$EP" =~ ^[a-z0-9-]+$ ]] || { echo "bad episode id"; exit 1; }
+          [ -n "$KUSER" ] || { echo "Set kaggle_user (or repo variable KAGGLE_USERNAME)"; exit 1; }
+          python tools/yugyogii/kaggle_stills.py "teams/yugyogii/episodes/$EP" --user "$KUSER" --redo "$REDO"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stills-${{ inputs.episode }}
+          path: teams/yugyogii/episodes/${{ inputs.episode }}/images/
+          retention-days: 14
+      - name: Commit stills
+        env:
+          EP: ${{ inputs.episode }}
+        run: |
+          git config user.name "Hanuman (Claude)"; git config user.email noreply@anthropic.com
+          git add "teams/yugyogii/episodes/$EP/images"
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git commit -qm "yugyogii: stills for $EP (Kaggle, Z-Image-Turbo)"
+          git pull --rebase -q origin main && git push origin HEAD:main
