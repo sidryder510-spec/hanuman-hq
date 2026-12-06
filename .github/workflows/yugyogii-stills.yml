@@ -90,7 +90,7 @@ jobs:
           ep="${{ steps.ep.outputs.id }}"
           [ -n "$ep" ] || exit 0
           git config user.name "Hanuman (Claude)"; git config user.email noreply@anthropic.com
-          { date -u; tail -n 25 stills.log 2>/dev/null; } > "teams/yugyogii/episodes/$ep/stills-status.txt"
+          { date -u; tail -n 60 stills.log 2>/dev/null; } > "teams/yugyogii/episodes/$ep/stills-status.txt"
           git add "teams/yugyogii/episodes/$ep/stills-status.txt"
           git commit -qm "yugyogii: stills failed for $ep (see stills-status.txt)" || exit 0
           git pull --rebase -q origin main && git push origin HEAD:main

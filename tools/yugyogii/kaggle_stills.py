@@ -71,7 +71,10 @@ def main():
         out = (kaggle("kernels", "status", kid).stdout or "").upper()
         print(time.strftime("%H:%M"), out.strip()[:120], flush=True)
         if "COMPLETE" in out: break
-        if "ERROR" in out or "CANCEL" in out: sys.exit("kernel failed: open kaggle.com/code/" + kid + " for its log")
+        if "ERROR" in out or "CANCEL" in out:
+            lg = pathlib.Path(tempfile.mkdtemp(prefix="yy_log_")); kaggle("kernels", "output", kid, "-p", str(lg), "-o")
+            tail = "".join(p.read_text(errors="ignore")[-3500:] for p in lg.glob("*.log"))
+            sys.exit("kernel failed. Log tail:\n" + tail + "\nFull log: kaggle.com/code/" + kid)
     else:
         sys.exit("timed out; the kernel may still be running on Kaggle")
     got = pathlib.Path(tempfile.mkdtemp(prefix="yy_out_"))

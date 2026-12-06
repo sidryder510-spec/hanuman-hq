@@ -1,3 +1,4 @@
 sidbhatt27
 
 # retry after fixing missing six
+# retry 3: print the Kaggle log on failure
