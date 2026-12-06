@@ -1,5 +1,5 @@
 # AMM Money Math batch 2, Short 1: health FSA at year-end (DRAFT, prepared 6 Dec 2026)
-Status: CODE-FREE DRAFT. Sid said "AMM go" on 6 Dec: read as approval of the topic and hook only. No script approval, no render go, nothing in the AMM repo touched.
+Status: DRAFT. Sid replied "AMM script go" on 6 Dec (live chat). Script v2 below needs his OK on the changed wording. No render go; nothing run; AMM repo untouched.
 
 ## Verified facts (secondary sources; confirm on irs.gov before a render)
 - 2026 health FSA salary-reduction limit $3,400; carryover limit $680 (IRS Rev. Proc. 2025-32, announced 9 Oct 2025). Sources: Proskauer https://www.proskauer.com/blog/irs-releases-annual-increases-to-health-fsa-and-transportation-fringe-benefit-limits-for-2026 (retrieved 5 Dec 2026).
@@ -10,13 +10,14 @@ Status: CODE-FREE DRAFT. Sid said "AMM go" on 6 Dec: read as approval of the top
 ## Hook (approved by Sid's "AMM go" for topic and hook; same words on screen from frame 0)
 "Can $680 of your FSA vanish on December 31st?" (8 words). Hook rule: spoken at most about 6 words in 2.5 s: "$680" goes on screen, spoken version e.g. "Can your FSA vanish December 31st?" (6 words). Wording for shorts.json still needs Sid's explicit text OK.
 
-## Draft script (about 65 words, labelled example, Maya and Jordan; UNAPPROVED)
+## Script v2 (about 55 words, labelled example, Maya and Jordan). Sid said "AMM script go" on v1 (6 Dec); v2 removes two claims I could not verify, so v2 needs his OK on the changed words.
+Removed from v1: "not both carryover and grace period" and "unused money can be forfeited" (IRS Pub. 969 text read does not confirm either; still to check Notice 2013-71).
 Jordan: I still have $500 left in my FSA. (example)
-Maya: Many plans are use it or lose it. The IRS lets an employer allow a carryover of up to $680 into 2027, or a short grace period. Not both, and only if your plan offers it.
-Maya: Past that, unused money can be forfeited.
-Maya: Check your plan's deadline today.
-Jordan: Whose rule is it, the IRS's or my employer's?
-Maya: Your employer picks. Do you know your plan's deadline?
+Maya: FSA money usually has a deadline. If your plan allows it, you can carry over up to $680 into 2027.
+Jordan: Does every plan allow that?
+Maya: No. Your employer decides. Check your plan's deadline today.
+Maya: Do you know yours?
+Verified for v2: carryover is allowed only if the plan permits it (IRS Pub. 969: "If the cafeteria plan permits the carryover..."); $680 is the 2026 figure (Rev. Proc. 2025-32, secondary sources).
 
 ## Reach and timing
 Demand evidence (indirect): scout 5 Dec "9 Tax Moves to Make Before Dec 31st", 270,791 views, 100x channel median. Seasonal: frame as "every year-end". Must publish before 31 Dec: earliest slot after M5 is 10 Dec 05:00 IST (YouTube) and 06:00 IST (Instagram).
