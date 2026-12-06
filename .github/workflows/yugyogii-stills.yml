@@ -1,9 +1,10 @@
 name: YugYogii stills (Kaggle free GPU)
 
-# Makes the missing stills of one episode on Kaggle (Z-Image-Turbo, free T4) and commits them to
-# teams/yugyogii/episodes/<id>/images/. Never posts, schedules or renders. Manual only (Actions tab).
-# Actions minutes: this repo is public, so free; the job mostly waits for Kaggle (up to about 2 h).
-# Kaggle cost: free GPU quota (about 30 h/week); expect about 1 h for 16 stills (unmeasured).
+# Makes the missing stills of one episode on Kaggle (Z-Image-Turbo, free T4), commits them to
+# teams/yugyogii/episodes/<id>/images/, then starts the free CPU render. Never posts or schedules: Sid approves before Buffer.
+# Trigger: commit teams/yugyogii/episodes/<id>/stills.txt (line 1: Kaggle username, optional; line 2: stills to remake, e.g. 01a,03b),
+# or the Actions tab. On failure it commits stills-status.txt with the error so nobody has to read logs.
+# Actions minutes: public repo, so free; the job mostly waits for Kaggle (up to about 2 h). Kaggle: free GPU quota (about 30 h/week).
 
 on:
   workflow_dispatch:
@@ -12,14 +13,18 @@ on:
         description: "Episode id (folder under teams/yugyogii/episodes)"
         required: true
       kaggle_user:
-        description: "Kaggle username (public, not a secret). Blank = repo variable KAGGLE_USERNAME"
+        description: "Kaggle username (public). Blank = auto-detect"
         required: false
       redo:
         description: "Stills to remake even if present, comma list, e.g. 01a,03b"
         required: false
+  push:
+    branches: [main]
+    paths: ["teams/yugyogii/episodes/*/stills.txt"]
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: yugyogii-stills
@@ -29,35 +34,63 @@ jobs:
   stills:
     runs-on: ubuntu-latest
     timeout-minutes: 150
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Pick episode
+        id: ep
+        env:
+          INPUT_EP: ${{ inputs.episode }}
+          INPUT_USER: ${{ inputs.kaggle_user }}
+          INPUT_REDO: ${{ inputs.redo }}
+        run: |
+          if [ -n "$INPUT_EP" ]; then ep="$INPUT_EP"; user="$INPUT_USER"; redo="$INPUT_REDO"; else
+            f=$(git diff --name-only HEAD~1 HEAD | sed -n 's#^\(teams/yugyogii/episodes/[^/]*/stills.txt\)$#\1#p' | head -1)
+            ep=$(echo "$f" | cut -d/ -f4)
+            user=$(sed -n 1p "$f" | tr -d ' \r'); redo=$(sed -n 2p "$f" | tr -d ' \r')
+          fi
+          [[ "$ep" =~ ^[a-z0-9-]+$ ]] || { echo "bad episode id: '$ep'"; exit 1; }
+          [ -f "teams/yugyogii/episodes/$ep/episode.json" ] || { echo "no episode.json for $ep"; exit 1; }
+          echo "id=$ep" >> "$GITHUB_OUTPUT"; echo "user=$user" >> "$GITHUB_OUTPUT"; echo "redo=$redo" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Install Kaggle CLI
         run: pip install --quiet "kaggle>=1.8.0"
       - name: Make stills on Kaggle
-        env:
-          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
-          EP: ${{ inputs.episode }}
-          KUSER: ${{ inputs.kaggle_user || vars.KAGGLE_USERNAME }}
-          REDO: ${{ inputs.redo }}
         run: |
-          [[ "$EP" =~ ^[a-z0-9-]+$ ]] || { echo "bad episode id"; exit 1; }
-          [ -n "$KUSER" ] || { echo "Set kaggle_user (or repo variable KAGGLE_USERNAME)"; exit 1; }
-          python tools/yugyogii/kaggle_stills.py "teams/yugyogii/episodes/$EP" --user "$KUSER" --redo "$REDO"
+          set -o pipefail
+          python tools/yugyogii/kaggle_stills.py "teams/yugyogii/episodes/${{ steps.ep.outputs.id }}" \
+            --user "${{ steps.ep.outputs.user }}" --redo "${{ steps.ep.outputs.redo }}" 2>&1 | tee stills.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: stills-${{ inputs.episode }}
-          path: teams/yugyogii/episodes/${{ inputs.episode }}/images/
+          name: stills-${{ steps.ep.outputs.id }}
+          path: |
+            teams/yugyogii/episodes/${{ steps.ep.outputs.id }}/images/
+            stills.log
           retention-days: 14
-      - name: Commit stills
-        env:
-          EP: ${{ inputs.episode }}
+      - name: Commit stills and start the free render
         run: |
+          ep="${{ steps.ep.outputs.id }}"
           git config user.name "Hanuman (Claude)"; git config user.email noreply@anthropic.com
-          git add "teams/yugyogii/episodes/$EP/images"
+          rm -f "teams/yugyogii/episodes/$ep/stills-status.txt"
+          git add "teams/yugyogii/episodes/$ep"
           git diff --cached --quiet && { echo "nothing new"; exit 0; }
-          git commit -qm "yugyogii: stills for $EP (Kaggle, Z-Image-Turbo)"
+          git commit -qm "yugyogii: stills for $ep (Kaggle, Z-Image-Turbo)"
+          git pull --rebase -q origin main && git push origin HEAD:main
+          gh workflow run yugyogii-render.yml -f episode="$ep"
+      - name: On failure, leave the error in the repo
+        if: failure()
+        run: |
+          ep="${{ steps.ep.outputs.id }}"
+          [ -n "$ep" ] || exit 0
+          git config user.name "Hanuman (Claude)"; git config user.email noreply@anthropic.com
+          { date -u; tail -n 25 stills.log 2>/dev/null; } > "teams/yugyogii/episodes/$ep/stills-status.txt"
+          git add "teams/yugyogii/episodes/$ep/stills-status.txt"
+          git commit -qm "yugyogii: stills failed for $ep (see stills-status.txt)" || exit 0
           git pull --rebase -q origin main && git push origin HEAD:main

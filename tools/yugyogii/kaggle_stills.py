@@ -41,7 +41,7 @@ def kaggle(*a):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("episode"); ap.add_argument("--user", required=True)
+    ap.add_argument("episode"); ap.add_argument("--user", default="")
     ap.add_argument("--redo", default=""); ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--timeout-min", type=int, default=120)
     a = ap.parse_args()
@@ -50,7 +50,10 @@ def main():
     jobs = jobs_for(ep, img_dir, set(filter(None, a.redo.split(","))))
     if not jobs:
         print("nothing to make: every still exists"); return
-    assert re.fullmatch(r"[A-Za-z0-9_-]+", a.user), "bad kaggle username"
+    if not a.user:  # best effort: the new CLI may know the username from the token
+        m = re.search(r"username\W+([A-Za-z0-9_-]+)", kaggle("config", "view").stdout)
+        a.user = m.group(1) if m else ""
+    assert re.fullmatch(r"[A-Za-z0-9_-]+", a.user), "no Kaggle username: put it on the first line of stills.txt"
     slug = f"yy-stills-{ep['id']}"
     work = pathlib.Path(tempfile.mkdtemp(prefix="yy_kernel_"))
     (work / "gen.py").write_text(KERNEL % (json.dumps(jobs), H, W))
