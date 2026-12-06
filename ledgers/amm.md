@@ -23,3 +23,9 @@ Hypothesis: approved question hook "Did your pay keep up with prices?" + frame-0
 Judged at 7d: 40+ views, 25%+ held, 1+ comment (under 100 views is direction only).
 RCA of the gap: PR #437 merged 4 Dec; batch waits on Kokoro seed run and the render go (both Sid's).
 Result: pending (render not started).
+
+## 2026-12-06 — Money Math M1-M5 status and batch 2 proposal (FSA)
+Hypothesis: question hook + official number on a deadline topic (FSA, 31 Dec) beats M1's 10-24% held baseline.
+Result (48 h / 7 d): M1 sent 5 Dec, M2 sent 6 Dec, M3-M5 scheduled to 9 Dec; no per-video data yet (Windsor quota). Judge M1 at 48 h (7 Dec) and 7d (12 Dec): 40+ views, 25%+ held, 1+ comment.
+RCA: no returning audience, views only in a new upload's first days. Correction: 5 Dec ledger entry "render not started" is stale; batch was rendered and scheduled 4 Dec.
+Lesson: read Buffer list_posts before any AMM supply claim. Supply ends 9 Dec; batch 2 needs Sid's hook approval and IRS-sourced FSA figures.
