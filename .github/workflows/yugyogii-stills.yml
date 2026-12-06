@@ -60,7 +60,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install Kaggle CLI
-        run: pip install --quiet "kaggle>=1.8.0"
+        run: pip install --quiet "kaggle>=1.8.0" six  # kaggle imports six but does not list it
       - name: Make stills on Kaggle
         run: |
           set -o pipefail
