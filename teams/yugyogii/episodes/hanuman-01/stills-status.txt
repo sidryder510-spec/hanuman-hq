@@ -1,0 +1,8 @@
+Sun Dec  6 04:12:04 UTC 2026
+Traceback (most recent call last):
+  File "/home/runner/work/hanuman-hq/hanuman-hq/tools/yugyogii/kaggle_stills.py", line 90, in <module>
+    main()
+  File "/home/runner/work/hanuman-hq/hanuman-hq/tools/yugyogii/kaggle_stills.py", line 56, in main
+    assert re.fullmatch(r"[A-Za-z0-9_-]+", a.user), "no Kaggle username: put it on the first line of stills.txt"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: no Kaggle username: put it on the first line of stills.txt
