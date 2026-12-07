@@ -1,0 +1,33 @@
+name: YugYogii Kaggle probe (why GPU jobs stay queued)
+
+# One-off diagnosis: status of the stuck Kaggle kernels plus a tiny GPU test job. Writes teams/yugyogii/kaggle-probe.txt.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/yugyogii-kaggle-probe.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet "kaggle>=1.8.0" six
+      - run: python tools/yugyogii/kaggle_probe.py
+      - name: Commit report
+        if: always()
+        run: |
+          [ -f teams/yugyogii/kaggle-probe.txt ] || exit 0
+          git config user.name "Hanuman (Claude)"; git config user.email noreply@anthropic.com
+          git add teams/yugyogii/kaggle-probe.txt
+          git commit -qm "yugyogii: Kaggle probe report" || exit 0
+          git pull --rebase -q origin main && git push origin HEAD:main
