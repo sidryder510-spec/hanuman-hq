@@ -29,3 +29,9 @@ Hypothesis: question hook + official number on a deadline topic (FSA, 31 Dec) be
 Result (48 h / 7 d): M1 sent 5 Dec, M2 sent 6 Dec, M3-M5 scheduled to 9 Dec; no per-video data yet (Windsor quota). Judge M1 at 48 h (7 Dec) and 7d (12 Dec): 40+ views, 25%+ held, 1+ comment.
 RCA: no returning audience, views only in a new upload's first days. Correction: 5 Dec ledger entry "render not started" is stale; batch was rendered and scheduled 4 Dec.
 Lesson: read Buffer list_posts before any AMM supply claim. Supply ends 9 Dec; batch 2 needs Sid's hook approval and IRS-sourced FSA figures.
+
+## 2026-12-07 — M6 (FSA) build step; Instagram login expired
+Hypothesis: deadline question hook + IRS carryover number beats M1's 10-24% held baseline. Judge at 7d after publish: 40+ views, 25%+ held, 1+ comment (under 100 views = direction only).
+Result: M1 48 h readout MISSING (Windsor YouTube quota used up until 13:30 IST); re-check after that. YouTube 7d 10 views vs 121 (mostly predates M1).
+RCA: no returning audience. New fact: Instagram (@americanmoneymechanics) authorisation expired; Buffer M3 failed, FavStash reauth required.
+Lesson: check Buffer post status each morning; an expired channel fails silently until the post is due. Hook screen text must equal the spoken words (Sid rule); numbers not spoken are a variant Sid must approve.
