@@ -15,6 +15,10 @@ from diffusers import ZImagePipeline
 jobs = json.loads(%r)
 pipe = ZImagePipeline.from_pretrained("Tongyi-MAI/Z-Image-Turbo", torch_dtype=torch.bfloat16)
 pipe.enable_model_cpu_offload()  # 16 GB T4: weights stream in and out
+try:
+    pipe.vae.enable_tiling()  # the full-size VAE decode ran out of GPU memory on 7 Dec
+except Exception as e:
+    print("no vae tiling:", e)
 for j in jobs:
     g = torch.Generator("cuda").manual_seed(j["seed"])
     pipe(j["prompt"], height=%d, width=%d, num_inference_steps=8, guidance_scale=0.0, generator=g).images[0].save("/kaggle/working/" + j["name"])

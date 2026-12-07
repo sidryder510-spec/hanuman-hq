@@ -22,6 +22,7 @@ mid = "Wan-AI/Wan2.2-TI2V-5B-Diffusers"
 vae = AutoencoderKLWan.from_pretrained(mid, subfolder="vae", torch_dtype=torch.float32)
 pipe = WanImageToVideoPipeline.from_pretrained(mid, vae=vae, torch_dtype=torch.bfloat16)
 pipe.enable_model_cpu_offload()  # 16 GB T4: weights stream in and out
+pipe.vae.enable_tiling()  # decoding all frames at once ran out of GPU memory on 7 Dec
 for j in jobs:
     t0 = time.time()
     img = load_image(j["url"]).convert("RGB").resize((%d, %d))
@@ -53,7 +54,7 @@ def main():
         if not only and (out_dir / f"{stem}.mp4").exists():
             continue
         assert (ep_dir / "images" / c["image"]).exists(), f"missing still {c['image']}"
-        frames = 4 * round(c.get("seconds", 5) * FPS / 4) + 1  # Wan wants 4k+1 frames
+        frames = 4 * round(min(c.get("seconds", 4), 4) * FPS / 4) + 1  # shortcut: 4 s max fits a 15 GB T4; longer needs more memory  # Wan wants 4k+1 frames
         jobs.append({"name": f"{stem}.mp4", "url": REPO_RAW + f"{ep_dir.as_posix()}/images/{c['image']}",
                      "prompt": c["prompt"], "frames": frames, "seed": zlib.crc32(stem.encode()) % 10**6})
     if not jobs:
