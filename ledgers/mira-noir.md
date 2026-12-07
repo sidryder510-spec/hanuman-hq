@@ -33,3 +33,9 @@ Hypothesis: question hook, frame-0 movement and a day-or-night Stories poll lift
 Result (48 h / 7 d): pending (Sid makes images). Judge Tue 8 Dec ~20:00 IST.
 RCA: no weekly batch; one slipped day became 13. 5 Dec carousel unconfirmed.
 Lesson: Metricool best-time data is all zeros, so post time is judgement until there is data. Prompts stay private (public repo).
+
+## 2026-12-07 — Reel: tram-stop dash, Milan morning (10 s, 3 stills + 3 s clip)
+Hypothesis: yes/no question hook ("Can I catch this tram in heels?"), movement from frame 0 and a Stories poll lift reach above 30 and earn 1+ save or comment (baseline: reach about 2 in 7d).
+Result (48 h / 7 d): pending (Sid shoots). Judge Wed 9 Dec ~20:15 IST (under 100 reach = direction only).
+RCA: no post since 23 Nov confirmed; Sunday Reel and 5 Dec carousel unconfirmed. IG 7d 7 views vs 40; FB 3 media views vs 256 (217 from one 23 Nov reel).
+Lesson: make the daily piece small enough to ship the same day (3 stills + one clip); fallback is Sunday's unposted Reel. Prompts stay private (public repo).
