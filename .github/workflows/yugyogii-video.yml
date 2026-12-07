@@ -1,0 +1,89 @@
+name: YugYogii video clips (Kaggle free GPU, Wan 2.2)
+
+# Turns an episode's stills into moving clips on Kaggle (Wan 2.2 TI2V-5B image-to-video, free T4) and commits them to
+# teams/yugyogii/episodes/<id>/videos/. Never posts or schedules: Sid approves before anything goes out.
+# Trigger: commit teams/yugyogii/episodes/<id>/clips.json, or the Actions tab (optionally only some stills, e.g. 01a,01b).
+# On failure it commits video-status.txt with the error so nobody has to read logs.
+# Actions minutes: public repo, so free; the job mostly waits for Kaggle. Kaggle: free GPU quota (about 30 h/week).
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode id (folder under teams/yugyogii/episodes)"
+        required: true
+      only:
+        description: "Make (or remake) only these stills' clips, comma list, e.g. 01a,01b"
+        required: false
+  push:
+    branches: [main]
+    paths: ["teams/yugyogii/episodes/*/clips.json"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: yugyogii-kaggle
+  cancel-in-progress: false
+
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Pick episode
+        id: ep
+        env:
+          INPUT_EP: ${{ inputs.episode }}
+          INPUT_ONLY: ${{ inputs.only }}
+        run: |
+          if [ -n "$INPUT_EP" ]; then ep="$INPUT_EP"; only="$INPUT_ONLY"; else
+            f=$(git diff --name-only HEAD~1 HEAD | sed -n 's#^\(teams/yugyogii/episodes/[^/]*/clips.json\)$#\1#p' | head -1)
+            ep=$(echo "$f" | cut -d/ -f4); only=""
+          fi
+          [[ "$ep" =~ ^[a-z0-9-]+$ ]] || { echo "bad episode id: '$ep'"; exit 1; }
+          [[ "$only" =~ ^[a-z0-9,]*$ ]] || { echo "bad only list: '$only'"; exit 1; }
+          [ -f "teams/yugyogii/episodes/$ep/clips.json" ] || { echo "no clips.json for $ep"; exit 1; }
+          echo "id=$ep" >> "$GITHUB_OUTPUT"; echo "only=$only" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Kaggle CLI
+        run: pip install --quiet "kaggle>=1.8.0" six  # kaggle imports six but does not list it
+      - name: Make clips on Kaggle
+        run: |
+          set -o pipefail
+          python tools/yugyogii/kaggle_video.py "teams/yugyogii/episodes/${{ steps.ep.outputs.id }}" \
+            --only "${{ steps.ep.outputs.only }}" 2>&1 | tee video.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: video-${{ steps.ep.outputs.id }}
+          path: |
+            teams/yugyogii/episodes/${{ steps.ep.outputs.id }}/videos/
+            video.log
+          retention-days: 14
+      - name: Commit clips
+        run: |
+          ep="${{ steps.ep.outputs.id }}"
+          git config user.name "Hanuman (Claude)"; git config user.email noreply@anthropic.com
+          rm -f "teams/yugyogii/episodes/$ep/video-status.txt"
+          git add "teams/yugyogii/episodes/$ep"
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git commit -qm "yugyogii: video clips for $ep (Kaggle, Wan 2.2 TI2V-5B)"
+          git pull --rebase -q origin main && git push origin HEAD:main
+      - name: On failure, leave the error in the repo
+        if: failure()
+        run: |
+          ep="${{ steps.ep.outputs.id }}"
+          [ -n "$ep" ] || exit 0
+          git config user.name "Hanuman (Claude)"; git config user.email noreply@anthropic.com
+          { date -u; tail -n 60 video.log 2>/dev/null; } > "teams/yugyogii/episodes/$ep/video-status.txt"
+          git add "teams/yugyogii/episodes/$ep/video-status.txt"
+          git commit -qm "yugyogii: video clips failed for $ep (see video-status.txt)" || exit 0
+          git pull --rebase -q origin main && git push origin HEAD:main
