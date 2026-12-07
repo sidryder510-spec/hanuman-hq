@@ -1,11 +1,49 @@
-2026-12-07 18:25 UTC
+2026-12-07 19:08 UTC
 yy-stills-hanuman-01: sidbhatt27/yy-stills-hanuman-01 has status "KernelWorkerStatus.ERROR"
 yy-video-hanuman-01: sidbhatt27/yy-video-hanuman-01 has status "KernelWorkerStatus.ERROR"
 my kernels: ref                              title                 author      lastRunTime                 totalVotes  
 -------------------------------  --------------------  ----------  --------------------------  ----------  
 sidbhatt27/yugyogi-zimage        yugyogi-zimage        sidbhatt27  2026-12-05 21:47:09.973000           0  
+sidbhatt27/yy-gpu-probe          yy-gpu-probe          sidbhatt27  2026-12-07 18:25:30.217000           0  
 sidbhatt27/yy-video-hanuman-01   yy-video-hanuman-01   sidbhatt27  2026-12-07 13:15:41.557000           0  
 sidbhatt27/yy-stills-hanuman-01  yy-stills-hanuman-01  sidbhatt27  2026-12-06 17:58:05.787000           0
-push: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/sidbhatt27/yy-gpu-probe
-probe still QUEUED after 40 min
-probe output: 
+--- yy-video-hanuman-01 output: Kernel log downloaded to /tmp/tmprliqvu9x/yy-video-hanuman-01.log
+f._parallel_config if encoder_hidden_states is None else None),\n"}
+,{"stream_name":"stderr","time":390.511803612,"data":"    )\n"}
+,{"stream_name":"stderr","time":390.511807218,"data":"  File \"/usr/local/lib/python3.13/dist-packages/diffusers/models/attention_dispatch.py\", line 439, in dispatch_attention_fn\n"}
+,{"stream_name":"stderr","time":390.511816703,"data":"    return backend_fn(**kwargs)\n"}
+,{"stream_name":"stderr","time":390.511820328,"data":"  File \"/usr/local/lib/python3.13/dist-packages/diffusers/models/attention_dispatch.py\", line 3850, in _native_attention\n"}
+,{"stream_name":"stderr","time":390.511823086,"data":"    out = torch.nn.functional.scaled_dot_product_attention(\n"}
+,{"stream_name":"stderr","time":390.511825598,"data":"        query=query,\n"}
+,{"stream_name":"stderr","time":390.511828011,"data":"    ...\u003c6 lines\u003e...\n"}
+,{"stream_name":"stderr","time":390.511830631,"data":"        enable_gqa=enable_gqa,\n"}
+,{"stream_name":"stderr","time":390.511833283,"data":"    )\n"}
+,{"stream_name":"stderr","time":390.511852013,"data":"torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 142.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 102.81 MiB is free. Including non-PyTorch memory, this process has 14.46 GiB memory in use. Of the allocated memory 14.23 GiB is allocated by PyTorch, and 100.71 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n"}
+,{"stream_name":"stderr","time":401.013237648,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":401.013265797,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":401.306875603,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":401.306900908,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":402.24200013,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":403.355974867,"data":"[NbConvertApp] Writing 280305 bytes to __results__.html\n"}
+]
+--- yy-stills-hanuman-01 output: Kernel log downloaded to /tmp/tmpz56jmte1/yy-stills-hanuman-01.log
+38.706461206,"data":"        parallel_config=self._parallel_config,\n"}
+,{"stream_name":"stderr","time":338.706464722,"data":"    )\n"}
+,{"stream_name":"stderr","time":338.706468207,"data":"  File \"/usr/local/lib/python3.13/dist-packages/diffusers/models/attention_dispatch.py\", line 439, in dispatch_attention_fn\n"}
+,{"stream_name":"stderr","time":338.70647202,"data":"    return backend_fn(**kwargs)\n"}
+,{"stream_name":"stderr","time":338.706476184,"data":"  File \"/usr/local/lib/python3.13/dist-packages/diffusers/models/attention_dispatch.py\", line 3850, in _native_attention\n"}
+,{"stream_name":"stderr","time":338.706480063,"data":"    out = torch.nn.functional.scaled_dot_product_attention(\n"}
+,{"stream_name":"stderr","time":338.706483246,"data":"        query=query,\n"}
+,{"stream_name":"stderr","time":338.706487055,"data":"    ...\u003c6 lines\u003e...\n"}
+,{"stream_name":"stderr","time":338.706490523,"data":"        enable_gqa=enable_gqa,\n"}
+,{"stream_name":"stderr","time":338.706494238,"data":"    )\n"}
+,{"stream_name":"stderr","time":338.706501901,"data":"torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 3.00 GiB. GPU 0 has a total capacity of 14.56 GiB of which 1.93 GiB is free. Including non-PyTorch memory, this process has 12.63 GiB memory in use. Of the allocated memory 12.14 GiB is allocated by PyTorch, and 379.32 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n"}
+,{"stream_name":"stderr","time":346.243586548,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":346.243619043,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":346.494892781,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":346.494917612,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":347.565795611,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":348.508740027,"data":"[NbConvertApp] Writing 286855 bytes to __results__.html\n"}
+]
+--- yy-gpu-probe output: 
+
