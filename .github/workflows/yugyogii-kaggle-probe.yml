@@ -1,6 +1,6 @@
 name: YugYogii Kaggle probe (why GPU jobs stay queued)
 
-# One-off diagnosis: status of the stuck Kaggle kernels plus a tiny GPU test job. Writes teams/yugyogii/kaggle-probe.txt.
+# Diagnosis: status of the Kaggle kernels and the tail of their logs. Writes teams/yugyogii/kaggle-probe.txt.
 on:
   workflow_dispatch:
   push:
