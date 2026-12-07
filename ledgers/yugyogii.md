@@ -34,3 +34,10 @@ Hypothesis: numbered answer (1/2/3) plus pinned legend and Hanuman tease finally
 Result (48 h / 7 d): pending (not rendered; nothing posted 5 or 6 Dec).
 RCA: single-point image pipeline (free HF GPU quota out, no Kaggle key), zero banked episodes. YouTube flat (2,658 vs 2,684), Facebook down.
 Lesson: bank finished episodes before the series starts; Ep 1 needs trim to about 130 words and a 5-word hook, and Sid's OK on length. Verify Nalakubara (Uttara 26) and Vedavati setting before any render.
+
+## 2026-12-07 — Hanuman Ep 1 slips to Thu 10 Dec; ep 6 correction
+Correction to 6 Dec entry: Ravana ep 6 (finale) went out 6 Dec 19:29 IST (via network, Buffer list); only 5 Dec was skipped.
+Hypothesis: 5-word "why" hook ("इंद्र ने वज्र क्यों चलाया?") paid off by about 20 s + Ep 2 question beats Ravana eps (47-55% viewed, near-zero comments). Judge at 48 h / 7 d: 60%+ viewed, 3+ comments, 40+ likes per 1,000 views, +2 subs (under 100 views = no conclusion).
+Result: pending. Images 2 of 17 exist; Kaggle kernel sat QUEUED (6 Dec) until timeout; cause unverified (possibly GPU queue or account verification).
+RCA: views are spike-driven (3 days = about 69% of 28-day views); the 960 vs 4,404 headline is partly a data-window artefact (daily rows stop 3 Dec). Zero banked episodes is the root cause of skipped days.
+Lesson: ep 6 audio says "मंगलवार से हनुमान" and cannot be edited, so pin a corrected date; bank 3 episodes of stills in one Kaggle run once it works. Verify Valmiki verses (Kishkindha 66, Uttara 35-36) before render; Airavata is four-tusked, not six.
