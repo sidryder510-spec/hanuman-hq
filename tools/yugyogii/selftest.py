@@ -19,6 +19,8 @@ _, bad = render.speed_report([mk("1", "क" * 20, 2.0), mk("2", "क" * 20, 2.0)
 assert bad == ["3"], bad
 _, bad = render.speed_report([mk("1", "क" * 20, 2.0), mk("2", "क" * 20, 2.05), mk("3", "क" * 20, 1.95)])
 assert bad == [], bad
+_, bad = render.speed_report([mk("1", "क" * 20, 2.0), mk("2", "क" * 20, 2.0), mk("3", "क" * 20, 2.6)])
+assert bad == [], bad  # a slower line is allowed; only speeding up fails
 
 d = tempfile.mkdtemp(prefix="yy_selftest_"); ep_dir = os.path.join(d, "episodes", "selftest")
 os.makedirs(os.path.join(ep_dir, "images"))

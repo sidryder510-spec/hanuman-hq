@@ -1,1 +1,2 @@
 render (Sid 8 Dec: Ep 1 tonight 19:30 IST)
+render retry: speed gate now words/s, faster-only (8 Dec)

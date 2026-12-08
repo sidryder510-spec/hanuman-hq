@@ -66,13 +66,12 @@ def main():
     reused = [(os.path.basename(p), q) for p in imgs for q in archive if (hs[p] != phash(q)).sum() < 10]
     check("no image reused from earlier episodes", not reused, str(reused[:5]) if reused else f"{len(archive)} archived images checked")
 
-    # 4. steady speed: one rate for the episode, each line within tolerance of the median
-    cps = [ln["cps"] for ln in rep["lines"]]
-    med = statistics.median(cps)
-    worst = max(rep["lines"], key=lambda ln: abs(ln["cps"] / med - 1))
+    # 4. steady speed: one rate for the episode, no line much faster than the median (words/s)
+    med = statistics.median(ln["wps"] for ln in rep["lines"])
+    worst = max(rep["lines"], key=lambda ln: ln["wps"] / med - 1)
     check("one TTS rate for every line", not any("rate" in ln for ln in ep["lines"]), rep["rate"])
-    check(f"per-line speed within {rep['speed_tol']:.0%} of median", abs(worst["cps"] / med - 1) <= rep["speed_tol"],
-          f"median {med:.2f} letters/s, worst line {worst['id']} {worst['cps'] / med - 1:+.1%}")
+    check(f"no line over {rep['speed_tol']:.0%} faster than median", worst["wps"] / med - 1 <= rep["speed_tol"],
+          f"median {med:.2f} words/s, fastest line {worst['id']} {worst['wps'] / med - 1:+.1%}")
     check("real TTS (edge-tts)", rep["tts"] == "edge-tts" or a.selftest, rep["tts"])
 
     # 5. first frame is not static

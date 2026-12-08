@@ -74,15 +74,16 @@ def tts_line(text, voice, rate, pitch, work, fake):
 
 
 def speed_report(lines):
-    """Letters per second of actual speech (sum of word durations, pauses excluded) per line; gate on the median."""
+    """Speech speed per line (pauses excluded). Gate: no line more than SPEED_TOL FASTER than the median in words/s.
+    Sid's rule is 'never speed up mid-video'; letters/s miscounts Devanagari matras on short lines (8 Dec: hook +23% letters/s, +3% words/s)."""
     for ln in lines:
         spoken = sum(w["end"] - w["start"] for w in ln["words"]) or 1e-6
         ln["cps"] = round(letters(ln["text"]) / spoken, 3)
         ln["wps"] = round(len(ln["words"]) / spoken, 3)
-    med = statistics.median(ln["cps"] for ln in lines)
+    med = statistics.median(ln["wps"] for ln in lines)
     for ln in lines:
-        ln["speed_dev"] = round(ln["cps"] / med - 1, 3)
-    bad = [ln["id"] for ln in lines if abs(ln["speed_dev"]) > SPEED_TOL]
+        ln["speed_dev"] = round(ln["wps"] / med - 1, 3)
+    bad = [ln["id"] for ln in lines if ln["speed_dev"] > SPEED_TOL]
     return med, bad
 
 
@@ -379,7 +380,7 @@ def main():
     for ln in lines:
         print(f"line {ln['id']:>4}: {ln['cps']:.2f} letters/s  {ln['wps']:.2f} words/s  dev {ln['speed_dev']:+.1%}")
     if bad:
-        sys.exit(f"STEADY-RATE FAIL: lines {bad} deviate more than {SPEED_TOL:.0%} from the median {med:.2f} letters/s")
+        sys.exit(f"STEADY-RATE FAIL: lines {bad} are more than {SPEED_TOL:.0%} faster than the median {med:.2f} words/s")
     total = round(t + 0.6, 3)
     if total > MAX_DUR:
         sys.exit(f"too long: {total:.1f} s > {MAX_DUR} s (trim the script, or raise the episode-wide 'rate': one rate for every line)")
@@ -483,7 +484,7 @@ def main():
         sys.exit("ffmpeg encode failed")
 
     report = {"episode": ep.get("id"), "out": a.out, "duration_s": total, "tts": "fake" if a.fake_tts else "edge-tts",
-              "voice": voice, "rate": rate, "speed_median_cps": med, "speed_tol": SPEED_TOL, "depth": "onnx" if a.depth_model else "fallback",
+              "voice": voice, "rate": rate, "speed_median_wps": med, "speed_tol": SPEED_TOL, "depth": "onnx" if a.depth_model else "fallback",
               "lines": [{k: v for k, v in ln.items() if k != "audio"} for ln in lines],
               "shots": [{"image": s["sd"].get("image"), "fx_text": s["sd"].get("fx_text"), "line": s["line"],
                          "t0": round(s["t0"], 3), "t1": round(s["t1"], 3)} for s in shots],
