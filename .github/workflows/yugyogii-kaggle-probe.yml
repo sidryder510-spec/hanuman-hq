@@ -1,6 +1,7 @@
 name: YugYogii Kaggle probe (why GPU jobs stay queued)
 
 # Diagnosis: status of the Kaggle kernels and the tail of their logs. Writes teams/yugyogii/kaggle-probe.txt.
+# run 3 (8 Dec): after the 2 h QUEUED timeout of stills run 47985351482
 on:
   workflow_dispatch:
   push:
