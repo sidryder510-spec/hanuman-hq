@@ -39,3 +39,9 @@ Hypothesis: yes/no question hook ("Can I catch this tram in heels?"), movement f
 Result (48 h / 7 d): pending (Sid shoots). Judge Wed 9 Dec ~20:15 IST (under 100 reach = direction only).
 RCA: no post since 23 Nov confirmed; Sunday Reel and 5 Dec carousel unconfirmed. IG 7d 7 views vs 40; FB 3 media views vs 256 (217 from one 23 Nov reel).
 Lesson: make the daily piece small enough to ship the same day (3 stills + one clip); fallback is Sunday's unposted Reel. Prompts stay private (public repo).
+
+## 2026-12-08 — Carousel: Milan, espresso-bar test (3 slides)
+Hypothesis: question cover ("Is espresso better standing up?") answered on slide 3, plus a poll Story and a question-box Story, earns reach 30+ and 1+ save, share or comment (baseline: reach 3 in 7d).
+Result (48 h / 7 d): pending (Sid makes the images). Judge Thu 10 Dec ~20:15 IST; under 100 reach = direction only.
+RCA: no posting rhythm; 7 Dec tram Reel unconfirmed; IG 1-7 Dec 7 views vs 18, FB 0 video views.
+Lesson: three stills in one sitting is the ceiling for a no-video day; a Reel needs a clip and slips. Prompts stay private (public repo).
