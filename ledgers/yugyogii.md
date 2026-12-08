@@ -41,3 +41,9 @@ Hypothesis: 5-word "why" hook ("इंद्र ने वज्र क्यो
 Result: pending. Images 2 of 17 exist; Kaggle kernel sat QUEUED (6 Dec) until timeout; cause unverified (possibly GPU queue or account verification).
 RCA: views are spike-driven (3 days = about 69% of 28-day views); the 960 vs 4,404 headline is partly a data-window artefact (daily rows stop 3 Dec). Zero banked episodes is the root cause of skipped days.
 Lesson: ep 6 audio says "मंगलवार से हनुमान" and cannot be edited, so pin a corrected date; bank 3 episodes of stills in one Kaggle run once it works. Verify Valmiki verses (Kishkindha 66, Uttara 35-36) before render; Airavata is four-tusked, not six.
+
+## 2026-12-08 — Kaggle failure read; Hanuman Ep 1 still NO-GO
+Hypothesis: same as 7 Dec (5-word "why" hook, Ep 2 question, numbered pinned comment). Judge at 48 h / 7 d: 60%+ viewed, 3+ comments, 40+ likes per 1,000 views, +2 subs (under 100 views = no conclusion).
+Result: pending; nothing posted 7 Dec. YouTube 974 vs 3,118 views, Facebook 855 vs 840 impressions, 239 vs 320 video views.
+RCA: kaggle-probe.txt shows both kernels ERROR with CUDA out of memory on a 14.56 GiB GPU (correcting the "stuck QUEUED" note). Only 3 stills exist; no banked episodes.
+Lesson: read the log before blaming the queue; stills need smaller resolution or lower memory use (Sid's go, touches tools/). No public date for Ep 1; Wed 9 Dec noon stills checkpoint, fallback Sat 12 Dec.
