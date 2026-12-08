@@ -1,0 +1,126 @@
+name: YugYogii stills (free CPU, Z-Image GGUF)
+
+# Makes an episode's missing stills on GitHub's free CPU runners (public repo = free minutes), one image per job,
+# with the same model as before (Z-Image-Turbo, Apache-2.0) quantized to GGUF and run by stable-diffusion.cpp.
+# Used when Hugging Face's free GPU quota and Kaggle's GPU queue are both unavailable (Sid, 8 Dec).
+# Then commits the images; the render is started separately. Never posts or schedules.
+# Trigger: commit teams/yugyogii/episodes/<id>/stills-cpu.txt, or the Actions tab.
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode id"
+        required: true
+  push:
+    branches: [main]
+    paths: ["teams/yugyogii/episodes/*/stills-cpu.txt"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: yugyogii-stills-cpu
+  cancel-in-progress: false
+
+env:
+  SD_ZIP: https://github.com/leejet/stable-diffusion.cpp/releases/download/master-586-c97702e/sd-master-c97702e-bin-Linux-Ubuntu-24.04-x86_64.zip
+  DIT: https://huggingface.co/leejet/Z-Image-Turbo-GGUF/resolve/main/z_image_turbo-Q4_K.gguf
+  LLM: https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/main/Qwen3-4B-Instruct-2507-Q4_K_M.gguf
+  VAE: https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/vae/ae.safetensors
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      ep: ${{ steps.p.outputs.ep }}
+      jobs: ${{ steps.p.outputs.jobs }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: p
+        env:
+          INPUT_EP: ${{ github.event.inputs.episode }}
+        run: |
+          ep="$INPUT_EP"
+          [ -n "$ep" ] || ep=$(git diff --name-only HEAD~1 HEAD | sed -n 's#^teams/yugyogii/episodes/\([^/]*\)/stills-cpu.txt$#\1#p' | head -1)
+          [[ "$ep" =~ ^[a-z0-9-]+$ ]] || { echo "bad episode id: '$ep'"; exit 1; }
+          echo "ep=$ep" >> "$GITHUB_OUTPUT"
+          python3 - "$ep" >> "$GITHUB_OUTPUT" <<'EOF'
+          import json, pathlib, sys
+          sys.path.insert(0, "tools/yugyogii")
+          from kaggle_stills import jobs_for
+          d = pathlib.Path("teams/yugyogii/episodes") / sys.argv[1]
+          j = jobs_for(json.loads((d / "episode.json").read_text()), d / "images", set())
+          print("jobs=" + json.dumps(j))
+          EOF
+
+  still:
+    needs: plan
+    if: needs.plan.outputs.jobs != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix:
+        job: ${{ fromJson(needs.plan.outputs.jobs) }}
+    steps:
+      - uses: actions/cache@v4
+        with:
+          path: ~/m
+          key: zimage-gguf-q4k-qwen3q4km-ae-sd586
+      - name: Fetch engine and models
+        run: |
+          mkdir -p ~/m && cd ~/m
+          [ -f sd.zip ] || curl -sSfL -o sd.zip "$SD_ZIP"
+          [ -f dit.gguf ] || curl -sSfL -o dit.gguf "$DIT"
+          [ -f llm.gguf ] || curl -sSfL -o llm.gguf "$LLM"
+          [ -f ae.safetensors ] || curl -sSfL -o ae.safetensors "$VAE"
+          rm -rf bin && mkdir bin && unzip -q -o sd.zip -d bin && chmod +x bin/* || true
+          ls -la bin
+      - name: Generate
+        env:
+          PROMPT: ${{ matrix.job.prompt }}
+          SEED: ${{ matrix.job.seed }}
+          NAME: ${{ matrix.job.name }}
+        run: |
+          cd ~/m
+          SD=$(ls bin/sd-cli bin/sd 2>/dev/null | head -1); [ -n "$SD" ] || { echo "no sd binary"; ls -R bin; exit 1; }
+          mkdir -p ~/out
+          LD_LIBRARY_PATH=bin "$SD" --diffusion-model dit.gguf --llm llm.gguf --vae ae.safetensors \
+            -p "$PROMPT" -W 720 -H 1280 --steps 8 --cfg-scale 1.0 --seed "$SEED" -t "$(nproc)" \
+            --vae-tiling -o ~/out/"$NAME"
+          ls -la ~/out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: still-${{ matrix.job.name }}
+          path: ~/out/*.png
+          retention-days: 7
+
+  collect:
+    needs: [plan, still]
+    if: always() && needs.plan.outputs.jobs != '[]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: still-*, path: dl, merge-multiple: true }
+      - name: Commit images
+        env:
+          EP: ${{ needs.plan.outputs.ep }}
+        run: |
+          d="teams/yugyogii/episodes/$EP"
+          cp dl/*.png "$d/images/" 2>/dev/null || true
+          missing=$(python3 - "$d" <<'EOF'
+          import json, pathlib, sys
+          sys.path.insert(0, "tools/yugyogii")
+          from kaggle_stills import jobs_for
+          d = pathlib.Path(sys.argv[1])
+          print(",".join(j["name"] for j in jobs_for(json.loads((d / "episode.json").read_text()), d / "images", set())))
+          EOF
+          )
+          { date -u; echo "CPU stills run ${{ github.run_id }}: missing after run: ${missing:-none}"; } > "$d/stills-cpu-status.txt"
+          git config user.name hanuman-bot; git config user.email hanuman-bot@users.noreply.github.com
+          git add "$d"; git commit -qm "yugyogii: $EP stills from free CPU run (missing: ${missing:-none})" || true
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

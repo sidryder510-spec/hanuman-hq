@@ -94,4 +94,5 @@ def main():
     print("all stills made. LOOK AT EVERY ONE before rendering (drifted faces, trident instead of vajra, text in the image).")
 
 
-main()
+if __name__ == "__main__":
+    main()
