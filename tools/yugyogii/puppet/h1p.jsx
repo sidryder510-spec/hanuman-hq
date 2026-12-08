@@ -585,6 +585,7 @@ const Thumb = () => {
   return (
     <AbsoluteFill>
       <AbsoluteFill style={{background: 'linear-gradient(180deg, #2e2160 0%, #c96a6a 55%, #f4c98e 100%)'}} />
+      <Hills t={0} still={0} />
       <svg width={W} height={H} style={{position: 'absolute'}}>
         <defs>
           <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feColorMatrix type="matrix" values="0 0 0 0 0.08  0 0 0 0 0.03  0 0 0 0 0.12  0 0 0 1 0" /><feGaussianBlur stdDeviation="10" /></filter>
@@ -595,7 +596,6 @@ const Thumb = () => {
         <g transform="translate(900 330) rotate(-35) scale(1.6)"><Vajra /></g>
         <Shadow><g transform="translate(470 1460) rotate(22) scale(2.1)"><BalHanuman t={t} reach={1} /></g></Shadow>
       </svg>
-      <Hills t={0} still={0} />
       <Bunting t={0} still={0} />
       <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(20,8,28,0.75) 0%, rgba(20,8,28,0) 30%)'}} />
       <div style={{position: 'absolute', top: 150, width: W, textAlign: 'center', fontFamily: FONT, fontWeight: 800, fontSize: 150, color: '#fff', WebkitTextStroke: '10px #1d1124', paintOrder: 'stroke fill'}}>वज्र क्यों?</div>
