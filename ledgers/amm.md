@@ -35,3 +35,9 @@ Hypothesis: deadline question hook + IRS carryover number beats M1's 10-24% held
 Result: M1 48 h readout MISSING (Windsor YouTube quota used up until 13:30 IST); re-check after that. YouTube 7d 10 views vs 121 (mostly predates M1).
 RCA: no returning audience. New fact: Instagram (@americanmoneymechanics) authorisation expired; Buffer M3 failed, FavStash reauth required.
 Lesson: check Buffer post status each morning; an expired channel fails silently until the post is due. Hook screen text must equal the spoken words (Sid rule); numbers not spoken are a variant Sid must approve.
+
+## 2026-12-08 — M6 (FSA) plan; M4 live, Instagram auth restored in Buffer
+Hypothesis: question hook "Can $680 of your FSA vanish on December 31st?" (fallback without the number if Kokoro spoken time is over 2.5 s) beats M1's 10-24% held baseline. Judge 7d after publish: 40+ views, 25%+ held, 1+ comment (under 100 views = direction only).
+Result (48 h / 7 d): channel 7d 127 views vs 85, +1 sub; per-video M1-M4 still missing (Windsor quota, re-pull after 13:30 IST).
+RCA: no returning audience; measurement gap, not a hook verdict.
+Lesson: latest.md is the figure of record; Buffer shows M1-M4 sent on both platforms, supply ends 9 Dec. Hook wording, bundle hash and render go are Sid's and not yet given.
