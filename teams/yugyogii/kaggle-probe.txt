@@ -1,4 +1,4 @@
-2026-12-08 07:54 UTC
+2026-12-08 10:15 UTC
 yy-stills-hanuman-01: sidbhatt27/yy-stills-hanuman-01 has status "KernelWorkerStatus.QUEUED"
 yy-video-hanuman-01: sidbhatt27/yy-video-hanuman-01 has status "KernelWorkerStatus.ERROR"
 my kernels: ref                              title                 author      lastRunTime                 totalVotes  
@@ -7,7 +7,7 @@ sidbhatt27/yugyogi-zimage        yugyogi-zimage        sidbhatt27  2026-12-05 21
 sidbhatt27/yy-gpu-probe          yy-gpu-probe          sidbhatt27  2026-12-07 22:52:53.673000           0  
 sidbhatt27/yy-video-hanuman-01   yy-video-hanuman-01   sidbhatt27  2026-12-07 13:15:41.557000           0  
 sidbhatt27/yy-stills-hanuman-01  yy-stills-hanuman-01  sidbhatt27  2026-12-06 17:58:05.787000           0
---- yy-video-hanuman-01 output: Kernel log downloaded to /tmp/tmpqj5786uj/yy-video-hanuman-01.log
+--- yy-video-hanuman-01 output: Kernel log downloaded to /tmp/tmpbiem3yei/yy-video-hanuman-01.log
 f._parallel_config if encoder_hidden_states is None else None),\n"}
 ,{"stream_name":"stderr","time":390.511803612,"data":"    )\n"}
 ,{"stream_name":"stderr","time":390.511807218,"data":"  File \"/usr/local/lib/python3.13/dist-packages/diffusers/models/attention_dispatch.py\", line 439, in dispatch_attention_fn\n"}
@@ -28,7 +28,7 @@ f._parallel_config if encoder_hidden_states is None else None),\n"}
 ]
 --- yy-stills-hanuman-01 output: 
 
---- yy-gpu-probe output: Kernel log downloaded to /tmp/tmpjm5rij1q/yy-gpu-probe.log
+--- yy-gpu-probe output: Kernel log downloaded to /tmp/tmpgthfr1rj/yy-gpu-probe.log
 |   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
 ,{"stream_name":"stdout","time":1.547807897,"data":"| N/A   58C    P8             12W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
 ,{"stream_name":"stdout","time":1.54781268,"data":"|                                         |                        |                  N/A |\n"}
