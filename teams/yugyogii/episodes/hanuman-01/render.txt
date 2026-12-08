@@ -1,3 +1,4 @@
 render (Sid 8 Dec: Ep 1 tonight 19:30 IST)
 render retry: speed gate now words/s, faster-only (8 Dec)
 render retry 2: hosting step fixed (8 Dec)
+render retry 3: delivery copy under 100 MB (8 Dec)

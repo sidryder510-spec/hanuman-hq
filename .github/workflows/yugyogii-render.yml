@@ -100,5 +100,11 @@ jobs:
           h=$(git config --includes --get http.https://github.com/.extraheader)
           git config --global http.https://github.com/.extraheader "$h"
           git config --local --unset-all http.https://github.com/.extraheader  # one header only, else GitHub answers 400
-          url=$(bash tools/media/host.sh add yugyogii "$PWD/out/${{ steps.ep.outputs.id }}.mp4")  # absolute: host.sh cds away
+          # delivery copy under GitHub's 100 MB file limit (the CRF 18 master with grain is ~340 MB); upload-size cap ~5 Mb/s
+          ffmpeg -loglevel error -y -i "out/${{ steps.ep.outputs.id }}.mp4" -c:v libx264 -preset slow -crf 23 -maxrate 5M -bufsize 10M \
+            -pix_fmt yuv420p -c:a copy -movflags +faststart "post/${{ steps.ep.outputs.id }}.mp4" 2>/dev/null || {
+            mkdir -p post; ffmpeg -loglevel error -y -i "out/${{ steps.ep.outputs.id }}.mp4" -c:v libx264 -preset slow -crf 23 -maxrate 5M \
+            -bufsize 10M -pix_fmt yuv420p -c:a copy -movflags +faststart "post/${{ steps.ep.outputs.id }}.mp4"; }
+          ls -la post
+          url=$(bash tools/media/host.sh add yugyogii "$PWD/post/${{ steps.ep.outputs.id }}.mp4")  # absolute: host.sh cds away
           echo "Buffer URL (post only after Sid approves): $url" | tee -a "$GITHUB_STEP_SUMMARY"
