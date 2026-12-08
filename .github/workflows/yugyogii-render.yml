@@ -99,5 +99,6 @@ jobs:
           # host.sh clones into a temp dir; give that clone the checkout's push credentials
           h=$(git config --includes --get http.https://github.com/.extraheader)
           git config --global http.https://github.com/.extraheader "$h"
-          url=$(bash tools/media/host.sh add yugyogii "out/${{ steps.ep.outputs.id }}.mp4")
+          git config --local --unset-all http.https://github.com/.extraheader  # one header only, else GitHub answers 400
+          url=$(bash tools/media/host.sh add yugyogii "$PWD/out/${{ steps.ep.outputs.id }}.mp4")  # absolute: host.sh cds away
           echo "Buffer URL (post only after Sid approves): $url" | tee -a "$GITHUB_STEP_SUMMARY"
