@@ -49,7 +49,11 @@ people's transcripts or visuals. For a full frame-by-frame study, ask Sid for th
   - Brahma (AMM): the AMM repo `sidryder510-spec/american-money-mechanics` (scripts, bundles, renders, kits) + `teams/amm/`.
   - Vishnu (Mira Noir): `teams/mira-noir/`.
   - Mahadev (YugYogii): `teams/yugyogii/` (moves to its own repo once Sid creates it).
-- Background checks (render queues, post checks) report into their team folder or the next huddle, not this chat.
+- Background checks (render queues, post checks) report into their team folder or the next huddle;
+  events worth knowing also go to Sid during the day (below).
+- Daytime updates (Sid, 8 Dec 2026): besides the huddle, message Sid during the day whenever something comes up
+  (a render or upload finished or failed, a post errored, a blocker cleared or appeared, anything needing his OK).
+  One short message per event; no routine progress chatter.
 
 ## Hosting, privacy and GitHub minutes (Sid, 5 Dec 2026: no manual work, stay under 2,000 min/month)
 - Videos for Buffer go on the `media` branch with `tools/media/host.sh add <channel> <file>`, never on main.
