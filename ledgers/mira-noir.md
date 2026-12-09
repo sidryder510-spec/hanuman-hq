@@ -45,3 +45,9 @@ Hypothesis: question cover ("Is espresso better standing up?") answered on slide
 Result (48 h / 7 d): pending (Sid makes the images). Judge Thu 10 Dec ~20:15 IST; under 100 reach = direction only.
 RCA: no posting rhythm; 7 Dec tram Reel unconfirmed; IG 1-7 Dec 7 views vs 18, FB 0 video views.
 Lesson: three stills in one sitting is the ceiling for a no-video day; a Reel needs a clip and slips. Prompts stay private (public repo).
+
+## 2026-12-09 — Carousel: Milan, tram-stop dash (3 slides)
+Hypothesis: a carousel small enough to ship in one sitting, with question cover ("Can I catch this tram in heels?") paid off on slide 3 and a poll Story, earns a confirmed post, reach 30+ and 1+ save, share or comment (baseline: reach 3 in 7d).
+Result (48 h / 7 d): pending (Sid makes the images). Judge Fri 11 Dec ~20:15 IST; under 100 reach = direction only.
+RCA: no post since 23 Nov confirmed (media_count 13); every plan needed more than one sitting.
+Lesson: a Wed Reel day gives way to a one-sitting carousel when no clip exists; shipping is the first metric. Prompts stay private (public repo).
