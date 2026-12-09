@@ -41,3 +41,9 @@ Hypothesis: question hook "Can $680 of your FSA vanish on December 31st?" (fallb
 Result (48 h / 7 d): channel 7d 127 views vs 85, +1 sub; per-video M1-M4 still missing (Windsor quota, re-pull after 13:30 IST).
 RCA: no returning audience; measurement gap, not a hook verdict.
 Lesson: latest.md is the figure of record; Buffer shows M1-M4 sent on both platforms, supply ends 9 Dec. Hook wording, bundle hash and render go are Sid's and not yet given.
+
+## 2026-12-09 — M6 (FSA); M5 live, supply out
+Hypothesis: question hook "Can $680 of your FSA vanish on December 31st?" (fallback without the number if Kokoro spoken time is over 2.5 s) with a conditional payoff beats M1's 10-24% held baseline. Judge 7d after publish: 40+ views, 25%+ held, 1+ comment (under 100 views = direction only).
+Result (48 h / 7 d): channel 7d 185 views vs 57, +1 sub; IG 145 vs 15 views; per-video M1-M5 still missing.
+RCA: five uploads in five days, no returning audience, no banked batch (bundle, hash and render go wait on Sid).
+Lesson: "vanish" hooks need a conditional payoff and no forfeiture titles; Rev. Proc. 2025-32 s4.15 gives up to $680 carryover if the plan allows, plan year unconfirmed. Hook wording approved, hash and render go are Sid's.
