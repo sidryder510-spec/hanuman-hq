@@ -47,3 +47,9 @@ Hypothesis: same as 7 Dec (5-word "why" hook, Ep 2 question, numbered pinned com
 Result: pending; nothing posted 7 Dec. YouTube 974 vs 3,118 views, Facebook 855 vs 840 impressions, 239 vs 320 video views.
 RCA: kaggle-probe.txt shows both kernels ERROR with CUDA out of memory on a 14.56 GiB GPU (correcting the "stuck QUEUED" note). Only 3 stills exist; no banked episodes.
 Lesson: read the log before blaming the queue; stills need smaller resolution or lower memory use (Sid's go, touches tools/). No public date for Ep 1; Wed 9 Dec noon stills checkpoint, fallback Sat 12 Dec.
+
+## 2026-12-09 — Hanuman Ep 1 airs 19:30 IST; Shani Margi queued 10 Dec; Ep 2 planned
+Hypothesis: 5-word-style "why" hook ("इंद्र ने वज्र क्यों चलाया?" family) paid off by about 20 s, numbered pinned comment and Ep 2 tease beat Ravana (47-55% viewed, near-zero comments). Judge at 48 h (11 Dec 19:30 IST) / 7 d (16 Dec): 60%+ viewed, 3+ comments, 40+ likes per 1,000 views, +2 subs (under 100 views = no conclusion).
+Result: pending. YouTube 7d 369 vs 3,191 views; Facebook 853 vs 784 impressions, 239 vs 296 video views.
+RCA: no banked episodes; Kaggle OOM route replaced by the code-drawn puppet engine, which rendered Ep 1 and the Shani Short.
+Lesson: Airavata drawn with six tusks (should be four) in the scheduled Ep 1; fix in the puppet kit for later episodes (Sid's go, tools/). Verse-level numbers (Kishkindha 66, Uttara 35-36) unverified. Shani Short queued without a recorded approval; Sid asked. Shani direct 11 Dec about 05:00 IST (Drik Panchang, New Delhi) verified.
