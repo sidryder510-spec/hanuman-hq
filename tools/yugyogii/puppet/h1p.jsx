@@ -325,7 +325,7 @@ const Rahu = ({t, scared = 0}) => (
   </g>
 );
 
-// Airavata: white elephant, six tusks (three on the near side shown), carrying Indra
+// Airavata: white elephant, four tusks (two on the near side shown), carrying Indra
 const Airavata = ({t}) => (
   <g>
     <Limb x={-110} y={-170} len={170} w={60} rot={Math.sin(t * 4) * 4} color="#f1efe8" />
@@ -341,8 +341,8 @@ const Airavata = ({t}) => (
       <ellipse cx="0" cy="0" rx="95" ry="105" fill="#f6f4ee" />
       <ellipse cx="-55" cy="-5" rx="70" ry="85" fill="#e8e4d8" />
       <path d={`M60 40 Q 110 140 80 ${230 + Math.sin(t * 2) * 15} Q 70 250 55 230 Q 75 150 30 60Z`} fill="#f6f4ee" />
-      {[0, 1, 2].map((i) => <path key={i} d={`M${40 - i * 12} ${55 + i * 14} q ${70 + i * 8} ${10 + i * 6} ${110 + i * 6} ${-30 + i * 10}`} stroke="#fffbea" strokeWidth={14 - i * 2} fill="none" strokeLinecap="round" />)}
-      {[0, 1, 2].map((i) => <path key={i} d={`M${40 - i * 12} ${55 + i * 14} q ${70 + i * 8} ${10 + i * 6} ${110 + i * 6} ${-30 + i * 10}`} stroke="#c9c2a8" strokeWidth="2" fill="none" />)}
+      {[0, 1].map((i) => <path key={i} d={`M${40 - i * 12} ${55 + i * 14} q ${70 + i * 8} ${10 + i * 6} ${110 + i * 6} ${-30 + i * 10}`} stroke="#fffbea" strokeWidth={14 - i * 2} fill="none" strokeLinecap="round" />)}
+      {[0, 1].map((i) => <path key={i} d={`M${40 - i * 12} ${55 + i * 14} q ${70 + i * 8} ${10 + i * 6} ${110 + i * 6} ${-30 + i * 10}`} stroke="#c9c2a8" strokeWidth="2" fill="none" />)}
       <circle cx="35" cy="-20" r="9" fill="#2b1a10" />
       <path d="M-20 -105 L50 -105 L40 -60 L-10 -60Z" fill="#f4d35e" />
       <circle cx="15" cy="-85" r="9" fill="#c43c3c" />
