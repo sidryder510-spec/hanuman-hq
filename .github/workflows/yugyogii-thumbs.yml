@@ -1,0 +1,33 @@
+name: YugYogii thumbnails (after publish)
+
+# Every 15 min in the evening (18:30-22:15 IST) and on demand: sets custom thumbnails listed in teams/yugyogii/thumbs.json
+# on uploads that are live. Skips quietly until the YT_WRITE_TOKEN_YUGYOGII secret exists.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/15 13-16 * * *"
+  push:
+    branches: [main]
+    paths: ["teams/yugyogii/thumbs.json"]
+
+permissions:
+  contents: write
+
+concurrency: {group: yugyogii-thumbs, cancel-in-progress: false}
+
+jobs:
+  thumbs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u tools/yugyogii/set_thumbs.py
+        env:
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          YT_WRITE_TOKEN_YUGYOGII: ${{ secrets.YT_WRITE_TOKEN_YUGYOGII }}
+      - name: Record done
+        run: |
+          git diff --quiet teams/yugyogii/thumbs.json && exit 0
+          git config user.name hanuman && git config user.email hanuman@users.noreply.github.com
+          git commit -am "yugyogii: thumbnails set" && git pull -q --rebase && git push
