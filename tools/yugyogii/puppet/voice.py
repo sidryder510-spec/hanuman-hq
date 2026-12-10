@@ -13,7 +13,13 @@ SR = 24000
 
 
 async def say(text, path):
-    await edge_tts.Communicate(text, ep["voice"], rate=ep["rate"], pitch=ep["pitch"]).save(path)
+    for attempt in range(4):  # the free service sometimes drops a connection; retry, same settings
+        try:
+            return await edge_tts.Communicate(text, ep["voice"], rate=ep["rate"], pitch=ep["pitch"]).save(path)
+        except Exception:
+            if attempt == 3:
+                raise
+            await asyncio.sleep(3 * (attempt + 1))
 
 
 def dur(path):
