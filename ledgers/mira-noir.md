@@ -51,3 +51,9 @@ Hypothesis: a carousel small enough to ship in one sitting, with question cover 
 Result (48 h / 7 d): pending (Sid makes the images). Judge Fri 11 Dec ~20:15 IST; under 100 reach = direction only.
 RCA: no post since 23 Nov confirmed (media_count 13); every plan needed more than one sitting.
 Lesson: a Wed Reel day gives way to a one-sitting carousel when no clip exists; shipping is the first metric. Prompts stay private (public repo).
+
+## 2026-12-10 — Carousel: Milan espresso bar (or the 9 Dec tram images if they exist)
+Hypothesis: a one-sitting 3-slide carousel with a question cover ("Is espresso better standing up?") paid off on slide 3 gets published, then earns reach 30+ and 1+ save, share or comment (baseline: reach 2 in 7d).
+Result (48 h / 7 d): pending (Sid makes the images). Judge Sat 12 Dec ~20:15 IST; under 100 reach = direction only. First metric: media_count 14.
+RCA: no confirmed post since 23 Nov (media_count 13); each new day's plan replaced the unfinished one.
+Lesson: one piece at a time, oldest finished piece first; no new plan until a post is confirmed. Unverified price claims stay out of slide text. Prompts stay private (public repo).
