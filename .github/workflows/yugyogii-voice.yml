@@ -1,0 +1,40 @@
+name: YugYogii voice (free edge-tts)
+
+# Makes the narration for a puppet-stage Short and commits audio/voice.wav + audio/timing.json back to the episode folder.
+# Trigger: commit teams/yugyogii/episodes/<id>/voice.txt, or run from the Actions tab. Never posts anything.
+on:
+  workflow_dispatch:
+    inputs:
+      episode: {description: "Episode id", required: true}
+  push:
+    branches: [main]
+    paths: ["teams/yugyogii/episodes/*/voice.txt"]
+
+permissions:
+  contents: write
+
+concurrency: {group: yugyogii-voice, cancel-in-progress: false}
+
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - name: Pick episode
+        id: ep
+        env:
+          INPUT_EP: ${{ github.event.inputs.episode }}
+        run: |
+          ep="$INPUT_EP"
+          [ -n "$ep" ] || ep=$(git diff --name-only HEAD~1 HEAD | sed -n 's#^teams/yugyogii/episodes/\([^/]*\)/voice.txt$#\1#p' | head -1)
+          [[ "$ep" =~ ^[a-z0-9-]+$ ]] || { echo "bad episode id: '$ep'"; exit 1; }
+          echo "id=$ep" >> "$GITHUB_OUTPUT"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null && pip install --quiet edge-tts==7.4.2
+      - run: python tools/yugyogii/puppet/voice.py "teams/yugyogii/episodes/${{ steps.ep.outputs.id }}"
+      - name: Commit audio
+        run: |
+          git config user.name hanuman && git config user.email hanuman@users.noreply.github.com
+          git add "teams/yugyogii/episodes/${{ steps.ep.outputs.id }}/audio"
+          git commit -m "yugyogii: voice for ${{ steps.ep.outputs.id }}" && git pull -q --rebase && git push
