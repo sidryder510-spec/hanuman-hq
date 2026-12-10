@@ -25,6 +25,8 @@ Last updated: 2026-12-10 08:50 IST.
     IG + FB for both: kit sent to Sid 9 Dec; he posts them by hand (no YugYogii IG/FB connector).
   - **Part 2 "शक्ति कैसे भूले?" approved by Sid 10 Dec 16:24 IST, scheduled in Buffer for TODAY Thu 10 Dec 19:30 IST** (Sid moved it) (post 6b1a84ecb999e87ed7de3db8, 50.4 s).
     Voice: Gemini **Charon** (Sid's pick 10 Dec), brisk kathavachak style, evened by `even_pace.py` (lines 2.4-3.1 w/s). Music: `music.py` bed.
+    Thumbnails: automatic. `yugyogii-thumbs.yml` (every 15 min 18:30-22:15 IST) sets each entry in `teams/yugyogii/thumbs.json`
+    once live; secret `YT_WRITE_TOKEN_YUGYOGII` (youtube.force-ssl) added by Sid 10 Dec, sign-in tested OK. Add each new part's thumb there.
     Key: `GEMINI_API_KEY` secret in hanuman-hq (free tier, ~3 req/min, so ~5 min per part). IG + FB for Part 2: Sid posts by hand.
   - Render route now: write `h<N>p.jsx` on `kit.jsx` -> commit `episodes/<id>/voice.txt` -> pull audio/timing.json -> Remotion render
     (local chrome-headless-shell, 2 cores, ~6 min) -> `tools/media/host.sh add yugyogi`.
