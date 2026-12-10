@@ -1,0 +1,71 @@
+"""Post approved YugYogii Reels to Instagram and the YugYogi Facebook Page at their time (Meta Graph API, free).
+Queue: teams/yugyogii/meta_queue.json, entries added only after Sid approves a part:
+ {"id": "hanuman-02", "at": "2026-12-10T19:30:00+05:30", "video": "<public mp4 url>", "cover": "<public png/jpg url>",
+  "title": "...", "caption": "...", "first_comment": "...", "done": {}}
+Every run first checks the token (Page name + linked Instagram id). Secret: META_PUBLISH_TOKEN_YUGYOGI (Page token)."""
+import datetime as dt, json, os, sys, time, urllib.parse, urllib.request
+
+PAGE = "1500039859851414"  # YugYogi Facebook Page
+G = "https://graph.facebook.com/v27.0"
+GV = "https://graph-video.facebook.com/v27.0"
+Q = "teams/yugyogii/meta_queue.json"
+TOK = os.environ.get("META_PUBLISH_TOKEN_YUGYOGI", "")
+if not TOK:
+    sys.exit(print("META_PUBLISH_TOKEN_YUGYOGI not set; nothing to do") or 0)
+
+
+def api(method, url, **params):
+    params["access_token"] = TOK
+    data = urllib.parse.urlencode(params).encode()
+    req = urllib.request.Request(url if method == "POST" else f"{url}?{data.decode()}", data=data if method == "POST" else None, method=method)
+    try:
+        return json.load(urllib.request.urlopen(req, timeout=180))
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"{method} {url.split('?')[0]} -> {e.code} {e.read().decode()[:500]}") from None
+
+
+page = api("GET", f"{G}/{PAGE}", fields="name,instagram_business_account")
+IG = page["instagram_business_account"]["id"]
+print(f"token ok: page {page['name']}, instagram {IG}", flush=True)
+
+items = json.load(open(Q, encoding="utf-8"))
+now = dt.datetime.now(dt.timezone.utc)
+changed = False
+for x in items:
+    done = x.setdefault("done", {})
+    if dt.datetime.fromisoformat(x["at"]) > now or (done.get("ig") and done.get("fb")):
+        continue
+    if now - dt.datetime.fromisoformat(x["at"]) > dt.timedelta(hours=6):
+        print("skipping, more than 6 h past its slot (post by hand or re-date it):", x["id"]); continue
+    if not done.get("ig"):
+        try:
+            c = api("POST", f"{G}/{IG}/media", media_type="REELS", video_url=x["video"], cover_url=x["cover"],
+                    caption=x["caption"], share_to_feed="true", is_ai_generated="true")["id"]
+            for _ in range(60):  # Instagram fetches and processes the video; usually 1-3 min
+                s = api("GET", f"{G}/{c}", fields="status_code,status").get("status_code")
+                if s == "FINISHED":
+                    break
+                if s in ("ERROR", "EXPIRED"):
+                    raise RuntimeError(f"instagram processing {s}")
+                time.sleep(10)
+            else:
+                raise RuntimeError("instagram processing timed out")
+            mid = api("POST", f"{G}/{IG}/media_publish", creation_id=c)["id"]
+            done["ig"] = mid
+            print("instagram reel posted:", x["id"], mid, flush=True)
+            if x.get("first_comment"):
+                api("POST", f"{G}/{mid}/comments", message=x["first_comment"])
+                print("instagram first comment posted", flush=True)
+        except Exception as e:
+            print("INSTAGRAM FAILED:", x["id"], e, flush=True)
+        changed = True
+    if not done.get("fb"):
+        try:
+            vid = api("POST", f"{GV}/{PAGE}/videos", file_url=x["video"], title=x["title"], description=x["caption"])["id"]
+            done["fb"] = vid
+            print("facebook video posted:", x["id"], vid, flush=True)
+        except Exception as e:
+            print("FACEBOOK FAILED:", x["id"], e, flush=True)
+        changed = True
+if changed:
+    json.dump(items, open(Q, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

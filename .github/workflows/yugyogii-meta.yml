@@ -1,0 +1,32 @@
+name: YugYogii Instagram + Facebook (approved parts only)
+
+# Every 15 min: checks the Meta token, then posts any approved entry in teams/yugyogii/meta_queue.json whose time has come.
+# Entries are added only after Sid approves a part. Never edits or deletes anything already posted.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/15 * * * *"
+  push:
+    branches: [main]
+    paths: ["teams/yugyogii/meta_queue.json", "tools/yugyogii/meta_post.py"]
+
+permissions:
+  contents: write
+
+concurrency: {group: yugyogii-meta, cancel-in-progress: false}
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u tools/yugyogii/meta_post.py
+        env:
+          META_PUBLISH_TOKEN_YUGYOGI: ${{ secrets.META_PUBLISH_TOKEN_YUGYOGI }}
+      - name: Record what was posted
+        if: always()
+        run: |
+          git diff --quiet teams/yugyogii/meta_queue.json && exit 0
+          git config user.name hanuman && git config user.email hanuman@users.noreply.github.com
+          git commit -am "yugyogii: instagram/facebook posted" && git pull -q --rebase && git push
