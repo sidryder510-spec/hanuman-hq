@@ -14,3 +14,5 @@ Render: `npx remotion render h1p.jsx H1P out.mp4`, then `loudnorm=I=-15:TP=-1`.
 - `voice.py` + workflow `yugyogii-voice.yml` — free edge-tts narration (hi-IN-MadhurNeural, one rate per episode), committed back to `teams/yugyogii/episodes/<id>/audio/`. Trigger: commit `voice.txt` in the episode folder.
 - `music.py` — soft devotional bed made from scratch (tanpura in D, bansuri phrases in Bhupali, low pad); `python music.py out.wav <seconds>`. Mixed at volume 0.35, about 12 dB under the voice.
 - Voice engine: set `"engine": "gemini"`, `"voice": "Charon"` (and optional `style`) in lines.json to use Gemini TTS; needs the `GEMINI_API_KEY` repo secret (free AI Studio key). Otherwise edge-tts.
+- `even_pace.py` — runs after `voice.py` in the workflow: time-stretches (pitch kept) any 8+ word line more than 12% off the median pace, so the narration never speeds up mid-video. Part 2: Charon, 49.1 s, all full lines 2.4–3.1 words/s.
+- Gemini free tier allows only a few TTS requests a minute; `voice.py` waits 22 s between lines, so a 12-line part takes about 5 min.

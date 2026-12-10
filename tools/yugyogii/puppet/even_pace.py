@@ -1,0 +1,33 @@
+"""Even out narration pace (Sid's rule: one steady speed, never a speed-up mid-video).
+Lines of 8+ words more than TOL off the median words/s are time-stretched (pitch kept) to the edge of the band.
+Rewrites <ep>/audio/voice.wav and timing.json in place. Usage: python even_pace.py teams/yugyogii/episodes/hanuman-02"""
+import json, os, statistics, subprocess, sys, tempfile
+
+TOL = 0.12
+ep_dir = sys.argv[1]
+a = os.path.join(ep_dir, "audio")
+tm = json.load(open(f"{a}/timing.json", encoding="utf-8"))
+gap = json.load(open(os.path.join(ep_dir, "lines.json"), encoding="utf-8"))["gap_s"]
+med = statistics.median(l["wps"] for l in tm["lines"] if l["words"] >= 8)
+w = tempfile.mkdtemp()
+parts, t = [], 0.0
+for l in tm["lines"]:
+    seg = f"{w}/{l['i']:02d}.wav"
+    tempo = 1.0
+    if l["words"] >= 8 and abs(l["wps"] - med) / med > TOL:
+        goal = med * (1 - TOL) if l["wps"] < med else med * (1 + TOL)
+        tempo = goal / l["wps"]
+    af = f"atempo={tempo:.4f}" if tempo != 1.0 else "anull"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(l["start"]), "-to", str(l["end"]), "-i", f"{a}/voice.wav", "-af", af, "-ar", "24000", "-ac", "1", seg], check=True)
+    d = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", seg]))
+    l.update(start=round(t, 3), end=round(t + d, 3), wps=round(l["words"] / d, 2), tempo=round(tempo, 3))
+    parts.append(seg); t += d + gap
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", f"anullsrc=r=24000:cl=mono", "-t", str(gap), f"{w}/gap.wav"], check=True)
+open(f"{w}/list.txt", "w").write("".join(f"file '{p}'\nfile '{w}/gap.wav'\n" for p in parts))
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{w}/list.txt", "-c:a", "pcm_s16le", f"{a}/voice.wav"], check=True)
+long = [l["wps"] for l in tm["lines"] if l["words"] >= 8]
+tm.update(total_s=round(t, 2), median_wps=med, even_paced=True,
+          speed_outliers=[l for l in tm["lines"] if l["words"] >= 8 and abs(l["wps"] - med) / med > TOL + 0.01])
+json.dump(tm, open(f"{a}/timing.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+print("total", tm["total_s"], "median", med, "range", min(long), max(long), "outliers", len(tm["speed_outliers"]))
+assert not tm["speed_outliers"]

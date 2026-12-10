@@ -33,7 +33,7 @@ jobs:
           [ -n "$ep" ] || { echo "no episode"; exit 1; }
           echo "ids=$ep" >> "$GITHUB_OUTPUT"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null && pip install --quiet edge-tts==7.4.2
-      - run: for e in ${{ steps.ep.outputs.ids }}; do python -u tools/yugyogii/puppet/voice.py "teams/yugyogii/episodes/$e"; done
+      - run: for e in ${{ steps.ep.outputs.ids }}; do python -u tools/yugyogii/puppet/voice.py "teams/yugyogii/episodes/$e" && python -u tools/yugyogii/puppet/even_pace.py "teams/yugyogii/episodes/$e"; done
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       - name: Commit audio
