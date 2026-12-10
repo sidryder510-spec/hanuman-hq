@@ -62,3 +62,6 @@ Lesson: Shani Short went out with no recorded approval and at 07:31 not 19:30 IS
 
 ## 2026-12-10 (update from Sid, live)
 Sid confirmed the Shani Margi Short had his OK. Sid raised the Hanuman series from 7 to 40+ episodes. Consequence: a 40+ list of story topics is needed (each with a source), and the single-night puppet kit must be reusable per episode.
+
+## 2026-12-10 (update 2 from Sid)
+Daily cadence decided (19:30 IST); pre-upload performance check made standing (teams/yugyogii/PRE_UPLOAD_CHECK.md). Daily pace needs a bank: Ep 2 not yet scripted or approved, so Sat 12 Dec still depends on Sid's approval by Fri 18:00.

@@ -39,3 +39,8 @@ YouTube: 1,465 views, 647 engaged, 317 min watched, 59 likes, +2 subs (40 total,
 3 of 18 stills done (01a weak: redo; 01b ok; 02 good). The free Hugging Face GPU quota ran out on 03a. Resume the 15 pending images
 (list in episodes/hanuman-01/images/PROVENANCE.md, with the stronger Bal Hanuman prompt) at the next huddle once the quota
 refills, then the first render. Lasting fix: Kaggle free GPU (30 h/week) needs Sid's one-time Kaggle API key as a repo secret.
+
+
+## Daily cadence and pre-upload check (Sid, 10 Dec 2026)
+- Hanuman series posts DAILY at 19:30 IST (twice daily deferred; gates in teams/yugyogii/PRE_UPLOAD_CHECK.md). Series plan: teams/yugyogii/SERIES_hanuman.md.
+- Before every upload Mahadev runs teams/yugyogii/PRE_UPLOAD_CHECK.md: read all previous episodes' results, diagnose, change title/hook/description/tags/hashtags/caption/time for UPCOMING uploads on that basis, backed by official platform guidance (YouTube, Meta) linked in the ledger. Published or scheduled posts are never touched.
