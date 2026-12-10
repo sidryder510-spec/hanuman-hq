@@ -61,6 +61,7 @@ parts, timing, t = [], [], 0.0
 for i, ln in enumerate(ep["lines"]):
     mp3, wav = f"{out}/l{i:02d}.mp3", f"{out}/l{i:02d}.wav"
     asyncio.run(say(ln["text"], mp3))
+    print(f"line {i} voiced", flush=True)
     # trim edge silence so the gap is the only pause between lines
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mp3, "-af",
                     "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse",
