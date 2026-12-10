@@ -1,9 +1,9 @@
 {
   "id": "hanuman-02",
   "title": "हनुमान · भाग 2 · शक्ति कैसे भूले?",
-  "voice": "hi-IN-MadhurNeural",
-  "rate": "-8%",
-  "pitch": "-2Hz",
+  "voice": "Charon",
+  "rate": "",
+  "pitch": "",
   "gap_s": 0.35,
   "max_total_s": 57.0,
   "sources": "Valmiki Ramayana, Uttara Kanda 36 (curse by sages of the Bhrigu and Angiras lines; boons of the gods). Checked against wisdomlib (Shastri) 10 Dec 2026.",
@@ -56,5 +56,7 @@
       "src": "-",
       "text": "ॐ हं हनुमते नमः।"
     }
-  ]
+  ],
+  "engine": "gemini",
+  "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic."
 }
