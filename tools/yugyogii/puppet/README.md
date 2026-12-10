@@ -9,3 +9,7 @@ Remotion compositions in the look Sid chose on 8 Dec 2026 (reference reel recipe
 
 Audio expected under `public/h1p/`: `voice.wav` (Charon narration + mantra), `music.wav` (`series/mkmusic2.py`, bhairav), `sfx.wav`.
 Render: `npx remotion render h1p.jsx H1P out.mp4`, then `loudnorm=I=-15:TP=-1`.
+
+- `h2p.jsx` — Hanuman part 2 ("शक्ति कैसे भूले?", Uttara Kanda 36), Shani format. Beat times from `h2p.timing.json` (copy of the episode's audio/timing.json).
+- `voice.py` + workflow `yugyogii-voice.yml` — free edge-tts narration (hi-IN-MadhurNeural, one rate per episode), committed back to `teams/yugyogii/episodes/<id>/audio/`. Trigger: commit `voice.txt` in the episode folder.
+- Music bed for part 2: ffmpeg sine drone (Sa-Pa-Sa, D), no third-party audio.
