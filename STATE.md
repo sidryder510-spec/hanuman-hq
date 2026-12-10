@@ -27,6 +27,11 @@ Last updated: 2026-12-10 08:50 IST.
     Voice: Gemini **Charon** (Sid's pick 10 Dec), brisk kathavachak style, evened by `even_pace.py` (lines 2.4-3.1 w/s). Music: `music.py` bed.
     Thumbnails: automatic. `yugyogii-thumbs.yml` (every 15 min 18:30-22:15 IST) sets each entry in `teams/yugyogii/thumbs.json`
     once live; secret `YT_WRITE_TOKEN_YUGYOGII` (youtube.force-ssl) added by Sid 10 Dec, sign-in tested OK. Add each new part's thumb there.
+    Part 2 live YouTube uQ73bCQnftQ (10 Dec 19:32 IST); custom thumbnail set by the job 19:56 IST.
+    Instagram + Facebook: automatic. `yugyogii-meta.yml` (every 15 min) posts entries in `teams/yugyogii/meta_queue.json`
+    (only Sid-approved parts) as an IG Reel (AI label, cover, first comment) + FB Page video. App "YugYogi Publisher",
+    secret META_PUBLISH_TOKEN_YUGYOGI (Page token, never expires; Meta data access must be re-confirmed by ~12 Mar 2027:
+    remind Sid ~1 Mar). Token check OK 10 Dec 19:52. GitHub cron can lag: push the queue/thumbs file to run at once.
     Key: `GEMINI_API_KEY` secret in hanuman-hq (free tier, ~3 req/min, so ~5 min per part). IG + FB for Part 2: Sid posts by hand.
   - Render route now: write `h<N>p.jsx` on `kit.jsx` -> commit `episodes/<id>/voice.txt` -> pull audio/timing.json -> Remotion render
     (local chrome-headless-shell, 2 cores, ~6 min) -> `tools/media/host.sh add yugyogi`.
