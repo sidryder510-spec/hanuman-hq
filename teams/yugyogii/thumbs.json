@@ -1,3 +1,8 @@
 [
- {"match": "भाग 2", "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-02-puppet-thumb.png", "done": false}
+ {
+  "match": "भाग 2",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-02-puppet-thumb.png",
+  "done": false,
+  "note": "Part 2, live 10 Dec 19:30 IST"
+ }
 ]
