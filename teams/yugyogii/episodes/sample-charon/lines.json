@@ -1,0 +1,20 @@
+{
+  "id": "sample-charon",
+  "engine": "gemini",
+  "voice": "Charon",
+  "rate": "",
+  "pitch": "",
+  "gap_s": 0.35,
+  "max_total_s": 30,
+  "style": "A calm, warm Hindi kathavachak narrating a sacred story to a family. Slow, steady pace throughout; the voice rises on a question and settles after it; reverent, never dramatic or rushed.",
+  "lines": [
+    {
+      "src": "-",
+      "text": "दुनिया का सबसे बलशाली वानर, अपनी ही शक्ति भूल गया। कैसे?"
+    },
+    {
+      "src": "V",
+      "text": "वाल्मीकि रामायण कहती है, बाल हनुमान बहुत चंचल थे।"
+    }
+  ]
+}
