@@ -39,3 +39,7 @@ Hook passes the frame-0 test; every number sourced (Fed, CFPB, BLS etc.); plain 
 ## Current numbers (25 Nov 2026, last 30 days)
 YouTube: 767 views, 152 engaged, 163 min watched, 0 subs gained (2 total, 19 videos). Instagram: 1 follower, 5 posts.
 YPP (4,000 h by 1 Feb 2027) is not realistic at this pace. Treat it as a long-term goal, not a deadline.
+
+
+## Pre-upload performance check (Sid, 10 Dec 2026)
+- Before every post/upload: read all earlier results, diagnose, change upcoming title/hook/description/tags/cover/time on that evidence, backed by official platform guidance read in the run. Details: teams/amm/PRE_UPLOAD_CHECK.md. Published or scheduled posts are never touched.

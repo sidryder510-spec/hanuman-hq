@@ -32,3 +32,7 @@ When Sid sends the images, the team rates each one (bar **9.5/10**), asks for sp
 
 ## Current numbers (25 Nov 2026, last 30 days)
 Instagram: 1 follower, 13 posts, about 450 summed daily reach. Facebook: 3 followers, 1,488 impressions, 467 video views (more video views than Instagram; investigate why).
+
+
+## Pre-upload performance check (Sid, 10 Dec 2026)
+- Before every post/upload: read all earlier results, diagnose, change upcoming title/hook/description/tags/cover/time on that evidence, backed by official platform guidance read in the run. Details: teams/mira-noir/PRE_POST_CHECK.md. Published or scheduled posts are never touched.

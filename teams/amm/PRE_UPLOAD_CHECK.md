@@ -1,0 +1,12 @@
+# AMM pre-upload check (Sid, 10 Dec 2026: replicate the YugYogii rule for Brahma)
+Before every AMM upload (YouTube Short or long video, Instagram Reel, Facebook mirror) Brahma checks how ALL previous videos performed and changes the upcoming title, hook, description lead, hashtags, tags, cover, CTA, pinned comment and slot on that basis, backed by official platform guidance and sources read in the run.
+AMM stays fully separate from YugYogii (no shared files or assumptions). The AMM repo's own CLAUDE.md rules win and are NOT changed here: read docs/ANALYTICS_LEARNINGS.md first and run its pre-render checklist, write `lessons_applied` in the kit, US-first metadata (3 titles with a number from claims_ledger.json, 2-line description lead, at most 3 hashtags, tags that appear in the script or a title), AI label, hook wording needs Sid's approval, Sid alone publishes.
+
+## Step 1: evidence (all earlier videos, newest first)
+Per video at 48 h and 7 d: views, engaged views, % viewed / average duration, likes per 1,000, comments, subs, US share of views where the API gives it, Instagram views/reach. Sources: data/analytics/latest.md, Windsor YouTube (account 93025) per video, Buffer post metrics, FavStash for AMM Instagram (@americanmoneymechanics). Missing = written "missing", never guessed (the M1-M5 per-video gap is the open case). Under 100 views per video = direction only; compare to the previous 3 videos and to the 10-24% held baseline of M1.
+## Step 2: diagnose
+Hook held? Payoff timing? Title/cover promise vs content? Did the official number, question hook and conditional payoff work? Did the Shorts feed send non-US viewers (H4 in ANALYTICS_LEARNINGS)? Pick one or two changes; write them as a ledger hypothesis with the judging rule BEFORE the upload.
+## Step 3: platform guidance
+Official sources, read in the run and linked in the ledger: YouTube Help / Creator Academy (Shorts, metadata, hashtags, altered/synthetic disclosure, reused-content and monetization policies), Meta Business Help for Instagram/Facebook Reels and AI labels, plus the primary source for every figure in the video (IRS, Federal Reserve, CFPB). Papers only if located and read in the run. Anything unsourced is labelled a hypothesis.
+## Step 4: limits
+Only upcoming videos change. Published or scheduled posts, approved scripts, bundles and locked contracts are never edited; a change to an approved script or bundle goes through a proposal Sid approves. No render, M2 or smoke run starts without Sid's go. Buffer cannot pin: Sid pins.
