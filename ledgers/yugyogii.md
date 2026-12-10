@@ -53,3 +53,9 @@ Hypothesis: 5-word-style "why" hook ("इंद्र ने वज्र क्
 Result: pending. YouTube 7d 369 vs 3,191 views; Facebook 853 vs 784 impressions, 239 vs 296 video views.
 RCA: no banked episodes; Kaggle OOM route replaced by the code-drawn puppet engine, which rendered Ep 1 and the Shani Short.
 Lesson: Airavata drawn with six tusks (should be four) in the scheduled Ep 1; fix in the puppet kit for later episodes (Sid's go, tools/). Verse-level numbers (Kishkindha 66, Uttara 35-36) unverified. Shani Short queued without a recorded approval; Sid asked. Shani direct 11 Dec about 05:00 IST (Drik Panchang, New Delhi) verified.
+
+## 2026-12-10 — Ep 2 (शक्ति क्यों भूल गए) drafted; Shani Short live 07:31 IST
+Hypothesis: 6-word "why" hook matching the Ep 1 tease, paid off by about 35 s, plus numbered pinned comment beats Ravana (47-55% viewed, near-zero comments). Judge at 48 h / 7 d: 60%+ viewed, 3+ comments, 40+ likes per 1,000 views, +2 subs (under 100 views = no conclusion).
+Result: Ep 1 about 11 h of data, no conclusion. YouTube 7d 569 vs 3,105 views; Facebook 1,089 impressions, 262 video views.
+RCA: Ravana spike rolled off; zero banked episodes; single image pipeline.
+Lesson: Shani Short went out with no recorded approval and at 07:31 not 19:30 IST; ask Sid. Ep 2 not queued before Sid approves script and hook; verse check before render; no "verse pending" note in public captions.
