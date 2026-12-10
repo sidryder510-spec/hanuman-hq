@@ -2,9 +2,7 @@
 Writes <ep>/audio/voice.wav and <ep>/audio/timing.json (start/end per line, words per second).
 Fails if any line's speed is more than 12% off the median, or the total is over max_total_s.
 Usage: python voice.py teams/yugyogii/episodes/hanuman-02"""
-import asyncio, json, os, statistics, subprocess, sys
-
-import edge_tts
+import asyncio, base64, json, os, statistics, subprocess, sys, time, urllib.request
 
 ep_dir = sys.argv[1]
 ep = json.load(open(os.path.join(ep_dir, "lines.json"), encoding="utf-8"))
@@ -12,7 +10,38 @@ out = os.path.join(ep_dir, "audio"); os.makedirs(out, exist_ok=True)
 SR = 24000
 
 
+GEMINI = ep.get("engine") == "gemini"
+if GEMINI and not os.environ.get("GEMINI_API_KEY"):
+    sys.exit("engine is gemini but the GEMINI_API_KEY secret is not set")
+
+
+def gemini_say(text, path):
+    # Gemini TTS (voice "Charon", as on part 1 and the Shani Short): raw 16-bit PCM at 24 kHz, wrapped to WAV by ffmpeg.
+    body = {"contents": [{"role": "user", "parts": [{"text": text, "speech_metadata": {"style": ep.get("style", "")}}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"], "responseFormat": {"audio": {"mimeType": "AUDIO_L16", "sampleRate": 24000}},
+                                 "speechConfig": {"voiceConfig": {"voice": ep["voice"]}}}}
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{ep.get('model', 'gemini-3.8-flash-tts')}:generateContent"
+    for attempt in range(5):  # free tier rate limits: back off and retry, same settings
+        try:
+            req = urllib.request.Request(url, json.dumps(body).encode(), {"x-goog-api-key": os.environ["GEMINI_API_KEY"], "Content-Type": "application/json"})
+            data = json.load(urllib.request.urlopen(req, timeout=120))
+            pcm = base64.b64decode(data["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+            raw = path + ".pcm"
+            open(raw, "wb").write(pcm)
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", raw, path], check=True)
+            os.remove(raw)
+            return
+        except Exception as e:
+            if attempt == 4:
+                raise
+            print("gemini retry:", str(e)[:200])
+            time.sleep(15 * (attempt + 1))
+
+
 async def say(text, path):
+    if GEMINI:
+        return gemini_say(text, path)
+    import edge_tts
     for attempt in range(4):  # the free service sometimes drops a connection; retry, same settings
         try:
             return await edge_tts.Communicate(text, ep["voice"], rate=ep["rate"], pitch=ep["pitch"]).save(path)

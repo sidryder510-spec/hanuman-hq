@@ -330,7 +330,7 @@ const Short = () => {
       <Floor t={t} />
       <Texts beats={BEATS} t={t} />
       <Audio src={staticFile('h2p/voice.wav')} />
-      <Audio src={staticFile('h2p/music.wav')} volume={0.28} />
+      <Audio src={staticFile('h2p/music.wav')} volume={0.35} />
     </AbsoluteFill>
   );
 };

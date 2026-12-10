@@ -12,4 +12,5 @@ Render: `npx remotion render h1p.jsx H1P out.mp4`, then `loudnorm=I=-15:TP=-1`.
 
 - `h2p.jsx` — Hanuman part 2 ("शक्ति कैसे भूले?", Uttara Kanda 36), Shani format. Beat times from `h2p.timing.json` (copy of the episode's audio/timing.json).
 - `voice.py` + workflow `yugyogii-voice.yml` — free edge-tts narration (hi-IN-MadhurNeural, one rate per episode), committed back to `teams/yugyogii/episodes/<id>/audio/`. Trigger: commit `voice.txt` in the episode folder.
-- Music bed for part 2: ffmpeg sine drone (Sa-Pa-Sa, D), no third-party audio.
+- `music.py` — soft devotional bed made from scratch (tanpura in D, bansuri phrases in Bhupali, low pad); `python music.py out.wav <seconds>`. Mixed at volume 0.35, about 12 dB under the voice.
+- Voice engine: set `"engine": "gemini"`, `"voice": "Charon"` (and optional `style`) in lines.json to use Gemini TTS; needs the `GEMINI_API_KEY` repo secret (free AI Studio key). Otherwise edge-tts.
