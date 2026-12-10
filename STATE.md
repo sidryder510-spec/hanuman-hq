@@ -23,14 +23,14 @@ Last updated: 2026-12-10 08:50 IST.
   - **Format locked to the Shani Short** (Sid 10 Dec): puppet stage, Hindi pills on top, English caption box (Sid may switch to Hindi).
   - Part 1 live YouTube 9 Dec 19:32 IST (v3 cut, four tusks). Shani Margi live YouTube 10 Dec 07:31 IST (Sid moved it to morning).
     IG + FB for both: kit sent to Sid 9 Dec; he posts them by hand (no YugYogii IG/FB connector).
-  - **Part 2 "शक्ति कैसे भूले?" approved by Sid 10 Dec 16:24 IST, scheduled in Buffer for Sat 12 Dec 19:30 IST** (post 6b1a84ecb999e87ed7de3db8, 50.4 s).
+  - **Part 2 "शक्ति कैसे भूले?" approved by Sid 10 Dec 16:24 IST, scheduled in Buffer for Fri 11 Dec 19:30 IST** (Sid moved it from Sat) (post 6b1a84ecb999e87ed7de3db8, 50.4 s).
     Voice: Gemini **Charon** (Sid's pick 10 Dec), brisk kathavachak style, evened by `even_pace.py` (lines 2.4-3.1 w/s). Music: `music.py` bed.
     Key: `GEMINI_API_KEY` secret in hanuman-hq (free tier, ~3 req/min, so ~5 min per part). IG + FB for Part 2: Sid posts by hand.
   - Render route now: write `h<N>p.jsx` on `kit.jsx` -> commit `episodes/<id>/voice.txt` -> pull audio/timing.json -> Remotion render
     (local chrome-headless-shell, 2 cores, ~6 min) -> `tools/media/host.sh add yugyogi`.
 
 ## Open items
-- Sid: pin Part 2 comment at 19:30 Sat; IG/FB copies; caption language (English vs Hindi); IG/FB for Part 1 and Shani if not yet posted; AMM M6 render go.
+- Sid: pin Part 2 comment at 19:30 Fri 11 Dec; IG/FB copies; caption language (English vs Hindi); IG/FB for Part 1 and Shani if not yet posted; AMM M6 render go.
 - Hanuman: Part 3 script (boons, Uttara 36) after Part 2 approval; 48 h readout Part 1 (11 Dec 19:30) and Shani (12 Dec 07:30).
 - media branch still holds posted files (Part 1 v1/v3, Shani, old hanuman-01): drop once Sid confirms IG/FB copies are posted.
 - Buffer free plan full (3 channels). Two old stuck runs in hanuman-hq Actions (harmless).
