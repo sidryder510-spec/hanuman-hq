@@ -28,15 +28,16 @@ jobs:
           INPUT_EP: ${{ github.event.inputs.episode }}
         run: |
           ep="$INPUT_EP"
-          [ -n "$ep" ] || ep=$(git diff --name-only HEAD~1 HEAD | sed -n 's#^teams/yugyogii/episodes/\([^/]*\)/voice.txt$#\1#p' | head -1)
-          [[ "$ep" =~ ^[a-z0-9-]+$ ]] || { echo "bad episode id: '$ep'"; exit 1; }
-          echo "id=$ep" >> "$GITHUB_OUTPUT"
+          [ -n "$ep" ] || ep=$(git diff --name-only HEAD~1 HEAD | sed -n 's#^teams/yugyogii/episodes/\([^/]*\)/voice.txt$#\1#p' | tr '\n' ' ')
+          for e in $ep; do [[ "$e" =~ ^[a-z0-9-]+$ ]] || { echo "bad episode id: '$e'"; exit 1; }; done
+          [ -n "$ep" ] || { echo "no episode"; exit 1; }
+          echo "ids=$ep" >> "$GITHUB_OUTPUT"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null && pip install --quiet edge-tts==7.4.2
-      - run: python tools/yugyogii/puppet/voice.py "teams/yugyogii/episodes/${{ steps.ep.outputs.id }}"
+      - run: for e in ${{ steps.ep.outputs.ids }}; do python tools/yugyogii/puppet/voice.py "teams/yugyogii/episodes/$e"; done
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       - name: Commit audio
         run: |
           git config user.name hanuman && git config user.email hanuman@users.noreply.github.com
-          git add "teams/yugyogii/episodes/${{ steps.ep.outputs.id }}/audio"
-          git commit -m "yugyogii: voice for ${{ steps.ep.outputs.id }}" && git pull -q --rebase && git push
+          for e in ${{ steps.ep.outputs.ids }}; do git add "teams/yugyogii/episodes/$e/audio"; done
+          git commit -m "yugyogii: voice for ${{ steps.ep.outputs.ids }}" && git pull -q --rebase && git push
