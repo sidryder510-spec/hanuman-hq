@@ -30,12 +30,14 @@ def gemini_say(text, path):
             open(raw, "wb").write(pcm)
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", raw, path], check=True)
             os.remove(raw)
+            time.sleep(22)  # free tier allows only a few requests a minute
             return
         except Exception as e:
-            if attempt == 4:
+            detail = e.read().decode()[:400] if hasattr(e, "read") else ""
+            print("gemini retry:", str(e)[:200], detail)
+            if attempt == 4 or "PerDay" in detail:  # a daily cap won't clear by waiting
                 raise
-            print("gemini retry:", str(e)[:200])
-            time.sleep(15 * (attempt + 1))
+            time.sleep(30 * (attempt + 1))
 
 
 async def say(text, path):
