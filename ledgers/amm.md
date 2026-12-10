@@ -53,3 +53,6 @@ Hypothesis: question hook "Can $680 of your FSA vanish on December 31st?" with a
 Result (48 h / 7 d): channel 7d 273 views vs 33, +1 sub (4 total); IG 150 vs 0; per-video M1-M5 still missing.
 RCA: one gated approval chain (script, hash, render go), no banked batch; with 4 subs views follow uploads.
 Lesson: two M6 script drafts exist (6 Dec v2 approved, 9 Dec newer): Sid picks one. Unsourced claims (year-end deadline, grace period) need an IRS source before the claims ledger. Slot realistic 11 Dec.
+
+## 2026-12-10 (update from Sid, live)
+Sid approved the M6 (FSA) script. His message did not say whether it is the 6 Dec v2 or the 9 Dec draft; treat the approval as for the current M6 script and confirm the version in the AMM repo before the build. Bundle hash and render go are still Sid's.

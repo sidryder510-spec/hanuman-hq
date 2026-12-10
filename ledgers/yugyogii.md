@@ -59,3 +59,6 @@ Hypothesis: 6-word "why" hook matching the Ep 1 tease, paid off by about 35 s, p
 Result: Ep 1 about 11 h of data, no conclusion. YouTube 7d 569 vs 3,105 views; Facebook 1,089 impressions, 262 video views.
 RCA: Ravana spike rolled off; zero banked episodes; single image pipeline.
 Lesson: Shani Short went out with no recorded approval and at 07:31 not 19:30 IST; ask Sid. Ep 2 not queued before Sid approves script and hook; verse check before render; no "verse pending" note in public captions.
+
+## 2026-12-10 (update from Sid, live)
+Sid confirmed the Shani Margi Short had his OK. Sid raised the Hanuman series from 7 to 40+ episodes. Consequence: a 40+ list of story topics is needed (each with a source), and the single-night puppet kit must be reusable per episode.
