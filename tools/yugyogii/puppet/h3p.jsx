@@ -14,7 +14,7 @@ const nx = (i) => (i + 1 < L.length ? L[i + 1] : DUR);
 const mid = (i) => (L[i] + nx(i)) / 2;
 
 const BEATS = [
-  {t: L[0], e: nx(0), pills: [['सबसे बड़ा वरदान?', L[0]], ['हनुमान · भाग 3', L[0] + 1.0]], cap: ['Whose boon to little Hanuman was ', {k: 'the greatest'}, '?']},
+  {t: L[0] - 1, e: nx(0), pills: [['सबसे बड़ा वरदान?', L[0] - 1], ['हनुमान · भाग 3', L[0] + 1.0]], cap: ['Whose boon to little Hanuman was ', {k: 'the greatest'}, '?']},
   {t: L[1], e: nx(1), pills: [['उत्तर कांड 36', L[1]], ['ब्रह्मा जी: वर दो', L[1] + 1.2]], cap: ['Valmiki Ramayana: Brahma told the gods, ', {k: 'grant this child boons'}, '.']},
   {t: L[2], e: nx(2), pills: [['इंद्र', L[2]], ['वज्र से अभय', L[2] + 1.0]], cap: [{k: 'Indra'}, ': my thunderbolt will never harm him.']},
   {t: L[3], e: nx(3), pills: [['सूर्य', L[3]], ['तेज का सौवाँ भाग', L[3] + 1.0], ['विद्या का वचन', L[3] + 3.0]], cap: [{k: 'Surya'}, ' gave a hundredth of his radiance, and promised learning.']},
@@ -199,8 +199,8 @@ const Short = () => {
   const t = useCurrentFrame() / FPS;
   const sky = skyAt(SKY, t);
   // 0 hook: the child in the dark, eight dim medallions, a question
-  const hookA = vis(t, L[0], L[1] + 0.2);
-  const ringIn = ramp(t, L[0], L[0] + 1.2, 0, 1, ease);
+  const hookA = t < L[0] + 0.5 ? 1 : vis(t, L[0], L[1] + 0.2); // full at frame 0 (hook on screen from the first frame)
+  const ringIn = ramp(t, L[0] - 1.2, L[0], 0, 1, ease);
   // 1 Brahma calls the gods: lotus above, the child wakes
   const brA = vis(t, L[1], L[2] + 0.2);
   const lotusY = ramp(t, L[1], L[1] + 1.0, -200, 520, ease);
@@ -384,8 +384,8 @@ const Thumb = () => (
     <svg width={W} height={H} style={{position: 'absolute'}}>
       <Defs />
       {RING.map((k, i) => {
-        const a = -Math.PI / 2 + (i / RING.length) * Math.PI * 2;
-        return <g key={k} transform={`translate(${540 + Math.cos(a) * 380} ${1060 + Math.sin(a) * 300}) scale(0.95)`}><Boon kind={k} glow={0.4} /></g>;
+        const a = Math.PI + (i / (RING.length - 1)) * Math.PI; // arc over the child, none hidden behind him
+        return <g key={k} transform={`translate(${540 + Math.cos(a) * 420} ${1180 + Math.sin(a) * 420}) scale(0.95)`}><Boon kind={k} glow={0.4} /></g>;
       })}
       <g transform={`translate(540 ${FLOOR}) scale(1.5)`}>
         <Aura cx={0} cy={-170} r={240} o={0.8} />
