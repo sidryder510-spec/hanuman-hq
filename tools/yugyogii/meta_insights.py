@@ -55,7 +55,7 @@ for m in ["page_post_engagements", "page_video_views", "page_follows", "page_dai
 out["facebook"]["last_7d"] = fbm
 vids = (get(f"{PAGE}/videos", fields="id,title,created_time,length,permalink_url", limit=10) or {}).get("data", [])
 for v in vids:
-    v["insights"] = {m: metric(v["id"], m, edge="video_insights") for m in ["total_video_views", "total_video_views_unique", "total_video_avg_time_watched", "total_video_reactions_by_type_total"]}
+    v["insights"] = {m: metric(v["id"], m, edge="video_insights") for m in ["blue_reels_play_count", "fb_reels_total_plays", "post_impressions_unique", "post_video_avg_time_watched", "post_video_followers", "post_video_social_actions", "total_video_views"]}
 out["facebook"]["recent_videos"] = vids
 
 os.makedirs("data/analytics", exist_ok=True)
