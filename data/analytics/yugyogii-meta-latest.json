@@ -152,7 +152,6 @@
        221
       ]
      ],
-     "post_impressions_unique": null,
      "post_video_avg_time_watched": [
       [
        "",
@@ -170,8 +169,7 @@
        "",
        {}
       ]
-     ],
-     "total_video_views": null
+     ]
     }
    },
    {
@@ -192,7 +190,6 @@
        16445
       ]
      ],
-     "post_impressions_unique": null,
      "post_video_avg_time_watched": [
       [
        "",
@@ -213,8 +210,7 @@
         "SHARE": 15
        }
       ]
-     ],
-     "total_video_views": null
+     ]
     }
    },
    {
@@ -235,7 +231,6 @@
        244
       ]
      ],
-     "post_impressions_unique": null,
      "post_video_avg_time_watched": [
       [
        "",
@@ -253,8 +248,7 @@
        "",
        {}
       ]
-     ],
-     "total_video_views": null
+     ]
     }
    },
    {
@@ -275,7 +269,6 @@
        228
       ]
      ],
-     "post_impressions_unique": null,
      "post_video_avg_time_watched": [
       [
        "",
@@ -293,8 +286,7 @@
        "",
        {}
       ]
-     ],
-     "total_video_views": null
+     ]
     }
    },
    {
@@ -315,7 +307,6 @@
        214
       ]
      ],
-     "post_impressions_unique": null,
      "post_video_avg_time_watched": [
       [
        "",
@@ -333,8 +324,7 @@
        "",
        {}
       ]
-     ],
-     "total_video_views": null
+     ]
     }
    },
    {
@@ -355,7 +345,6 @@
        135
       ]
      ],
-     "post_impressions_unique": null,
      "post_video_avg_time_watched": [
       [
        "",
@@ -373,8 +362,7 @@
        "",
        {}
       ]
-     ],
-     "total_video_views": null
+     ]
     }
    },
    {
@@ -395,7 +383,6 @@
        243
       ]
      ],
-     "post_impressions_unique": null,
      "post_video_avg_time_watched": [
       [
        "",
@@ -413,8 +400,7 @@
        "",
        {}
       ]
-     ],
-     "total_video_views": null
+     ]
     }
    },
    {
@@ -435,7 +421,6 @@
        53
       ]
      ],
-     "post_impressions_unique": null,
      "post_video_avg_time_watched": [
       [
        "",
@@ -453,8 +438,7 @@
        "",
        {}
       ]
-     ],
-     "total_video_views": null
+     ]
     }
    },
    {
@@ -475,7 +459,6 @@
        102
       ]
      ],
-     "post_impressions_unique": null,
      "post_video_avg_time_watched": [
       [
        "",
@@ -493,8 +476,7 @@
        "",
        {}
       ]
-     ],
-     "total_video_views": null
+     ]
     }
    },
    {
@@ -515,7 +497,6 @@
        343
       ]
      ],
-     "post_impressions_unique": null,
      "post_video_avg_time_watched": [
       [
        "",
@@ -533,8 +514,7 @@
        "",
        {}
       ]
-     ],
-     "total_video_views": null
+     ]
     }
    }
   ]
@@ -1372,16 +1352,5 @@
    }
   ]
  },
- "errors": [
-  "1183130950817807/video_insights post_impressions_unique: {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AkC_On45awqL25jhjYKURUb\"}}",
-  "1174386721732032/video_insights post_impressions_unique: {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Aqvd3vgQhiFIzVrdqTS3d5W\"}}",
-  "1825176068710415/video_insights post_impressions_unique: {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AW6X27sKtL5ZbuIZoNmlRI1\"}}",
-  "1332274202889488/video_insights post_impressions_unique: {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AVdyEdc-YQBqnClWQnVANwI\"}}",
-  "1914685636357445/video_insights post_impressions_unique: {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AVvDMC7FhdGXTp6cSO90vUn\"}}",
-  "1676878107180023/video_insights post_impressions_unique: {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AW1ZjXHMyVCO5BkKHG0rlN8\"}}",
-  "1770537594012778/video_insights post_impressions_unique: {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ApntOdvQRll9SC1SN4S8tFZ\"}}",
-  "1155871693713351/video_insights post_impressions_unique: {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ax0v9TBdOcER3hwh0Lh5HDq\"}}",
-  "3740823652732131/video_insights post_impressions_unique: {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A3I_HR29ja4qih1twCpniLM\"}}",
-  "2133022237321896/video_insights post_impressions_unique: {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A_E1MrAk-seVZx7DgjnDoz0\"}}"
- ]
+ "errors": []
 }
