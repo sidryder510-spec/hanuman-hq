@@ -59,7 +59,7 @@ jobs:
           d="teams/yugyogii/episodes/$ep"
           for f in "$d/audio/voice.wav" "$d/audio/timing.json" "tools/yugyogii/puppet/$comp.jsx"; do [ -f "$f" ] || { echo "missing $f"; exit 1; }; done
           echo "id=$ep" >> "$GITHUB_OUTPUT"; echo "comp=$comp" >> "$GITHUB_OUTPUT"
-          echo "COMP=$(echo "$comp" | tr a-z A-Z)" >> "$GITHUB_OUTPUT"
+          echo "cid=$(echo "$comp" | tr a-z A-Z)" >> "$GITHUB_OUTPUT"
 
       - uses: actions/setup-node@v4
         with:
@@ -100,7 +100,7 @@ jobs:
         env:
           EP: ${{ steps.ep.outputs.id }}
           COMP: ${{ steps.ep.outputs.comp }}
-          CID: ${{ steps.ep.outputs.COMP }}
+          CID: ${{ steps.ep.outputs.cid }}
         run: |
           mkdir -p out/frames
           npx remotion render "$COMP.jsx" "$CID" raw.mp4 --log=error
