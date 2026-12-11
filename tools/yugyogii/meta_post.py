@@ -2,7 +2,8 @@
 Queue: teams/yugyogii/meta_queue.json, entries added only after Sid approves a part:
  {"id": "hanuman-02", "at": "2026-12-10T19:30:00+05:30", "video": "<public mp4 url>", "cover": "<public png/jpg url>",
   "title": "...", "caption": "...", "first_comment": "...", "done": {}}
-Every run first checks the token (Page name + linked Instagram id). Secret: META_PUBLISH_TOKEN_YUGYOGI (Page token)."""
+Every run first checks the token (Page name + linked Instagram id). Secret: META_PUBLISH_TOKEN_YUGYOGI (Page token).
+Sid's rule (11 Dec 2026): every Instagram post is also published to the Facebook Page, always. Do not add a way to skip Facebook."""
 import datetime as dt, json, os, sys, time, urllib.parse, urllib.request
 
 PAGE = "1500039859851414"  # YugYogi Facebook Page

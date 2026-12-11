@@ -17,6 +17,9 @@ Shorts note: a long-video thumbnail does not apply the same way. Cover frame is 
 ## Cover rule (Sid, 11 Dec 2026)
 The whole cover must show on the YouTube channel, the Instagram profile grid (about 3:4 centre crop) and the Facebook page (1:1 centre crop). Keep every word, face and key object inside the centre 1:1 of the 9:16 frame (y 420-1500 of 1920), and check the 9:16, 3:4 and 1:1 crops before posting.
 
+## Instagram always goes to Facebook too (Sid, 11 Dec 2026)
+Every Instagram Reel is also published on the YugYogi Facebook Page, every time. The Instagram API has no share-to-Facebook switch, so tools/yugyogii/meta_post.py posts each meta_queue entry to both Instagram and the Facebook Page in the same run. Never add an entry, flag or edit that skips Facebook. No separate Facebook cover is needed.
+
 ## Step 4: pack for Sid
 Title (Hindi + English keywords), description lead (2 lines), source line, AI line, hashtags (about 3), tags (few, true to the video), Facebook caption, pinned comment, time. Each change says: observed evidence -> change -> source. Nothing is queued until Sid approves.
 
