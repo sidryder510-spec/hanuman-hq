@@ -1,11 +1,15 @@
-name: YugYogii voice (free edge-tts)
+name: YugYogii voice (Gemini Charon, one request per part)
 
 # Makes the narration for a puppet-stage Short and commits audio/voice.wav + audio/timing.json back to the episode folder.
+# Default: one Gemini request voices the whole part (voice.py "whole" mode); the take (audio/take.wav + take.json) is
+# committed even when a later step fails, so a re-run reuses it with no new request. Old one-request-per-line path:
+# lines.json "voice_mode": "per_line", or the mode input below.
 # Trigger: commit teams/yugyogii/episodes/<id>/voice.txt, or run from the Actions tab. Never posts anything.
 on:
   workflow_dispatch:
     inputs:
       episode: {description: "Episode id", required: true}
+      mode: {description: "Voice mode override: whole or per_line (blank = lines.json / default whole)", required: false, default: ""}
   push:
     branches: [main]
     paths: ["teams/yugyogii/episodes/*/voice.txt"]
@@ -33,11 +37,20 @@ jobs:
           [ -n "$ep" ] || { echo "no episode"; exit 1; }
           echo "ids=$ep" >> "$GITHUB_OUTPUT"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null && pip install --quiet edge-tts==7.4.2
+      - name: Offline self-test of the splitter (no API call; stops before spending a request if it fails)
+        run: python -u tools/yugyogii/puppet/test_voice_split.py
       - run: for e in ${{ steps.ep.outputs.ids }}; do python -u tools/yugyogii/puppet/voice.py "teams/yugyogii/episodes/$e" && python -u tools/yugyogii/puppet/even_pace.py "teams/yugyogii/episodes/$e"; done
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      - name: Commit audio
+          VOICE_MODE: ${{ github.event.inputs.mode }}
+      - name: Commit audio (the saved take is committed even if voicing failed, so a retry costs no request)
+        if: always() && steps.ep.outputs.ids != ''
         run: |
           git config user.name hanuman && git config user.email hanuman@users.noreply.github.com
-          for e in ${{ steps.ep.outputs.ids }}; do git add "teams/yugyogii/episodes/$e/audio"; done
+          for e in ${{ steps.ep.outputs.ids }}; do
+            for f in voice.wav timing.json take.wav take.json; do
+              if [ -f "teams/yugyogii/episodes/$e/audio/$f" ]; then git add "teams/yugyogii/episodes/$e/audio/$f"; fi
+            done
+          done
+          git diff --cached --quiet && { echo "nothing to commit"; exit 0; }
           git commit -m "yugyogii: voice for ${{ steps.ep.outputs.ids }}" && git pull -q --rebase && git push
