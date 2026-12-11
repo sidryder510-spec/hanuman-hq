@@ -57,3 +57,9 @@ Hypothesis: a one-sitting 3-slide carousel with a question cover ("Is espresso b
 Result (48 h / 7 d): pending (Sid makes the images). Judge Sat 12 Dec ~20:15 IST; under 100 reach = direction only. First metric: media_count 14.
 RCA: no confirmed post since 23 Nov (media_count 13); each new day's plan replaced the unfinished one.
 Lesson: one piece at a time, oldest finished piece first; no new plan until a post is confirmed. Unverified price claims stay out of slide text. Prompts stay private (public repo).
+
+## 2026-12-11 — same pending carousel (tram, else espresso); still nothing posted
+Hypothesis: carousel with question cover "Can I catch this tram in heels?" paid off on the last slide gets posted (media_count 14), then reach 30+ and 1+ save, share or comment (baseline reach 2 in 7d). Judge Sat 12 Dec ~20:15 IST and at 7d; under 100 reach = direction only.
+Result (48 h / 7 d): IG 6 views / reach 2 vs 6 / 3; media_count 13; FB 6 impressions.
+RCA: shipping, not content; no confirmed post since 23 Nov.
+Lesson: no new plan until one post is confirmed; if still 13 on 12 Dec, shrink to two stills. Prompts and face lock stay private.
