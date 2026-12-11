@@ -1,26 +1,62 @@
 {
-  "id": "hanuman-03",
-  "title": "हनुमान · भाग 3 · सबसे बड़ा वरदान किसका?",
-  "voice": "Charon",
-  "rate": "",
-  "pitch": "",
-  "gap_s": 0.35,
-  "max_total_s": 57.0,
-  "sources": "Valmiki Ramayana, Uttara Kanda 36 (Brahma asks the gods for boons; Indra, Surya, Varuna, Yama, Kubera, Shankara, Vishvakarma, then Brahma). Checked against wisdomlib (Hari Prasad Shastri translation) 11 Dec 2026. Tease: Sundara Kanda 1 (the gods send Surasa to test Hanuman), same translation. Line 8 is the channel's own opinion and says so.",
-  "lines": [
-    {"src": "-", "text": "सबसे बड़ा वरदान किसका था?"},
-    {"src": "V", "text": "ब्रह्मा जी बोले, देवताओं, इस बालक को वर दो।"},
-    {"src": "V", "text": "इंद्र बोले, अब मेरा वज्र इसे चोट नहीं पहुँचाएगा।"},
-    {"src": "V", "text": "सूर्य ने अपने तेज का सौवाँ भाग दिया, और विद्या का वचन।"},
-    {"src": "V", "text": "वरुण ने पाश और जल से अभय दिया, यम ने निरोग रहने का वर।"},
-    {"src": "V", "text": "कुबेर, शिव और विश्वकर्मा बोले, हमारे अस्त्र इसे नहीं मारेंगे।"},
-    {"src": "V", "text": "अंत में ब्रह्मा जी बोले, मेरा कोई अस्त्र इसे हानि नहीं देगा।"},
-    {"src": "V", "text": "यह शत्रुओं का भय बनेगा, रूप बदलेगा, जहाँ चाहे जाएगा।"},
-    {"src": "opinion", "text": "हमारी राय: ब्रह्मा जी का, क्योंकि उसमें अभय भी था, और ये शक्तियाँ भी।"},
-    {"src": "-", "text": "आपकी राय? कमेंट में लिखिए, एक ब्रह्मा, दो इंद्र, तीन सूर्य।"},
-    {"src": "V", "text": "बरसों बाद, सागर लाँघते समय, सुरसा ने उनकी परीक्षा ली। अगले भाग में।"},
-    {"src": "-", "text": "ॐ हं हनुमते नमः।"}
-  ],
-  "engine": "gemini",
-  "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic."
+ "id": "hanuman-03",
+ "title": "हनुमान · भाग 3 · सबसे बड़ा वरदान किसका?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "gap_s": 0.35,
+ "max_total_s": 57.0,
+ "sources": "Valmiki Ramayana, Uttara Kanda 36 (Brahma asks the gods for boons; Indra, Surya, Varuna, Yama, Kubera, Shankara, Vishvakarma, then Brahma). Checked against wisdomlib (Hari Prasad Shastri translation) 11 Dec 2026. Tease: Sundara Kanda 1 (the gods send Surasa to test Hanuman), same translation. Line 8 is the channel's own opinion and says so.",
+ "lines": [
+  {
+   "src": "-",
+   "text": "सबसे बड़ा वरदान किसका था?"
+  },
+  {
+   "src": "V",
+   "text": "ब्रह्मा जी बोले, देवताओं, इस बालक को वर दो।"
+  },
+  {
+   "src": "V",
+   "text": "इंद्र बोले, मेरा वज्र इसे चोट नहीं पहुँचाएगा।"
+  },
+  {
+   "src": "V",
+   "text": "सूर्य ने तेज का सौवाँ भाग दिया, और विद्या का वचन।"
+  },
+  {
+   "src": "V",
+   "text": "वरुण ने पाश और जल से अभय दिया, यम ने निरोग रहने का वर।"
+  },
+  {
+   "src": "V",
+   "text": "कुबेर, शिव और विश्वकर्मा बोले, हमारे अस्त्र इसे नहीं मारेंगे।"
+  },
+  {
+   "src": "V",
+   "text": "अंत में ब्रह्मा जी: मेरा कोई अस्त्र इसे हानि नहीं देगा।"
+  },
+  {
+   "src": "V",
+   "text": "यह शत्रुओं का भय बनेगा, रूप बदलेगा, जहाँ चाहे जाएगा।"
+  },
+  {
+   "src": "opinion",
+   "text": "हमारी राय: ब्रह्मा जी का, उसमें अभय भी था और ये शक्तियाँ भी।"
+  },
+  {
+   "src": "-",
+   "text": "आपकी राय? कमेंट में लिखिए, एक ब्रह्मा, दो इंद्र, तीन सूर्य।"
+  },
+  {
+   "src": "V",
+   "text": "बरसों बाद, सागर पर, सुरसा ने परीक्षा ली। अगले भाग में।"
+  },
+  {
+   "src": "-",
+   "text": "ॐ हं हनुमते नमः।"
+  }
+ ],
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic."
 }
