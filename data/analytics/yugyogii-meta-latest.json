@@ -1,0 +1,1136 @@
+{
+ "date": "2026-12-11",
+ "window": "last 7 days to today 00:00",
+ "facebook": {
+  "page": {
+   "name": "YugYogi",
+   "followers_count": 137,
+   "fan_count": 137,
+   "instagram_business_account": {
+    "id": "17841465964250799"
+   },
+   "id": "1500039859851414"
+  },
+  "last_7d": {
+   "page_impressions_unique": null,
+   "page_post_engagements": [
+    [
+     "2026-12-05",
+     3
+    ],
+    [
+     "2026-12-06",
+     0
+    ],
+    [
+     "2026-12-07",
+     1
+    ],
+    [
+     "2026-12-08",
+     1
+    ],
+    [
+     "2026-12-09",
+     0
+    ],
+    [
+     "2026-12-10",
+     42
+    ],
+    [
+     "2026-12-11",
+     505
+    ]
+   ],
+   "page_video_views": [
+    [
+     "2026-12-05",
+     52
+    ],
+    [
+     "2026-12-06",
+     2
+    ],
+    [
+     "2026-12-07",
+     103
+    ],
+    [
+     "2026-12-08",
+     1
+    ],
+    [
+     "2026-12-09",
+     0
+    ],
+    [
+     "2026-12-10",
+     524
+    ],
+    [
+     "2026-12-11",
+     6610
+    ]
+   ],
+   "page_follows": [
+    [
+     "2026-12-05",
+     2
+    ],
+    [
+     "2026-12-06",
+     2
+    ],
+    [
+     "2026-12-07",
+     2
+    ],
+    [
+     "2026-12-08",
+     2
+    ],
+    [
+     "2026-12-09",
+     2
+    ],
+    [
+     "2026-12-10",
+     10
+    ],
+    [
+     "2026-12-11",
+     134
+    ]
+   ],
+   "page_daily_follows_unique": [
+    [
+     "2026-12-05",
+     0
+    ],
+    [
+     "2026-12-06",
+     0
+    ],
+    [
+     "2026-12-07",
+     0
+    ],
+    [
+     "2026-12-08",
+     0
+    ],
+    [
+     "2026-12-09",
+     0
+    ],
+    [
+     "2026-12-10",
+     8
+    ],
+    [
+     "2026-12-11",
+     125
+    ]
+   ]
+  },
+  "recent_videos": [
+   {
+    "id": "1183130950817807",
+    "created_time": "2026-12-10T14:00:12+0000",
+    "length": 50.41,
+    "permalink_url": "/reel/1183130950817807/",
+    "insights": {
+     "total_video_views": null,
+     "total_video_views_unique": null,
+     "total_video_avg_time_watched": null,
+     "total_video_reactions_by_type_total": null
+    }
+   },
+   {
+    "id": "1174386721732032",
+    "created_time": "2026-12-10T02:10:10+0000",
+    "length": 58.51,
+    "permalink_url": "/reel/1174386721732032/",
+    "insights": {
+     "total_video_views": null,
+     "total_video_views_unique": null,
+     "total_video_avg_time_watched": null,
+     "total_video_reactions_by_type_total": null
+    }
+   },
+   {
+    "id": "1825176068710415",
+    "created_time": "2026-12-09T14:00:12+0000",
+    "length": 58.51,
+    "permalink_url": "/reel/1825176068710415/",
+    "insights": {
+     "total_video_views": null,
+     "total_video_views_unique": null,
+     "total_video_avg_time_watched": null,
+     "total_video_reactions_by_type_total": null
+    }
+   },
+   {
+    "id": "1332274202889488",
+    "created_time": "2026-12-06T14:00:12+0000",
+    "length": 55.703,
+    "permalink_url": "/reel/1332274202889488/",
+    "insights": {
+     "total_video_views": null,
+     "total_video_views_unique": null,
+     "total_video_avg_time_watched": null,
+     "total_video_reactions_by_type_total": null
+    }
+   },
+   {
+    "id": "1914685636357445",
+    "created_time": "2026-12-04T14:08:02+0000",
+    "length": 49.896,
+    "permalink_url": "/reel/1914685636357445/",
+    "insights": {
+     "total_video_views": null,
+     "total_video_views_unique": null,
+     "total_video_avg_time_watched": null,
+     "total_video_reactions_by_type_total": null
+    }
+   },
+   {
+    "id": "1676878107180023",
+    "created_time": "2026-12-04T02:26:13+0000",
+    "length": 50.521,
+    "permalink_url": "/reel/1676878107180023/",
+    "insights": {
+     "total_video_views": null,
+     "total_video_views_unique": null,
+     "total_video_avg_time_watched": null,
+     "total_video_reactions_by_type_total": null
+    }
+   },
+   {
+    "id": "1770537594012778",
+    "created_time": "2026-12-04T02:26:08+0000",
+    "length": 51.021,
+    "permalink_url": "/reel/1770537594012778/",
+    "insights": {
+     "total_video_views": null,
+     "total_video_views_unique": null,
+     "total_video_avg_time_watched": null,
+     "total_video_reactions_by_type_total": null
+    }
+   },
+   {
+    "id": "1155871693713351",
+    "created_time": "2026-12-03T14:00:08+0000",
+    "length": 43.763,
+    "permalink_url": "/reel/1155871693713351/",
+    "insights": {
+     "total_video_views": null,
+     "total_video_views_unique": null,
+     "total_video_avg_time_watched": null,
+     "total_video_reactions_by_type_total": null
+    }
+   },
+   {
+    "id": "3740823652732131",
+    "created_time": "2026-11-29T14:00:13+0000",
+    "length": 42.021,
+    "permalink_url": "/reel/3740823652732131/",
+    "insights": {
+     "total_video_views": null,
+     "total_video_views_unique": null,
+     "total_video_avg_time_watched": null,
+     "total_video_reactions_by_type_total": null
+    }
+   },
+   {
+    "id": "2133022237321896",
+    "created_time": "2026-11-28T14:00:16+0000",
+    "length": 45.227,
+    "permalink_url": "/reel/2133022237321896/",
+    "insights": {
+     "total_video_views": null,
+     "total_video_views_unique": null,
+     "total_video_avg_time_watched": null,
+     "total_video_reactions_by_type_total": null
+    }
+   }
+  ]
+ },
+ "instagram": {
+  "account": {
+   "id": "17841465964250799",
+   "followers_count": 4,
+   "media_count": 18,
+   "username": "yug.yogii"
+  },
+  "last_7d": {
+   "reach": 2487,
+   "views": 2833,
+   "accounts_engaged": 150,
+   "total_interactions": 196,
+   "likes": 136,
+   "comments": 3,
+   "shares": 19,
+   "saves": 19,
+   "follows_and_unfollows": null,
+   "profile_views": 6,
+   "follower_count_daily": null
+  },
+  "recent_media": [
+   {
+    "id": "17972479644215418",
+    "caption": "दुनिया का सबसे बलशाली वानर अपनी ही शक्ति कैसे भूल गया? 🚩\nबाल हनुमान की शरारत, भृ",
+    "comments_count": 1,
+    "like_count": 54,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DgxUX1jxQUa/",
+    "timestamp": "2026-12-10T14:00:04+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       879
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       801
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       2
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       1
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       58
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       9092
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       7328883
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18229324717337252",
+    "caption": "11 दिसंबर 2026 की सुबह शनि देव मार्गी होंगे (27 जुलाई से वक्री थे)। तीन बातें: व",
+    "comments_count": 2,
+    "like_count": 54,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DgwC7LBoAVX/",
+    "timestamp": "2026-12-10T02:10:08+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       1281
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       1088
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       15
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       18
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       89
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       11620
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       13166104
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18082009055756644",
+    "caption": "बाल हनुमान ने उगते सूरज को पका फल समझकर छलांग लगाई। राहु डरकर भागा, इंद्र ऐरावत ",
+    "comments_count": 0,
+    "like_count": 7,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DguvqAmRVtp/",
+    "timestamp": "2026-12-09T14:00:04+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       130
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       113
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       7
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       8973
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       1067791
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18119281376112562",
+    "caption": "एक स्त्री के बाल छुए, और रावण की मौत लिख गई। 🔥\nवही वेदवती आगे चलकर सीता बनीं। रा",
+    "comments_count": 0,
+    "like_count": 10,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DgnBR6eRgyR/",
+    "timestamp": "2026-12-06T14:00:06+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       335
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       309
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       1
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       11
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       10153
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       3127240
+      ]
+     ]
+    }
+   },
+   {
+    "id": "17980288184934253",
+    "caption": "रावण ने कैलाश उठाया, और खुद फँस गया। 🔥\nनंदी का श्राप, शिव का अँगूठा, और एक नया न",
+    "comments_count": 0,
+    "like_count": 6,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/Dgh2Z4CKGy1/",
+    "timestamp": "2026-12-04T14:08:00+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       206
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       183
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       1
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       7
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       14348
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       2668892
+      ]
+     ]
+    }
+   },
+   {
+    "id": "17932945413179945",
+    "caption": "जंगल में रावण को मिली अपनी रानी, और साथ में एक शक्तिशाली भाला। 🔥\nमेघनाद का नाम क",
+    "comments_count": 0,
+    "like_count": 2,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DgfS028R6iv/",
+    "timestamp": "2026-12-03T14:00:04+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       143
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       130
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       2
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       9760
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       1278603
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18131715703930969",
+    "caption": "रावण ने अपने ही भाई की लंका ले ली, और फिर उनका पुष्पक विमान भी। 🔥\nआपको क्या लगता",
+    "comments_count": 0,
+    "like_count": 14,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DgU_uCRxwCk/",
+    "timestamp": "2026-11-29T14:00:09+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       1480
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       1295
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       14
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       17025
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       22609438
+      ]
+     ]
+    }
+   },
+   {
+    "id": "17965680752996980",
+    "caption": "रावण ने नौ बार अपना सिर अग्नि में चढ़ाया। 🔥\nपर वरदान माँगते समय उसने एक नाम छोड़",
+    "comments_count": 0,
+    "like_count": 25,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DgSa1x8xsOG/",
+    "timestamp": "2026-11-28T14:00:09+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       1559
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       1351
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       2
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       27
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       19127
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       25860660
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18289199860294886",
+    "caption": "रावण का असली नाम, रावण था ही नहीं। 👀\nजन्म का नाम था दशग्रीव। फिर महादेव ने उसे न",
+    "comments_count": 0,
+    "like_count": 29,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DgQM-onooIv/",
+    "timestamp": "2026-11-27T17:22:09+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       1577
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       1418
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       2
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       2
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       34
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       21047
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       29740340
+      ]
+     ]
+    }
+   },
+   {
+    "id": "17968085580236210",
+    "caption": "जिस चाँद से कलंक लगता है, संकष्टी पर उसी की पूजा क्यों? 🌕\n\nकथा है मोदक, मूषक और ",
+    "comments_count": 0,
+    "like_count": 7,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DgNRQdAx_5E/",
+    "timestamp": "2026-11-26T14:00:05+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       145
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       129
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       7
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       13558
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       1803252
+      ]
+     ]
+    }
+   },
+   {
+    "id": "17959077651293561",
+    "caption": "हम खुद को मानव क्यों कहते हैं? 🐟\n\nदशावतार की पहली कथा: मत्स्य अवतार 🙏\n\nMatsya Av",
+    "comments_count": 0,
+    "like_count": 7,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DgKsd6exWoI/",
+    "timestamp": "2026-11-25T14:00:04+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       186
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       137
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       1
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       8
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       16755
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       2429564
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18430569307152596",
+    "caption": "एक माला के अपमान से, लक्ष्मी जी स्वर्ग क्यों छोड़ गईं? 🪷\n\nदुर्वासा का श्राप, समु",
+    "comments_count": 0,
+    "like_count": 6,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DgIae9ioGxm/",
+    "timestamp": "2026-11-24T16:48:07+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       169
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       143
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       1
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       7
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       11898
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       1737163
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18668122471032279",
+    "caption": "हनुमान जी आज भी जीवित हैं, किसके वरदान से? 🚩\n\nअशोक वाटिका का एक आँसू, सीता माँ क",
+    "comments_count": 1,
+    "like_count": 16,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DgFnp14osPG/",
+    "timestamp": "2026-11-23T14:45:11+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       160
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       129
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       1
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       20
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       18624
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       2495663
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18593439904077219",
+    "caption": "ब्रह्मा जी के पाँच मुख थे, अब चार क्यों हैं? 🔱\n\nएक घमंड, एक अपमान, और कालभैरव का",
+    "comments_count": 0,
+    "like_count": 14,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DgEmZjtqZKO/",
+    "timestamp": "2026-11-23T05:12:46+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       187
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       149
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       1
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       15
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       17251
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       2760302
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18131443414892148",
+    "caption": "देवता दीवाली 15 दिन बाद क्यों मनाते हैं? 🪔\n\nएक वरदान, एक शर्त, तीन उड़ते नगर… और",
+    "comments_count": 0,
+    "like_count": 2,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DgDRfVxIloh/",
+    "timestamp": "2026-11-22T16:55:08+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       174
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       152
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       2
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       12206
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       1879831
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "errors": [
+  "1500039859851414/insights page_impressions_unique: {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AC8tBxH5YC5vxVUnZVblNec\"}}",
+  "1183130950817807/insights total_video_views: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Apcc3Q3RPB8X2Qy6muk3myl\"}}",
+  "1183130950817807/insights total_video_views_unique: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AIJPxG6hYm4qK4ILyE0VcEt\"}}",
+  "1183130950817807/insights total_video_avg_time_watched: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A9uL7H64GV9g7lFJRrJaqhz\"}}",
+  "1183130950817807/insights total_video_reactions_by_type_total: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ABcFkoXfq99vTQgBDcFKNKS\"}}",
+  "1174386721732032/insights total_video_views: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ARmgBfXV1WojZCYhGOJBwso\"}}",
+  "1174386721732032/insights total_video_views_unique: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A3GeT34mwYtkC6AWGykWq_w\"}}",
+  "1174386721732032/insights total_video_avg_time_watched: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AmWusri1CvAlGxsuwCtZU4v\"}}",
+  "1174386721732032/insights total_video_reactions_by_type_total: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AqGiX8qa7vJE9UIE03A5i1i\"}}",
+  "1825176068710415/insights total_video_views: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AX3OUus1WyuErUE9uDmIZo2\"}}",
+  "1825176068710415/insights total_video_views_unique: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AwUmZvXrq8amYsc5ceISBvb\"}}",
+  "1825176068710415/insights total_video_avg_time_watched: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AxGQ9dpF-tsVyE46F91feQk\"}}",
+  "1825176068710415/insights total_video_reactions_by_type_total: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AbTPvrpRiJXX-faJqd1ali6\"}}",
+  "1332274202889488/insights total_video_views: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AUObWhjZC1NT8K2aVm-qdZ6\"}}",
+  "1332274202889488/insights total_video_views_unique: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AQHM92lQgEkJrLm-KzNlzBv\"}}",
+  "1332274202889488/insights total_video_avg_time_watched: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ALMfsrVF5xQusWYQdKPZFzQ\"}}",
+  "1332274202889488/insights total_video_reactions_by_type_total: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AK3fzbnWsivZ3pGTSkEZxzn\"}}",
+  "1914685636357445/insights total_video_views: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AYbjxzroCO90yruuFMVHV3I\"}}",
+  "1914685636357445/insights total_video_views_unique: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ADLDpW6hGXbRo1nDim7nHJK\"}}",
+  "1914685636357445/insights total_video_avg_time_watched: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AmTiry5-GMfdRIAcoR_33Fa\"}}",
+  "1914685636357445/insights total_video_reactions_by_type_total: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AO1N9S75tsrjX_p1eTIlLfP\"}}",
+  "1676878107180023/insights total_video_views: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ase9bfld5vQaZK0jVmhXbKZ\"}}",
+  "1676878107180023/insights total_video_views_unique: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A93NtyPRa8Mqq__AMOD-qqO\"}}",
+  "1676878107180023/insights total_video_avg_time_watched: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AVRNgu9R6x7xLUOW8Sqgozq\"}}",
+  "1676878107180023/insights total_video_reactions_by_type_total: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ACCJQ9BAA_LeUP74nZgxaWl\"}}",
+  "1770537594012778/insights total_video_views: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AbuxjN95Dp8JJaJwcR4OnaN\"}}",
+  "1770537594012778/insights total_video_views_unique: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AdAob83lLiQbJ-yqIAJR664\"}}",
+  "1770537594012778/insights total_video_avg_time_watched: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AwpARl6gs6Qk2RqzMh_a82p\"}}",
+  "1770537594012778/insights total_video_reactions_by_type_total: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AdmNMTCyNLLc8OPVtW0iYpC\"}}",
+  "1155871693713351/insights total_video_views: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AunU5DmpghtebkFkbnhoAuy\"}}",
+  "1155871693713351/insights total_video_views_unique: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AYF1m3tL1QT_yLm9ViVS-vZ\"}}",
+  "1155871693713351/insights total_video_avg_time_watched: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AO8gSbSPkpaN8hKAvHM7IKc\"}}",
+  "1155871693713351/insights total_video_reactions_by_type_total: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A3AIB5jWagNeYkniDeSDUl2\"}}",
+  "3740823652732131/insights total_video_views: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AUx_9ON2z4fupofbO_TUGh6\"}}",
+  "3740823652732131/insights total_video_views_unique: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Amb9brPfujdO-h-yRBfpbZ5\"}}",
+  "3740823652732131/insights total_video_avg_time_watched: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AR2rCDKO0VpFP5mlorE2a6P\"}}",
+  "3740823652732131/insights total_video_reactions_by_type_total: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AzwpOk7bL_LokOHzqnvk0wn\"}}",
+  "2133022237321896/insights total_video_views: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AXuH_i6-Z4PXhixQ_IPtwnX\"}}",
+  "2133022237321896/insights total_video_views_unique: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AUeoaelSKW0Woh5oc2AIoLt\"}}",
+  "2133022237321896/insights total_video_avg_time_watched: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AMs8mHJx8OEi0bryapoN7X5\"}}",
+  "2133022237321896/insights total_video_reactions_by_type_total: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AfFavNid-IMC4-q9GcqEyEv\"}}"
+ ]
+}
