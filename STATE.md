@@ -61,6 +61,6 @@ Last updated: 2026-12-10 08:50 IST.
 
 ## Open items
 - Sid: pin Part 2 comment at 19:30 Thu 10 Dec; Part 3 due Fri 11 Dec (script tonight); IG/FB copies; caption language (English vs Hindi); IG/FB for Part 1 and Shani if not yet posted; AMM M6 render go.
-- Hanuman: Part 4 (Surasa, promised by Part 3) made by the 12 Dec huddle for Sid's approval. Part 2 has only 6 YouTube views vs 880 IG: check YT distribution (title, Shorts shelf) in the 12 Dec huddle.
+- Hanuman: follow teams/yugyogii/PLAN_DEC_2026.md (Sid 11 Dec): Part 4 Surasa Sat 12 Dec 19:30; Vivah Panchami eve Short Sun 13 Dec 07:30; parts 5-8 alternate 07:30/19:30 (slot test, readout 18 Dec); Gita Jayanti eve 19 Dec 07:30; Hanumad Vratam eve 21 Dec 07:30. Part 2 has only 6 YouTube views vs 880 IG: check YT distribution (title, Shorts shelf) in the 12 Dec huddle.
 - media branch still holds posted files (Part 1 v1/v3, Shani, old hanuman-01): drop once Sid confirms IG/FB copies are posted.
 - Buffer free plan full (3 channels). Two old stuck runs in hanuman-hq Actions (harmless).

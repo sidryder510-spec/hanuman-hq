@@ -13,6 +13,8 @@ first part not yet made, and each part's last line must set up the part that act
 - **Each part must stand alone**: own hook, no recap needed.
 - Tag every line in lines.json `src`: V (Valmiki, kanda + sarga), M (Mahabharata), T (Tulsidas), F (folk). Untagged = cut.
 - Verse-level check of every V line on valmikiramayan.net or wisdomlib.org; put the links in the episode pack.
+- One **takeaway line** before the cliffhanger (what the story teaches, or a practice labelled "परंपरा"); no promised results.
+- Dates, slots and event-eve Shorts: teams/yugyogii/PLAN_DEC_2026.md decides what is made each day.
 - `lesson_applied` in lines.json: the lesson from the latest video report this part uses, in one line.
 
 ## The 43 parts (title | story | source | ends on)
