@@ -56,3 +56,9 @@ Lesson: two M6 script drafts exist (6 Dec v2 approved, 9 Dec newer): Sid picks o
 
 ## 2026-12-10 (update from Sid, live)
 Sid approved the M6 (FSA) script. His message did not say whether it is the 6 Dec v2 or the 9 Dec draft; treat the approval as for the current M6 script and confirm the version in the AMM repo before the build. Bundle hash and render go are still Sid's.
+
+## 2026-12-11 — M6 (FSA); build not started
+Hypothesis: question hook "Can $680 of your FSA vanish on December 31st?" with conditional IRS payoff holds >25% (M1-M4 held 40-64% on 44-137 views, direction only). Judge 7d after publish: 40+ views, 25%+ held, 1+ comment.
+Result (48 h / 7 d): channel 7d 355 views vs 27, +1 sub; IG 150 vs 0 views, reach 130 vs 0; M5 per-video missing.
+RCA: views follow uploads; 4 subs; no banked batch, one gated approval chain.
+Lesson: no M6 files exist in the AMM repo; bank 3 scripts behind M6; fallback hooks must use already-approved wording; "December 31st" only fits calendar-year plans.
