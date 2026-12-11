@@ -1,0 +1,31 @@
+name: YugYogii Instagram + Facebook insights (daily, read-only)
+
+# 07:40 IST daily, before the 08:13 huddle; also on demand. Writes data/analytics/yugyogii-meta-*.json. Reads only.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "10 2 * * *"
+  push:
+    branches: [main]
+    paths: ["tools/yugyogii/meta_insights.py"]
+
+permissions:
+  contents: write
+
+concurrency: {group: yugyogii-meta-insights, cancel-in-progress: false}
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u tools/yugyogii/meta_insights.py
+        env:
+          META_PUBLISH_TOKEN_YUGYOGI: ${{ secrets.META_PUBLISH_TOKEN_YUGYOGI }}
+      - name: Save
+        run: |
+          git add data/analytics/yugyogii-meta-*.json
+          git diff --cached --quiet && exit 0
+          git config user.name hanuman && git config user.email hanuman@users.noreply.github.com
+          git commit -m "yugyogii: instagram/facebook insights" && git pull -q --rebase && git push
