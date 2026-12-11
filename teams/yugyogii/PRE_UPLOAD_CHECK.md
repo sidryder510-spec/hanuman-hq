@@ -14,6 +14,9 @@ Hook (first 3 s held?), payoff timing, title/cover promise vs what was shown, de
 Official sources first, read in the run and linked in the ledger, never quoted from memory: YouTube Help and Creator Academy (Shorts, titles, descriptions, hashtags, altered/synthetic content disclosure, reused/repetitive content and monetization policies), YouTube Studio analytics help, Meta Business Help Center (Facebook Reels, Instagram Reels, AI labels, recommendation guidelines). Papers and studies only if located and read in the run, with link and one-line finding in the ledger; none are assumed. Anything not found in an authentic source is labelled a hypothesis.
 Shorts note: a long-video thumbnail does not apply the same way. Cover frame is chosen in YouTube Studio or the app; Buffer cannot set a custom one. If the cover is a lever, Sid sets it by hand (listed in SID'S ACTIONABLES).
 
+## Cover rule (Sid, 11 Dec 2026)
+The whole cover must show on the YouTube channel, the Instagram profile grid (about 3:4 centre crop) and the Facebook page (1:1 centre crop). Keep every word, face and key object inside the centre 1:1 of the 9:16 frame (y 420-1500 of 1920), and check the 9:16, 3:4 and 1:1 crops before posting.
+
 ## Step 4: pack for Sid
 Title (Hindi + English keywords), description lead (2 lines), source line, AI line, hashtags (about 3), tags (few, true to the video), Facebook caption, pinned comment, time. Each change says: observed evidence -> change -> source. Nothing is queued until Sid approves.
 
