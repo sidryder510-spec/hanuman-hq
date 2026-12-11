@@ -36,4 +36,9 @@ for x in todo:
     call(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}", data=img, headers={**H, "Content-Type": ctype})
     x.update(done=True, videoId=vid)
     print("thumbnail set:", x["match"], vid)
+    if x.get("first_comment") and not x.get("commented"):  # no API can pin; the channel's own first comment is the stand-in
+        body = json.dumps({"snippet": {"videoId": vid, "topLevelComment": {"snippet": {"textOriginal": x["first_comment"]}}}}).encode()
+        call(f"{API}/commentThreads?part=snippet", data=body, headers={**H, "Content-Type": "application/json"})
+        x["commented"] = True
+        print("youtube first comment posted:", x["match"])
 json.dump(items, open(P, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

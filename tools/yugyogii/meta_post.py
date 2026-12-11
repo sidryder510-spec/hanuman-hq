@@ -65,6 +65,9 @@ for x in items:
             vid = api("POST", f"{GV}/{PAGE}/videos", file_url=x["video"], title=x["title"], description=x["caption"])["id"]
             done["fb"] = vid
             print("facebook video posted:", x["id"], vid, flush=True)
+            if x.get("first_comment"):
+                api("POST", f"{G}/{vid}/comments", message=x["first_comment"])
+                print("facebook first comment posted", flush=True)
         except Exception as e:
             print("FACEBOOK FAILED:", x["id"], e, flush=True)
         changed = True
