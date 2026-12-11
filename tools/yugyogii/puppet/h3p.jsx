@@ -384,18 +384,18 @@ const Thumb = () => (
     <svg width={W} height={H} style={{position: 'absolute'}}>
       <Defs />
       {RING.map((k, i) => {
-        const a = Math.PI + (i / (RING.length - 1)) * Math.PI; // arc over the child, none hidden behind him
-        return <g key={k} transform={`translate(${540 + Math.cos(a) * 420} ${1180 + Math.sin(a) * 420}) scale(0.95)`}><Boon kind={k} glow={0.4} /></g>;
+        const a = Math.PI + (i / (RING.length - 1)) * Math.PI; // arc over the child, none hidden behind him; whole cover kept inside the centre 1:1 (y 420-1500) so YT, IG grid and FB crops show it all (Sid, 11 Dec)
+        return <g key={k} transform={`translate(${540 + Math.cos(a) * 380} ${1190 + Math.sin(a) * 380}) scale(0.9)`}><Boon kind={k} glow={0.4} /></g>;
       })}
       <g transform={`translate(540 ${FLOOR}) scale(1.5)`}>
         <Aura cx={0} cy={-170} r={240} o={0.8} />
         <Shadow><BalHanuman t={0.3} folded={1} glow={0.6} /></Shadow>
       </g>
     </svg>
-    <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(20,8,28,0.75) 0%, rgba(20,8,28,0) 30%)'}} />
-    <div style={{position: 'absolute', top: 130, width: W, textAlign: 'center', fontFamily: FONT, fontWeight: 800, fontSize: 124, lineHeight: 1.15, color: '#fff', WebkitTextStroke: '10px #1d1124', paintOrder: 'stroke fill'}}>सबसे बड़ा वरदान?</div>
-    <div style={{position: 'absolute', top: 330, width: W, display: 'flex', justifyContent: 'center'}}>
-      <div style={{fontFamily: FONT, fontWeight: 700, fontSize: 62, color: '#fff', background: '#c0392b', borderRadius: 60, padding: '10px 46px'}}>हनुमान · भाग 3</div>
+    <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(20,8,28,0) 15%, rgba(20,8,28,0.7) 24%, rgba(20,8,28,0.55) 33%, rgba(20,8,28,0) 40%)'}} />
+    <div style={{position: 'absolute', top: 445, width: W, textAlign: 'center', fontFamily: FONT, fontWeight: 800, fontSize: 118, lineHeight: 1.15, color: '#fff', WebkitTextStroke: '10px #1d1124', paintOrder: 'stroke fill'}}>सबसे बड़ा वरदान?</div>
+    <div style={{position: 'absolute', top: 610, width: W, display: 'flex', justifyContent: 'center'}}>
+      <div style={{fontFamily: FONT, fontWeight: 700, fontSize: 56, color: '#fff', background: '#c0392b', borderRadius: 60, padding: '10px 46px'}}>हनुमान · भाग 3</div>
     </div>
     <Floor t={0} />
   </AbsoluteFill>
