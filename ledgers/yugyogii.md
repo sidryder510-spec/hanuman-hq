@@ -87,3 +87,9 @@ Hypothesis: shorter parts (42-46 s) hold a larger share of the video watched tha
 Result (own data, IG/FB insights, 11 Dec): IG avg watch as share of length: Ravana 2 and 3 (42-45 s, Madhur) 42% and 41%; Ravana 4-6 18-29%; Part 1, Part 2, Shani (50-58 s, Charon) 15%, 18%, 20%. IG likes per view: Charon parts 4-6%, Ravana 1-3%. n is 6 vs 3 at 130-1,500 views: direction only.
 RCA: voice, length, format (AI stills vs puppet stage), topic and timing all changed together, so voice cannot be isolated. Part 3 (Madhur) was published 11 Dec 19:30 after the Gemini quota ran out; Sid: very slow, pronunciation errors.
 Lesson: Charon only, no Madhur fallback (voice.py guard); cap length at 42-46 s from Part 4; judge at 48 h on average watch %; own data only (no vidIQ). Gemini free tier is about 10 requests a day, one per line: voice a part early or in one request.
+
+## 2026-12-11 — One Gemini request per part (Sid: "Build the one", 22:26 IST)
+Hypothesis: voicing a whole part in one request (then cutting it into lines) keeps every part in Charon within the free tier (about 10 requests a day), where 11 per-line requests could not; one take may also keep the pace steadier than 11 separate takes.
+Built: voice.py "whole" mode + split_take.py (pauses + Hindi syllable counts + dynamic programme; refuses truncated or implausible takes). The take is saved and reused, so a failed split or render costs no new request; per-line mode kept as a switch.
+Tested offline: real Part 2 Charon audio split back to its exact line boundaries (even where a pause inside a line was longer than the gaps between lines), 5 re-stitched variants and 6 synthetic Part 4 takes; full pipeline dry run incl. even_pace.py. Role log: teams/yugyogii/ROLE_LOG_one-request-voice.md.
+Judge on the first live run (Part 4, Sat 12 Dec after ~13:30 IST): 1 request used, split_ok in take.json, every line heard intact, total within 42-46 s.
