@@ -45,7 +45,7 @@ for u in ups:
     s = u["snippet"]; vid = s["resourceId"]["videoId"]; pub = ts(s["publishedAt"]); age = (now - pub).total_seconds() / 3600
     r = yt_report(TOK, str(pub.date()), str(today), ["views", "averageViewDuration", "averageViewPercentage", "likes", "comments", "shares", "subscribersGained"], filters=f"video=={vid}")
     y = dict(zip([c["name"] for c in r.get("columnHeaders", [])], (r.get("rows") or [[None] * 7])[0]))
-    if not r.get("rows"):  # Analytics lags 1-2 days; fall back to live public counts
+    if y.get("views") is None:  # Analytics lags 1-2 days or returns nothing; fall back to live public counts
         st = yget("videos", part="statistics", id=vid)["items"][0]["statistics"]
         y.update(views=int(st.get("viewCount", 0)), likes=int(st.get("likeCount", 0)), comments=int(st.get("commentCount", 0)))
     ig, fb = near(igm, "timestamp", pub), near(fbv, "created_time", pub)
@@ -69,7 +69,7 @@ due = [x for x in rows if 48 <= x["age"] < 72 or 168 <= x["age"] < 192]
 L += ["", "## Due for review today (48 h and 7 days)", ""]
 L += [f"- **{'48 h' if x['age'] < 100 else '7 days'}**: {x['title']} (YouTube {x['vid']}). Huddle: one root cause, one change for the next part, written to ledgers/yugyogii.md." for x in due] or ["- none today"]
 
-parts = [x for x in rows if "भाग" in x["title"] and "हनुमान" in x["title"]]
+parts = [x for x in rows if "हनुमान" in x["title"] and x["pub"] >= dt.datetime(2026, 12, 9, tzinfo=dt.timezone.utc)]  # the series starts 9 Dec
 L += ["", "## Each Hanuman part against the one before (same age is not guaranteed; read with the Age column)", ""]
 for a, b in zip(parts, parts[1:]):  # rows are newest first
     pa, pb = a["yt"].get("averageViewPercentage"), b["yt"].get("averageViewPercentage")
