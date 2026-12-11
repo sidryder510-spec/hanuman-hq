@@ -68,7 +68,7 @@ Last updated: 2026-12-11 21:15 IST.
 
 ## Open items
 - Sid: pin Part 2 comment at 19:30 Thu 10 Dec; IG/FB copies; caption language (English vs Hindi); IG/FB for Part 1 and Shani if not yet posted; AMM M6 render go.
-- **Part 4 "सुरसा की परीक्षा" (Sat 12 Dec 19:30): DRAFT script in teams/yugyogii/episodes/hanuman-04/lines.json (97 words, est. 44-46 s), needs Sid's "approve Part 4".** Not voiced: Gemini quota resets ~13:30 IST Sat; committing voice.txt starts the voice job. Verse-level check by Mahadev before render. Part 3 is live in Madhur (stays unless Sid asks). Open for Sid's go: voice a whole part in one Gemini request (tools/).
+- **Part 4 "सुरसा की परीक्षा" (Sat 12 Dec 19:30): script APPROVED by Sid 11 Dec 21:07 IST (teams/yugyogii/episodes/hanuman-04/lines.json, 97 words, est. 44-46 s).** Next: Mahadev verse check at 08:13 Sat, voice after ~13:30 quota reset, render, Sid approves the MP4 before any upload. Not voiced: committing voice.txt starts the voice job. Part 3 is live in Madhur (stays unless Sid asks). Open for Sid's go: voice a whole part in one Gemini request (tools/).
 - Hanuman: follow teams/yugyogii/PLAN_DEC_2026.md (Sid 11 Dec): Part 4 Surasa Sat 12 Dec 19:30; Vivah Panchami eve Short Sun 13 Dec 07:30; parts 5-8 alternate 07:30/19:30 (slot test, readout 18 Dec); Gita Jayanti eve 19 Dec 07:30; Hanumad Vratam eve 21 Dec 07:30. Part 2 has only 6 YouTube views vs 880 IG: check YT distribution (title, Shorts shelf) in the 12 Dec huddle.
 - media branch still holds posted files (Part 1 v1/v3, Shani, old hanuman-01): drop once Sid confirms IG/FB copies are posted.
 - Buffer free plan full (3 channels). Two old stuck runs in hanuman-hq Actions (harmless).
