@@ -80,3 +80,4 @@ Puppet Shorts now render on GitHub (yugyogii-puppet.yml, free): commit episodes/
 ### 2026-12-11 — Part 3 scheduled
 - Sid picked option 1 (Madhur voice, post tonight). Buffer YouTube Short scheduled 19:30 IST (post 6b1bd375dbdd42ce3add06a9), category 24, AI-generated flag on.
 - thumbs.json and meta_queue.json entries added. The Meta Page token expired 10 Dec 16:00 UTC, so IG/FB reels post only once Sid renews META_PUBLISH_TOKEN_YUGYOGI (the script skips an entry more than 6 h past its slot).
+- 11 Dec 16:54 IST: Meta wants a computer to renew the token, so Sid posts Part 3 to Instagram by hand at 19:30 with Share to Facebook on. On his word, hanuman-03 taken off meta_queue.json so a later token renewal can't post it twice.
