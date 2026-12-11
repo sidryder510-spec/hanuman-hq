@@ -1,7 +1,7 @@
 # STATE — where we left off (read this first in every new chat)
 
 Updated at the end of every Hanuman chat and every huddle. Current state only; history is in `reports/` and `ledgers/`.
-Last updated: 2026-12-11 22:55 IST.
+Last updated: 2026-12-11 23:05 IST.
 
 ## Standing rules (from Sid)
 - Sid talks only to Hanuman. Team work happens in team folders; the chat gets huddle minutes, decisions, escalations,
@@ -9,7 +9,11 @@ Last updated: 2026-12-11 22:55 IST.
 - Huddle 08:13 IST, report by 09:30 IST; minutes end with SID'S ACTIONABLES per channel (📌 pin, 🎨 create, ⬆️ upload,
   ✅ approve, manual minutes today).
 - Least manual work for Sid; free tools only; no spend without Sid's yes; his OK before anything publishes.
-- AMM repo has its own strict CLAUDE.md (merge OK needs a literal SHA; publishing via Buffer only).
+- AMM repo has its own strict CLAUDE.md (publishing rules there; its old literal-SHA merge rule is replaced by the merge rule below).
+- **Merge rule (Sid, 11 Dec 22:45-22:49 IST, all projects): "Never ask me to merge with alpha numeric"; "commit codes don't wait for my approval ... after thorough analysis and [it] shouldn't impact the architecture"; "For all projects".**
+  After review and passing tests, merge changes that don't touch architecture yourself and tell Sid in one line what went in. Still ask him a plain yes/no
+  (naming the change, never asking him to type a commit hash) for changes to how or where things post or upload, access, keys or permissions, anything
+  that could cost money, or how repos or pipelines are set up. Each video's posting OK is unchanged.
 - **YugYogii voice lock (Sid, 11 Dec 20:15 IST): every video uses the Shani Margi voice = Gemini Charon** (puppet-kit README names Charon for the
   Ep 1 / Shani cut; Part 3 log calls parts 1-2 Charon; confirm against the Shani render if in doubt). Part 3 went out in edge-tts Madhur because the
   Gemini free quota ran out; Sid found it very slow with pronunciation errors. Never fall back to Madhur: `voice.py` now refuses non-Gemini engines.
@@ -44,7 +48,7 @@ Last updated: 2026-12-11 22:55 IST.
     11 Dec read: Shani Short FB Reel 14.3k plays, +125 follows, 15 shares (IG 1,281 views); Part 2 IG 879 / FB 205;
     Part 1 IG 130 / FB 241. Avg watch 9-15 s on ~50-58 s Reels (low retention). Part 2 IG+FB were posted by Sid 10 Dec 19:30.
     Key: `GEMINI_API_KEY` secret in hanuman-hq (free tier, ~3 req/min, so ~5 min per part). IG + FB for Part 2: Sid posts by hand.
-  - Render route now: write `h<N>p.jsx` on `kit.jsx` -> commit `episodes/<id>/voice.txt` (one Gemini request per part once the one-request PR is merged) -> pull audio/timing.json -> Remotion render
+  - Render route now: write `h<N>p.jsx` on `kit.jsx` -> commit `episodes/<id>/voice.txt` (one Gemini request per part, merged 11 Dec) -> pull audio/timing.json -> Remotion render
     (local chrome-headless-shell, 2 cores, ~6 min) -> `tools/media/host.sh add yugyogi`.
 
 ## YugYogii automated journey (built 11 Dec; Sid's only step: approve the part)
@@ -68,7 +72,7 @@ Last updated: 2026-12-11 22:55 IST.
 
 ## Open items
 - Sid: pin Part 2 comment at 19:30 Thu 10 Dec; IG/FB copies; caption language (English vs Hindi); IG/FB for Part 1 and Shani if not yet posted; AMM M6 render go.
-- **Part 4 "सुरसा की परीक्षा" (Sat 12 Dec 19:30): script APPROVED by Sid 11 Dec 21:07 IST (teams/yugyogii/episodes/hanuman-04/lines.json, 97 words, est. 44-46 s).** Next: Mahadev verse check at 08:13 Sat, voice after ~13:30 quota reset, render, Sid approves the MP4 before any upload. Not voiced: committing voice.txt starts the voice job. Part 3 is live in Madhur (stays unless Sid asks). One-request voicing (Sid: "Build the one", 11 Dec 22:26 IST): built on branch `yugyogii/one-request-voice`, PR open, waits for Sid's merge OK naming the commit. After merge, `voice.py` voices a whole part in ONE Gemini request (default `voice_mode` whole), saves `audio/take.wav` + `take.json`, and `split_take.py` cuts it into lines; a re-run reuses the saved take (no request). Fallback: `"voice_mode": "per_line"` in lines.json or the workflow's mode input. First live test = Part 4 voice run after the ~13:30 IST reset: check take.json (split_ok, ratios) and listen to every line before render.
+- **Part 4 "सुरसा की परीक्षा" (Sat 12 Dec 19:30): script APPROVED by Sid 11 Dec 21:07 IST (teams/yugyogii/episodes/hanuman-04/lines.json, 97 words, est. 44-46 s).** Next: Mahadev verse check at 08:13 Sat, voice after ~13:30 quota reset, render, Sid approves the MP4 before any upload. Not voiced: committing voice.txt starts the voice job. Part 3 is live in Madhur (stays unless Sid asks). One-request voicing (Sid: "Build the one", 11 Dec 22:26 IST): merged by Sid 11 Dec 22:37 IST (PR #1). `voice.py` voices a whole part in ONE Gemini request (default `voice_mode` whole), saves `audio/take.wav` + `take.json`, and `split_take.py` cuts it into lines; a re-run reuses the saved take (no request). Fallback: `"voice_mode": "per_line"` in lines.json or the workflow's mode input. First live test = Part 4 voice run after the ~13:30 IST reset: check take.json (split_ok, ratios) and listen to every line before render.
 - Hanuman: follow teams/yugyogii/PLAN_DEC_2026.md (Sid 11 Dec): Part 4 Surasa Sat 12 Dec 19:30; Vivah Panchami eve Short Sun 13 Dec 07:30; parts 5-8 alternate 07:30/19:30 (slot test, readout 18 Dec); Gita Jayanti eve 19 Dec 07:30; Hanumad Vratam eve 21 Dec 07:30. Part 2 has only 6 YouTube views vs 880 IG: check YT distribution (title, Shorts shelf) in the 12 Dec huddle.
 - media branch still holds posted files (Part 1 v1/v3, Shani, old hanuman-01): drop once Sid confirms IG/FB copies are posted.
 - Buffer free plan full (3 channels). Two old stuck runs in hanuman-hq Actions (harmless).
