@@ -1,0 +1,1721 @@
+{
+ "date_ist": "2026-12-11",
+ "youtube": {
+  "amm": {
+   "errors": [],
+   "channel": {
+    "id": "UC_ILuW6FQjMfUMZhH2H3HDw",
+    "title": "American Money Mechanics",
+    "viewCount": 1304,
+    "subscriberCount": 4,
+    "videoCount": 25
+   },
+   "last_7d": {
+    "columns": [
+     "views",
+     "engagedViews",
+     "estimatedMinutesWatched",
+     "averageViewDuration",
+     "averageViewPercentage",
+     "likes",
+     "comments",
+     "shares",
+     "subscribersGained",
+     "subscribersLost"
+    ],
+    "rows": [
+     [
+      426,
+      114,
+      47,
+      21,
+      54.72,
+      3,
+      1,
+      0,
+      2,
+      0
+     ]
+    ]
+   },
+   "prior_7d": {
+    "columns": [
+     "views",
+     "engagedViews",
+     "estimatedMinutesWatched",
+     "averageViewDuration",
+     "averageViewPercentage",
+     "likes",
+     "comments",
+     "shares",
+     "subscribersGained",
+     "subscribersLost"
+    ],
+    "rows": [
+     [
+      16,
+      4,
+      3,
+      28,
+      64.77,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "last_28d": {
+    "columns": [
+     "views",
+     "engagedViews",
+     "estimatedMinutesWatched",
+     "averageViewDuration",
+     "averageViewPercentage",
+     "likes",
+     "comments",
+     "shares",
+     "subscribersGained",
+     "subscribersLost"
+    ],
+    "rows": [
+     [
+      728,
+      204,
+      125,
+      33,
+      45.17,
+      10,
+      3,
+      1,
+      4,
+      0
+     ]
+    ]
+   },
+   "daily_28d": {
+    "columns": [
+     "day",
+     "views",
+     "engagedViews",
+     "estimatedMinutesWatched",
+     "averageViewDuration",
+     "averageViewPercentage",
+     "likes",
+     "comments",
+     "shares",
+     "subscribersGained",
+     "subscribersLost"
+    ],
+    "rows": [
+     [
+      "2026-11-13",
+      35,
+      14,
+      32,
+      135,
+      68.67,
+      2,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      "2026-11-14",
+      18,
+      6,
+      5,
+      53,
+      18.32,
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-15",
+      32,
+      7,
+      3,
+      27,
+      53.36,
+      3,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-16",
+      9,
+      3,
+      0,
+      14,
+      27.51,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-17",
+      26,
+      7,
+      4,
+      32,
+      41.66,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-18",
+      23,
+      1,
+      0,
+      4,
+      12.16,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      "2026-11-19",
+      21,
+      6,
+      7,
+      67,
+      33.64,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-20",
+      6,
+      2,
+      0,
+      16,
+      4.09,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-21",
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-22",
+      39,
+      13,
+      3,
+      12,
+      33.46,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-23",
+      30,
+      12,
+      7,
+      37,
+      72.64,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-24",
+      26,
+      9,
+      4,
+      24,
+      54.05,
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      "2026-11-25",
+      9,
+      2,
+      3,
+      97,
+      19.2,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-26",
+      11,
+      4,
+      1,
+      13,
+      30.4,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-27",
+      5,
+      1,
+      1,
+      48,
+      110.15000000000002,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-28",
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-29",
+      3,
+      2,
+      1,
+      29,
+      80.02,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-30",
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-01",
+      2,
+      1,
+      0,
+      5,
+      9.93,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-02",
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-03",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-04",
+      118,
+      27,
+      11,
+      22,
+      58.18,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      "2026-12-05",
+      59,
+      17,
+      6,
+      20,
+      47.66,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-06",
+      87,
+      25,
+      7,
+      14,
+      39.2,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-07",
+      86,
+      25,
+      11,
+      23,
+      59.31999999999999,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-08",
+      76,
+      20,
+      9,
+      25,
+      71.33,
+      2,
+      0,
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "top_videos_28d": {
+    "columns": [
+     "video",
+     "views",
+     "engagedViews",
+     "estimatedMinutesWatched",
+     "averageViewDuration",
+     "averageViewPercentage",
+     "likes",
+     "comments",
+     "shares",
+     "subscribersGained",
+     "subscribersLost"
+    ],
+    "rows": [
+     [
+      "A-Fr7J9yOUA",
+      137,
+      28,
+      11,
+      21,
+      55.57,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      "5Kf3wBsP_cU",
+      99,
+      31,
+      9,
+      15,
+      40.08,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "d9q09AKLkfk",
+      77,
+      23,
+      12,
+      30,
+      73.35,
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      "sAwVqsooQtk",
+      64,
+      16,
+      6,
+      19,
+      57.16,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "hkskKMGLbCo",
+      50,
+      8,
+      4,
+      26,
+      72.7,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "bpJ6-fMQBRA",
+      46,
+      17,
+      6,
+      19,
+      53.81,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "GyS6FXG0OCI",
+      44,
+      15,
+      5,
+      18,
+      43.08,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "18tgYjGHByk",
+      42,
+      10,
+      4,
+      25,
+      49.15,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "XGlfber-7Ss",
+      32,
+      8,
+      4,
+      19,
+      45.19,
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      "6IkbUxCtR0Y",
+      29,
+      12,
+      6,
+      32,
+      57.11999999999999,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "MJjVa2nQpec",
+      23,
+      4,
+      2,
+      31,
+      69.28,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      "Sk7bwtloFB4",
+      15,
+      7,
+      2,
+      16,
+      34.95,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "VpanAggZj4o",
+      15,
+      2,
+      2,
+      80,
+      160.28,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "cEh_I9i18lI",
+      15,
+      7,
+      3,
+      24,
+      45.39,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "NCOd5ddzB-s",
+      10,
+      1,
+      1,
+      66,
+      115.97999999999999,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "LNUH2FvKUK0",
+      8,
+      4,
+      25,
+      384,
+      67.11,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "KunYvsBqsQ8",
+      6,
+      3,
+      0,
+      15,
+      2.79,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "8qUt53rtkEk",
+      4,
+      1,
+      0,
+      29,
+      61.77,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "5sD-gUE0oHk",
+      3,
+      3,
+      8,
+      163,
+      32.2,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "d8d1d1opvYg",
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "0y3KFlESXrY",
+      2,
+      2,
+      0,
+      7,
+      2.79,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "kC74umR_bCo",
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "HbPgACKuKqg",
+      1,
+      1,
+      4,
+      273,
+      54.14,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "Um57NNyoh0I",
+      1,
+      1,
+      0,
+      9,
+      1.91,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "video_meta": {
+     "A-Fr7J9yOUA": {
+      "title": "Prices Are Up 29.6% Since 2020. Did Your Paycheck Keep Up?",
+      "published": "2026-12-04T23:31:03Z",
+      "duration": "PT38S"
+     },
+     "5Kf3wBsP_cU": {
+      "title": "Your $3,366 Tax Refund: A Free Loan You Gave the IRS?",
+      "published": "2026-12-06T23:31:09Z",
+      "duration": "PT38S"
+     },
+     "d9q09AKLkfk": {
+      "title": "Your Card Charges 22.36%. One Rule Gets You $0 Interest",
+      "published": "2026-12-07T23:31:41Z",
+      "duration": "PT41S"
+     },
+     "sAwVqsooQtk": {
+      "title": "How Long Does a $400 Emergency Fund Take at $10 a Week?",
+      "published": "2026-12-08T23:31:27Z",
+      "duration": "PT34S"
+     },
+     "hkskKMGLbCo": {
+      "title": "Family of 4 Grocery Budget: Can You Beat USDA's $236.50 a Week?",
+      "published": "2026-11-18T19:30:05Z",
+      "duration": "PT37S"
+     },
+     "bpJ6-fMQBRA": {
+      "title": "Your Bank Pays About $4 a Year on $1,000. Who Keeps the Rest?",
+      "published": "2026-11-22T19:00:04Z",
+      "duration": "PT37S"
+     },
+     "GyS6FXG0OCI": {
+      "title": "72-Month Car Loan: Lower Rate, So Why Pay About $1,200 More?",
+      "published": "2026-12-05T23:30:53Z",
+      "duration": "PT44S"
+     },
+     "18tgYjGHByk": {
+      "title": "RAP or IBR: Which Student Loan Plan Caps Your Payment?",
+      "published": "2026-11-15T19:30:03Z",
+      "duration": "PT51S"
+     },
+     "XGlfber-7Ss": {
+      "title": "Roth or Traditional 401(k)? Your Retirement Tax Rate Decides: 12% or 24%",
+      "published": "2026-11-24T19:30:00Z",
+      "duration": "PT44S"
+     },
+     "6IkbUxCtR0Y": {
+      "title": "Same $10,000 in a Roth and a Traditional 401(k). Guess Which Wins",
+      "published": "2026-11-23T20:00:05Z",
+      "duration": "PT57S"
+     },
+     "MJjVa2nQpec": {
+      "title": "Buy Now, Pay Later: Why 63% Ended Up Juggling More Than One Loan",
+      "published": "2026-11-17T19:30:32Z",
+      "duration": "PT45S"
+     },
+     "Sk7bwtloFB4": {
+      "title": "SAVE Is Gone. What Does $45K in Student Loans Cost on RAP?",
+      "published": "2026-11-13T21:00:34Z",
+      "duration": "PT48S"
+     },
+     "VpanAggZj4o": {
+      "title": "The Car Payment Trick: Lower Monthly, Higher Total?",
+      "published": "2026-11-13T19:30:31Z",
+      "duration": "PT50S"
+     },
+     "cEh_I9i18lI": {
+      "title": "72-Month Car Loan: Guess Who Owes More After 3 Years",
+      "published": "2026-11-12T20:30:17Z",
+      "duration": "PT53S"
+     },
+     "NCOd5ddzB-s": {
+      "title": "Student Loans on RAP: Pay Less Than the Interest, Still Owe Less?",
+      "published": "2026-11-14T19:30:37Z",
+      "duration": "PT57S"
+     },
+     "LNUH2FvKUK0": {
+      "title": "SAVE Plan Ended: RAP or IBR, Which Student Loan Plan Costs Less?",
+      "published": "2026-11-13T19:30:12Z",
+      "duration": "PT9M33S"
+     },
+     "KunYvsBqsQ8": {
+      "title": "0% Balance Transfer Cards: How the Bank Still Makes Money",
+      "published": "2026-11-06T03:30:24Z",
+      "duration": "PT8M59S"
+     },
+     "8qUt53rtkEk": {
+      "title": "Earn Over $173,000? Your Roth 401(k) Still Works. Your Roth IRA Doesn't",
+      "published": "2026-11-26T06:55:08Z",
+      "duration": "PT47S"
+     },
+     "5sD-gUE0oHk": {
+      "title": "Why Your Savings Account Pays 0.38% When the Fed Rate Is 3.88%",
+      "published": "2026-10-27T14:00:03Z",
+      "duration": "PT8M29S"
+     },
+     "d8d1d1opvYg": {
+      "title": "Why Your Credit Card Charges 22.36% (and Who Decides It)",
+      "published": "2026-10-20T14:00:11Z",
+      "duration": "PT8M35S"
+     },
+     "0y3KFlESXrY": {
+      "title": "Saving on a Low Income: Where Your First $100 Is Hiding",
+      "published": "2026-11-16T20:00:28Z",
+      "duration": "PT4M17S"
+     },
+     "kC74umR_bCo": {
+      "title": "Fed Rate 3.88%, Your Savings 0.38%: Where Does the Gap Go?",
+      "published": "2026-10-28T14:00:36Z",
+      "duration": "PT49S"
+     },
+     "HbPgACKuKqg": {
+      "title": "What Debt Settlement Companies Don't Tell You: 4 Catches",
+      "published": "2026-11-03T15:30:28Z",
+      "duration": "PT8M25S"
+     },
+     "Um57NNyoh0I": {
+      "title": "The Real Cost of a 72-Month Car Loan (It's Not the Payment)",
+      "published": "2026-11-12T19:30:29Z",
+      "duration": "PT8M42S"
+     }
+    }
+   }
+  },
+  "yugyogii": {
+   "errors": [],
+   "channel": {
+    "id": "UCrCXXY4hrZnEMtEknk4fMYQ",
+    "title": "YugYogi ",
+    "viewCount": 12068,
+    "subscriberCount": 45,
+    "videoCount": 30
+   },
+   "last_7d": {
+    "columns": [
+     "views",
+     "engagedViews",
+     "estimatedMinutesWatched",
+     "averageViewDuration",
+     "averageViewPercentage",
+     "likes",
+     "comments",
+     "shares",
+     "subscribersGained",
+     "subscribersLost"
+    ],
+    "rows": [
+     [
+      563,
+      260,
+      112,
+      22,
+      39.12,
+      18,
+      0,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "prior_7d": {
+    "columns": [
+     "views",
+     "engagedViews",
+     "estimatedMinutesWatched",
+     "averageViewDuration",
+     "averageViewPercentage",
+     "likes",
+     "comments",
+     "shares",
+     "subscribersGained",
+     "subscribersLost"
+    ],
+    "rows": [
+     [
+      2949,
+      1641,
+      701,
+      23,
+      50.14999999999999,
+      55,
+      0,
+      0,
+      2,
+      0
+     ]
+    ]
+   },
+   "last_28d": {
+    "columns": [
+     "views",
+     "engagedViews",
+     "estimatedMinutesWatched",
+     "averageViewDuration",
+     "averageViewPercentage",
+     "likes",
+     "comments",
+     "shares",
+     "subscribersGained",
+     "subscribersLost"
+    ],
+    "rows": [
+     [
+      5928,
+      2885,
+      1347,
+      25,
+      52.239999999999995,
+      226,
+      4,
+      3,
+      6,
+      1
+     ]
+    ]
+   },
+   "daily_28d": {
+    "columns": [
+     "day",
+     "views",
+     "engagedViews",
+     "estimatedMinutesWatched",
+     "averageViewDuration",
+     "averageViewPercentage",
+     "likes",
+     "comments",
+     "shares",
+     "subscribersGained",
+     "subscribersLost"
+    ],
+    "rows": [
+     [
+      "2026-11-13",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-14",
+      1,
+      1,
+      0,
+      10,
+      20.39,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-15",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-16",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-17",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-18",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-19",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-20",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-21",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-22",
+      1461,
+      644,
+      308,
+      26,
+      52.6,
+      59,
+      0,
+      2,
+      2,
+      0
+     ],
+     [
+      "2026-11-23",
+      549,
+      217,
+      142,
+      37,
+      72.05,
+      52,
+      3,
+      0,
+      1,
+      0
+     ],
+     [
+      "2026-11-24",
+      207,
+      78,
+      52,
+      38,
+      75.47,
+      27,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      "2026-11-25",
+      72,
+      14,
+      9,
+      28,
+      58.93999999999999,
+      3,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-26",
+      126,
+      30,
+      20,
+      35,
+      66.1,
+      12,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-27",
+      269,
+      146,
+      79,
+      31,
+      62.8,
+      5,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-28",
+      1720,
+      999,
+      414,
+      22,
+      48.71,
+      30,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      "2026-11-29",
+      175,
+      102,
+      39,
+      21,
+      44.14,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-11-30",
+      622,
+      316,
+      121,
+      20,
+      46.58,
+      17,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      "2026-12-01",
+      121,
+      60,
+      35,
+      29,
+      65.21,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-02",
+      20,
+      9,
+      7,
+      35,
+      81.56,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-03",
+      22,
+      9,
+      3,
+      23,
+      51.64,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-04",
+      189,
+      95,
+      41,
+      24,
+      48.75,
+      9,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      "2026-12-05",
+      17,
+      3,
+      1,
+      24,
+      54.13,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-06",
+      321,
+      146,
+      54,
+      19,
+      34.5,
+      4,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-07",
+      22,
+      9,
+      10,
+      33,
+      23.97,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-08",
+      14,
+      7,
+      4,
+      33,
+      64.09,
+      3,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "top_videos_28d": {
+    "columns": [
+     "video",
+     "views",
+     "engagedViews",
+     "estimatedMinutesWatched",
+     "averageViewDuration",
+     "averageViewPercentage",
+     "likes",
+     "comments",
+     "shares",
+     "subscribersGained",
+     "subscribersLost"
+    ],
+    "rows": [
+     [
+      "OiIngE82Dwo",
+      1581,
+      683,
+      331,
+      26,
+      52.839999999999996,
+      60,
+      0,
+      3,
+      2,
+      0
+     ],
+     [
+      "HNqozZM-tck",
+      1486,
+      829,
+      337,
+      21,
+      47.57,
+      22,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "RyNNGSxhSJ0",
+      813,
+      487,
+      235,
+      27,
+      55.24,
+      17,
+      0,
+      0,
+      2,
+      0
+     ],
+     [
+      "X81Ozu0dAwY",
+      610,
+      312,
+      122,
+      20,
+      47.82,
+      14,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "BXiZt1uToGM",
+      586,
+      241,
+      159,
+      37,
+      72.85,
+      75,
+      4,
+      0,
+      2,
+      0
+     ],
+     [
+      "bAzv_b8kko4",
+      333,
+      151,
+      57,
+      19,
+      35.08,
+      7,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "4Q35vnRJHmg",
+      195,
+      96,
+      41,
+      23,
+      47.84,
+      10,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "FiA3W8Wl6Yw",
+      150,
+      27,
+      17,
+      34,
+      73.21,
+      3,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "IbIPY9JfUEg",
+      60,
+      23,
+      17,
+      39,
+      66.61,
+      7,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "mKTh-aWvEeU",
+      40,
+      10,
+      7,
+      39,
+      88.83,
+      6,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "_KAv-VOB4Uw",
+      36,
+      12,
+      6,
+      25,
+      58.74,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "oLCZSQqMJSc",
+      29,
+      9,
+      10,
+      65,
+      110.50999999999999,
+      4,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "_adxPZUlx7U",
+      2,
+      1,
+      1,
+      32,
+      11.25,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "iCCRfxMeiR8",
+      2,
+      1,
+      1,
+      33,
+      5.26,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "BG0RB-Uhuf8",
+      1,
+      1,
+      0,
+      10,
+      20.39,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "GARmz_mdbCw",
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "KgkKoH2D0WE",
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "QnV3mBdJ7mI",
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "mhdeqp0IrRY",
+      1,
+      1,
+      0,
+      14,
+      38.95,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "video_meta": {
+     "OiIngE82Dwo": {
+      "title": "\u0926\u0947\u0935\u0924\u093e \u0926\u0940\u0935\u093e\u0932\u0940 15 \u0926\u093f\u0928 \u092c\u093e\u0926 \u0915\u094d\u092f\u094b\u0902 \u092e\u0928\u093e\u0924\u0947 \u0939\u0948\u0902? \ud83e\ude94 Dev Deepawali Story",
+      "published": "2026-11-22T12:45:37Z",
+      "duration": "PT51S"
+     },
+     "HNqozZM-tck": {
+      "title": "\u0930\u093e\u0935\u0923 \u0928\u0947 \u0928\u094c \u092c\u093e\u0930 \u0938\u093f\u0930 \u0915\u093e\u091f\u093e, \u092b\u093f\u0930 \u0915\u094d\u092f\u093e \u0939\u0941\u0906? | Ravana Brahma Boon",
+      "published": "2026-11-28T14:00:07Z",
+      "duration": "PT46S"
+     },
+     "RyNNGSxhSJ0": {
+      "title": "Ravana,\u0930\u093e\u0935\u0923 \u0915\u093e \u0905\u0938\u0932\u0940 \u0928\u093e\u092e \u0915\u094d\u092f\u093e \u0925\u093e? | Ravana ka asli naam",
+      "published": "2026-11-27T17:25:24Z",
+      "duration": "PT50S"
+     },
+     "X81Ozu0dAwY": {
+      "title": "\u0930\u093e\u0935\u0923 \u0928\u0947 \u092d\u093e\u0908 \u0915\u0941\u092c\u0947\u0930 \u0915\u0940 \u0932\u0902\u0915\u093e \u0915\u0948\u0938\u0947 \u0932\u0940? | Ravana Kubera Lanka",
+      "published": "2026-11-30T13:59:08Z",
+      "duration": "PT43S"
+     },
+     "BXiZt1uToGM": {
+      "title": "\u0939\u0928\u0941\u092e\u093e\u0928 \u091c\u0940 \u0906\u091c \u092d\u0940 \u091c\u0940\u0935\u093f\u0924 \u0939\u0948\u0902, \u0915\u093f\u0938\u0915\u0947 \u0935\u0930\u0926\u093e\u0928 \u0938\u0947? \ud83d\udea9 Hanuman Chiranjeevi",
+      "published": "2026-11-23T14:40:19Z",
+      "duration": "PT52S"
+     },
+     "bAzv_b8kko4": {
+      "title": "\u0930\u093e\u0935\u0923 \u0928\u0947 \u0915\u093f\u0938\u0915\u0947 \u092c\u093e\u0932 \u091b\u0941\u090f? | Vedavati Ravana (\u0905\u0902\u0924\u093f\u092e \u092d\u093e\u0917)",
+      "published": "2026-12-06T13:59:36Z",
+      "duration": "PT56S"
+     },
+     "4Q35vnRJHmg": {
+      "title": "\u0930\u093e\u0935\u0923 \u0928\u0947 \u0915\u0948\u0932\u093e\u0936 \u0909\u0920\u093e\u092f\u093e \u0914\u0930 \u0916\u0941\u0926 \u092b\u0901\u0938 \u0917\u092f\u093e? | Ravana Nandi Curse",
+      "published": "2026-12-04T14:00:16Z",
+      "duration": "PT50S"
+     },
+     "FiA3W8Wl6Yw": {
+      "title": "\u0932\u0915\u094d\u0937\u094d\u092e\u0940 \u091c\u0940 \u0938\u094d\u0935\u0930\u094d\u0917 \u091b\u094b\u0921\u093c\u0915\u0930 \u0915\u094d\u092f\u094b\u0902 \u0917\u0908\u0902? \ud83e\udeb7 Samudra Manthan Story",
+      "published": "2026-11-24T14:25:07Z",
+      "duration": "PT47S"
+     },
+     "IbIPY9JfUEg": {
+      "title": "\u091c\u093f\u0938 \u091a\u093e\u0901\u0926 \u0938\u0947 \u0915\u0932\u0902\u0915 \u0932\u0917\u0924\u093e \u0939\u0948, \u0909\u0938\u0940 \u0915\u0940 \u092a\u0942\u091c\u093e \u0915\u094d\u092f\u094b\u0902? \ud83c\udf15 Sankashti Chaturthi Katha",
+      "published": "2026-11-26T15:05:26Z",
+      "duration": "PT59S"
+     },
+     "mKTh-aWvEeU": {
+      "title": "\u0939\u092e \u092e\u093e\u0928\u0935 \u0915\u094d\u092f\u094b\u0902 \u0915\u0939\u0932\u093e\u0924\u0947 \u0939\u0948\u0902? \ud83d\udc1f Matsya Avatar Story",
+      "published": "2026-11-26T14:00:14Z",
+      "duration": "PT45S"
+     },
+     "_KAv-VOB4Uw": {
+      "title": "\u0930\u093e\u0935\u0923 \u0915\u094b \u091c\u0902\u0917\u0932 \u092e\u0947\u0902 \u092e\u093f\u0932\u0940 \u0930\u093e\u0928\u0940 \u0914\u0930 \u0936\u0915\u094d\u0924\u093f\u0936\u093e\u0932\u0940 \u092d\u093e\u0932\u093e? | Ravana Mandodari",
+      "published": "2026-12-03T14:00:13Z",
+      "duration": "PT44S"
+     },
+     "oLCZSQqMJSc": {
+      "title": "\u092c\u094d\u0930\u0939\u094d\u092e\u093e \u091c\u0940 \u0915\u0947 \u092a\u093e\u0901\u091a \u092e\u0941\u0916 \u0925\u0947, \u0905\u092c \u091a\u093e\u0930 \u0915\u094d\u092f\u094b\u0902 \u0939\u0948\u0902? \ud83d\udd31 Kalabhairav Story",
+      "published": "2026-11-23T02:30:20Z",
+      "duration": "PT59S"
+     },
+     "_adxPZUlx7U": {
+      "title": "Hanuman Chalisa Slow +Reverb",
+      "published": "2024-02-03T02:43:36Z",
+      "duration": "PT4M53S"
+     },
+     "iCCRfxMeiR8": {
+      "title": "Shiv Tandav Strotram",
+      "published": "2024-05-19T04:00:58Z",
+      "duration": "PT10M28S"
+     },
+     "BG0RB-Uhuf8": {
+      "title": "Garud Puran:  Yamraj Calling #shorts #religion #Hindu",
+      "published": "2023-09-29T17:06:06Z",
+      "duration": "PT51S"
+     },
+     "GARmz_mdbCw": {
+      "title": "Matsya Avatar and Manu Meet #vishnu #matsyapuran #shorts #religion #hindu",
+      "published": "2023-10-11T13:47:21Z",
+      "duration": "PT56S"
+     },
+     "KgkKoH2D0WE": {
+      "title": "Who was Rishi Vishwamitra, the man who challenged the Gods!  #shorts#vishwamitra #sanatandharma",
+      "published": "2023-09-25T15:10:38Z",
+      "duration": "PT45S"
+     },
+     "QnV3mBdJ7mI": {
+      "title": "Matsya avatar story #shorts #religion #hindu",
+      "published": "2023-10-29T15:41:32Z",
+      "duration": "PT54S"
+     },
+     "mhdeqp0IrRY": {
+      "title": "Karma and reincarnation #religion #hinduwisdom #spirituality #meditation #fact #spiritual #astrology",
+      "published": "2023-09-17T15:55:51Z",
+      "duration": "PT38S"
+     }
+    }
+   }
+  }
+ },
+ "meta": {},
+ "skipped": [
+  "meta mira-noir (no META_PAGE_TOKEN_MIRA)",
+  "meta yugyogii (no META_PAGE_TOKEN_YUGYOGI)"
+ ],
+ "failed": []
+}
