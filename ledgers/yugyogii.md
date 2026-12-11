@@ -65,3 +65,9 @@ Sid confirmed the Shani Margi Short had his OK. Sid raised the Hanuman series fr
 
 ## 2026-12-10 (update 2 from Sid)
 Daily cadence decided (19:30 IST); pre-upload performance check made standing (teams/yugyogii/PRE_UPLOAD_CHECK.md). Daily pace needs a bank: Ep 2 not yet scripted or approved, so Sat 12 Dec still depends on Sid's approval by Fri 18:00.
+
+## 2026-12-11 — Part 3 (देवताओं के वरदान) drafted
+Hypothesis: opening with Part 2's own closing question and a 1/2/3 comment ask gets more comments than earlier parts. Judge at 48 h (13 Dec 19:30 IST) and 7 d: 3+ comments, 60%+ viewed, 40+ likes per 1,000 views, +2 subs (n<100 = no conclusion).
+Result (48 h / 7 d): YouTube 7d 571 vs 3,053 views, 44 subs; per-video rows for Parts 1-2 and Shani missing.
+RCA: Ravana spike rolled off; no new-series evidence; no banked episodes.
+Lesson: SERIES_hanuman lists Surasa as Ep 3 but Part 2 promised the boons, so boons = Part 3, Surasa = Part 4. Verse check before approval ask; no date promise in pinned comments; approval deadline 17:30 IST.
