@@ -1,0 +1,140 @@
+name: YugYogii puppet render (free, CPU)
+
+# Renders a puppet-stage Short (tools/yugyogii/puppet/<comp>.jsx on kit.jsx) with Remotion, using the episode's
+# committed narration (teams/yugyogii/episodes/<id>/audio/voice.wav + timing.json) and the music.py bed at 0.35.
+# Output: loudnorm -15 LUFS MP4, the <COMP>Thumb still and QA frames, kept as an artifact and hosted on the `media`
+# branch (yugyogi/<id>-puppet.mp4, -thumb.png) so Sid can watch it. Never posts or schedules: Sid approves first.
+# Trigger: Actions tab, or commit teams/yugyogii/episodes/<id>/puppet.txt whose first line is the comp id (e.g. h3p).
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode id (folder under teams/yugyogii/episodes), e.g. hanuman-03"
+        required: true
+      comp:
+        description: "Composition file id under tools/yugyogii/puppet, e.g. h3p"
+        required: true
+  push:
+    branches: [main]
+    paths: ["teams/yugyogii/episodes/*/puppet.txt"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: yugyogii-puppet
+  cancel-in-progress: false
+
+env:
+  NOTO_URL: https://raw.githubusercontent.com/notofonts/notofonts.github.io/1849072fd17c2f59a818adde39331cddbbf77bec/fonts/NotoSansDevanagari/hinted/ttf/NotoSansDevanagari-Black.ttf
+  NOTO_SHA256: 87c9bca2725d469878a724e74bb03cf61e8613358cb515b0236d52fa9d0ab284
+  POPPINS_BOLD_SHA256: 983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c
+  POPPINS_XBOLD_SHA256: f2ab17c1a63a0ecc12c2461848fc8a469395e3cd2d641803e889c643d9f958e1
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Pick episode and composition
+        id: ep
+        env:
+          INPUT_EP: ${{ github.event.inputs.episode }}
+          INPUT_COMP: ${{ github.event.inputs.comp }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ -n "$INPUT_EP" ]; then ep="$INPUT_EP"; comp="$INPUT_COMP"; else
+            git fetch -q --depth=1 origin "$BEFORE" 2>/dev/null || true
+            ep=$(git diff --name-only "$BEFORE" HEAD 2>/dev/null || git diff --name-only HEAD~1 HEAD)
+            ep=$(echo "$ep" | sed -n 's#^teams/yugyogii/episodes/\([^/]*\)/puppet.txt$#\1#p' | head -1)
+            comp=$(head -1 "teams/yugyogii/episodes/$ep/puppet.txt" | tr -d '[:space:]')
+          fi
+          [[ "$ep" =~ ^[a-z0-9-]+$ ]] || { echo "bad episode id: '$ep'"; exit 1; }
+          [[ "$comp" =~ ^[a-z0-9]+$ ]] || { echo "bad comp id: '$comp'"; exit 1; }
+          d="teams/yugyogii/episodes/$ep"
+          for f in "$d/audio/voice.wav" "$d/audio/timing.json" "tools/yugyogii/puppet/$comp.jsx"; do [ -f "$f" ] || { echo "missing $f"; exit 1; }; done
+          echo "id=$ep" >> "$GITHUB_OUTPUT"; echo "comp=$comp" >> "$GITHUB_OUTPUT"
+          echo "COMP=$(echo "$comp" | tr a-z A-Z)" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install ffmpeg, numpy and fonts (OFL, hashes checked)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fontconfig >/dev/null
+          pip install --quiet numpy
+          mkdir -p ~/.fonts && cd ~/.fonts
+          curl -sSfL -o NotoSansDevanagari-Black.ttf "$NOTO_URL"
+          curl -sSfL -o Poppins-Bold.ttf https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/Poppins-Bold.ttf
+          curl -sSfL -o Poppins-ExtraBold.ttf https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/Poppins-ExtraBold.ttf
+          printf '%s  %s\n' "$NOTO_SHA256" NotoSansDevanagari-Black.ttf "$POPPINS_BOLD_SHA256" Poppins-Bold.ttf "$POPPINS_XBOLD_SHA256" Poppins-ExtraBold.ttf | sha256sum -c
+          fc-cache -f >/dev/null
+
+      - name: Stage the render folder
+        id: stage
+        env:
+          EP: ${{ steps.ep.outputs.id }}
+          COMP: ${{ steps.ep.outputs.comp }}
+        run: |
+          r="$RUNNER_TEMP/r"; mkdir -p "$r/public/$COMP"
+          cp tools/yugyogii/puppet/kit.jsx "tools/yugyogii/puppet/$COMP.jsx" "$r/"
+          cp "teams/yugyogii/episodes/$EP/audio/timing.json" "$r/$COMP.timing.json"
+          cp "teams/yugyogii/episodes/$EP/audio/voice.wav" "$r/public/$COMP/voice.wav"
+          dur=$(python -c "import json,sys;l=json.load(open(sys.argv[1]))['lines'];print(round(l[-1]['end']+1.6,1))" "$r/$COMP.timing.json")
+          python tools/yugyogii/puppet/music.py "$r/public/$COMP/music.wav" "$dur"
+          cd "$r" && npm init -y >/dev/null && npm i --no-audit --no-fund --silent remotion@4 @remotion/cli@4 react@18 react-dom@18
+          echo "dir=$r" >> "$GITHUB_OUTPUT"; echo "dur=$dur" >> "$GITHUB_OUTPUT"
+
+      - name: Render Short, thumbnail and QA frames
+        working-directory: ${{ steps.stage.outputs.dir }}
+        env:
+          EP: ${{ steps.ep.outputs.id }}
+          COMP: ${{ steps.ep.outputs.comp }}
+          CID: ${{ steps.ep.outputs.COMP }}
+        run: |
+          mkdir -p out/frames
+          npx remotion render "$COMP.jsx" "$CID" raw.mp4 --log=error
+          npx remotion still "$COMP.jsx" "${CID}Thumb" "out/$EP-puppet-thumb.png" --log=error
+          ffmpeg -loglevel error -y -i raw.mp4 -c:v libx264 -preset slow -crf 20 -pix_fmt yuv420p \
+            -af loudnorm=I=-15:TP=-1 -ar 48000 -c:a aac -b:a 192k -movflags +faststart "out/$EP-puppet.mp4"
+          # QA: one frame mid-way through every narrated line, plus frame 0 (the hook)
+          python - "$COMP.timing.json" > times.txt <<'PY'
+          import json, sys
+          l = json.load(open(sys.argv[1]))['lines']
+          print(0.0)
+          for x in l: print(round((x['start'] + x['end']) / 2, 2))
+          PY
+          i=0; while read -r s; do ffmpeg -loglevel error -y -ss "$s" -i "out/$EP-puppet.mp4" -frames:v 1 -vf scale=360:-1 "out/frames/$(printf %02d $i).png"; i=$((i+1)); done < times.txt
+          ffmpeg -loglevel error -y -pattern_type glob -i 'out/frames/*.png' -vf tile=7x2 "out/$EP-qa-sheet.png"
+          ffprobe -v error -show_entries format=duration -of csv=p=0 "out/$EP-puppet.mp4" | tee -a "$GITHUB_STEP_SUMMARY"
+          ffmpeg -nostats -i "out/$EP-puppet.mp4" -af ebur128 -f null - 2>&1 | grep -A2 "Integrated loudness" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: yugyogii-puppet-${{ steps.ep.outputs.id }}
+          path: ${{ steps.stage.outputs.dir }}/out/
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Host on media branch for Sid's review (not posted)
+        env:
+          EP: ${{ steps.ep.outputs.id }}
+          R: ${{ steps.stage.outputs.dir }}
+        run: |
+          h=$(git config --includes --get http.https://github.com/.extraheader)
+          git config --global http.https://github.com/.extraheader "$h"
+          git config --local --unset-all http.https://github.com/.extraheader
+          for f in "$R/out/$EP-puppet.mp4" "$R/out/$EP-puppet-thumb.png" "$R/out/$EP-qa-sheet.png"; do
+            url=$(bash tools/media/host.sh add yugyogi "$f"); echo "$url" | tee -a "$GITHUB_STEP_SUMMARY"
+          done
