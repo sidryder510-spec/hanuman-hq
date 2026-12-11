@@ -32,6 +32,10 @@ Last updated: 2026-12-10 08:50 IST.
     (only Sid-approved parts) as an IG Reel (AI label, cover, first comment) + FB Page video. App "YugYogi Publisher",
     secret META_PUBLISH_TOKEN_YUGYOGI (Page token, never expires; Meta data access must be re-confirmed by ~12 Mar 2027:
     remind Sid ~1 Mar). Token check OK 10 Dec 19:52. GitHub cron can lag: push the queue/thumbs file to run at once.
+    Insights: `yugyogii-meta-insights.yml` daily 07:40 IST -> data/analytics/yugyogii-meta-latest.json (token now has
+    read_insights, instagram_manage_insights, pages_read_user_content, pages_manage_engagement, instagram_manage_messages).
+    11 Dec read: Shani Short FB Reel 14.3k plays, +125 follows, 15 shares (IG 1,281 views); Part 2 IG 879 / FB 205;
+    Part 1 IG 130 / FB 241. Avg watch 9-15 s on ~50-58 s Reels (low retention). Part 2 IG+FB were posted by Sid 10 Dec 19:30.
     Key: `GEMINI_API_KEY` secret in hanuman-hq (free tier, ~3 req/min, so ~5 min per part). IG + FB for Part 2: Sid posts by hand.
   - Render route now: write `h<N>p.jsx` on `kit.jsx` -> commit `episodes/<id>/voice.txt` -> pull audio/timing.json -> Remotion render
     (local chrome-headless-shell, 2 cores, ~6 min) -> `tools/media/host.sh add yugyogi`.
