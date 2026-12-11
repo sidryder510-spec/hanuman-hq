@@ -6,8 +6,10 @@ Next: **Part 4 = Surasa's test** (Sundara 1), because Part 3 promised it. After 
 first part not yet made, and each part's last line must set up the part that actually comes next.
 
 ## Script rules
-- About 50 s, about 120 spoken words, Charon voice (Gemini, kathavachak style; copy `engine`, `voice`, `style` from
-  episodes/hanuman-02/lines.json), one steady pace (even_pace.py enforces it).
+- **42 to 46 s, about 95 spoken words** (Sid, 11 Dec: tested against the 50-58 s parts, judged at 48 h on average watch %), Charon voice only
+  (Gemini, kathavachak style; copy `engine`, `voice`, `style` from episodes/hanuman-02/lines.json), one steady pace (even_pace.py enforces it).
+  **Never fall back to edge-tts Madhur** (Part 3 did and Sid found it slow with pronunciation errors): if Gemini is out of quota, the part waits
+  for the reset (about 13:30 IST) and Hanuman tells Sid. Set `max_total_s` to 46 in lines.json.
 - Hook in 2 s, a new turn every 4-6 s, curiosity cut, punch, **cliffhanger the next part answers exactly as asked**,
   "कमेंट में लिखिए, जय बजरंगबली", mantra "ॐ हं हनुमते नमः".
 - **Each part must stand alone**: own hook, no recap needed.

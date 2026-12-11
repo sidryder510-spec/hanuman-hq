@@ -11,6 +11,8 @@ SR = 24000
 
 
 GEMINI = ep.get("engine") == "gemini"
+if not GEMINI and not ep.get("allow_edge_tts"):  # Sid 11 Dec: one narrator (Charon) for every part; Madhur only by explicit opt-in
+    sys.exit("engine is not gemini: parts use Charon only (set allow_edge_tts to override, with Sid's OK)")
 if GEMINI and not os.environ.get("GEMINI_API_KEY"):
     sys.exit("engine is gemini but the GEMINI_API_KEY secret is not set")
 

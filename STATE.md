@@ -1,7 +1,7 @@
 # STATE — where we left off (read this first in every new chat)
 
 Updated at the end of every Hanuman chat and every huddle. Current state only; history is in `reports/` and `ledgers/`.
-Last updated: 2026-12-10 08:50 IST.
+Last updated: 2026-12-11 21:15 IST.
 
 ## Standing rules (from Sid)
 - Sid talks only to Hanuman. Team work happens in team folders; the chat gets huddle minutes, decisions, escalations,
@@ -10,6 +10,13 @@ Last updated: 2026-12-10 08:50 IST.
   ✅ approve, manual minutes today).
 - Least manual work for Sid; free tools only; no spend without Sid's yes; his OK before anything publishes.
 - AMM repo has its own strict CLAUDE.md (merge OK needs a literal SHA; publishing via Buffer only).
+- **YugYogii voice lock (Sid, 11 Dec 20:15 IST): every video uses the Shani Margi voice = Gemini Charon** (puppet-kit README names Charon for the
+  Ep 1 / Shani cut; Part 3 log calls parts 1-2 Charon; confirm against the Shani render if in doubt). Part 3 went out in edge-tts Madhur because the
+  Gemini free quota ran out; Sid found it very slow with pronunciation errors. Never fall back to Madhur: `voice.py` now refuses non-Gemini engines.
+  If Charon is out of quota the part waits for the reset (about 13:30 IST) and Hanuman tells Sid.
+- **YugYogii length cap (Sid, 11 Dec): parts are 42-46 s (about 95 words)**, a test against 50-58 s parts (own IG/FB data: the 42-45 s Ravana reels kept 41-42% of
+  length watched on IG; parts 1-2 and Shani 15-20%; confounded by format, topic, voice). Judge at 48 h on average watch %. vidIQ is not used (credits out;
+  own IG/FB/YT/Windsor/FavStash data covers own channels).
 
 ## Channels and routes
 - **AMM (Brahma)**: repo `sidryder510-spec/american-money-mechanics` (private). Buffer: AMM YouTube + AMM Instagram.
@@ -60,7 +67,8 @@ Last updated: 2026-12-10 08:50 IST.
      automatically on YouTube, Instagram and Facebook.
 
 ## Open items
-- Sid: pin Part 2 comment at 19:30 Thu 10 Dec; Part 3 due Fri 11 Dec (script tonight); IG/FB copies; caption language (English vs Hindi); IG/FB for Part 1 and Shani if not yet posted; AMM M6 render go.
+- Sid: pin Part 2 comment at 19:30 Thu 10 Dec; IG/FB copies; caption language (English vs Hindi); IG/FB for Part 1 and Shani if not yet posted; AMM M6 render go.
+- **Part 4 "सुरसा की परीक्षा" (Sat 12 Dec 19:30): DRAFT script in teams/yugyogii/episodes/hanuman-04/lines.json (97 words, est. 44-46 s), needs Sid's "approve Part 4".** Not voiced: Gemini quota resets ~13:30 IST Sat; committing voice.txt starts the voice job. Verse-level check by Mahadev before render. Part 3 is live in Madhur (stays unless Sid asks). Open for Sid's go: voice a whole part in one Gemini request (tools/).
 - Hanuman: follow teams/yugyogii/PLAN_DEC_2026.md (Sid 11 Dec): Part 4 Surasa Sat 12 Dec 19:30; Vivah Panchami eve Short Sun 13 Dec 07:30; parts 5-8 alternate 07:30/19:30 (slot test, readout 18 Dec); Gita Jayanti eve 19 Dec 07:30; Hanumad Vratam eve 21 Dec 07:30. Part 2 has only 6 YouTube views vs 880 IG: check YT distribution (title, Shorts shelf) in the 12 Dec huddle.
 - media branch still holds posted files (Part 1 v1/v3, Shani, old hanuman-01): drop once Sid confirms IG/FB copies are posted.
 - Buffer free plan full (3 channels). Two old stuck runs in hanuman-hq Actions (harmless).

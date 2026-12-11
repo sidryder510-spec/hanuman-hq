@@ -81,3 +81,9 @@ Puppet Shorts now render on GitHub (yugyogii-puppet.yml, free): commit episodes/
 - Sid picked option 1 (Madhur voice, post tonight). Buffer YouTube Short scheduled 19:30 IST (post 6b1bd375dbdd42ce3add06a9), category 24, AI-generated flag on.
 - thumbs.json and meta_queue.json entries added. The Meta Page token expired 10 Dec 16:00 UTC, so IG/FB reels post only once Sid renews META_PUBLISH_TOKEN_YUGYOGI (the script skips an entry more than 6 h past its slot).
 - 11 Dec 16:54 IST: Meta wants a computer to renew the token, so Sid posts Part 3 to Instagram by hand at 19:30 with Share to Facebook on. On his word, hanuman-03 taken off meta_queue.json so a later token renewal can't post it twice.
+
+## 2026-12-11 — Voice lock and 42-46 s test (Sid, 20:15-20:56 IST)
+Hypothesis: shorter parts (42-46 s) hold a larger share of the video watched than the 50-58 s parts; one narrator (Charon) keeps the series consistent.
+Result (own data, IG/FB insights, 11 Dec): IG avg watch as share of length: Ravana 2 and 3 (42-45 s, Madhur) 42% and 41%; Ravana 4-6 18-29%; Part 1, Part 2, Shani (50-58 s, Charon) 15%, 18%, 20%. IG likes per view: Charon parts 4-6%, Ravana 1-3%. n is 6 vs 3 at 130-1,500 views: direction only.
+RCA: voice, length, format (AI stills vs puppet stage), topic and timing all changed together, so voice cannot be isolated. Part 3 (Madhur) was published 11 Dec 19:30 after the Gemini quota ran out; Sid: very slow, pronunciation errors.
+Lesson: Charon only, no Madhur fallback (voice.py guard); cap length at 42-46 s from Part 4; judge at 48 h on average watch %; own data only (no vidIQ). Gemini free tier is about 10 requests a day, one per line: voice a part early or in one request.

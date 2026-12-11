@@ -1,0 +1,58 @@
+{
+ "id": "hanuman-04",
+ "title": "हनुमान · भाग 4 · सुरसा की परीक्षा",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "gap_s": 0.35,
+ "max_total_s": 46.0,
+ "sources": "Valmiki Ramayana, Sundara Kanda 1 (devas send Surasa; Brahma's boon; Hanuman grows, then thumb-size, enters and exits; Surasa blesses). Web-checked 11 Dec 2026; verse-level check by Mahadev before render. DRAFT: not approved by Sid, not voiced.",
+ "lines": [
+  {
+   "src": "-",
+   "text": "सागर पार करते हनुमान जी को किसने रोका?"
+  },
+  {
+   "src": "V",
+   "text": "वाल्मीकि रामायण के अनुसार, देवताओं ने सुरसा को परीक्षा लेने भेजा।"
+  },
+  {
+   "src": "V",
+   "text": "सुरसा बोली, ब्रह्मा के वर से मेरे मुँह में आए बिना कोई आगे नहीं जाता।"
+  },
+  {
+   "src": "V",
+   "text": "हनुमान जी बड़े हुए, उसने मुँह और बड़ा किया।"
+  },
+  {
+   "src": "V",
+   "text": "फिर अँगूठे जितने छोटे होकर, मुँह में गए, लौट आए।"
+  },
+  {
+   "src": "V",
+   "text": "बोले, मैंने ब्रह्मा जी का वर निभाया।"
+  },
+  {
+   "src": "V",
+   "text": "सुरसा बोली, देवताओं ने परखने भेजा था। जाइए, सफल हों।"
+  },
+  {
+   "src": "takeaway",
+   "text": "हमारी सीख: हर बाधा पर बल नहीं, बुद्धि चलती है।"
+  },
+  {
+   "src": "-",
+   "text": "ऐसी बुद्धि उन्होंने किससे सीखी? अगले भाग में।"
+  },
+  {
+   "src": "-",
+   "text": "कमेंट में लिखिए, जय बजरंगबली।"
+  },
+  {
+   "src": "-",
+   "text": "ॐ हं हनुमते नमः।"
+  }
+ ],
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic."
+}
