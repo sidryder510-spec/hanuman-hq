@@ -40,8 +40,25 @@ Last updated: 2026-12-10 08:50 IST.
   - Render route now: write `h<N>p.jsx` on `kit.jsx` -> commit `episodes/<id>/voice.txt` -> pull audio/timing.json -> Remotion render
     (local chrome-headless-shell, 2 cores, ~6 min) -> `tools/media/host.sh add yugyogi`.
 
+## YugYogii automated journey (built 11 Dec; Sid's only steps: approve the part, pin the comments)
+- 07:40 IST GitHub `yugyogii-meta-insights.yml`: IG + FB insights -> data/analytics/yugyogii-meta-latest.json, then
+  `video_report.py` -> teams/yugyogii/video-reports/<date>.md (every recent video on YT/IG/FB, 48 h and 7 d flags, part vs
+  part, last 26 h comments without names). Gap: YouTube Analytics per-video avg % viewed comes back empty; live counts used.
+- 08:13 IST huddle (scheduled task "Hanuman morning huddle"), CHECKPOINT 6: lessons -> ledgers/yugyogii.md, comment-reply
+  drafts, next part's script (teams/yugyogii/HANUMAN_SERIES_RULES.md), voice workflow, h<NN>p.jsx scene, GitHub render
+  (`yugyogii-puppet.yml`, commit puppet.txt), then the MP4 + thumbnail sent to Sid with "Reply approve Part NN".
+- ON SID'S "approve Part NN" (any Hanuman chat session does this, same day):
+  1. Buffer (org 6b06526af4f825225feeab7a): upload_asset the media-branch MP4, create_post on YugYogi YouTube channel
+     6b07a5f88541f09ecba8e93f, customScheduled at the slot, metadata.youtube {type short, title from PUBLISH_PACK.md,
+     categoryId 24, isAiGenerated true, madeForKids false}.
+  2. Append {"match": "भाग NN", "image": <media thumb URL>, "done": false} to teams/yugyogii/thumbs.json and push.
+  3. Append {"id", "at" (slot, +05:30), "video", "cover", "title", "caption", "first_comment"} to teams/yugyogii/meta_queue.json
+     and push (IG Reel + FB Page post go out at the slot; Facebook always on, Sid's rule).
+  4. Post approved comment replies (YT via force-ssl token job not built yet: Sid replies by hand until then).
+  5. Tell Sid: queued; at the slot he pins the comment on YouTube and Instagram.
+
 ## Open items
 - Sid: pin Part 2 comment at 19:30 Thu 10 Dec; Part 3 due Fri 11 Dec (script tonight); IG/FB copies; caption language (English vs Hindi); IG/FB for Part 1 and Shani if not yet posted; AMM M6 render go.
-- Hanuman: Part 3 script (boons, Uttara 36) after Part 2 approval; 48 h readout Part 1 (11 Dec 19:30) and Shani (12 Dec 07:30).
+- Hanuman: Part 4 (Surasa, promised by Part 3) made by the 12 Dec huddle for Sid's approval. Part 2 has only 6 YouTube views vs 880 IG: check YT distribution (title, Shorts shelf) in the 12 Dec huddle.
 - media branch still holds posted files (Part 1 v1/v3, Shani, old hanuman-01): drop once Sid confirms IG/FB copies are posted.
 - Buffer free plan full (3 channels). Two old stuck runs in hanuman-hq Actions (harmless).
