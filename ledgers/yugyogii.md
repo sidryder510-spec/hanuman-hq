@@ -76,3 +76,7 @@ Lesson: SERIES_hanuman lists Surasa as Ep 3 but Part 2 promised the boons, so bo
 Script verse-checked (Uttara Kanda 36, Shastri translation); 117 words; video 52.8 s, -15 LUFS; role log in teams/yugyogii/episodes/hanuman-03/ROLE_LOG.md, posting pack in PUBLISH_PACK.md.
 Learned: the Gemini TTS free tier allows about 10 requests a day, so one failed 12-line take uses up the day. Next time: count words against the cap before the first take (about 2.1 words/s for Charon here), and voice the next part a day early. This cut uses the free edge-tts Madhur voice; QA 8.5/10 because the narrator differs from parts 1-2.
 Puppet Shorts now render on GitHub (yugyogii-puppet.yml, free): commit episodes/<id>/puppet.txt with the comp id.
+
+### 2026-12-11 — Part 3 scheduled
+- Sid picked option 1 (Madhur voice, post tonight). Buffer YouTube Short scheduled 19:30 IST (post 6b1bd375dbdd42ce3add06a9), category 24, AI-generated flag on.
+- thumbs.json and meta_queue.json entries added. The Meta Page token expired 10 Dec 16:00 UTC, so IG/FB reels post only once Sid renews META_PUBLISH_TOKEN_YUGYOGI (the script skips an entry more than 6 h past its slot).
