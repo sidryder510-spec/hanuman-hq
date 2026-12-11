@@ -71,3 +71,8 @@ Hypothesis: opening with Part 2's own closing question and a 1/2/3 comment ask g
 Result (48 h / 7 d): YouTube 7d 571 vs 3,053 views, 44 subs; per-video rows for Parts 1-2 and Shani missing.
 RCA: Ravana spike rolled off; no new-series evidence; no banked episodes.
 Lesson: SERIES_hanuman lists Surasa as Ep 3 but Part 2 promised the boons, so boons = Part 3, Surasa = Part 4. Verse check before approval ask; no date promise in pinned comments; approval deadline 17:30 IST.
+
+## 2026-12-11 — Part 3 rendered, waiting for Sid's OK
+Script verse-checked (Uttara Kanda 36, Shastri translation); 117 words; video 52.8 s, -15 LUFS; role log in teams/yugyogii/episodes/hanuman-03/ROLE_LOG.md, posting pack in PUBLISH_PACK.md.
+Learned: the Gemini TTS free tier allows about 10 requests a day, so one failed 12-line take uses up the day. Next time: count words against the cap before the first take (about 2.1 words/s for Charon here), and voice the next part a day early. This cut uses the free edge-tts Madhur voice; QA 8.5/10 because the narrator differs from parts 1-2.
+Puppet Shorts now render on GitHub (yugyogii-puppet.yml, free): commit episodes/<id>/puppet.txt with the comp id.
