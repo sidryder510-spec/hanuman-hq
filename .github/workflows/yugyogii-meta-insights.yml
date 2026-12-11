@@ -7,7 +7,7 @@ on:
     - cron: "10 2 * * *"
   push:
     branches: [main]
-    paths: ["tools/yugyogii/meta_insights.py"]
+    paths: ["tools/yugyogii/meta_insights.py", "tools/yugyogii/video_report.py"]
 
 permissions:
   contents: write
@@ -23,9 +23,16 @@ jobs:
       - run: python -u tools/yugyogii/meta_insights.py
         env:
           META_PUBLISH_TOKEN_YUGYOGI: ${{ secrets.META_PUBLISH_TOKEN_YUGYOGI }}
+      - name: Per-video report + comment digest
+        run: pip install --quiet requests && python -u tools/yugyogii/video_report.py
+        env:
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_YUGYOGII: ${{ secrets.YT_REFRESH_TOKEN_YUGYOGII }}
+          META_PUBLISH_TOKEN_YUGYOGI: ${{ secrets.META_PUBLISH_TOKEN_YUGYOGI }}
       - name: Save
         run: |
-          git add data/analytics/yugyogii-meta-*.json
+          git add data/analytics/yugyogii-meta-*.json teams/yugyogii/video-reports
           git diff --cached --quiet && exit 0
           git config user.name hanuman && git config user.email hanuman@users.noreply.github.com
-          git commit -m "yugyogii: instagram/facebook insights" && git pull -q --rebase && git push
+          git commit -m "yugyogii: insights + video report" && git pull -q --rebase && git push
