@@ -20,8 +20,8 @@ def get(path, **p):
         return None
 
 
-def metric(obj, name, **p):
-    r = get(f"{obj}/insights", metric=name, **p)
+def metric(obj, name, edge="insights", **p):
+    r = get(f"{obj}/{edge}", metric=name, **p)
     if not r or not r.get("data"):
         return None
     d = r["data"][0]
@@ -50,12 +50,12 @@ for x in media:
 out["instagram"]["recent_media"] = media
 
 fbm = {}
-for m in ["page_impressions_unique", "page_post_engagements", "page_video_views", "page_follows", "page_daily_follows_unique"]:
+for m in ["page_post_engagements", "page_video_views", "page_follows", "page_daily_follows_unique"]:
     fbm[m] = metric(PAGE, m, period="day", since=since, until=until)
 out["facebook"]["last_7d"] = fbm
 vids = (get(f"{PAGE}/videos", fields="id,title,created_time,length,permalink_url", limit=10) or {}).get("data", [])
 for v in vids:
-    v["insights"] = {m: metric(v["id"], m) for m in ["total_video_views", "total_video_views_unique", "total_video_avg_time_watched", "total_video_reactions_by_type_total"]}
+    v["insights"] = {m: metric(v["id"], m, edge="video_insights") for m in ["total_video_views", "total_video_views_unique", "total_video_avg_time_watched", "total_video_reactions_by_type_total"]}
 out["facebook"]["recent_videos"] = vids
 
 os.makedirs("data/analytics", exist_ok=True)
