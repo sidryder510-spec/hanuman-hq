@@ -1,6 +1,6 @@
 # YugYogii monetization roadmap, round 2 (Hanuman, Sat 12 Dec 2026, 09:00 IST)
 
-Status: DRAFT for Sid. Replaces the "how" of MONETIZATION_R1.md; R1's math, calendar and "not doing" list still stand.
+Status: APPROVED in part by Sid 12 Dec 09:13 IST (see "Sid decisions" below). Replaces the "how" of MONETIZATION_R1.md; R1's math, calendar and "not doing" list still stand.
 Sid's ask (12 Dec 08:59): a roadmap and a sure-shot plan to monetization, "there is no other option".
 
 ## 0. Reality check first
@@ -10,6 +10,13 @@ Sid's ask (12 Dec 08:59): a roadmap and a sure-shot plan to monetization, "there
 - **R1 had one route (Stars) and about a 1 in 3 chance.** One route with 1-in-3 odds is not a plan Sid can rely on. R2 fixes that by (a) more shots on goal and (b) adding routes that do not depend on any platform threshold.
 - **Definition of done (proposed):** by 31 Jan 2027, at least ONE of: Facebook Stars eligible and switched on, OR first real rupee earned from YugYogii's audience (affiliate commission or a product sale). Small money counts; fake money does not.
 - Before any money lane goes live, Sid confirms the personal checks noted in chat (not recorded here: this repo is public).
+
+## Sid decisions (12 Dec 09:13 IST)
+- 2 reels a day: YES (07:30 "क्यों?"/event Short + 19:30 part; approvals sent in batches).
+- Follow line: YES, from **Part 4** (not Part 6). Rule in HANUMAN_SERIES_RULES.md.
+- Booklet (lane B): YES, with meanings and images. Draft lives in the private Project, NOT this public repo (a paid product cannot sit in a public repo).
+- Focus: NO pause. All three channels keep running; YugYogii runs on automation, so it costs Sid only approvals. Section 3 is withdrawn.
+- Meta eligibility: still unchecked (the page Sid opened was Ads Manager, not Monetization).
 
 ## 1. Four lanes, run in parallel
 
@@ -38,7 +45,7 @@ How:
 
 Risks: Gemini free quota may not cover 2 voices a day (one request each; to be measured on the first 2-video day). If it does not, the 07:30 slot drops to event days only and odds fall back toward R1. Volume can lower quality; the 48 h retention bar (FB average watch of at least 10 s) decides whether 2 a day stays.
 
-## 3. Focus (proposal, Sid decides)
+## 3. Focus (WITHDRAWN by Sid 12 Dec: all three channels continue)
 
 - **YugYogii gets first claim on Sid's minutes until 31 Jan.** It is the only channel with a breakout and a live route.
 - **AMM:** maintenance only (no new formats); finish M6 when Sid has time. 4 subs, 426 views in 7 days: no gate is near.
@@ -49,7 +56,7 @@ Risks: Gemini free quota may not cover 2 voices a day (one request each; to be m
 
 | Week | Dates | Lane A | Lane B | Lane C | Gate (checked in huddle) |
 |---|---|---|---|---|---|
-| 1 | 12-18 Dec | Part 4 + Vivah Panchami; first "क्यों?" Short; follow line live from Part 6 | Hanuman writes booklet outline + first 10 chaupai meanings (verse-checked) | Sid applies (10 min) | ~265 followers on 19 Dec; slot readout 18 Dec |
+| 1 | 12-18 Dec | Part 4 (follow line on) + Vivah Panchami; first "क्यों?" Short | Hanuman writes booklet outline + first 10 chaupai meanings (verse-checked) | Sid applies (10 min) | ~265 followers on 19 Dec; slot readout 18 Dec |
 | 2 | 19-25 Dec | Gita Jayanti 19 Dec, Hanumad Vratam 21 Dec; 2 reels a day | booklet complete; checkout set up (free-to-start, fees only on sales) | links in captions once approved | ~390 on 26 Dec; at least 1 new hit by 22 Dec |
 | 3 | 26 Dec-1 Jan | 2 reels a day; Hanuman Jayanti (Tamil) prep | **launch booklet** in bio + first comments | | **500 on 1 Jan** (Stars clock starts) |
 | 4 | 2-8 Jan | Hanuman Jayanti Tamil 6 Jan Short | push booklet on the Jayanti Short | | first sale? |
