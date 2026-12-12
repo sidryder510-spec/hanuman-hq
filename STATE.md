@@ -1,7 +1,7 @@
 # STATE — where we left off (read this first in every new chat)
 
 Updated at the end of every Hanuman chat and every huddle. Current state only; history is in `reports/` and `ledgers/`.
-Last updated: 2026-12-11 23:05 IST.
+Last updated: 2026-12-12 08:40 IST.
 
 ## Standing rules (from Sid)
 - Sid talks only to Hanuman. Team work happens in team folders; the chat gets huddle minutes, decisions, escalations,
@@ -76,3 +76,9 @@ Last updated: 2026-12-11 23:05 IST.
 - Hanuman: follow teams/yugyogii/PLAN_DEC_2026.md (Sid 11 Dec): Part 4 Surasa Sat 12 Dec 19:30; Vivah Panchami eve Short Sun 13 Dec 07:30; parts 5-8 alternate 07:30/19:30 (slot test, readout 18 Dec); Gita Jayanti eve 19 Dec 07:30; Hanumad Vratam eve 21 Dec 07:30. Part 2 has only 6 YouTube views vs 880 IG: check YT distribution (title, Shorts shelf) in the 12 Dec huddle.
 - media branch still holds posted files (Part 1 v1/v3, Shani, old hanuman-01): drop once Sid confirms IG/FB copies are posted.
 - Buffer free plan full (3 channels). Two old stuck runs in hanuman-hq Actions (harmless).
+
+## 12 Dec huddle update
+- vivah-panchami-2026 (post Sun 13 Dec 07:30): script (102 words) + PUBLISH_PACK written, verse-checked, date confirmed on Drik Panchang. Status: script awaiting Sid's approve; NOT voiced (Gemini quota resets ~13:30 IST), not rendered.
+- hanuman-04 (Sat 12 Dec 19:30): approved script has one failing line (7: Surasa's words); fix proposed in episodes/hanuman-04/PUBLISH_PACK.md, needs Sid's OK. Not voiced yet. PUBLISH_PACK written.
+- Windsor reads paused (free plan allows 1 account, 7 connected): Sid's call (upgrade or disconnect). Part 2 YouTube label isAiGenerated=false (Buffer); Sid to check Studio banner/label.
+- Next: after ~13:30 IST voice event Short first, then Part 4; scene jsx, render, send MP4 to Sid; queue only after "approve".
