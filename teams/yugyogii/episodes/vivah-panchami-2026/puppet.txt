@@ -1,1 +1,2 @@
 vivah26
+re-render: frame-0 hook and cover title fix
