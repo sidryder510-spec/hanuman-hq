@@ -93,3 +93,10 @@ Hypothesis: voicing a whole part in one request (then cutting it into lines) kee
 Built: voice.py "whole" mode + split_take.py (pauses + Hindi syllable counts + dynamic programme; refuses truncated or implausible takes). The take is saved and reused, so a failed split or render costs no new request; per-line mode kept as a switch.
 Tested offline: real Part 2 Charon audio split back to its exact line boundaries (even where a pause inside a line was longer than the gaps between lines), 5 re-stitched variants and 6 synthetic Part 4 takes; full pipeline dry run incl. even_pace.py. Role log: teams/yugyogii/ROLE_LOG_one-request-voice.md.
 Judge on the first live run (Part 4, Sat 12 Dec after ~13:30 IST): 1 request used, split_ok in take.json, every line heard intact, total within 42-46 s.
+
+LESSON 2026-12-12 (Ravana Mando, 7 d): 40 YT views, IG 143 (9.8 s avg), FB 53, lowest of the Ravana run. Root cause: the title listed two vague nouns ("रानी और भाला"), no single question or action; winners asked one question. Change: from Part 4, every title and spoken hook carries one question or action, never "X और Y". (Confounders: spike rolling off; n small = direction only.)
+LESSON 2026-12-12 (Hanuman Part 2, 1 d): YouTube 6 views vs IG 880. Buffer get_post shows public, short, madeForKids false, sent on time, but isAiGenerated=false (the label was missed). Not proven to cause low reach; Studio restriction/Shorts-feed check by Sid pending; Windsor reads paused (plan limit). Change: after every Buffer schedule run get_post and confirm public, short, madeForKids false, isAiGenerated true, and record it in the pack.
+LESSON 2026-12-12 (Part 4 verse check): a line that puts the devas' words in Surasa's mouth fails the verse check; check every speaker attribution, not just facts.
+
+## 2026-12-12 — Mahadev
+Hypothesis: an event-eve Short (Vivah Panchami, Sun 13 Dec 07:30) with a number-led question hook gets more YT/FB views than the Hanuman-part average; judge at 48 h (n<100 = no conclusion). Readout of the slot test stays 18 Dec.
