@@ -1,11 +1,11 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "window": "last 7 days to today 00:00",
  "facebook": {
   "page": {
    "name": "YugYogi",
-   "followers_count": 137,
-   "fan_count": 137,
+   "followers_count": 138,
+   "fan_count": 138,
    "instagram_business_account": {
     "id": "17841465964250799"
    },
@@ -13,10 +13,6 @@
   },
   "last_7d": {
    "page_post_engagements": [
-    [
-     "2026-12-05",
-     3
-    ],
     [
      "2026-12-06",
      0
@@ -40,13 +36,13 @@
     [
      "2026-12-11",
      505
+    ],
+    [
+     "2026-12-12",
+     22
     ]
    ],
    "page_video_views": [
-    [
-     "2026-12-05",
-     52
-    ],
     [
      "2026-12-06",
      2
@@ -69,14 +65,14 @@
     ],
     [
      "2026-12-11",
-     6612
+     6616
+    ],
+    [
+     "2026-12-12",
+     242
     ]
    ],
    "page_follows": [
-    [
-     "2026-12-05",
-     2
-    ],
     [
      "2026-12-06",
      2
@@ -100,13 +96,13 @@
     [
      "2026-12-11",
      134
+    ],
+    [
+     "2026-12-12",
+     138
     ]
    ],
    "page_daily_follows_unique": [
-    [
-     "2026-12-05",
-     0
-    ],
     [
      "2026-12-06",
      0
@@ -130,10 +126,91 @@
     [
      "2026-12-11",
      125
+    ],
+    [
+     "2026-12-12",
+     4
     ]
    ]
   },
   "recent_videos": [
+   {
+    "id": "2637536886660414",
+    "title": "सुरसा के मुँह में हनुमान जी क्यों गए? 🚩 हनुमान · भाग 4 | Hanuman Surasa",
+    "created_time": "2026-12-12T14:24:24+0000",
+    "length": 40.4,
+    "permalink_url": "/reel/2637536886660414/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       0
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {}
+      ]
+     ]
+    }
+   },
+   {
+    "id": "1184083297391493",
+    "created_time": "2026-12-11T14:00:12+0000",
+    "length": 52.821,
+    "permalink_url": "/reel/1184083297391493/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       224
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       237
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       4056
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {}
+      ]
+     ]
+    }
+   },
    {
     "id": "1183130950817807",
     "created_time": "2026-12-10T14:00:12+0000",
@@ -143,19 +220,19 @@
      "blue_reels_play_count": [
       [
        "",
-       205
+       206
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       221
+       222
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       4708
+       4691
       ]
      ],
      "post_video_followers": [
@@ -181,33 +258,33 @@
      "blue_reels_play_count": [
       [
        "",
-       14297
+       14416
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       16446
+       16607
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       14761
+       14771
       ]
      ],
      "post_video_followers": [
       [
        "",
-       125
+       126
       ]
      ],
      "post_video_social_actions": [
       [
        "",
        {
-        "COMMENT": 6,
-        "SHARE": 15
+        "SHARE": 15,
+        "COMMENT": 6
        }
       ]
      ]
@@ -222,19 +299,19 @@
      "blue_reels_play_count": [
       [
        "",
-       241
+       242
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       244
+       245
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       2203
+       2199
       ]
      ],
      "post_video_followers": [
@@ -440,82 +517,6 @@
       ]
      ]
     }
-   },
-   {
-    "id": "3740823652732131",
-    "created_time": "2026-11-29T14:00:13+0000",
-    "length": 42.021,
-    "permalink_url": "/reel/3740823652732131/",
-    "insights": {
-     "blue_reels_play_count": [
-      [
-       "",
-       93
-      ]
-     ],
-     "fb_reels_total_plays": [
-      [
-       "",
-       102
-      ]
-     ],
-     "post_video_avg_time_watched": [
-      [
-       "",
-       9472
-      ]
-     ],
-     "post_video_followers": [
-      [
-       "",
-       0
-      ]
-     ],
-     "post_video_social_actions": [
-      [
-       "",
-       {}
-      ]
-     ]
-    }
-   },
-   {
-    "id": "2133022237321896",
-    "created_time": "2026-11-28T14:00:16+0000",
-    "length": 45.227,
-    "permalink_url": "/reel/2133022237321896/",
-    "insights": {
-     "blue_reels_play_count": [
-      [
-       "",
-       308
-      ]
-     ],
-     "fb_reels_total_plays": [
-      [
-       "",
-       343
-      ]
-     ],
-     "post_video_avg_time_watched": [
-      [
-       "",
-       15326
-      ]
-     ],
-     "post_video_followers": [
-      [
-       "",
-       0
-      ]
-     ],
-     "post_video_social_actions": [
-      [
-       "",
-       {}
-      ]
-     ]
-    }
    }
   ]
  },
@@ -523,23 +524,131 @@
   "account": {
    "id": "17841465964250799",
    "followers_count": 4,
-   "media_count": 18,
+   "media_count": 20,
    "username": "yug.yogii"
   },
   "last_7d": {
-   "reach": 2487,
-   "views": 2833,
-   "accounts_engaged": 150,
-   "total_interactions": 196,
-   "likes": 136,
+   "reach": 2477,
+   "views": 2825,
+   "accounts_engaged": 151,
+   "total_interactions": 181,
+   "likes": 135,
    "comments": 3,
    "shares": 19,
-   "saves": 19,
+   "saves": 18,
    "follows_and_unfollows": null,
-   "profile_views": 6,
+   "profile_views": 5,
    "follower_count_daily": null
   },
   "recent_media": [
+   {
+    "id": "18084005633736884",
+    "caption": "सागर पार करते हनुमान जी की परीक्षा किसने ली? 🚩 वाल्मीकि रामायण, सुंदर काण्ड 1 से",
+    "comments_count": 0,
+    "like_count": 0,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/Dg2gnBTMzpQ/",
+    "timestamp": "2026-12-12T14:24:16+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       0
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       0
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       0
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       0
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18165926737485350",
+    "caption": "सबसे बड़ा वरदान किसका था? 🚩\nबाल हनुमान को देवताओं के वरदान, वाल्मीकि रामायण (उत्",
+    "comments_count": 0,
+    "like_count": 8,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/Dgz5PvGRdhE/",
+    "timestamp": "2026-12-11T14:00:04+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       160
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       143
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       8
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       12988
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       1883284
+      ]
+     ]
+    }
+   },
    {
     "id": "17972479644215418",
     "caption": "दुनिया का सबसे बलशाली वानर अपनी ही शक्ति कैसे भूल गया? 🚩\nबाल हनुमान की शरारत, भृ",
@@ -553,13 +662,13 @@
      "views": [
       [
        "",
-       880
+       887
       ]
      ],
      "reach": [
       [
        "",
-       801
+       809
       ]
      ],
      "saved": [
@@ -583,13 +692,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       9083
+       9019
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       7330184
+       7351011
       ]
      ]
     }
@@ -607,13 +716,13 @@
      "views": [
       [
        "",
-       1281
+       1284
       ]
      ],
      "reach": [
       [
        "",
-       1088
+       1090
       ]
      ],
      "saved": [
@@ -637,13 +746,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       11620
+       11592
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       13166104
+       13191773
       ]
      ]
     }
@@ -1238,114 +1347,6 @@
       [
        "",
        2495663
-      ]
-     ]
-    }
-   },
-   {
-    "id": "18593439904077219",
-    "caption": "ब्रह्मा जी के पाँच मुख थे, अब चार क्यों हैं? 🔱\n\nएक घमंड, एक अपमान, और कालभैरव का",
-    "comments_count": 0,
-    "like_count": 14,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/DgEmZjtqZKO/",
-    "timestamp": "2026-11-23T05:12:46+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       187
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       149
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       1
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       0
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       15
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       17251
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       2760302
-      ]
-     ]
-    }
-   },
-   {
-    "id": "18131443414892148",
-    "caption": "देवता दीवाली 15 दिन बाद क्यों मनाते हैं? 🪔\n\nएक वरदान, एक शर्त, तीन उड़ते नगर… और",
-    "comments_count": 0,
-    "like_count": 2,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/DgDRfVxIloh/",
-    "timestamp": "2026-11-22T16:55:08+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       174
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       152
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       0
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       0
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       2
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       12206
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       1879831
       ]
      ]
     }
