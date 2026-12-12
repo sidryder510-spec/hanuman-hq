@@ -18,6 +18,9 @@ first part not yet made, and each part's last line must set up the part that act
 - **Instagram-only caption (Sid, 12 Dec 20:30 IST, test from Part 5):** the PUBLISH_PACK adds an "IG caption:" line that opens on the viewer's
   own life or a reason to save (not the story summary) and still ends with the follow line; put it in meta_queue.json as "ig_caption".
   Facebook keeps the standard caption. Video, cover and time stay the same on all three. Judge after ~10 parts vs Parts 1-4 (IG views, shares, saves).
+- **First comment on every post, every platform (Sid, 12 Dec 22:03 IST, all channels):** every PUBLISH_PACK has a "First comment:" line and it
+  goes into both meta_queue.json (IG + FB) and thumbs.json (YouTube) as "first_comment". No official API can pin a comment on YouTube,
+  Instagram or Facebook, so pinning stays a by-hand step in each app; the bot posts it as the channel's own first comment.
 - **Each part must stand alone**: own hook, no recap needed.
 - Tag every line in lines.json `src`: V (Valmiki, kanda + sarga), M (Mahabharata), T (Tulsidas), F (folk). Untagged = cut.
 - Verse-level check of every V line on valmikiramayan.net or wisdomlib.org; put the links in the episode pack.
