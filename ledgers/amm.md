@@ -62,3 +62,8 @@ Hypothesis: question hook "Can $680 of your FSA vanish on December 31st?" with c
 Result (48 h / 7 d): channel 7d 355 views vs 27, +1 sub; IG 150 vs 0 views, reach 130 vs 0; M5 per-video missing.
 RCA: views follow uploads; 4 subs; no banked batch, one gated approval chain.
 Lesson: no M6 files exist in the AMM repo; bank 3 scripts behind M6; fallback hooks must use already-approved wording; "December 31st" only fits calendar-year plans.
+
+## 2026-12-12 — Brahma
+Hypothesis: banking 3-4 rendered Shorts ahead of time keeps 7d views above 400 (judge: 40+ views, 25%+ held, 1+ comment per video; n under 100 = direction only).
+RCA: reach follows uploads only (4 subs); supply gated by one chain. M6 FSA already uploaded and scheduled 12 Dec 06:00 IST (AMM repo state), earlier "render go pending" lines were stale.
+Lesson: read the AMM repo PROJECT_STATE before reporting AMM status.
