@@ -1,7 +1,7 @@
 # STATE — where we left off (read this first in every new chat)
 
 Updated at the end of every Hanuman chat and every huddle. Current state only; history is in `reports/` and `ledgers/`.
-Last updated: 2026-12-12 (monetization R1 draft added).
+Last updated: 2026-12-12 09:10 IST (monetization R2 roadmap added).
 
 ## Standing rules (from Sid)
 - Sid talks only to Hanuman. Team work happens in team folders; the chat gets huddle minutes, decisions, escalations,
@@ -23,7 +23,8 @@ Last updated: 2026-12-12 (monetization R1 draft added).
   own IG/FB/YT/Windsor/FavStash data covers own channels).
 
 ## Goal: monetize YugYogii by end Jan 2027 (Sid, 12 Dec 08:34 IST)
-- **Round 1 plan (DRAFT, awaiting Sid's yes/no): `teams/yugyogii/MONETIZATION_R1.md`** (role-by-role brainstorm, Hanuman QA calls, calendar to 31 Jan, pace line, stop rules).
+- **Round 2 roadmap (DRAFT, Sid 12 Dec 08:59 asked for a sure-shot plan): `teams/yugyogii/MONETIZATION_R2_ROADMAP.md`**: 4 lanes (A Stars with 2 reels/day, B own Chalisa booklet, C Amazon Associates, D YouTube early tier 2027); done = Stars on OR first real rupee by 31 Jan; focus proposal: AMM maintenance, Mira paused to Feb. Awaiting Sid's yes/no.
+- **Round 1 plan: `teams/yugyogii/MONETIZATION_R1.md`** (role-by-role brainstorm, Hanuman QA calls, calendar to 31 Jan, pace line, stop rules).
 - Baseline 11 Dec: YT 45 subs, 563 views/7 d; FB Page 137 followers; IG 4 followers.
 - Verdict: YouTube ads and the YouTube early tier are NOT reachable by 31 Jan. Only gate that can open: **Facebook Stars** (500 Page followers held 30 days, India listed) -> 500 by ~1 Jan. Odds about 1 in 3 as things run, about 1 in 2 if the plan works. Stars income will be near zero; eligibility is the milestone. The 1 Feb YouTube change does not affect Stars.
 - FB Content Monetization is invite-only. YouTube long game: 500 subs + 3,000 h or 3M Shorts views (early tier, unchanged after 1 Feb).
