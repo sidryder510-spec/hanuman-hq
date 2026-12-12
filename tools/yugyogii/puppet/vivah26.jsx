@@ -13,7 +13,7 @@ const f = (s) => Math.round(s * FPS);
 const nx = (i) => (i + 1 < L.length ? L[i + 1] : DUR);
 
 const BEATS = [
-  {t: 0, e: nx(0), pills: [['राम ने धनुष कैसे उठाया?', 0], ['५,००० लोग खींच लाए', 1.2]], cap: ['Five thousand men dragged it in. How did ', {k: 'Rama'}, ' lift it?']},
+  {t: -0.3, e: nx(0), pills: [['राम ने धनुष कैसे उठाया?', -0.5], ['5,000 लोग खींच लाए', 0.6]], cap: ['Five thousand men dragged it in. How did ', {k: 'Rama'}, ' lift it?']},
   {t: L[1], e: nx(1), pills: [['बालकांड 66-67', L[1]], ['जनक जी का प्रण', L[1] + 1.2]], cap: ['Valmiki Ramayana: Janaka vowed, ', {k: 'whoever strings this bow'}, ' wins Sita.']},
   {t: L[2], e: nx(2), pills: [['गुरु की आज्ञा', L[2]], ['डोरी चढ़ाई', L[2] + 1.6]], cap: ['With Vishwamitra’s leave, Rama ', {k: 'strung it with ease'}, '.']},
   {t: L[3], e: nx(3), pills: [['धनुष टूट गया', L[3]], ['गूँज वज्र जैसी', L[3] + 2.0]], cap: ['He drew it to test it and it ', {k: 'snapped in the middle'}, ', with a thunder-like boom.']},
@@ -135,8 +135,8 @@ const Short = () => {
   const sky = skyAt(SKY, t);
   const camZ = 1 + 0.03 * Math.sin(t * 0.45) + (t > L[8] ? ramp(t, L[8], DUR, 0, 0.06) : 0);
 
-  const s0 = vis(t, 0, L[1]);
-  const cartX = ramp(t, 0, L[1] + 0.4, -1250, 120, ease);
+  const s0 = vis(t, -1, L[1]);
+  const cartX = ramp(t, 0, L[1] + 0.4, -620, 120, ease);
   const s1 = vis(t, L[1], L[2]);
   const s2 = vis(t, L[2], L[3]);
   const bow = ramp(t, L[2] + 1.6, L[2] + 2.6, 0, 1, ease);
@@ -239,8 +239,8 @@ const Thumb = () => (
       <g transform={`translate(${620} ${FLOOR - 480})`}><Bow s={1.0} strung={1} /></g>
     </svg>
     <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(20,8,28,0) 15%, rgba(20,8,28,0.72) 24%, rgba(20,8,28,0.55) 34%, rgba(20,8,28,0) 42%)'}} />
-    <div style={{position: 'absolute', top: 445, width: W, textAlign: 'center', fontFamily: FONT, fontWeight: 800, fontSize: 112, lineHeight: 1.15, color: '#fff', WebkitTextStroke: '10px #1d1124', paintOrder: 'stroke fill'}}>राम ने धनुष कैसे उठाया?</div>
-    <div style={{position: 'absolute', top: 600, width: W, display: 'flex', justifyContent: 'center'}}>
+    <div style={{position: 'absolute', top: 470, width: W, textAlign: 'center', fontFamily: FONT, fontWeight: 800, fontSize: 84, lineHeight: 1.15, whiteSpace: 'nowrap', color: '#fff', WebkitTextStroke: '10px #1d1124', paintOrder: 'stroke fill'}}>राम ने धनुष कैसे उठाया?</div>
+    <div style={{position: 'absolute', top: 590, width: W, display: 'flex', justifyContent: 'center'}}>
       <div style={{fontFamily: FONT, fontWeight: 700, fontSize: 54, color: '#fff', background: '#c0392b', borderRadius: 60, padding: '10px 46px'}}>विवाह पंचमी · 14 दिसंबर</div>
     </div>
     <Floor t={0} />
