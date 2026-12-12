@@ -63,3 +63,8 @@ Hypothesis: carousel with question cover "Can I catch this tram in heels?" paid 
 Result (48 h / 7 d): IG 6 views / reach 2 vs 6 / 3; media_count 13; FB 6 impressions.
 RCA: shipping, not content; no confirmed post since 23 Nov.
 Lesson: no new plan until one post is confirmed; if still 13 on 12 Dec, shrink to two stills. Prompts and face lock stay private.
+
+## 2026-12-12 — Vishnu
+Hypothesis: shipping a 2-still tram post (media_count 13 -> 14) earns reach 30+ and 1+ save/share/comment within 48 h (baseline reach 2-3). Judge Mon 14 Dec.
+RCA: 19-day gap is a shipping problem: each new plan replaced the unfinished one.
+Lesson: one piece at a time, oldest finished first; plan sizes that fit one sitting.
