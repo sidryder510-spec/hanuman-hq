@@ -71,7 +71,7 @@ const Hanuman = ({t, folded = 0}) => (
 
 // Surasa: mother of the nagas, a calm celestial figure rising from the sea; her mouth opens wide (m 0..1), drawn as a soft dark cave with a warm glow, no teeth or blood
 const Surasa = ({m = 0.1, glow = 0, t = 0}) => {
-  const rx = 26 + m * 230, ry = 14 + m * 250;
+  const rx = 26 + m * 150, ry = 14 + m * 106; // capped so her eyes stay visible
   return (
     <g>
       <Aura cx={0} cy={0} r={330} o={0.5} />
@@ -196,7 +196,7 @@ const Thumb = () => (
       <Defs />
       <Sea t={0} />
       <g transform="translate(540 1130) scale(1.18)"><Surasa m={0.95} glow={1} t={0} /></g>
-      <g transform="translate(540 1235) scale(0.2)"><Aura cx={0} cy={-300} r={380} o={0.9} /><Shadow><Hanuman t={0} folded={1} /></Shadow></g>
+      <g transform="translate(540 1345) scale(0.3)"><Aura cx={0} cy={-300} r={380} o={0.9} /><Shadow><Hanuman t={0} folded={1} /></Shadow></g>
     </svg>
     <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(20,8,28,0) 15%, rgba(20,8,28,0.72) 24%, rgba(20,8,28,0.55) 34%, rgba(20,8,28,0) 42%)'}} />
     <div style={{position: 'absolute', top: 470, width: W, textAlign: 'center', fontFamily: FONT, fontWeight: 800, fontSize: 92, lineHeight: 1.15, whiteSpace: 'nowrap', color: '#fff', WebkitTextStroke: '10px #1d1124', paintOrder: 'stroke fill'}}>मुँह में क्यों गए?</div>

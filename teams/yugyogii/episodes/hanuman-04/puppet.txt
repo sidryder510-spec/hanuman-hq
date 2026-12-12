@@ -1,1 +1,2 @@
 h04p
+re-render: mouth capped so Surasa eyes stay visible
