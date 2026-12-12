@@ -100,3 +100,8 @@ LESSON 2026-12-12 (Part 4 verse check): a line that puts the devas' words in Sur
 
 ## 2026-12-12 — Mahadev
 Hypothesis: an event-eve Short (Vivah Panchami, Sun 13 Dec 07:30) with a number-led question hook gets more YT/FB views than the Hanuman-part average; judge at 48 h (n<100 = no conclusion). Readout of the slot test stays 18 Dec.
+
+## 2026-12-12 — Instagram-only caption test (Sid: "Yes", 20:30 IST)
+Why: Shani (12 Dec morning) reached 16,607 FB plays but 1,284 IG views. IG has 4 followers vs ~138 on the FB Page, so IG reach depends on non-followers deciding from the caption's first line and the cover.
+Hypothesis: from Part 5, an IG caption that opens on the viewer's own life or a reason to save lifts IG views, shares and saves vs Parts 1-4. Only the IG caption changes; FB caption, video, cover and time stay the same.
+Judge after about 10 parts (Part 5 onward) on IG views, shares and saves per part vs the Parts 1-4 average; fewer than 100 views a part = direction only.

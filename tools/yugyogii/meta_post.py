@@ -1,7 +1,8 @@
 """Post approved YugYogii Reels to Instagram and the YugYogi Facebook Page at their time (Meta Graph API, free).
 Queue: teams/yugyogii/meta_queue.json, entries added only after Sid approves a part:
  {"id": "hanuman-02", "at": "2026-12-10T19:30:00+05:30", "video": "<public mp4 url>", "cover": "<public png/jpg url>",
-  "title": "...", "caption": "...", "first_comment": "...", "done": {}}
+  "title": "...", "caption": "...", "ig_caption": "... (optional)", "first_comment": "...", "done": {}}
+"caption" goes to Facebook; Instagram uses "ig_caption" when present, else "caption" (Sid, 12 Dec 2026: Instagram-only caption test from Part 5).
 Every run first checks the token (Page name + linked Instagram id). Secret: META_PUBLISH_TOKEN_YUGYOGI (Page token).
 Sid's rule (11 Dec 2026): every Instagram post is also published to the Facebook Page, always. Do not add a way to skip Facebook."""
 import datetime as dt, json, os, sys, time, urllib.parse, urllib.request
@@ -29,6 +30,10 @@ def _norm(t):
     return " ".join((t or "").split())
 
 
+def ig_caption(x):
+    return x.get("ig_caption") or x["caption"]
+
+
 def live_reel(x, ig):
     """Sid, 12 Dec 2026: before any Instagram post or retry, look for this entry's Reel already on Instagram.
     Meta can answer media_publish with a 500 and still publish (Part 4, 12 Dec), so a blind retry could post twice.
@@ -36,7 +41,7 @@ def live_reel(x, ig):
     slot = dt.datetime.fromisoformat(x["at"]) - dt.timedelta(hours=1)
     for m in api("GET", f"{G}/{ig}/media", fields="id,caption,timestamp", limit="15").get("data", []):
         ts = dt.datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
-        if ts >= slot and _norm(m.get("caption")) == _norm(x["caption"]):
+        if ts >= slot and _norm(m.get("caption")) == _norm(ig_caption(x)):
             return m["id"]
     return None
 
@@ -70,7 +75,7 @@ for x in items:
                 claim_live(x, done, mid); changed = True
                 raise StopIteration
             c = api("POST", f"{G}/{IG}/media", media_type="REELS", video_url=x["video"], cover_url=x["cover"],
-                    caption=x["caption"], share_to_feed="true", is_ai_generated="true")["id"]
+                    caption=ig_caption(x), share_to_feed="true", is_ai_generated="true")["id"]
             for _ in range(60):  # Instagram fetches and processes the video; usually 1-3 min
                 s = api("GET", f"{G}/{c}", fields="status_code,status").get("status_code")
                 if s == "FINISHED":

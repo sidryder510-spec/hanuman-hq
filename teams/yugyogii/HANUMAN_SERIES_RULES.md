@@ -15,6 +15,9 @@ first part not yet made, and each part's last line must set up the part that act
 - **Follow line (Sid, 12 Dec 09:13 IST), from Part 4 on, visual only (no spoken words, length unchanged):** the mantra beat gets a second pill
   "फ़ॉलो कीजिए · भाग N+1" at mantra start + 0.8 s, held to the end (in the scene jsx: `pills: [['ॐ हं हनुमते नमः', L[k]], ['फ़ॉलो कीजिए · भाग N+1', L[k] + 0.8]]`).
   FB/IG caption ends with "अगला भाग कल: Page फ़ॉलो कीजिए 🙏". Judge on follows per 1,000 FB plays vs Parts 2-3.
+- **Instagram-only caption (Sid, 12 Dec 20:30 IST, test from Part 5):** the PUBLISH_PACK adds an "IG caption:" line that opens on the viewer's
+  own life or a reason to save (not the story summary) and still ends with the follow line; put it in meta_queue.json as "ig_caption".
+  Facebook keeps the standard caption. Video, cover and time stay the same on all three. Judge after ~10 parts vs Parts 1-4 (IG views, shares, saves).
 - **Each part must stand alone**: own hook, no recap needed.
 - Tag every line in lines.json `src`: V (Valmiki, kanda + sarga), M (Mahabharata), T (Tulsidas), F (folk). Untagged = cut.
 - Verse-level check of every V line on valmikiramayan.net or wisdomlib.org; put the links in the episode pack.
