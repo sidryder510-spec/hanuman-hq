@@ -25,6 +25,31 @@ def api(method, url, **params):
         raise RuntimeError(f"{method} {url.split('?')[0]} -> {e.code} {e.read().decode()[:500]}") from None
 
 
+def _norm(t):
+    return " ".join((t or "").split())
+
+
+def live_reel(x, ig):
+    """Sid, 12 Dec 2026: before any Instagram post or retry, look for this entry's Reel already on Instagram.
+    Meta can answer media_publish with a 500 and still publish (Part 4, 12 Dec), so a blind retry could post twice.
+    Match: same caption, posted no earlier than 1 h before the slot. Returns the media id or None."""
+    slot = dt.datetime.fromisoformat(x["at"]) - dt.timedelta(hours=1)
+    for m in api("GET", f"{G}/{ig}/media", fields="id,caption,timestamp", limit="15").get("data", []):
+        ts = dt.datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
+        if ts >= slot and _norm(m.get("caption")) == _norm(x["caption"]):
+            return m["id"]
+    return None
+
+
+def claim_live(x, done, mid):
+    done["ig"] = mid
+    print("instagram reel already live, not posting again:", x["id"], mid, flush=True)
+    if x.get("first_comment") and not done.get("ig_comment"):
+        api("POST", f"{G}/{mid}/comments", message=x["first_comment"])
+        done["ig_comment"] = True
+        print("instagram first comment posted", flush=True)
+
+
 page = api("GET", f"{G}/{PAGE}", fields="name,instagram_business_account")
 IG = page["instagram_business_account"]["id"]
 print(f"token ok: page {page['name']}, instagram {IG}", flush=True)
@@ -40,6 +65,10 @@ for x in items:
         print("skipping, more than 6 h past its slot (post by hand or re-date it):", x["id"]); continue
     if not done.get("ig"):
         try:
+            mid = live_reel(x, IG)  # never post twice: a failed run may still have published
+            if mid:
+                claim_live(x, done, mid); changed = True
+                raise StopIteration
             c = api("POST", f"{G}/{IG}/media", media_type="REELS", video_url=x["video"], cover_url=x["cover"],
                     caption=x["caption"], share_to_feed="true", is_ai_generated="true")["id"]
             for _ in range(60):  # Instagram fetches and processes the video; usually 1-3 min
@@ -56,9 +85,20 @@ for x in items:
             print("instagram reel posted:", x["id"], mid, flush=True)
             if x.get("first_comment"):
                 api("POST", f"{G}/{mid}/comments", message=x["first_comment"])
+                done["ig_comment"] = True
                 print("instagram first comment posted", flush=True)
+        except StopIteration:
+            pass
         except Exception as e:
             print("INSTAGRAM FAILED:", x["id"], e, flush=True)
+            if not done.get("ig"):
+                try:
+                    time.sleep(20)
+                    mid = live_reel(x, IG)
+                    if mid:
+                        claim_live(x, done, mid)
+                except Exception as e2:
+                    print("instagram live check failed:", e2, flush=True)
         changed = True
     if not done.get("fb"):
         try:
