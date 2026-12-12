@@ -22,6 +22,14 @@ Last updated: 2026-12-12 08:40 IST.
   length watched on IG; parts 1-2 and Shani 15-20%; confounded by format, topic, voice). Judge at 48 h on average watch %. vidIQ is not used (credits out;
   own IG/FB/YT/Windsor/FavStash data covers own channels).
 
+## Goal: monetize YugYogii by end Jan 2027 (Sid, 12 Dec 08:34 IST)
+- Baseline 11 Dec: YT 45 subs, 563 views/7 d; FB Page 137 followers; IG 4 followers.
+- Only realistic gate by 31 Jan: **Facebook Stars** = 500 Page followers held 30 days in a row (India eligible) -> need 500 by ~1 Jan.
+- YT ad revenue needs 1,000 subs + 10M Shorts views in 90 d (bar doubles to 20M from 1 Feb 2027); YT fan-funding tier 500 subs +
+  3M Shorts views in 90 d. Neither is reachable by 31 Jan from today's numbers. FB Content Monetization is invite-only.
+- Plan: FB-first (Hanuman parts daily as FB Reels; the Shani Short gave +125 follows in a day), weekly follower check in huddles,
+  Stars switch-on when eligible; side income test: Amazon affiliate for Hanuman Chalisa / books (Sid's yes needed).
+
 ## Channels and routes
 - **AMM (Brahma)**: repo `sidryder510-spec/american-money-mechanics` (private). Buffer: AMM YouTube + AMM Instagram.
   Money Math #1-#5 posted (5-9 Dec); nothing scheduled after M5. FavStash comment-to-DM live on M5 IG Reel (keyword PLAN).
