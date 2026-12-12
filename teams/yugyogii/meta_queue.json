@@ -11,7 +11,8 @@
    "fb": "2637536886660414",
    "ig": "18084005633736884"
   },
-  "note": "IG publish call returned a 500 but the Reel went live (14:24 UTC, seen in insights); ig id set by hand so it is not posted twice. IG first comment not posted."
+  "note": "IG publish call returned a 500 but the Reel went live (14:24 UTC, seen in insights); ig id set by hand so it is not posted twice. IG first comment not posted.",
+  "ig_comment_retry": true
  },
  {
   "id": "vivah-panchami-2026",

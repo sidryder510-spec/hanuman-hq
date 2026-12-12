@@ -64,6 +64,19 @@ now = dt.datetime.now(dt.timezone.utc)
 changed = False
 for x in items:
     done = x.setdefault("done", {})
+    if x.pop("ig_comment_retry", False):  # Sid, 12 Dec 2026 ("Post it"): one-off, posts a missed IG first comment
+        if done.get("ig") and x.get("first_comment") and not done.get("ig_comment"):
+            try:
+                have = api("GET", f"{G}/{done['ig']}/comments", fields="text", limit="50").get("data", [])
+                if not any(_norm(c.get("text")) == _norm(x["first_comment"]) for c in have):
+                    api("POST", f"{G}/{done['ig']}/comments", message=x["first_comment"])
+                    print("instagram first comment posted (retry):", x["id"], flush=True)
+                else:
+                    print("instagram first comment already there:", x["id"], flush=True)
+                done["ig_comment"] = True
+            except Exception as e:
+                print("INSTAGRAM COMMENT RETRY FAILED:", x["id"], e, flush=True)
+        changed = True
     if dt.datetime.fromisoformat(x["at"]) > now or (done.get("ig") and done.get("fb")):
         continue
     if now - dt.datetime.fromisoformat(x["at"]) > dt.timedelta(hours=6):
