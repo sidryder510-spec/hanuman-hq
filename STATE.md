@@ -1,7 +1,7 @@
 # STATE — where we left off (read this first in every new chat)
 
 Updated at the end of every Hanuman chat and every huddle. Current state only; history is in `reports/` and `ledgers/`.
-Last updated: 2026-12-12 08:40 IST.
+Last updated: 2026-12-12 (monetization R1 draft added).
 
 ## Standing rules (from Sid)
 - Sid talks only to Hanuman. Team work happens in team folders; the chat gets huddle minutes, decisions, escalations,
@@ -23,12 +23,13 @@ Last updated: 2026-12-12 08:40 IST.
   own IG/FB/YT/Windsor/FavStash data covers own channels).
 
 ## Goal: monetize YugYogii by end Jan 2027 (Sid, 12 Dec 08:34 IST)
+- **Round 1 plan (DRAFT, awaiting Sid's yes/no): `teams/yugyogii/MONETIZATION_R1.md`** (role-by-role brainstorm, Hanuman QA calls, calendar to 31 Jan, pace line, stop rules).
 - Baseline 11 Dec: YT 45 subs, 563 views/7 d; FB Page 137 followers; IG 4 followers.
-- Only realistic gate by 31 Jan: **Facebook Stars** = 500 Page followers held 30 days in a row (India eligible) -> need 500 by ~1 Jan.
-- YT ad revenue needs 1,000 subs + 10M Shorts views in 90 d (bar doubles to 20M from 1 Feb 2027); YT fan-funding tier 500 subs +
-  3M Shorts views in 90 d. Neither is reachable by 31 Jan from today's numbers. FB Content Monetization is invite-only.
-- Plan: FB-first (Hanuman parts daily as FB Reels; the Shani Short gave +125 follows in a day), weekly follower check in huddles,
-  Stars switch-on when eligible; side income test: Amazon affiliate for Hanuman Chalisa / books (Sid's yes needed).
+- Verdict: YouTube ads and the YouTube early tier are NOT reachable by 31 Jan. Only gate that can open: **Facebook Stars** (500 Page followers held 30 days, India listed) -> 500 by ~1 Jan. Odds about 1 in 3 as things run, about 1 in 2 if the plan works. Stars income will be near zero; eligibility is the milestone. The 1 Feb YouTube change does not affect Stars.
+- FB Content Monetization is invite-only. YouTube long game: 500 subs + 3,000 h or 3M Shorts views (early tier, unchanged after 1 Feb).
+- Pace line: ~265 followers 19 Dec, ~390 on 26 Dec, 500 on 1 Jan. Under 250 on 26 Dec with no new hit -> tell Sid, Stars moves to Feb.
+- Sid decisions pending (yes/no): follow end line from Part 6; share Page link once in his own groups; check Meta Business Suite "View Page eligibility"; Amazon affiliate test after 500.
+- AMM has the same arithmetic problem (4 subs, 426 views/7 d): flagged to Sid, not planned here.
 
 ## Channels and routes
 - **AMM (Brahma)**: repo `sidryder510-spec/american-money-mechanics` (private). Buffer: AMM YouTube + AMM Instagram.
