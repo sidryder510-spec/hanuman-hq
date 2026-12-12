@@ -9,15 +9,42 @@
  "sources": "Valmiki Ramayana Bala Kanda 66-67, 73 (valmikiramayan.net numbering; other editions differ). Date: Drik Panchang, New Delhi: Mon 14 Dec 2026. Verse-level checked by Mahadev 12 Dec 2026. Links: https://www.drikpanchang.com/festivals/vivah-panchami/vivah-panchami-date-time.html?year=2026 ; https://www.valmikiramayan.net/utf8/baala/sarga66/balasans66.htm ; https://www.valmikiramayan.net/utf8/baala/sarga67/balasans67.htm ; https://www.valmikiramayan.net/utf8/baala/sarga73/balasans73.htm. NOT yet approved by Sid.",
  "lesson_applied": "Single-question hook with one number (Mando lesson 12 Dec: no X-aur-Y titles); event eve at 07:30 per PLAN Track A; no Madhur fallback; verify AI label with Buffer get_post after scheduling (Part 2 lesson).",
  "lines": [
-  {"src": "V", "text": "पाँच हज़ार लोग जिस धनुष को खींच लाए, राम ने उसे कैसे उठाया?"},
-  {"src": "V", "text": "वाल्मीकि रामायण के अनुसार, जनक जी का प्रण था, जो धनुष चढ़ाएगा, उसी को सीता जी दी जाएँगी।"},
-  {"src": "V", "text": "विश्वामित्र जी की आज्ञा से राम ने, सहजता से, डोरी चढ़ा दी।"},
-  {"src": "V", "text": "जाँच के लिए खींचा, तो धनुष बीच से टूट गया। गूँज वज्र जैसी थी।"},
-  {"src": "V", "text": "जनक जी बोले, मेरा प्रण पूरा हुआ।"},
-  {"src": "F", "text": "14 दिसंबर को विवाह पंचमी है। परंपरा में इस दिन राम-सीता विवाह की कथा सुनी जाती है।"},
-  {"src": "takeaway", "text": "हमारी सीख: बड़ी सामर्थ्य भी, बड़ों की आज्ञा और विनय के साथ चले।"},
-  {"src": "-", "text": "कथा का कौन-सा क्षण आपको सबसे प्रिय है? कमेंट में लिखिए, जय सियाराम।"},
-  {"src": "-", "text": "श्री राम जय राम जय जय राम।"}
+  {
+   "src": "V",
+   "text": "पाँच हज़ार लोग जिस धनुष को खींच लाए, राम ने उसे कैसे उठाया?"
+  },
+  {
+   "src": "V",
+   "text": "वाल्मीकि रामायण के अनुसार, जनक जी का प्रण था: जो धनुष चढ़ाएगा, उसी को सीता जी मिलेंगी।"
+  },
+  {
+   "src": "V",
+   "text": "विश्वामित्र जी की आज्ञा से राम ने सहजता से डोरी चढ़ा दी।"
+  },
+  {
+   "src": "V",
+   "text": "जाँच के लिए खींचा, तो धनुष बीच से टूट गया। गूँज वज्र जैसी थी।"
+  },
+  {
+   "src": "V",
+   "text": "जनक जी बोले, मेरा प्रण पूरा हुआ।"
+  },
+  {
+   "src": "F",
+   "text": "14 दिसंबर को विवाह पंचमी है। परंपरा में इस दिन यही कथा सुनी जाती है।"
+  },
+  {
+   "src": "takeaway",
+   "text": "हमारी सीख: सामर्थ्य के साथ विनय भी चाहिए।"
+  },
+  {
+   "src": "-",
+   "text": "सबसे प्रिय क्षण कौन-सा? कमेंट में लिखिए, जय सियाराम।"
+  },
+  {
+   "src": "-",
+   "text": "श्री राम जय राम जय जय राम।"
+  }
  ],
  "engine": "gemini",
  "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic."
