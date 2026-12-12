@@ -82,3 +82,4 @@ Last updated: 2026-12-12 08:40 IST.
 - hanuman-04 (Sat 12 Dec 19:30): approved script has one failing line (7: Surasa's words); fix proposed in episodes/hanuman-04/PUBLISH_PACK.md, needs Sid's OK. Not voiced yet. PUBLISH_PACK written.
 - Windsor reads paused (free plan allows 1 account, 7 connected): Sid's call (upgrade or disconnect). Part 2 YouTube label isAiGenerated=false (Buffer); Sid to check Studio banner/label.
 - Next: after ~13:30 IST voice event Short first, then Part 4; scene jsx, render, send MP4 to Sid; queue only after "approve".
+- Sid approved at 12 Dec huddle reply: "approve vivah script" (vivah-panchami-2026 script) and the Part 4 "line 7 fix" (applied to hanuman-04/lines.json line 7: "सुरसा अपने रूप में लौटीं। बोलीं, जाइए, आपका कार्य सिद्ध हो।"). This approves the SCRIPTS only; each MP4 still needs his "approve <item>" after render before anything is queued. Voice waits for ~13:30 IST quota reset.
