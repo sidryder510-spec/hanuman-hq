@@ -1,7 +1,7 @@
 # STATE — where we left off (read this first in every new chat)
 
 Updated at the end of every Hanuman chat and every huddle. Current state only; history is in `reports/` and `ledgers/`.
-Last updated: 2026-12-12 09:10 IST (monetization R2 roadmap added).
+Last updated: 2026-12-12 20:05 IST (Part 4 published, Vivah Panchami queued).
 
 ## Standing rules (from Sid)
 - Sid talks only to Hanuman. Team work happens in team folders; the chat gets huddle minutes, decisions, escalations,
@@ -95,3 +95,5 @@ Last updated: 2026-12-12 09:10 IST (monetization R2 roadmap added).
 - Sid approved at 12 Dec huddle reply: "approve vivah script" (vivah-panchami-2026 script) and the Part 4 "line 7 fix" (applied to hanuman-04/lines.json line 7: "सुरसा अपने रूप में लौटीं। बोलीं, जाइए, आपका कार्य सिद्ध हो।"). This approves the SCRIPTS only; each MP4 still needs his "approve <item>" after render before anything is queued. Voice waits for ~13:30 IST quota reset.
 - 12 Dec 13:50 IST: vivah-panchami-2026 rendered, awaiting Sid (MP4 43.0 s, media branch yugyogi/vivah-panchami-2026-puppet.mp4 + -puppet-thumb.png). Voice used 1 Gemini request, split_ok true (first live one-request run). Not queued. Part 4 voice started (script with approved line 7).
 - 12 Dec ~14:10 IST: hanuman-04 (Part 4) rendered, awaiting Sid: 40.4 s (below the 42-46 s band; voice took 1 Gemini request, split_ok), script with approved line 7 fix; MP4 on media branch yugyogi/hanuman-04-puppet.mp4 + -puppet-thumb.png. Slot Sat 12 Dec 19:30 IST. Not queued. On "approve part 4": follow the ON SID'S APPROVE steps (Buffer, thumbs.json match "भाग 4", meta_queue.json), then get_post check isAiGenerated true.
+- 12 Dec 19:49 IST Sid: "Part 4 publish yt ig and fb now and vivah video ok". **Part 4 published** (missed the 19:30 slot): YouTube ony8XGhjmBM via Buffer 19:51 IST (thumbnail + first comment set), Facebook video 2637536886660414 (+ first comment), Instagram Reel 19:54 IST (Meta returned a 500 on publish but the Reel went live; marked done by hand; IG first comment NOT posted). **Vivah Panchami queued for Sun 13 Dec 07:30 IST**: Buffer YouTube post 6b1d5865669944ad5fdb2117 (isAiGenerated true), meta_queue IG+FB entry, thumbs.json entry (thumbnail job runs from 18:30 IST). Role logs: episodes/hanuman-04/ROLE_LOG.md, episodes/vivah-panchami-2026/ROLE_LOG.md.
+- Risk seen 12 Dec: meta_post.py retries Instagram after any error, and a Meta 500 on media_publish can still publish, so a retry could post twice. Proposed fix (check recent IG media before retrying) needs Sid's yes (it changes how posting works).
