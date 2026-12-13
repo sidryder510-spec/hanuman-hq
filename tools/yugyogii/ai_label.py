@@ -38,4 +38,6 @@ for v in call(f"{API}/videos?part=status,snippet&id={','.join(dict.fromkeys(ids 
         body = json.dumps({"id": v["id"], "status": keep}).encode()
         out = call(f"{API}/videos?part=status", data=body, headers={**H, "Content-Type": "application/json"}, method="PUT")["status"]
         assert out.get("containsSyntheticMedia") is True and out.get("privacyStatus") == st.get("privacyStatus"), out
-        print("  -> AI label switched on:", v["id"])
+        print("  -> AI label switched on:", v["id"], "| update reply status:", json.dumps(out, ensure_ascii=False))
+        back = call(f"{API}/videos?part=status&id={v['id']}", headers=H)["items"][0]["status"]
+        print("  -> read back:", json.dumps(back, ensure_ascii=False))
