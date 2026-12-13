@@ -39,7 +39,7 @@
     ],
     [
      "2026-12-13",
-     4
+     5
     ]
    ],
    "page_video_views": [
@@ -65,11 +65,11 @@
     ],
     [
      "2026-12-12",
-     242
+     243
     ],
     [
      "2026-12-13",
-     13
+     15
     ]
    ],
    "page_follows": [
@@ -225,19 +225,19 @@
      "blue_reels_play_count": [
       [
        "",
-       225
+       226
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       240
+       241
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       4059
+       4048
       ]
      ],
      "post_video_followers": [
@@ -301,19 +301,19 @@
      "blue_reels_play_count": [
       [
        "",
-       14441
+       14462
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       16634
+       16660
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       14757
+       14746
       ]
      ],
      "post_video_followers": [
@@ -380,19 +380,19 @@
      "blue_reels_play_count": [
       [
        "",
-       213
+       214
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       228
+       229
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       7676
+       7641
       ]
      ],
      "post_video_followers": [
@@ -533,11 +533,11 @@
    "username": "yug.yogii"
   },
   "last_7d": {
-   "reach": 2605,
-   "views": 3001,
-   "accounts_engaged": 155,
-   "total_interactions": 197,
-   "likes": 149,
+   "reach": 2723,
+   "views": 3127,
+   "accounts_engaged": 158,
+   "total_interactions": 203,
+   "likes": 154,
    "comments": 5,
    "shares": 19,
    "saves": 18,
@@ -550,7 +550,7 @@
     "id": "18035539916916254",
     "caption": "पाँच हज़ार लोग जिस धनुष को खींच लाए, राम ने उसे कैसे उठाया? 🚩 विवाह पंचमी 14 दिस",
     "comments_count": 1,
-    "like_count": 3,
+    "like_count": 7,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/Dg3xCkYRox0/",
@@ -559,13 +559,13 @@
      "views": [
       [
        "",
-       65
+       179
       ]
      ],
      "reach": [
       [
        "",
-       0
+       170
       ]
      ],
      "saved": [
@@ -583,19 +583,19 @@
      "total_interactions": [
       [
        "",
-       5
+       8
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       5700
+       8904
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       222314
+       1478159
       ]
      ]
     }
@@ -613,13 +613,13 @@
      "views": [
       [
        "",
-       168
+       176
       ]
      ],
      "reach": [
       [
        "",
-       153
+       161
       ]
      ],
      "saved": [
@@ -643,13 +643,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       8576
+       8573
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1337970
+       1406080
       ]
      ]
     }
@@ -673,7 +673,7 @@
      "reach": [
       [
        "",
-       143
+       144
       ]
      ],
      "saved": [
@@ -1183,13 +1183,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       21047
+       21060
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       29740340
+       29780067
       ]
      ]
     }
