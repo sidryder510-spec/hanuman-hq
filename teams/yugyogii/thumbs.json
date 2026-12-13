@@ -26,7 +26,9 @@
   "match": "Vivah Panchami 2026",
   "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/vivah-panchami-2026-puppet-thumb.png",
   "first_comment": "आपको कथा का कौन-सा क्षण सबसे प्रिय है? 1 धनुष का टूटना 2 जनक जी का प्रण 3 राम-सीता का विवाह। नंबर लिखिए 🚩",
-  "done": false,
-  "note": "vivah-panchami-2026: Sid approved 12 Dec 19:49 IST; Buffer YouTube scheduled 13 Dec 07:30 IST"
+  "done": true,
+  "note": "vivah-panchami-2026: Sid approved 12 Dec 19:49 IST; Buffer YouTube scheduled 13 Dec 07:30 IST",
+  "videoId": "eIMtS7psxro",
+  "commented": true
  }
 ]
