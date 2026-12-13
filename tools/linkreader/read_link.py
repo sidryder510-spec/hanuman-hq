@@ -4,6 +4,11 @@
 
 Steps: follow share redirects -> yt-dlp metadata + download (<=720p) -> faster-whisper transcript
 -> evenly spaced frames (frame 0 always included) + one contact sheet -> outdir/report.md.
+Fallbacks when the plain download is refused (data-centre IPs are often blocked):
+  Instagram: metadata-only yt-dlp (gives the account) -> official Graph API business discovery
+             (META_PAGE_TOKEN_MIRA) for the post's media_url -> the post's public embed page.
+  YouTube:   official Data API metadata (YT_API_KEY) + Gemini watching the public video by URL
+             (GEMINI_API_KEY, free tier): transcript, shot-by-shot visuals, on-screen text.
 The downloaded video and audio are deleted before the script ends. Output is uploaded by the
 workflow as a short-lived Actions artifact, never committed: this repo is public and the videos
 are usually other people's. Exit code is 0 even when the download fails, so the report (with the
@@ -56,18 +61,224 @@ def run(cmd: list[str], **kw) -> subprocess.CompletedProcess:
     return subprocess.run(cmd, capture_output=True, text=True, **kw)
 
 
-def download(url: str, work: pathlib.Path) -> tuple[dict, pathlib.Path | None, str]:
+def ytdlp(url: str, work: pathlib.Path, meta_only: bool = False) -> tuple[dict, str]:
     out = str(work / "video.%(ext)s")
-    cmd = ["yt-dlp", "--no-playlist", "--no-progress", "--write-info-json",
-           "-f", "b[height<=720]/bv*[height<=720]+ba/b", "--merge-output-format", "mp4",
-           "--retries", "2", "-o", out, url]
-    p = run(cmd, timeout=240)
+    cmd = ["yt-dlp", "--no-playlist", "--no-progress", "--write-info-json", "--retries", "2", "-o", out]
+    cmd += (["--skip-download", "--ignore-no-formats-error"] if meta_only else
+            ["-f", "b[height<=720]/bv*[height<=720]+ba/b", "--merge-output-format", "mp4"])
+    p = run(cmd + [url], timeout=240)
     info = {}
     for j in work.glob("*.info.json"):
         info = json.loads(j.read_text())
-    vids = [f for f in work.glob("video.*") if f.suffix in (".mp4", ".webm", ".mkv", ".mov")]
     err = "" if p.returncode == 0 else (p.stderr.strip().splitlines() or ["unknown error"])[-1]
-    return info, (vids[0] if vids else None), err
+    return info, err
+
+
+def video_file(work: pathlib.Path) -> pathlib.Path | None:
+    vids = [f for f in work.glob("video.*") if f.suffix in (".mp4", ".webm", ".mkv", ".mov")]
+    return vids[0] if vids else None
+
+
+def fetch_file(src: str, dest: pathlib.Path) -> bool:
+    try:
+        with requests.get(src, headers={"User-Agent": UA}, stream=True, timeout=120) as r:
+            r.raise_for_status()
+            with open(dest, "wb") as f:
+                for chunk in r.iter_content(1 << 20):
+                    f.write(chunk)
+        return dest.stat().st_size > 10_000
+    except requests.RequestException as e:
+        print(f"media fetch failed: {type(e).__name__}")
+        return False
+
+
+def ig_shortcode(url: str) -> str | None:
+    m = re.search(r"instagram\.com/(?:[^/]+/)?(?:reel|reels|p|tv)/([A-Za-z0-9_-]+)", url)
+    return m.group(1) if m else None
+
+
+def ig_graph_media(username: str, code: str) -> dict | None:
+    """Official route: business discovery lists a business/creator account's posts with media_url."""
+    tok = os.environ.get("META_PAGE_TOKEN_MIRA", "").strip()
+    if not tok:
+        return None
+    g = "https://graph.facebook.com/v25.0"
+    try:
+        me = requests.get(f"{g}/me", params={"access_token": tok, "fields": "instagram_business_account{id}"},
+                          timeout=60).json()
+        ig_id = me["instagram_business_account"]["id"]
+        fields = ("media_url,thumbnail_url,permalink,caption,like_count,comments_count,media_type,"
+                  "media_product_type,timestamp")
+        after = ""
+        for _ in range(6):  # up to ~150 recent posts
+            page = f".after({after})" if after else ""
+            body = requests.get(f"{g}/{ig_id}", timeout=60, params={
+                "access_token": tok,
+                "fields": f"business_discovery.username({username}){{followers_count,media_count,"
+                          f"media{page}.limit(25){{{fields}}}}}"}).json()
+            if "error" in body:
+                print("graph: " + body["error"].get("message", "error")[:160])
+                return None
+            bd = body["business_discovery"]
+            media = bd.get("media", {})
+            for m in media.get("data", []):
+                if code in (m.get("permalink") or ""):
+                    m["followers_count"] = bd.get("followers_count")
+                    return m
+            after = media.get("paging", {}).get("cursors", {}).get("after")
+            if not after:
+                break
+        print("graph: post not found in the account's recent media")
+    except (requests.RequestException, KeyError, ValueError) as e:
+        print(f"graph lookup failed: {type(e).__name__}")
+    return None
+
+
+def ig_embed_video(code: str) -> str | None:
+    try:
+        html = requests.get(f"https://www.instagram.com/reel/{code}/embed/captioned/",
+                            headers={"User-Agent": UA}, timeout=30).text
+    except requests.RequestException:
+        return None
+    flat = html.replace('\\"', '"')  # the JSON is sometimes embedded as an escaped string
+    m = re.search(r'"video_url"\s*:\s*"([^"]+)"', flat)
+    if not m:
+        return None
+    src = m.group(1).replace("\\/", "/").replace("\\u0026", "&")
+    return src if src.startswith("https://") else None
+
+
+def youtube_id(url: str) -> str | None:
+    m = re.search(r"(?:v=|youtu\.be/|shorts/|live/|embed/)([A-Za-z0-9_-]{11})", url)
+    return m.group(1) if m else None
+
+
+def yt_api_meta(vid: str) -> dict:
+    key = os.environ.get("YT_API_KEY", "").strip()
+    if not key:
+        return {}
+    try:
+        it = requests.get("https://www.googleapis.com/youtube/v3/videos", timeout=60, params={
+            "key": key, "id": vid, "part": "snippet,statistics,contentDetails"}).json()["items"][0]
+        ch = requests.get("https://www.googleapis.com/youtube/v3/channels", timeout=60, params={
+            "key": key, "id": it["snippet"]["channelId"], "part": "statistics"}).json()["items"][0]
+    except (requests.RequestException, KeyError, IndexError, ValueError) as e:
+        print(f"youtube api failed: {type(e).__name__}")
+        return {}
+    sn, st = it["snippet"], it.get("statistics", {})
+    d = re.findall(r"(\d+)([HMS])", it["contentDetails"]["duration"])
+    secs = sum(int(n) * {"H": 3600, "M": 60, "S": 1}[u] for n, u in d)
+    return {"extractor_key": "YouTube (Data API)", "uploader": sn.get("channelTitle"),
+            "uploader_id": sn.get("channelId"), "title": sn.get("title"),
+            "upload_date": sn.get("publishedAt"), "duration": secs,
+            "view_count": int(st.get("viewCount", 0)), "like_count": int(st.get("likeCount", 0)),
+            "comment_count": int(st.get("commentCount", 0)),
+            "channel_follower_count": int(ch.get("statistics", {}).get("subscriberCount", 0)),
+            "tags": sn.get("tags") or [], "description": sn.get("description"),
+            "thumbnail": (sn.get("thumbnails", {}).get("maxres") or sn.get("thumbnails", {}).get("high") or {}).get("url")}
+
+
+GEMINI_PROMPT = """Watch this whole video and report, in English, for a content team studying it:
+1. TRANSCRIPT: every spoken word with [mm:ss] timestamps, in the original language; add an English
+   translation line under any non-English line.
+2. ON-SCREEN TEXT: every caption/title/overlay with its [mm:ss].
+3. SHOTS: a shot-by-shot list with [mm:ss], what is on screen, camera/edit move, and the sound/music.
+4. HOOK: exactly what happens in the first 3 seconds (visual, words, sound).
+5. STRUCTURE: hook, build, payoff, call to action, loop, in one line each.
+Only describe what is actually in the video. Say "unclear" where you can't tell."""
+
+
+def gemini_model(key: str) -> str | None:
+    want = os.environ.get("GEMINI_VIDEO_MODEL", "").strip()
+    if want:
+        return want
+    try:
+        ms = requests.get("https://generativelanguage.googleapis.com/v1beta/models", timeout=60,
+                          headers={"x-goog-api-key": key}, params={"pageSize": 200}).json().get("models", [])
+    except requests.RequestException:
+        return None
+    bad = ("tts", "image", "live", "audio", "embedding", "lite", "robotics", "computer")
+    ok = [m["name"].split("/", 1)[1] for m in ms
+          if "flash" in m["name"] and "generateContent" in m.get("supportedGenerationMethods", [])
+          and not any(b in m["name"] for b in bad)]
+
+    def ver(n: str):
+        v = re.search(r"(\d+(?:\.\d+)?)", n)
+        return (float(v.group(1)) if v else 0, "preview" not in n and "exp" not in n, "latest" in n)
+    ok.sort(key=ver, reverse=True)
+    print("gemini candidates:", ", ".join(ok[:4]))
+    return ok[0] if ok else None
+
+
+def gemini_watch(video_url: str) -> tuple[str, str]:
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not key:
+        return "", "no Gemini key"
+    model = gemini_model(key)
+    if not model:
+        return "", "no Gemini video model found"
+    body = {"contents": [{"parts": [{"file_data": {"file_uri": video_url}}, {"text": GEMINI_PROMPT}]}],
+            "generationConfig": {"temperature": 0.2}}
+    try:
+        r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                          headers={"x-goog-api-key": key}, json=body, timeout=300).json()
+        if "error" in r:
+            return "", f"{model}: {r['error'].get('message', 'error')[:200]}"
+        parts = r["candidates"][0]["content"]["parts"]
+        return "\n".join(p.get("text", "") for p in parts).strip(), model
+    except (requests.RequestException, KeyError, IndexError, ValueError) as e:
+        return "", f"{model}: {type(e).__name__}"
+
+
+def download(url: str, work: pathlib.Path) -> tuple[dict, pathlib.Path | None, str, list[str]]:
+    """Returns info, video file (or None), error, and notes on which route worked."""
+    notes: list[str] = []
+    info, err = ytdlp(url, work)
+    video = video_file(work)
+    if video:
+        notes.append("route: yt-dlp download")
+        return info, video, "", notes
+    notes.append(f"yt-dlp download refused: {err[:200]}")
+    host = (urllib.parse.urlparse(url).hostname or "").lower()
+    if "instagram.com" in host:
+        if not info:
+            info, _ = ytdlp(url, work, meta_only=True)
+            notes.append("yt-dlp metadata: " + ("ok" if info else "refused too"))
+        code = ig_shortcode(url) or info.get("id")
+        user = info.get("channel") or info.get("uploader_id") or info.get("uploader")
+        src = None
+        if code and user and re.fullmatch(r"[A-Za-z0-9_.]+", user):
+            m = ig_graph_media(user, code)
+            if m:
+                notes.append("Graph API: post found" + ("" if m.get("media_url") else " but no media_url"))
+                info = {**info, "like_count": m.get("like_count", info.get("like_count")),
+                        "comment_count": m.get("comments_count", info.get("comment_count")),
+                        "channel_follower_count": m.get("followers_count"),
+                        "description": info.get("description") or m.get("caption"),
+                        "upload_date": info.get("upload_date") or m.get("timestamp")}
+                src = m.get("media_url")
+            else:
+                notes.append("Graph API: no match (account may be personal, or post older than ~150 posts)")
+        else:
+            notes.append("account name unknown, Graph API skipped")
+        if not src and code:
+            src = ig_embed_video(code)
+            notes.append("embed page: " + ("video found" if src else "no video"))
+        if src:
+            dest = work / "video.mp4"
+            if fetch_file(src, dest):
+                notes.append("route: Instagram media file")
+                return info, dest, "", notes
+        return info, None, err, notes
+    if "youtube.com" in host or "youtu.be" in host:
+        vid = youtube_id(url)
+        if vid:
+            meta = yt_api_meta(vid)
+            if meta:
+                info = {**meta, **{k: v for k, v in info.items() if v}}
+                notes.append("YouTube Data API: metadata ok")
+        return info, None, err, notes
+    return info, None, err, notes
 
 
 def duration(video: pathlib.Path) -> float:
@@ -138,11 +349,21 @@ def main() -> int:
         return 0
     final = resolve(url)
     rep.append(f"- Resolved: {final}")
-    info, video, err = download(final, work)
-    if not video:
-        rep += [f"- Status: DOWNLOAD FAILED: {err[:400]}"]
-    else:
+    info, video, err, notes = download(final, work)
+    watched, wmodel = "", ""
+    vid = youtube_id(final) if re.search(r"youtube\.com|youtu\.be", final) else None
+    if not video and vid:
+        watched, wmodel = gemini_watch(f"https://www.youtube.com/watch?v={vid}")
+        notes.append("Gemini watch: " + ("ok" if watched else f"failed ({wmodel})"))
+    if video:
         rep += ["- Status: OK"]
+    elif watched:
+        rep += ["- Status: OK (watched by Gemini; no frames)"]
+    else:
+        rep += [f"- Status: DOWNLOAD FAILED: {err[:400]}"]
+    rep += [f"- Route notes: {'; '.join(notes)}"]
+    for n in notes:
+        print("note:", n)
     if info:
         tags = info.get("tags") or []
         rep += [
@@ -157,6 +378,12 @@ def main() -> int:
             f"- Tags: {', '.join(tags[:20]) if tags else 'none'}",
             "", "## Caption / description", "", (info.get("description") or "(none)").strip()[:4000],
         ]
+    if watched:
+        rep += ["", f"## What Gemini saw ({wmodel})", "", watched]
+        if info.get("thumbnail"):
+            (outdir / "frames").mkdir(exist_ok=True)
+            if fetch_file(info["thumbnail"], outdir / "frames" / "thumbnail.jpg"):
+                rep += ["", "## Frames", "", "- frames/thumbnail.jpg (the video's thumbnail)"]
     if video:
         dur = duration(video)
         lang, lines = transcribe(video, work, model_name)
