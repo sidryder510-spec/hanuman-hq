@@ -1,4 +1,4 @@
-# हनुमान · भाग 5 — posting pack (script and video wait for Sid's OK; nothing is queued yet)
+# हनुमान · भाग 5 — posting pack. Sid approved 13 Dec 11:00 IST: "Queue, keep number" (Title B). Queued: Buffer YouTube post 6b1e2d924e5641fbcca24f03, thumbs.json, meta_queue.json.
 Slot: Mon 14 Dec 2026, 07:30 IST (2026-12-14T02:00:00Z). YouTube Short + IG/FB Reel. 42.6 s, Charon only (one request).
 Cover and video: "हनुमान · भाग 5" pill on both (series format unchanged); end pill "फ़ॉलो कीजिए · भाग 6".
 

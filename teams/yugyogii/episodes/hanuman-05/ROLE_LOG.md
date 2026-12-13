@@ -22,3 +22,5 @@ Sources: sanskritdocuments.org/mirrors/ramayana/utf/7_uttarakanda_36.html ; wisd
 **6. Editor (13 Dec 08:25 IST, render 1).** 42.7 s, -15.0 LUFS. QA sheet: every beat readable; two fixes: mala overlapped the follow pill at the mantra, and the moving sun passed behind the top pills. Both moved lower; render 2 started (commit 033b45c).
 
 **7. Publisher (13 Dec).** PUBLISH_PACK.md written: two titles (number dropped = pick, number kept), description, first comment, FB caption with the follow line, IG-only caption (test from Part 5). Nothing queued: waits for Sid's OK on script + video + title.
+
+**8. Publisher (13 Dec 11:01 IST).** Sid: "Queue, keep number". YouTube scheduled in Buffer for 14 Dec 07:30 IST with Title B (post 6b1e2d924e5641fbcca24f03, Short, category 24, AI-generated true). thumbs.json entry (match "सूर्य को ही गुरु") and meta_queue.json entry (at 07:30 +05:30, FB caption, IG-only caption, first comment) pushed.
