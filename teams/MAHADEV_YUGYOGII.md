@@ -28,6 +28,7 @@
 - Post before major festival days (search spikes the day before and the morning of).
 - Series format so viewers come back for the next episode; end each Short on a question for comments.
 - Facebook Page: same Short plus a Hindi caption; Facebook audiences for devotional content can be large.
+- Next scripts: start from templates 1 to 4 in the Hook library tab of the Claude Doc "Traction plan: YugYogii, AMM and Mira Noir" (13 Dec 2026). Verse-check every claim per teams/yugyogii/HANUMAN_SERIES_RULES.md, no astrology predictions; template 4 is an A/B test against the next Hanuman part, which keeps its part number.
 
 ## Quality bar
 Self-score ≥ 9/10 against: hook in the first 2 s, steady voice speed, no repeated images, accurate facts with source, clean Hindi on-screen text.

@@ -34,6 +34,7 @@ One Short (script, hook variants, visual plan, US kit, render request), plus pro
 - One topic cluster for about 2 weeks, so viewers who like one video find the next.
 - Pinned question on every Short to drive comments; reply to every comment.
 - Instagram: same Short with an Instagram-native caption and cover. Facebook: mirror only.
+- Next scripts: start from templates 5 to 7 in the Hook library tab of the Claude Doc "Traction plan: YugYogii, AMM and Mira Noir" (13 Dec 2026). English, US framing, a timely US figure from a federal source in each Short; target stayed % from 27% toward 35%.
 
 ## Quality bar
 Hook passes the frame-0 test; cover passes the 9:16, 3:4 and 1:1 crop check (AMM render gate: `vshort.cover_failures`); every number sourced (Fed, CFPB, BLS etc.); plain words; US kit complete; self-score ≥ 8/10 from the editor and ≥ 8/10 from Hanuman QA.

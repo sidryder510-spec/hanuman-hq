@@ -29,6 +29,7 @@ When Sid sends the images, the team rates each one (bar **9.5/10**), asks for sp
 - Story arcs that make people come back for the next part; ask a question in Stories daily.
 - 10 drafted comments a day for Sid on the top fashion/travel/AI-character accounts.
 - Test a YouTube Shorts mirror of the best Reel each week once Sid creates the channel (propose it; that needs Sid).
+- Next posts: start from templates 9 and 10 (stills slideshows) in the Hook library tab of the Claude Doc "Traction plan: YugYogii, AMM and Mira Noir" (13 Dec 2026). Template 8 is dropped until a free video route exists.
 
 ## Current numbers (25 Nov 2026, last 30 days)
 Instagram: 1 follower, 13 posts, about 450 summed daily reach. Facebook: 3 followers, 1,488 impressions, 467 video views (more video views than Instagram; investigate why).
