@@ -1,11 +1,11 @@
 name: YugYogii thumbnails (after publish)
 
-# Every 15 min in the evening (18:30-22:15 IST) and on demand: sets custom thumbnails listed in teams/yugyogii/thumbs.json
+# Every 15 min after the morning and evening slots (07:30-09:15, 18:30-22:15 IST) and on demand: sets custom thumbnails listed in teams/yugyogii/thumbs.json
 # on uploads that are live. Skips quietly until the YT_WRITE_TOKEN_YUGYOGII secret exists.
 on:
   workflow_dispatch:
   schedule:
-    - cron: "*/15 13-16 * * *"
+    - cron: "*/15 2-3,13-16 * * *"  # 07:30-09:15 and 18:30-22:15 IST: morning and evening slots
   push:
     branches: [main]
     paths: ["teams/yugyogii/thumbs.json", "teams/yugyogii/ai_label.json"]
