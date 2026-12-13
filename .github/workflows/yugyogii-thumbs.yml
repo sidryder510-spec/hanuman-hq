@@ -8,7 +8,7 @@ on:
     - cron: "*/15 13-16 * * *"
   push:
     branches: [main]
-    paths: ["teams/yugyogii/thumbs.json"]
+    paths: ["teams/yugyogii/thumbs.json", "teams/yugyogii/ai_label.json"]
 
 permissions:
   contents: write
@@ -22,6 +22,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python -u tools/yugyogii/set_thumbs.py
+        env:
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          YT_WRITE_TOKEN_YUGYOGII: ${{ secrets.YT_WRITE_TOKEN_YUGYOGII }}
+      - run: python -u tools/yugyogii/ai_label.py  # Sid 13 Dec: AI label on listed videos
         env:
           GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
           GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
