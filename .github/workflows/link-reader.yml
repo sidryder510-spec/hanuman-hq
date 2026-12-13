@@ -35,6 +35,8 @@ jobs:
           cache: pip
           cache-dependency-path: tools/linkreader/requirements.txt
       - run: pip install --quiet -r tools/linkreader/requirements.txt && pip install --quiet -U yt-dlp
+      - name: Install ffmpeg if the runner lacks it
+        run: command -v ffprobe || { sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg; }
       - name: Cache whisper model
         uses: actions/cache@v4
         with:
@@ -44,6 +46,8 @@ jobs:
         env:
           LINK_URL: ${{ inputs.url }}
           WHISPER_MODEL: ${{ inputs.model }}
+          META_PUBLISH_TOKEN_YUGYOGI: ${{ secrets.META_PUBLISH_TOKEN_YUGYOGI }}
+          META_PAGE_TOKEN_YUGYOGI: ${{ secrets.META_PAGE_TOKEN_YUGYOGI }}
           META_PAGE_TOKEN_MIRA: ${{ secrets.META_PAGE_TOKEN_MIRA }}
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
