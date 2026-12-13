@@ -6,7 +6,7 @@
    "channel": {
     "id": "UC_ILuW6FQjMfUMZhH2H3HDw",
     "title": "American Money Mechanics",
-    "viewCount": 1326,
+    "viewCount": 1328,
     "subscriberCount": 4,
     "videoCount": 27
    },
@@ -491,19 +491,6 @@
       0
      ],
      [
-      "sAwVqsooQtk",
-      74,
-      19,
-      7,
-      20,
-      60.260000000000005,
-      1,
-      0,
-      0,
-      0,
-      0
-     ],
-     [
       "d9q09AKLkfk",
       73,
       23,
@@ -514,6 +501,19 @@
       0,
       0,
       1,
+      0
+     ],
+     [
+      "sAwVqsooQtk",
+      73,
+      19,
+      7,
+      20,
+      60.260000000000005,
+      1,
+      0,
+      0,
+      0,
       0
      ],
      [
@@ -775,15 +775,15 @@
       "published": "2026-12-06T23:31:09Z",
       "duration": "PT38S"
      },
-     "sAwVqsooQtk": {
-      "title": "How Long Does a $400 Emergency Fund Take at $10 a Week?",
-      "published": "2026-12-08T23:31:27Z",
-      "duration": "PT34S"
-     },
      "d9q09AKLkfk": {
       "title": "Your Card Charges 22.36%. One Rule Gets You $0 Interest",
       "published": "2026-12-07T23:31:41Z",
       "duration": "PT41S"
+     },
+     "sAwVqsooQtk": {
+      "title": "How Long Does a $400 Emergency Fund Take at $10 a Week?",
+      "published": "2026-12-08T23:31:27Z",
+      "duration": "PT34S"
      },
      "hkskKMGLbCo": {
       "title": "Family of 4 Grocery Budget: Can You Beat USDA's $236.50 a Week?",
@@ -888,7 +888,7 @@
    "channel": {
     "id": "UCrCXXY4hrZnEMtEknk4fMYQ",
     "title": "YugYogi ",
-    "viewCount": 12870,
+    "viewCount": 13392,
     "subscriberCount": 45,
     "videoCount": 32
    },
