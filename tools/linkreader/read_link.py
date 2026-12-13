@@ -101,6 +101,7 @@ def ig_graph_media(username: str, code: str) -> dict | None:
     """Official route: business discovery lists a business/creator account's posts with media_url."""
     tok = os.environ.get("META_PAGE_TOKEN_MIRA", "").strip()
     if not tok:
+        print("graph: no Meta page token set (META_PAGE_TOKEN_MIRA)")
         return None
     g = "https://graph.facebook.com/v25.0"
     try:
@@ -244,10 +245,16 @@ def download(url: str, work: pathlib.Path) -> tuple[dict, pathlib.Path | None, s
         if not info:
             info, _ = ytdlp(url, work, meta_only=True)
             notes.append("yt-dlp metadata: " + ("ok" if info else "refused too"))
-        code = ig_shortcode(url) or info.get("id")
-        user = info.get("channel") or info.get("uploader_id") or info.get("uploader")
+        m_err = re.search(r"\[Instagram\] ([A-Za-z0-9_-]{6,}):", err)
+        code = ig_shortcode(url) or info.get("id") or (m_err.group(1) if m_err else None)
+        # the @handle: yt-dlp's "channel", else the "Post by <handle>" title; uploader_id is a numeric id
+        cands = [info.get("channel"), info.get("uploader_id"),
+                 (re.search(r"Post by ([A-Za-z0-9_.]+)", info.get("title") or "") or [None, None])[1]]
+        user = next((c for c in cands if c and re.fullmatch(r"[A-Za-z0-9_.]*[A-Za-z_.][A-Za-z0-9_.]*", c)), None)
+        if code:
+            notes.append(f"post code {code}" + (f", account @{user}" if user else ""))
         src = None
-        if code and user and re.fullmatch(r"[A-Za-z0-9_.]+", user):
+        if code and user:
             m = ig_graph_media(user, code)
             if m:
                 notes.append("Graph API: post found" + ("" if m.get("media_url") else " but no media_url"))
@@ -258,7 +265,7 @@ def download(url: str, work: pathlib.Path) -> tuple[dict, pathlib.Path | None, s
                         "upload_date": info.get("upload_date") or m.get("timestamp")}
                 src = m.get("media_url")
             else:
-                notes.append("Graph API: no match (account may be personal, or post older than ~150 posts)")
+                notes.append("Graph API: no match (no Meta token set, personal account, or post older than ~150 posts)")
         else:
             notes.append("account name unknown, Graph API skipped")
         if not src and code:

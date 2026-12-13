@@ -47,6 +47,9 @@ Read `report.md` first, then look at `contact_sheet.jpg` (all frames, 4 per row)
 ## Limits
 
 - Public videos only. Private accounts, stories and login-only posts fail.
+- Tested 13 Dec 2026: YouTube works through Gemini (full transcript, on-screen text, shots). Instagram refuses every
+  logged-out download from runners, and the Graph API route needs the `META_PAGE_TOKEN_MIRA` secret, which is not set,
+  and only covers business/creator accounts. Facebook is untested.
 - Instagram and Facebook sometimes refuse data-centre machines; the report then says DOWNLOAD FAILED with the reason.
   Logging in with Sid's own cookies would fix most of these, but that is a credential: ask Sid first, never on our own.
 - Output is never committed readable (this repo and its logs are public): a 3-day artifact plus an encrypted branch
