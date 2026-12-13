@@ -1,0 +1,26 @@
+{
+ "id": "hanuman-05",
+ "title": "हनुमान · भाग 5 · सूर्य को गुरु क्यों?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "gap_s": 0.35,
+ "max_total_s": 46.0,
+ "sources": "Valmiki Ramayana, Uttara Kanda 35 (the leap at the sun, Indra's vajra) and 36 (verses 13-14: Surya gives a hundredth of his radiance and promises shastra when Hanuman can study, 'yena vagmi bhavishyati'; verse 42: to learn grammar he faced the sun from the rising to the setting mountain). Checked 13 Dec 2026 on sanskritdocuments.org (Sanskrit, 7_uttarakanda_36) and wisdomlib (Hari Prasad Shastri translation, Uttara 36). Line 8 is the channel's own lesson and says so. Script NOT yet approved by Sid: shown with the render.",
+ "lesson_applied": "Ledger 12 Dec: one question in the hook, never 'X and Y'; 50-account study 12 Dec: hook = a concrete image plus a surprise (the sun he leapt at becomes his teacher).",
+ "lines": [
+  {"src": "-", "text": "सूर्य को फल समझकर पकड़ने उछले, फिर उन्हीं को गुरु क्यों बनाया?"},
+  {"src": "V Uttara 35", "text": "वाल्मीकि रामायण के अनुसार, सूर्य की ओर उछले बाल हनुमान को इंद्र का वज्र लगा।"},
+  {"src": "V Uttara 36", "text": "फिर देवताओं ने उन्हें वरदान दिए।"},
+  {"src": "V Uttara 36.13", "text": "सूर्य देव बोले, मैं इसे अपने तेज का सौवाँ भाग देता हूँ।"},
+  {"src": "V Uttara 36.14", "text": "जब ये पढ़ने योग्य होगा, तब मैं इसे शास्त्र दूँगा,"},
+  {"src": "V Uttara 36.14", "text": "जिससे ये श्रेष्ठ वक्ता बनेगा।"},
+  {"src": "V Uttara 36.42", "text": "बड़े होकर, व्याकरण सीखने हनुमान जी सूर्य देव की शरण गए।"},
+  {"src": "takeaway", "text": "हमारी सीख: गुरु का वचन मिला, पर सीखने की लगन अपनी थी।"},
+  {"src": "-", "text": "पर सूर्य तो रुकते नहीं, फिर पढ़ाई कैसे हुई? अगले भाग में।"},
+  {"src": "-", "text": "कमेंट में लिखिए, जय बजरंगबली।"},
+  {"src": "-", "text": "ॐ हं हनुमते नमः।"}
+ ],
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic."
+}
