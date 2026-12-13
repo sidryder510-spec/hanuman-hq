@@ -44,6 +44,8 @@ jobs:
         env:
           LINK_URL: ${{ inputs.url }}
           WHISPER_MODEL: ${{ inputs.model }}
+          META_PUBLISH_TOKEN_YUGYOGI: ${{ secrets.META_PUBLISH_TOKEN_YUGYOGI }}
+          META_PAGE_TOKEN_YUGYOGI: ${{ secrets.META_PAGE_TOKEN_YUGYOGI }}
           META_PAGE_TOKEN_MIRA: ${{ secrets.META_PAGE_TOKEN_MIRA }}
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

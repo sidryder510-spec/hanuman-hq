@@ -38,8 +38,10 @@ Read `report.md` first, then look at `contact_sheet.jpg` (all frames, 4 per row)
 ## Routes it tries (all free, existing repo secrets only)
 
 1. yt-dlp download from the runner.
-2. Instagram, if refused: yt-dlp metadata only (gives the account name) -> official Graph API business discovery
-   (`META_PAGE_TOKEN_MIRA`) to get the post's `media_url` (works for business/creator accounts) -> the public embed page.
+2. Instagram, if refused: yt-dlp metadata only (gives the account name; else Meta's official oEmbed endpoint) ->
+   official Graph API business discovery to get the post's `media_url` (business/creator accounts only) -> the public
+   embed page. Token: YugYogii's `META_PUBLISH_TOKEN_YUGYOGI` first (Sid's yes, 13 Dec 2026), then
+   `META_PAGE_TOKEN_YUGYOGI`, then `META_PAGE_TOKEN_MIRA`. Read-only lookups; nothing is posted with it.
 3. YouTube, if refused (YouTube asks data-centre IPs to sign in): official Data API metadata (`YT_API_KEY`) and Gemini
    (`GEMINI_API_KEY`, free tier) watching the public video by URL for transcript, shots and on-screen text. No frames
    on this route except the thumbnail.
@@ -48,8 +50,8 @@ Read `report.md` first, then look at `contact_sheet.jpg` (all frames, 4 per row)
 
 - Public videos only. Private accounts, stories and login-only posts fail.
 - Tested 13 Dec 2026: YouTube works through Gemini (full transcript, on-screen text, shots). Instagram refuses every
-  logged-out download from runners, and the Graph API route needs the `META_PAGE_TOKEN_MIRA` secret, which is not set,
-  and only covers business/creator accounts. Facebook is untested.
+  logged-out download from runners, so reels go through the Graph API route, which only covers business/creator
+  accounts. Facebook is untested.
 - Instagram and Facebook sometimes refuse data-centre machines; the report then says DOWNLOAD FAILED with the reason.
   Logging in with Sid's own cookies would fix most of these, but that is a credential: ask Sid first, never on our own.
 - Output is never committed readable (this repo and its logs are public): a 3-day artifact plus an encrypted branch

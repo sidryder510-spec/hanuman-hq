@@ -6,7 +6,7 @@ Steps: follow share redirects -> yt-dlp metadata + download (<=720p) -> faster-w
 -> evenly spaced frames (frame 0 always included) + one contact sheet -> outdir/report.md.
 Fallbacks when the plain download is refused (data-centre IPs are often blocked):
   Instagram: metadata-only yt-dlp (gives the account) -> official Graph API business discovery
-             (META_PAGE_TOKEN_MIRA) for the post's media_url -> the post's public embed page.
+             (YugYogii's Meta token, else Mira's) for the post's media_url -> the post's public embed page.
   YouTube:   official Data API metadata (YT_API_KEY) + Gemini watching the public video by URL
              (GEMINI_API_KEY, free tier): transcript, shot-by-shot visuals, on-screen text.
 The downloaded video and audio are deleted before the script ends. Output is uploaded by the
@@ -97,23 +97,65 @@ def ig_shortcode(url: str) -> str | None:
     return m.group(1) if m else None
 
 
+GRAPH = "https://graph.facebook.com/v25.0"
+# Meta Page tokens tried in order; the first whose Page has a linked Instagram account is used.
+# YugYogii's publish token comes first (Sid's yes, Dec 13 2026); it is only read, never posted with.
+TOKEN_VARS = ("META_PUBLISH_TOKEN_YUGYOGI", "META_PAGE_TOKEN_YUGYOGI", "META_PAGE_TOKEN_MIRA")
+_TOKEN: tuple[str, str] | None = None
+
+
+def meta_token() -> tuple[str, str] | None:
+    """(token, our Instagram account id) for Graph lookups, or None."""
+    global _TOKEN
+    if _TOKEN:
+        return _TOKEN
+    for var in TOKEN_VARS:
+        tok = os.environ.get(var, "").strip()
+        if not tok:
+            continue
+        try:
+            me = requests.get(f"{GRAPH}/me", timeout=60, params={
+                "access_token": tok, "fields": "instagram_business_account{id}"}).json()
+            _TOKEN = (tok, me["instagram_business_account"]["id"])
+            print(f"graph: using {var}")
+            return _TOKEN
+        except (requests.RequestException, KeyError, ValueError):
+            print(f"graph: {var} has no usable Instagram account")
+    print("graph: no usable Meta token (" + ", ".join(TOKEN_VARS) + ")")
+    return None
+
+
+def ig_oembed_author(code: str) -> str | None:
+    """The post's @handle from Meta's official oEmbed endpoint, when yt-dlp could not get it."""
+    t = meta_token()
+    if not t:
+        return None
+    try:
+        body = requests.get(f"{GRAPH}/instagram_oembed", timeout=60, params={
+            "access_token": t[0], "url": f"https://www.instagram.com/p/{code}/",
+            "fields": "author_name"}).json()
+    except (requests.RequestException, ValueError):
+        return None
+    if "error" in body:
+        print("oembed: " + body["error"].get("message", "error")[:160])
+        return None
+    name = body.get("author_name")
+    return name if name and re.fullmatch(r"[A-Za-z0-9_.]+", name) else None
+
+
 def ig_graph_media(username: str, code: str) -> dict | None:
     """Official route: business discovery lists a business/creator account's posts with media_url."""
-    tok = os.environ.get("META_PAGE_TOKEN_MIRA", "").strip()
-    if not tok:
-        print("graph: no Meta page token set (META_PAGE_TOKEN_MIRA)")
+    t = meta_token()
+    if not t:
         return None
-    g = "https://graph.facebook.com/v25.0"
+    tok, ig_id = t
     try:
-        me = requests.get(f"{g}/me", params={"access_token": tok, "fields": "instagram_business_account{id}"},
-                          timeout=60).json()
-        ig_id = me["instagram_business_account"]["id"]
         fields = ("media_url,thumbnail_url,permalink,caption,like_count,comments_count,media_type,"
                   "media_product_type,timestamp")
         after = ""
         for _ in range(6):  # up to ~150 recent posts
             page = f".after({after})" if after else ""
-            body = requests.get(f"{g}/{ig_id}", timeout=60, params={
+            body = requests.get(f"{GRAPH}/{ig_id}", timeout=60, params={
                 "access_token": tok,
                 "fields": f"business_discovery.username({username}){{followers_count,media_count,"
                           f"media{page}.limit(25){{{fields}}}}}"}).json()
@@ -251,6 +293,9 @@ def download(url: str, work: pathlib.Path) -> tuple[dict, pathlib.Path | None, s
         cands = [info.get("channel"), info.get("uploader_id"),
                  (re.search(r"Post by ([A-Za-z0-9_.]+)", info.get("title") or "") or [None, None])[1]]
         user = next((c for c in cands if c and re.fullmatch(r"[A-Za-z0-9_.]*[A-Za-z_.][A-Za-z0-9_.]*", c)), None)
+        if code and not user:
+            user = ig_oembed_author(code)
+            notes.append("oEmbed: " + (f"account @{user}" if user else "no account name"))
         if code:
             notes.append(f"post code {code}" + (f", account @{user}" if user else ""))
         src = None
@@ -265,7 +310,7 @@ def download(url: str, work: pathlib.Path) -> tuple[dict, pathlib.Path | None, s
                         "upload_date": info.get("upload_date") or m.get("timestamp")}
                 src = m.get("media_url")
             else:
-                notes.append("Graph API: no match (no Meta token set, personal account, or post older than ~150 posts)")
+                notes.append("Graph API: no match (no usable Meta token, personal account, or post older than ~150 posts)")
         else:
             notes.append("account name unknown, Graph API skipped")
         if not src and code:
