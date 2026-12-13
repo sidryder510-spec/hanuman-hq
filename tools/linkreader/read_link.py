@@ -297,7 +297,7 @@ def download(url: str, work: pathlib.Path) -> tuple[dict, pathlib.Path | None, s
             user = ig_oembed_author(code)
             notes.append("oEmbed: " + (f"account @{user}" if user else "no account name"))
         if code:
-            notes.append(f"post code {code}" + (f", account @{user}" if user else ""))
+            notes.append(f"post code {code} (link {urllib.parse.urlparse(url).path})" + (f", account @{user}" if user else ""))
         src = None
         if code and user:
             m = ig_graph_media(user, code)
