@@ -14,3 +14,11 @@ Change vs last part: the hook is one concrete image plus a surprise ("the sun he
 - Line 7: 36.42 "व्याकरणं ग्रहीष्यन् सूर्योन्मुखः ... उद्यद्गिरेरस्तगिरिं जगाम"; Shastri: "took refuge with the Sun-god" to acquire grammar. Pass. The rising-to-setting-mountain detail is kept for Part 6.
 - Line 1 "गुरु": Valmiki does not use the word guru here; Surya promises the shastra and Hanuman learns grammar facing him, so "teacher" is the plain reading. Kept as the question; description says "वाल्मीकि रामायण, उत्तर काण्ड 35-36".
 Sources: sanskritdocuments.org/mirrors/ramayana/utf/7_uttarakanda_36.html ; wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html (Uttara 36) and doc424801.html (Uttara 35).
+
+**4. Voice (13 Dec 08:16 and 08:17 IST).** Gemini Charon, kathavachak style copied from Part 4, whole part in one request (take.json requests = 1, split_ok true). First pacing ended at 39.96 s (video 41.6 s, under the 42-46 s band), so gap_s went 0.35 to 0.45; the re-run reused the saved take (no new request). Final: last line ends 40.96 s, video 42.7 s. No Madhur anywhere.
+
+**5. Visual Designer (13 Dec 08:20-08:50 IST).** h05p.jsx on kit.jsx, same puppets as Parts 1-4 (copied from h3p.jsx). Scenes: child leaping at the sun as a fruit with a "?" (frame 0 shows the hook pills), the vajra as a flash on the aura with a gentle fall (no injury shown), the gods' boon medallions, Surya's beam, the promised book, eloquence rings, grown Hanuman before the sun on the mountain with the book, the sun racing across the sky with a "?", "जय बजरंगबली" bubble, mantra with mala. Follow pill "फ़ॉलो कीजिए · भाग 6" at mantra start + 0.8 s. Cover: "सूर्य को गुरु क्यों?" + red "हनुमान · भाग 5" pill, sun, child reaching up, book; all text and faces inside y 420-1500, so the centre 1:1, 3:4 and 9:16 all keep them.
+
+**6. Editor (13 Dec 08:25 IST, render 1).** 42.7 s, -15.0 LUFS. QA sheet: every beat readable; two fixes: mala overlapped the follow pill at the mantra, and the moving sun passed behind the top pills. Both moved lower; render 2 started (commit 033b45c).
+
+**7. Publisher (13 Dec).** PUBLISH_PACK.md written: two titles (number dropped = pick, number kept), description, first comment, FB caption with the follow line, IG-only caption (test from Part 5). Nothing queued: waits for Sid's OK on script + video + title.
