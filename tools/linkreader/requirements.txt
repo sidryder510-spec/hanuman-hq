@@ -1,0 +1,5 @@
+# Link reader (CI only). Licences: faster-whisper MIT, requests Apache-2.0, pillow MIT-CMU. yt-dlp (Unlicense) is
+# installed unpinned (-U) on purpose: site extractors break often and only the newest release keeps working.
+faster-whisper==1.2.1
+requests==2.34.2
+pillow==13.0.0

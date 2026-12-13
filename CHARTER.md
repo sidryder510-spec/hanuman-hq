@@ -32,9 +32,10 @@ cadence and audience are different for each channel and live in each team file.
 7. Each team appends to its ledger (`ledgers/<channel>.md`): the hypothesis behind today's piece and how it will be judged.
 
 ## Studying a link Sid sends
-Add it to `tools/scout/inbox.txt` (Instagram post links need `@username` after them) and commit; the scout writes
-`data/scout/links-<date>.md` within a few minutes. It reads metadata, numbers, captions and top comments, not other
-people's transcripts or visuals. For a full frame-by-frame study, ask Sid for the video file.
+Run the link reader (`tools/linkreader/HOWTO.md`): it downloads the public video on a GitHub runner, transcribes it,
+pulls key frames and returns them as a 3-day artifact (never committed). For account-level numbers (channel size,
+breakout multiple, top comments) also add the link to `tools/scout/inbox.txt` (Instagram links need `@username` after
+them); the scout writes `data/scout/links-<date>.md`. If the reader can't download a post, ask Sid for the file.
 
 ## Disagreement and clarification
 
