@@ -1,0 +1,90 @@
+"""Offline test for meta_post.py: carousel entries (Instagram CAROUSEL + one Facebook multi-photo post) and Reels unchanged.
+No token or network: urlopen is replaced by a fake Meta API.
+
+  python tools/yugyogii/test_meta_post_carousel.py
+"""
+import datetime as dt, io, json, os, sys, tempfile, urllib.parse, urllib.request
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+SCRIPT = os.path.join(HERE, "meta_post.py")
+
+
+def run(entry):
+    calls = []
+
+    def fake(req, timeout=0):
+        u = req.full_url.split("?")[0].replace("https://graph.facebook.com/v27.0", "")
+        body = {k: v[0] for k, v in urllib.parse.parse_qs(req.data.decode()).items() if k != "access_token"} if req.data else {}
+        calls.append((req.get_method(), u, body))
+        if u == "/1500039859851414":
+            r = {"name": "YugYogi", "instagram_business_account": {"id": "IG"}}
+        elif u == "/IG/media" and req.get_method() == "GET":
+            r = {"data": []}
+        elif u == "/IG/media":
+            r = {"id": f"C{len(calls)}"}
+        elif "status_code" in req.full_url:
+            r = {"status_code": "FINISHED"}
+        elif u.endswith("/media_publish"):
+            r = {"id": "IGPOST"}
+        elif u.endswith("/photos"):
+            r = {"id": f"P{len(calls)}"}
+        elif u.endswith("/feed"):
+            r = {"id": "PAGEPOST"}
+        else:
+            r = {"id": "VID"}
+        return io.BytesIO(json.dumps(r).encode())
+
+    old_cwd, old_open = os.getcwd(), urllib.request.urlopen
+    with tempfile.TemporaryDirectory() as d:
+        os.makedirs(os.path.join(d, "teams/yugyogii"))
+        q = os.path.join(d, "teams/yugyogii/meta_queue.json")
+        json.dump([entry], open(q, "w", encoding="utf-8"))
+        os.chdir(d)
+        urllib.request.urlopen = fake
+        os.environ["META_PUBLISH_TOKEN_YUGYOGI"] = "test"
+        try:
+            exec(compile(open(SCRIPT, encoding="utf-8").read(), SCRIPT, "exec"), {"__name__": "__main__"})
+            done = json.load(open(q, encoding="utf-8"))[0]["done"]
+        finally:
+            os.chdir(old_cwd)
+            urllib.request.urlopen = old_open
+    return calls, done
+
+
+def slot():
+    return (dt.datetime.now(dt.timezone.utc) - dt.timedelta(minutes=10)).isoformat()
+
+
+def test_carousel():
+    e = {"id": "c", "at": slot(), "images": ["https://x/1.jpg", "https://x/2.jpg", "https://x/3.jpg"], "title": "t",
+         "caption": "FB cap", "ig_caption": "IG cap", "first_comment": "IG c", "fb_first_comment": "FB c", "done": {}}
+    calls, done = run(e)
+    posts = [c for c in calls if c[0] == "POST"]
+    kids = [c for c in posts if c[2].get("is_carousel_item") == "true"]
+    assert [k[2]["image_url"] for k in kids] == e["images"]
+    parent = [c for c in posts if c[2].get("media_type") == "CAROUSEL"][0]
+    assert parent[2]["caption"] == "IG cap" and len(parent[2]["children"].split(",")) == 3
+    assert ("POST", "/IGPOST/comments", {"message": "IG c"}) in posts
+    photos = [c for c in posts if c[1].endswith("/photos")]
+    assert [p[2]["url"] for p in photos] == e["images"] and all(p[2]["published"] == "false" for p in photos)
+    feed = [c for c in posts if c[1].endswith("/feed")][0]
+    assert feed[2]["message"] == "FB cap" and sum(k.startswith("attached_media") for k in feed[2]) == 3
+    assert ("POST", "/PAGEPOST/comments", {"message": "FB c"}) in posts
+    assert not any(c[2].get("media_type") == "REELS" or "videos" in c[1] for c in posts)
+    assert done == {"ig": "IGPOST", "ig_comment": True, "fb": "PAGEPOST"}
+
+
+def test_reel_unchanged():
+    e = {"id": "r", "at": slot(), "video": "https://x/v.mp4", "cover": "https://x/c.png", "title": "t",
+         "caption": "cap", "first_comment": "fc", "done": {}}
+    calls, done = run(e)
+    posts = [c for c in calls if c[0] == "POST"]
+    reel = [c for c in posts if c[2].get("media_type") == "REELS"][0]
+    assert reel[2]["video_url"] == e["video"] and reel[2]["is_ai_generated"] == "true"
+    assert any(c[1].endswith("/videos") and c[2]["file_url"] == e["video"] for c in posts)
+    assert sum(c[1].endswith("/comments") for c in posts) == 2
+    assert done["ig"] == "IGPOST" and done["fb"] == "VID"
+
+
+if __name__ == "__main__":
+    test_carousel(); test_reel_unchanged(); print("meta_post carousel tests: OK")

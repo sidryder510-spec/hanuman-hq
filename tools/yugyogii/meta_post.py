@@ -2,6 +2,8 @@
 Queue: teams/yugyogii/meta_queue.json, entries added only after Sid approves a part:
  {"id": "hanuman-02", "at": "2026-12-10T19:30:00+05:30", "video": "<public mp4 url>", "cover": "<public png/jpg url>",
   "title": "...", "caption": "...", "ig_caption": "... (optional)", "first_comment": "...", "done": {}}
+Carousel entries (Sid, 13 Dec 2026, "Yes, do both"): put "images": [<public jpg/png urls>, 2-10] in place of "video"/"cover".
+Instagram gets a CAROUSEL post; Facebook gets one multi-photo Page post. "fb_first_comment" (optional) replaces "first_comment" on Facebook.
 "caption" goes to Facebook; Instagram uses "ig_caption" when present, else "caption" (Sid, 12 Dec 2026: Instagram-only caption test from Part 5).
 Every run first checks the token (Page name + linked Instagram id). Secret: META_PUBLISH_TOKEN_YUGYOGI (Page token).
 Sid's rule (11 Dec 2026): every Instagram post is also published to the Facebook Page, always. Do not add a way to skip Facebook."""
@@ -16,14 +18,14 @@ if not TOK:
     sys.exit(print("META_PUBLISH_TOKEN_YUGYOGI not set; nothing to do") or 0)
 
 
-def api(method, url, **params):
+def api(method, endpoint, **params):
     params["access_token"] = TOK
     data = urllib.parse.urlencode(params).encode()
-    req = urllib.request.Request(url if method == "POST" else f"{url}?{data.decode()}", data=data if method == "POST" else None, method=method)
+    req = urllib.request.Request(endpoint if method == "POST" else f"{endpoint}?{data.decode()}", data=data if method == "POST" else None, method=method)
     try:
         return json.load(urllib.request.urlopen(req, timeout=180))
     except urllib.error.HTTPError as e:
-        raise RuntimeError(f"{method} {url.split('?')[0]} -> {e.code} {e.read().decode()[:500]}") from None
+        raise RuntimeError(f"{method} {endpoint.split('?')[0]} -> {e.code} {e.read().decode()[:500]}") from None
 
 
 def _norm(t):
@@ -32,6 +34,27 @@ def _norm(t):
 
 def ig_caption(x):
     return x.get("ig_caption") or x["caption"]
+
+
+def ig_carousel(x):
+    """Instagram carousel: one container per image, then the CAROUSEL container, then publish."""
+    kids = [api("POST", f"{G}/{IG}/media", image_url=u, is_carousel_item="true")["id"] for u in x["images"]]
+    c = api("POST", f"{G}/{IG}/media", media_type="CAROUSEL", children=",".join(kids), caption=ig_caption(x))["id"]
+    for _ in range(30):
+        s = api("GET", f"{G}/{c}", fields="status_code").get("status_code")
+        if s == "FINISHED":
+            return c
+        if s in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"instagram carousel {s}")
+        time.sleep(5)
+    raise RuntimeError("instagram carousel processing timed out")
+
+
+def fb_photos(x):
+    """Facebook: upload each image unpublished, then one Page post with all of them."""
+    ids = [api("POST", f"{G}/{PAGE}/photos", url=u, published="false")["id"] for u in x["images"]]
+    att = {f"attached_media[{i}]": json.dumps({"media_fbid": m}) for i, m in enumerate(ids)}
+    return api("POST", f"{G}/{PAGE}/feed", message=x["caption"], **att)["id"]
 
 
 def live_reel(x, ig):
@@ -87,9 +110,12 @@ for x in items:
             if mid:
                 claim_live(x, done, mid); changed = True
                 raise StopIteration
-            c = api("POST", f"{G}/{IG}/media", media_type="REELS", video_url=x["video"], cover_url=x["cover"],
-                    caption=ig_caption(x), share_to_feed="true", is_ai_generated="true")["id"]
-            for _ in range(60):  # Instagram fetches and processes the video; usually 1-3 min
+            if x.get("images"):
+                c = ig_carousel(x)
+            else:
+                c = api("POST", f"{G}/{IG}/media", media_type="REELS", video_url=x["video"], cover_url=x["cover"],
+                        caption=ig_caption(x), share_to_feed="true", is_ai_generated="true")["id"]
+            for _ in range(0 if x.get("images") else 60):  # Instagram fetches and processes the video; usually 1-3 min
                 s = api("GET", f"{G}/{c}", fields="status_code,status").get("status_code")
                 if s == "FINISHED":
                     break
@@ -97,10 +123,11 @@ for x in items:
                     raise RuntimeError(f"instagram processing {s}")
                 time.sleep(10)
             else:
-                raise RuntimeError("instagram processing timed out")
+                if not x.get("images"):
+                    raise RuntimeError("instagram processing timed out")
             mid = api("POST", f"{G}/{IG}/media_publish", creation_id=c)["id"]
             done["ig"] = mid
-            print("instagram reel posted:", x["id"], mid, flush=True)
+            print("instagram", "carousel" if x.get("images") else "reel", "posted:", x["id"], mid, flush=True)
             if x.get("first_comment"):
                 api("POST", f"{G}/{mid}/comments", message=x["first_comment"])
                 done["ig_comment"] = True
@@ -120,11 +147,15 @@ for x in items:
         changed = True
     if not done.get("fb"):
         try:
-            vid = api("POST", f"{GV}/{PAGE}/videos", file_url=x["video"], title=x["title"], description=x["caption"])["id"]
+            if x.get("images"):
+                vid = fb_photos(x)
+            else:
+                vid = api("POST", f"{GV}/{PAGE}/videos", file_url=x["video"], title=x["title"], description=x["caption"])["id"]
             done["fb"] = vid
-            print("facebook video posted:", x["id"], vid, flush=True)
-            if x.get("first_comment"):
-                api("POST", f"{G}/{vid}/comments", message=x["first_comment"])
+            print("facebook", "photos" if x.get("images") else "video", "posted:", x["id"], vid, flush=True)
+            fbc = x.get("fb_first_comment") or x.get("first_comment")
+            if fbc:
+                api("POST", f"{G}/{vid}/comments", message=fbc)
                 print("facebook first comment posted", flush=True)
         except Exception as e:
             print("FACEBOOK FAILED:", x["id"], e, flush=True)
