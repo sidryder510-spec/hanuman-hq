@@ -233,7 +233,7 @@ const Short = () => {
     const a = -Math.PI / 2 + (i / RING.length) * Math.PI * 2;
     return [540 + Math.cos(a) * r, cy + Math.sin(a) * r * 0.8];
   };
-  const sunArc = (k) => [140 + 800 * k, 900 - 560 * Math.sin(k * Math.PI)];
+  const sunArc = (k) => [140 + 800 * k, 1000 - 440 * Math.sin(k * Math.PI)];
 
   return (
     <AbsoluteFill style={{background: '#000'}}>
@@ -290,14 +290,14 @@ const Short = () => {
             <Cloud x={200} y={1080} s={1.1} t={t} /><Cloud x={860} y={1160} s={0.9} t={t} />
             {[0.12, 0.08, 0.04].map((d, i) => { const [x, y] = sunArc(Math.max(0, arc - d)); return <circle key={i} cx={x} cy={y} r={90 - i * 15} fill="#f7c64a" opacity={0.18 + 0.1 * i} />; })}
             {(() => { const [x, y] = sunArc(arc); return <g transform={`translate(${x} ${y}) scale(0.7) translate(-540 -600)`}><BigSun t={t} rise={1} /></g>; })()}
-            <path d={`M140 900 Q 540 -220 940 900`} stroke="#fff6c8" strokeWidth="6" strokeDasharray="4 18" fill="none" opacity="0.6" />
-            <g transform="translate(540 760)" opacity={ramp(t, L[8] + 1.5, L[8] + 2.0)}><Boon kind="q" s={1.2} /></g>
+            <path d={`M140 1000 Q 540 120 940 1000`} stroke="#fff6c8" strokeWidth="6" strokeDasharray="4 18" fill="none" opacity="0.6" />
+            <g transform="translate(540 820)" opacity={ramp(t, L[8] + 1.5, L[8] + 2.0)}><Boon kind="q" s={1.2} /></g>
             <Shadow><g transform={`translate(540 ${FLOOR}) scale(0.8)`}><Hanuman t={t} folded={0} /></g></Shadow>
           </g>
           {/* 10 finale */}
           <g opacity={finA}>
             <Shadow><g transform={`translate(760 ${FLOOR}) scale(-1 1)`}><Hanuman t={t} folded={1} /></g></Shadow>
-            <g transform="translate(560 450) scale(0.85)" opacity={malaA}><Mala count={count} /></g>
+            <g transform="translate(560 600) scale(0.85)" opacity={malaA}><Mala count={count} /></g>
           </g>
         </svg>
         {bub > 0 && (
