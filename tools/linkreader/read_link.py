@@ -79,14 +79,14 @@ def video_file(work: pathlib.Path) -> pathlib.Path | None:
     return vids[0] if vids else None
 
 
-def fetch_file(src: str, dest: pathlib.Path) -> bool:
+def fetch_file(src: str, dest: pathlib.Path, min_bytes: int = 10_000) -> bool:
     try:
         with requests.get(src, headers={"User-Agent": UA}, stream=True, timeout=120) as r:
             r.raise_for_status()
             with open(dest, "wb") as f:
                 for chunk in r.iter_content(1 << 20):
                     f.write(chunk)
-        return dest.stat().st_size > 10_000
+        return dest.stat().st_size > min_bytes
     except requests.RequestException as e:
         print(f"media fetch failed: {type(e).__name__}")
         return False
@@ -151,7 +151,7 @@ def ig_graph_media(username: str, code: str) -> dict | None:
     tok, ig_id = t
     try:
         fields = ("media_url,thumbnail_url,permalink,caption,like_count,comments_count,media_type,"
-                  "media_product_type,timestamp")
+                  "media_product_type,timestamp,children{media_type,media_url,thumbnail_url}")
         after = ""
         for _ in range(6):  # up to ~150 recent posts
             page = f".after({after})" if after else ""
@@ -308,6 +308,12 @@ def download(url: str, work: pathlib.Path) -> tuple[dict, pathlib.Path | None, s
                         "channel_follower_count": m.get("followers_count"),
                         "description": info.get("description") or m.get("caption"),
                         "upload_date": info.get("upload_date") or m.get("timestamp")}
+                if m.get("media_type") in ("CAROUSEL_ALBUM", "IMAGE"):
+                    kids = (m.get("children") or {}).get("data") or [m]
+                    info["_slides"] = [(k.get("media_type"), k.get("media_url") if k.get("media_type") != "VIDEO"
+                                        else k.get("thumbnail_url")) for k in kids]
+                    notes.append(f"post is a {m['media_type'].lower().replace('_', ' ')} of {len(kids)} slide(s)")
+                    return info, None, "", notes
                 src = m.get("media_url")
             else:
                 notes.append("Graph API: no match (no usable Meta token, personal account, or post older than ~150 posts)")
@@ -369,16 +375,21 @@ def frames(video: pathlib.Path, dur: float, outdir: pathlib.Path) -> list[str]:
         if f.exists():
             listed.append(f)
     if listed:
-        ims = [Image.open(f) for f in listed]
-        w, h = ims[0].size
-        cols = 4
-        rows = (len(ims) + cols - 1) // cols
-        tw, th = 270, int(270 * h / w)
-        sheet = Image.new("RGB", (cols * tw, rows * th), "black")
-        for k, im in enumerate(ims):
-            sheet.paste(im.resize((tw, th)), ((k % cols) * tw, (k // cols) * th))
-        sheet.save(outdir / "contact_sheet.jpg", quality=80)
+        contact_sheet(listed, outdir)
     return [f.name for f in listed]
+
+
+def contact_sheet(listed: list[pathlib.Path], outdir: pathlib.Path) -> None:
+    from PIL import Image
+    ims = [Image.open(f).convert("RGB") for f in listed]
+    w, h = ims[0].size
+    cols = 4
+    rows = (len(ims) + cols - 1) // cols
+    tw, th = 270, int(270 * h / w)
+    sheet = Image.new("RGB", (cols * tw, rows * th), "black")
+    for k, im in enumerate(ims):
+        sheet.paste(im.resize((tw, th)), ((k % cols) * tw, (k // cols) * th))
+    sheet.save(outdir / "contact_sheet.jpg", quality=80)
 
 
 def num(v) -> str:
@@ -407,8 +418,11 @@ def main() -> int:
     if not video and vid:
         watched, wmodel = gemini_watch(f"https://www.youtube.com/watch?v={vid}")
         notes.append("Gemini watch: " + ("ok" if watched else f"failed ({wmodel})"))
+    slides = info.pop("_slides", None) if info else None
     if video:
         rep += ["- Status: OK"]
+    elif slides:
+        rep += [f"- Status: OK (image post, {len(slides)} slide(s); no video)"]
     elif watched:
         rep += ["- Status: OK (watched by Gemini; no frames)"]
     else:
@@ -436,6 +450,19 @@ def main() -> int:
             (outdir / "frames").mkdir(exist_ok=True)
             if fetch_file(info["thumbnail"], outdir / "frames" / "thumbnail.jpg"):
                 rep += ["", "## Frames", "", "- frames/thumbnail.jpg (the video's thumbnail)"]
+    if slides:
+        fdir = outdir / "frames"
+        fdir.mkdir(parents=True, exist_ok=True)
+        got = []
+        for i, (kind, src) in enumerate(slides, 1):
+            f = fdir / f"slide{i:02d}.jpg"
+            if src and fetch_file(src, f, min_bytes=1_000):
+                got.append(f)
+        if got:
+            contact_sheet(got, outdir)
+        rep += ["", "## Slides", "", "contact_sheet.jpg = all slides in order, 4 per row.",
+                *[f"- frames/{f.name}" + (" (video slide: its cover only)" if slides[int(f.stem[5:]) - 1][0] == "VIDEO"
+                                          else "") for f in got]]
     if video:
         dur = duration(video)
         lang, lines = transcribe(video, work, model_name)

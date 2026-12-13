@@ -42,12 +42,15 @@ Read `report.md` first, then look at `contact_sheet.jpg` (all frames, 4 per row)
    official Graph API business discovery to get the post's `media_url` (business/creator accounts only) -> the public
    embed page. Token: YugYogii's `META_PUBLISH_TOKEN_YUGYOGI` first (Sid's yes, 13 Dec 2026), then
    `META_PAGE_TOKEN_YUGYOGI`, then `META_PAGE_TOKEN_MIRA`. Read-only lookups; nothing is posted with it.
+   Carousel and photo posts come back as their slides (frames/slideNN.jpg); a video slide gives its cover only.
 3. YouTube, if refused (YouTube asks data-centre IPs to sign in): official Data API metadata (`YT_API_KEY`) and Gemini
    (`GEMINI_API_KEY`, free tier) watching the public video by URL for transcript, shots and on-screen text. No frames
    on this route except the thumbnail.
 
 ## Limits
 
+- Public posts only. Instagram /share/ links sometimes bounce runners to the login page; paste the /p/ or /reel/
+  link instead when that happens.
 - Public videos only. Private accounts, stories and login-only posts fail.
 - Tested 13 Dec 2026: YouTube works through Gemini (full transcript, on-screen text, shots). Instagram refuses every
   logged-out download from runners, so reels go through the Graph API route, which only covers business/creator
