@@ -1,0 +1,42 @@
+name: Link reader (study one shared video)
+
+# Studies one public YouTube / Instagram / Facebook video link: metadata, caption, transcript and key frames.
+# Output is a short-lived Actions artifact (report.md + frames), never a commit: this repo is public and the
+# videos are usually other people's. Posts nothing, touches no channel pipeline. How-to: tools/linkreader/HOWTO.md
+run-name: "read-link ${{ inputs.tag }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      url: {description: "https link (YouTube, Instagram or Facebook)", required: true}
+      tag: {description: "Short label to find this run again (letters, digits, dashes)", required: true}
+      model: {description: "Whisper model: base (faster) or small (better Hindi)", required: false, default: "small"}
+
+permissions:
+  contents: read
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: tools/linkreader}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip, cache-dependency-path: tools/linkreader/requirements.txt}
+      - run: pip install --quiet -r tools/linkreader/requirements.txt && pip install --quiet -U yt-dlp
+      - name: Cache whisper model
+        uses: actions/cache@v4
+        with: {path: ~/.cache/huggingface, key: whisper-${{ inputs.model }}-v1}
+      - name: Read the link
+        env:
+          LINK_URL: ${{ inputs.url }}
+          WHISPER_MODEL: ${{ inputs.model }}
+        run: python -u tools/linkreader/read_link.py "$LINK_URL" out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: link-${{ inputs.tag }}
+          path: out/
+          retention-days: 3
+          if-no-files-found: warn
