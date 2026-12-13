@@ -1,5 +1,5 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "window": "last 7 days to today 00:00",
  "facebook": {
   "page": {
@@ -13,10 +13,6 @@
   },
   "last_7d": {
    "page_post_engagements": [
-    [
-     "2026-12-06",
-     0
-    ],
     [
      "2026-12-07",
      1
@@ -40,13 +36,13 @@
     [
      "2026-12-12",
      22
+    ],
+    [
+     "2026-12-13",
+     4
     ]
    ],
    "page_video_views": [
-    [
-     "2026-12-06",
-     2
-    ],
     [
      "2026-12-07",
      103
@@ -65,18 +61,18 @@
     ],
     [
      "2026-12-11",
-     6616
+     6618
     ],
     [
      "2026-12-12",
      242
+    ],
+    [
+     "2026-12-13",
+     13
     ]
    ],
    "page_follows": [
-    [
-     "2026-12-06",
-     2
-    ],
     [
      "2026-12-07",
      2
@@ -100,13 +96,13 @@
     [
      "2026-12-12",
      138
+    ],
+    [
+     "2026-12-13",
+     138
     ]
    ],
    "page_daily_follows_unique": [
-    [
-     "2026-12-06",
-     0
-    ],
     [
      "2026-12-07",
      0
@@ -130,10 +126,55 @@
     [
      "2026-12-12",
      4
+    ],
+    [
+     "2026-12-13",
+     0
     ]
    ]
   },
   "recent_videos": [
+   {
+    "id": "2517633995311710",
+    "title": "14 दिसंबर विवाह पंचमी: राम ने शिव का धनुष कैसे उठाया? 🚩 Vivah Panchami 2026",
+    "created_time": "2026-12-13T02:06:55+0000",
+    "length": 43,
+    "permalink_url": "/reel/2517633995311710/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       0
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
    {
     "id": "2637536886660414",
     "title": "सुरसा के मुँह में हनुमान जी क्यों गए? 🚩 हनुमान · भाग 4 | Hanuman Surasa",
@@ -168,7 +209,9 @@
      "post_video_social_actions": [
       [
        "",
-       {}
+       {
+        "COMMENT": 1
+       }
       ]
      ]
     }
@@ -182,19 +225,19 @@
      "blue_reels_play_count": [
       [
        "",
-       224
+       225
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       237
+       240
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       4056
+       4059
       ]
      ],
      "post_video_followers": [
@@ -258,19 +301,19 @@
      "blue_reels_play_count": [
       [
        "",
-       14416
+       14441
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       16607
+       16634
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       14771
+       14757
       ]
      ],
      "post_video_followers": [
@@ -479,82 +522,44 @@
       ]
      ]
     }
-   },
-   {
-    "id": "1155871693713351",
-    "created_time": "2026-12-03T14:00:08+0000",
-    "length": 43.763,
-    "permalink_url": "/reel/1155871693713351/",
-    "insights": {
-     "blue_reels_play_count": [
-      [
-       "",
-       50
-      ]
-     ],
-     "fb_reels_total_plays": [
-      [
-       "",
-       53
-      ]
-     ],
-     "post_video_avg_time_watched": [
-      [
-       "",
-       4506
-      ]
-     ],
-     "post_video_followers": [
-      [
-       "",
-       0
-      ]
-     ],
-     "post_video_social_actions": [
-      [
-       "",
-       {}
-      ]
-     ]
-    }
    }
   ]
  },
  "instagram": {
   "account": {
    "id": "17841465964250799",
-   "followers_count": 4,
-   "media_count": 20,
+   "followers_count": 5,
+   "media_count": 21,
    "username": "yug.yogii"
   },
   "last_7d": {
-   "reach": 2477,
-   "views": 2825,
-   "accounts_engaged": 151,
-   "total_interactions": 181,
-   "likes": 135,
-   "comments": 3,
+   "reach": 2605,
+   "views": 3001,
+   "accounts_engaged": 155,
+   "total_interactions": 197,
+   "likes": 149,
+   "comments": 5,
    "shares": 19,
    "saves": 18,
    "follows_and_unfollows": null,
-   "profile_views": 5,
+   "profile_views": 6,
    "follower_count_daily": null
   },
   "recent_media": [
    {
-    "id": "18084005633736884",
-    "caption": "सागर पार करते हनुमान जी की परीक्षा किसने ली? 🚩 वाल्मीकि रामायण, सुंदर काण्ड 1 से",
-    "comments_count": 0,
-    "like_count": 0,
+    "id": "18035539916916254",
+    "caption": "पाँच हज़ार लोग जिस धनुष को खींच लाए, राम ने उसे कैसे उठाया? 🚩 विवाह पंचमी 14 दिस",
+    "comments_count": 1,
+    "like_count": 3,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/Dg2gnBTMzpQ/",
-    "timestamp": "2026-12-12T14:24:16+0000",
+    "permalink": "https://www.instagram.com/reel/Dg3xCkYRox0/",
+    "timestamp": "2026-12-13T02:06:45+0000",
     "insights": {
      "views": [
       [
        "",
-       0
+       65
       ]
      ],
      "reach": [
@@ -578,19 +583,73 @@
      "total_interactions": [
       [
        "",
-       0
+       5
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       0
+       5700
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
+       222314
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18084005633736884",
+    "caption": "सागर पार करते हनुमान जी की परीक्षा किसने ली? 🚩 वाल्मीकि रामायण, सुंदर काण्ड 1 से",
+    "comments_count": 1,
+    "like_count": 9,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/Dg2gnBTMzpQ/",
+    "timestamp": "2026-12-12T14:24:16+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       168
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       153
+      ]
+     ],
+     "saved": [
+      [
+       "",
        0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       10
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       8576
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       1337970
       ]
      ]
     }
@@ -599,7 +658,7 @@
     "id": "18165926737485350",
     "caption": "सबसे बड़ा वरदान किसका था? 🚩\nबाल हनुमान को देवताओं के वरदान, वाल्मीकि रामायण (उत्",
     "comments_count": 0,
-    "like_count": 8,
+    "like_count": 9,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/Dgz5PvGRdhE/",
@@ -632,19 +691,19 @@
      "total_interactions": [
       [
        "",
-       8
+       9
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       12988
+       12943
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1883284
+       1889705
       ]
      ]
     }
@@ -653,7 +712,7 @@
     "id": "17972479644215418",
     "caption": "दुनिया का सबसे बलशाली वानर अपनी ही शक्ति कैसे भूल गया? 🚩\nबाल हनुमान की शरारत, भृ",
     "comments_count": 1,
-    "like_count": 54,
+    "like_count": 55,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/DgxUX1jxQUa/",
@@ -686,19 +745,19 @@
      "total_interactions": [
       [
        "",
-       58
+       59
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       9019
+       9018
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       7351011
+       7367820
       ]
      ]
     }
@@ -707,7 +766,7 @@
     "id": "18229324717337252",
     "caption": "11 दिसंबर 2026 की सुबह शनि देव मार्गी होंगे (27 जुलाई से वक्री थे)। तीन बातें: व",
     "comments_count": 2,
-    "like_count": 54,
+    "like_count": 55,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/DgwC7LBoAVX/",
@@ -740,19 +799,19 @@
      "total_interactions": [
       [
        "",
-       89
+       90
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       11592
+       11586
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       13191773
+       13208040
       ]
      ]
     }
@@ -761,7 +820,7 @@
     "id": "18082009055756644",
     "caption": "बाल हनुमान ने उगते सूरज को पका फल समझकर छलांग लगाई। राहु डरकर भागा, इंद्र ऐरावत ",
     "comments_count": 0,
-    "like_count": 7,
+    "like_count": 8,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/DguvqAmRVtp/",
@@ -794,19 +853,19 @@
      "total_interactions": [
       [
        "",
-       7
+       8
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       8973
+       8934
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1067791
+       1072104
       ]
      ]
     }
@@ -854,13 +913,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       10153
+       10128
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       3127240
+       3129783
       ]
      ]
     }
@@ -869,7 +928,7 @@
     "id": "17980288184934253",
     "caption": "रावण ने कैलाश उठाया, और खुद फँस गया। 🔥\nनंदी का श्राप, शिव का अँगूठा, और एक नया न",
     "comments_count": 0,
-    "like_count": 6,
+    "like_count": 7,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/Dgh2Z4CKGy1/",
@@ -878,13 +937,13 @@
      "views": [
       [
        "",
-       206
+       207
       ]
      ],
      "reach": [
       [
        "",
-       183
+       184
       ]
      ],
      "saved": [
@@ -902,19 +961,19 @@
      "total_interactions": [
       [
        "",
-       7
+       8
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       14348
+       14332
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       2668892
+       2680174
       ]
      ]
     }
@@ -923,7 +982,7 @@
     "id": "17932945413179945",
     "caption": "जंगल में रावण को मिली अपनी रानी, और साथ में एक शक्तिशाली भाला। 🔥\nमेघनाद का नाम क",
     "comments_count": 0,
-    "like_count": 2,
+    "like_count": 3,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/DgfS028R6iv/",
@@ -932,13 +991,13 @@
      "views": [
       [
        "",
-       143
+       144
       ]
      ],
      "reach": [
       [
        "",
-       130
+       131
       ]
      ],
      "saved": [
@@ -956,19 +1015,19 @@
      "total_interactions": [
       [
        "",
-       2
+       3
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       9760
+       9844
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1278603
+       1299531
       ]
      ]
     }
@@ -1293,60 +1352,6 @@
       [
        "",
        1737163
-      ]
-     ]
-    }
-   },
-   {
-    "id": "18668122471032279",
-    "caption": "हनुमान जी आज भी जीवित हैं, किसके वरदान से? 🚩\n\nअशोक वाटिका का एक आँसू, सीता माँ क",
-    "comments_count": 1,
-    "like_count": 16,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/DgFnp14osPG/",
-    "timestamp": "2026-11-23T14:45:11+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       160
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       129
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       0
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       1
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       20
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       18624
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       2495663
       ]
      ]
     }
