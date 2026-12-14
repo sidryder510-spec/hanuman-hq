@@ -21,6 +21,17 @@ Source: Claude Doc "Traction plan: YugYogii, AMM and Mira Noir" (13 Dec). Where 
 6. **Sid only:** share the YugYogii Page once in his own WhatsApp and Facebook groups.
 Every new reel still gets Sid's OK before it posts. Published and scheduled posts are never touched.
 
+## Stand-out hook rules (test from 14 Dec 2026, Sid: "Make all the content stand out make it break through")
+Found by the stand-out task (log: teams/yugyogii/ROLE_LOG_stand-out-2026-12-14.md). These are a test, judged at the Fri 18 Dec follower check and 48 h after each post.
+1. **Hook = one of three kinds, on screen and moving at frame 0:** (a) a question about something viewers do themselves ("शनि देव पर तेल क्यों चढ़ता है?"),
+   (b) a hidden fact or paradox about a figure they know ("ब्रह्मचारी हनुमान जी का पुत्र कैसे हुआ?"), (c) a temple mystery or rule. A plain "the story of X" opening is not used.
+2. **Answer tease by ~3-5 s** that opens a second question ("इसकी असली वजह हनुमान जी से जुड़ी है", "वो पिता से युद्ध करने क्यों खड़ा हुआ?").
+3. **Comment CTA = numbered choice or opinion** ("1 हाँ 2 नहीं", "सही किया या नहीं?"), in the last line and the first comment. Never "like and share".
+4. **Cover = the hook question in 2-4 words + one answer-tease pill**, both inside the centre 1:1 (y 420-1500). No "भाग N".
+5. **Facebook Reels are 90 s at most.** Long-arm reels for E3 now aim at 80-90 s (a longer one falls back to a plain Page video, which got 0 Reels plays 12-14 Dec).
+6. **Source honesty:** a folk story says "लोक कथा" or "मान्यता" on screen; no boon or result is promised to viewers.
+7. Emoji: one 🚩 in a caption's first line and one 🙏 on the follow line, no more.
+
 ## Sid's rules (change only with Sid's yes)
 - Structure: hook question(s) → build → curiosity cut → final punch.
 - Topics tied to Hindu calendar days and festivals, or current trends that fit the channel. Facts must be accurate and respectful; cite the scripture or source; never invent shlokas or stories.
