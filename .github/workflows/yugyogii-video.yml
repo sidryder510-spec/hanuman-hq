@@ -40,15 +40,10 @@ jobs:
         if: inputs.episode == 'diag'
         run: |
           pip install --quiet "kaggle>=1.8.0" six
-          for k in yy-gpu-check yy-gpu-probe mira-free-test yugyogi-zimage yy-video-style-test-vv1; do
-            echo "== status $k"; kaggle kernels status "sidbhatt27/$k" || true
-          done
-          echo "== tiny CPU test push"
-          d=$(mktemp -d); printf 'print("cpu ok")\n' > $d/cpu.py
-          printf '{"id":"sidbhatt27/yy-cpu-check","title":"yy-cpu-check","code_file":"cpu.py","language":"python","kernel_type":"script","is_private":"true","enable_gpu":"false","enable_internet":"false"}' > $d/kernel-metadata.json
-          kaggle kernels push -p $d || true
-          for i in $(seq 1 8); do sleep 30; echo "$(date -u +%H:%M:%S) $(kaggle kernels status sidbhatt27/yy-cpu-check 2>&1)"; done
-          echo "== kernel output of gpu-probe"; mkdir -p o; kaggle kernels output sidbhatt27/yy-gpu-probe -p o 2>&1 | tail -3; tail -c 1500 o/*.log 2>/dev/null || true
+          echo "== remove my two test jobs (yy-gpu-check, yy-cpu-check) only"
+          for k in yy-gpu-check yy-cpu-check; do kaggle kernels delete -y "sidbhatt27/$k" 2>&1 || true; done
+          echo "== clip job still queued?"; kaggle kernels status sidbhatt27/yy-video-style-test-vv1 || true
+          echo "== my kernels now"; kaggle kernels list --mine 2>&1 | head -20 || true
           exit 1   # stop here on purpose
       - name: Pick episode
         id: ep
