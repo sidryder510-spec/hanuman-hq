@@ -67,6 +67,9 @@ def main(episode: str, only: str = "", dry_run: bool = False):
         frames = 4 * round(min(c.get("seconds", 4), 4) * FPS / 4) + 1  # Wan wants 4k+1 frames; 4 s max, like Kaggle
         jobs.append({"name": f"{stem}.mp4", "image": still.read_bytes(), "prompt": c["prompt"], "frames": frames,
                      "seed": zlib.crc32(stem.encode()) % 10**6})
+    order = [x for x in only.split(",") if x]
+    if order:  # make clips in the order given, so the most important ones finish first if the credit runs out
+        jobs.sort(key=lambda j: order.index(j["name"][:-4]))
     if not jobs:
         print("nothing to make: every clip exists"); return
     print(f"{len(jobs)} clips to make: {', '.join(j['name'] for j in jobs)}")
