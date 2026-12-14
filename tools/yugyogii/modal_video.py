@@ -5,7 +5,7 @@
 
 Same clips.json and model settings as kaggle_video.py; clips land in <episode>/videos/<still>.mp4.
 Needs MODAL_TOKEN_ID / MODAL_TOKEN_SECRET. Runs on Modal's free monthly credit; Sid keeps the workspace spend
-limit at $0 so nothing is ever charged. One GPU container, hard 40-minute cap per run. Never posts anything.
+limit at $0 (or, with no card, Modal's own $1 cap) so nothing is ever charged. One GPU container, hard 40-minute cap per run. Never posts anything.
 """
 import json, pathlib, time, zlib
 
@@ -26,7 +26,7 @@ app = modal.App("yy-clips-styletest", image=image)
 
 
 @app.function(gpu="L40S", timeout=40 * 60)  # 48 GB: whole model on the GPU, no offload. ~$2/h, so a capped run costs under $1.40
-def make(jobs: list) -> dict:
+def make(jobs: list):  # yields each clip as soon as it is made, so a run cut short by the credit cap keeps what it finished
     import io, tempfile
     import torch
     from PIL import Image
@@ -38,7 +38,6 @@ def make(jobs: list) -> dict:
     pipe = WanImageToVideoPipeline.from_pretrained(MID, vae=vae, torch_dtype=torch.bfloat16).to("cuda")
     pipe.vae.enable_tiling()
     print("model loaded", round(time.time() - t0), "s", flush=True)
-    out = {}
     for j in jobs:
         t1 = time.time()
         img = Image.open(io.BytesIO(j["image"])).convert("RGB").resize((W, H))
@@ -47,9 +46,8 @@ def make(jobs: list) -> dict:
                       num_inference_steps=STEPS, guidance_scale=GUIDANCE, generator=g).frames[0]
         p = tempfile.mktemp(suffix=".mp4")
         export_to_video(frames, p, fps=FPS)
-        out[j["name"]] = pathlib.Path(p).read_bytes()
         print("done", j["name"], round(time.time() - t1), "s", flush=True)
-    return out
+        yield j["name"], pathlib.Path(p).read_bytes()
 
 
 @app.local_entrypoint()
@@ -74,10 +72,13 @@ def main(episode: str, only: str = "", dry_run: bool = False):
     print(f"{len(jobs)} clips to make: {', '.join(j['name'] for j in jobs)}")
     if dry_run:
         return
-    got = make.remote(jobs)
+    got = set()
+    try:
+        for name, data in make.remote_gen(jobs):
+            (out_dir / name).write_bytes(data); got.add(name); print("saved", name, flush=True)
+    except Exception as e:  # e.g. the free credit ran out mid-run: keep the clips already saved
+        print("run stopped early:", repr(e)[:300], flush=True)
     missing = [j["name"] for j in jobs if j["name"] not in got]
-    for name, data in got.items():
-        (out_dir / name).write_bytes(data)
     with open(out_dir / "PROVENANCE.md", "a") as f:
         f.write(f"\n## Modal run {time.strftime('%Y-%m-%d')} (Wan 2.2 TI2V-5B, diffusers, {STEPS} steps, guidance {GUIDANCE}, {W}x{H}, {FPS} fps, L40S)\n")
         for j in jobs:
