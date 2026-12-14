@@ -384,8 +384,8 @@ const Thumb = () => (
     <svg width={W} height={H} style={{position: 'absolute'}}>
       <Defs />
       <Aura cx={600} cy={FLOOR - 560} r={380} o={0.85} />
-      <g transform={`translate(620 ${FLOOR - 10 - 545 * 1.08})`}><Halo r={155} t={0.5} /></g>
-      <g transform={`translate(620 ${FLOOR - 10}) scale(1.08)`}><Shadow><Hanuman t={0.3} folded={1} /></Shadow></g>
+      <g transform={`translate(620 ${FLOOR - 10 - 545 * 0.96})`}><Halo r={155} t={0.5} /></g>
+      <g transform={`translate(620 ${FLOOR - 10}) scale(0.96)`}><Shadow><Hanuman t={0.3} folded={1} /></Shadow></g>
       <g transform="translate(270 1000) scale(0.8)"><Book glow={1} /></g>
       <g transform="translate(270 1000) translate(140 0)"><Waves2 t={0.2} /></g>
     </svg>
