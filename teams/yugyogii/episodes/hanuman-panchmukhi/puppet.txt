@@ -1,2 +1,2 @@
 hpanch
-# render 1: Panchmukhi standalone, voice 42.8 s
+# render 2: five faces in an arc, cover shows all five, cleaner lamps-out scene
