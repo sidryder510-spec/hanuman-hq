@@ -17,4 +17,4 @@ Run by the "Put the traction plan into action on all three channels" task (Sid, 
 
 **6. Editor.** Render 1 (8cea996, 43.2 s): hook moves at frame 0, cover text inside the centre band. Fix: at Agastya's question the third pill and the middle medallion sat on the sun; now one pill "पराक्रम · बुद्धि · धैर्य" and the three medallions in a column on the left. Render 2 (e3d5fda, 43.2 s): fixed, the qualities sit in one pill and the medallions are clear of the sun. Pass for Sid's review.
 
-**7. Publisher.** PUBLISH_PACK.md written. Nothing queued until Sid's OK.
+**7. Publisher.** PUBLISH_PACK.md written. Nothing queued until Sid's OK. 14 Dec 09:06 IST: Sid said "Post both"; queued for Tue 15 Dec 07:30 IST on YouTube (Buffer 6b1f642c5f81751efe474299), Instagram and Facebook (meta_queue hanuman-06), thumbs.json added; yugyogii-slot-keeper starts the poster at the slot.

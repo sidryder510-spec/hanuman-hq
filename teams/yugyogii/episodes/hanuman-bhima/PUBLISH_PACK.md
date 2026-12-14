@@ -1,4 +1,5 @@
-# भीम और बूढ़े वानर की पूँछ — posting pack (first reel of the 14 Dec traction plan). NOT queued: waits for Sid's OK on the video.
+# भीम और बूढ़े वानर की पूँछ — posting pack (first reel of the 14 Dec traction plan). QUEUED: Sid approved 14 Dec 09:05 IST ("Post both").
+Queued Mon 14 Dec 19:30 IST: YouTube via Buffer (post 6b1f642b5f81751efe474298, AI flag on); IG + FB via meta_queue.json id hanuman-bhima; thumbs.json entry for YT thumbnail + first comment (pin it in Studio). Slot keeper dispatches the poster at the slot.
 Slot asked for: Mon 14 Dec 2026, 19:30 IST (2026-12-14T14:00:00Z). YouTube Short + IG/FB Reel (FB cross-post on).
 Format: no part number anywhere up front (plan item 2). Cover pill "हनुमान: अनसुनी कथाएँ"; end pill "फ़ॉलो कीजिए". Long arm of the length test (~95 s, plan item 3). Charon, one request.
 

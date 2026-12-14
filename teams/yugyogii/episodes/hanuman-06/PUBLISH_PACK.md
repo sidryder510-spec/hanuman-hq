@@ -1,4 +1,5 @@
-# सूर्य रुकते नहीं, फिर पढ़ाई कैसे हुई? — posting pack (Hanuman series, follows Part 5's promise). NOT queued: waits for Sid's OK on the video.
+# सूर्य रुकते नहीं, फिर पढ़ाई कैसे हुई? — posting pack (Hanuman series, follows Part 5's promise). QUEUED: Sid approved 14 Dec 09:05 IST ("Post both").
+Queued Tue 15 Dec 07:30 IST: YouTube via Buffer (post 6b1f642c5f81751efe474299, AI flag on); IG + FB via meta_queue.json id hanuman-06; thumbs.json entry for YT thumbnail + first comment (pin it in Studio). Slot keeper dispatches the poster at the slot.
 Slot asked for: Tue 15 Dec 2026, 07:30 IST (2026-12-15T02:00:00Z). Part 5's caption promised the next part "tomorrow"; this keeps that promise one day late only if Sid's OK comes after the slot. YouTube Short + IG/FB Reel (FB cross-post on).
 Format: no part number up front (plan item 2). Cover pill "हनुमान: अनसुनी कथाएँ". Short arm of the length test (~43 s). Charon, one request, re-paced from the saved take (gap 0.8 s).
 

@@ -1,0 +1,28 @@
+name: YugYogii slot keeper (starts the poster at each slot)
+
+# GitHub's cron for yugyogii-meta fires only about twice a day, so this job waits for each queued slot in
+# teams/yugyogii/meta_queue.json and dispatches yugyogii-meta at the slot, then yugyogii-thumbs twice after it.
+# It posts nothing itself. It hands over to a new run before the 6 h job limit while slots remain.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["teams/yugyogii/meta_queue.json", "tools/yugyogii/slot_keeper.py"]
+  schedule:
+    - cron: "17 */3 * * *"  # backup start if the chain ever stops; exits at once when nothing is queued
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency: {group: yugyogii-slot-keeper, cancel-in-progress: false}
+
+jobs:
+  keep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u tools/yugyogii/slot_keeper.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
