@@ -1,0 +1,64 @@
+{
+ "id": "hanuman-chiranjeevi",
+ "title": "हनुमान जी आज भी जीवित क्यों माने जाते हैं?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.6,
+ "max_total_s": 52.0,
+ "length_arm": "short (42-50 s), standalone hook test (Fri 18 Dec 07:30)",
+ "sources": "Valmiki Ramayana, Uttara Kanda 39.15-19 (sanskritdocuments.org mirror numbering, read 14 Dec 2026; Gita Press numbering may differ by one sarga). Context: after the coronation the monkey, bear and rakshasa allies take leave (sargas 39-40). 39.15 'sneho me paramo rajan tvayi nityam pratishthitah': Hanuman, my highest love rests always in you; 39.16 'yavad rama-katham vira shroshye 'ham prthivitale, tavac charire vatsyantu mama prana na samshayah': as long as I hear Rama's story on earth, may my life stay in this body; 39.17: Rama rises from his seat and embraces him; 39.18 'evam etat kapishreshtha bhavita ... loka hi yavat sthasyanti tavat sthasyati me katha': it will be so; as long as the worlds last my story will last; 39.19 'charishyati katha yaval lokan esha hi mamika, tavac charire vatsyanti pranas tava': as long as my story goes on in the worlds, your life will stay in your body. Line 8 is the popular belief that follows from it, said as a belief. Line 9 is the channel's own lesson.",
+ "lesson_applied": "Traction plan 14 Dec: 'why' hook on a belief viewers already hold, second open loop by ~3 s (what he asked for), comment CTA that ties to the story itself.",
+ "lines": [
+  {
+   "src": "-",
+   "text": "हनुमान जी आज भी जीवित क्यों माने जाते हैं?"
+  },
+  {
+   "src": "-",
+   "text": "और ये वरदान, उन्होंने क्या माँगकर पाया?"
+  },
+  {
+   "src": "V Uttara 39",
+   "text": "वाल्मीकि रामायण के उत्तर कांड में, राज्याभिषेक के बाद, सब वानर श्रीराम से विदा ले रहे थे।"
+  },
+  {
+   "src": "V Uttara 39.15",
+   "text": "तब हनुमान जी बोले, हे राजन, मेरा प्रेम सदा आप में ही रहे।"
+  },
+  {
+   "src": "V Uttara 39.16",
+   "text": "और जब तक धरती पर राम कथा सुनता रहूँ, तब तक मेरे प्राण इस शरीर में रहें।"
+  },
+  {
+   "src": "V Uttara 39.17",
+   "text": "श्रीराम आसन से उठे, और हनुमान जी को गले लगा लिया।"
+  },
+  {
+   "src": "V Uttara 39.18",
+   "text": "बोले, ऐसा ही होगा। जब तक लोक रहेंगे, तब तक मेरी कथा रहेगी।"
+  },
+  {
+   "src": "V Uttara 39.19",
+   "text": "और जब तक मेरी कथा चलेगी, तब तक तुम्हारे प्राण रहेंगे।"
+  },
+  {
+   "src": "-",
+   "text": "इसीलिए मान्यता है, जहाँ राम कथा होती है, वहाँ हनुमान जी आते हैं।"
+  },
+  {
+   "src": "-",
+   "text": "हमारी सीख: हनुमान जी ने अमरता नहीं, राम कथा माँगी।"
+  },
+  {
+   "src": "-",
+   "text": "ये कथा सुनी, तो कमेंट में लिखिए, जय श्रीराम।"
+  },
+  {
+   "src": "-",
+   "text": "ॐ हं हनुमते नमः।"
+  }
+ ]
+}

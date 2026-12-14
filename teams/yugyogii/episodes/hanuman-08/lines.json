@@ -1,0 +1,64 @@
+{
+ "id": "hanuman-08",
+ "title": "दोस्ती के लिए आग के फेरे क्यों?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.6,
+ "max_total_s": 52.0,
+ "length_arm": "short (42-46 s), length test E3; Part 7 was the long arm",
+ "sources": "Valmiki Ramayana, Kishkindha Kanda 5 (valmikiramayan.net, read 14 Dec 2026). 4.5.11: Sugriva extends his arm, 'if you want my friendship, here is my hand'; 4.5.12-13a: Rama clasps it and embraces him; 4.5.13b-15a: Hanuman drops the mendicant guise, kindles fire by rubbing two sticks (arani), worships it and places it between Rama and Sugriva; 4.5.15b-16a: the two circle the fire and enter the pact of friendship; 4.5.17b-18a: Sugriva: 'our joys and sorrows are the same from now'; 4.5.25b-26a: Rama vows to kill Vali; 4.5.31: at that moment the left eyes of Sita, Vali and Ravana throb (commentary: a sign of what the friendship will bring). 'अग्नि को साक्षी मानकर' is the traditional phrasing of this rite; the text itself says they circled the fire and made the pact. Line 7's 'as if fate were about to change' follows the commentary's reading of the sign. Line 8 is the channel's own lesson. Line 9 is the cliffhanger: why Sugriva feared his own brother Vali (Kishkindha 9-10), answered by Part 9. Script NOT yet approved by Sid: shown with the render.",
+ "lesson_applied": "Traction plan 14 Dec: question hook + second open loop by ~3 s, no part number up front, short arm (Part 7 was long), answers Part 7's cliffhanger exactly, takeaway then cliffhanger.",
+ "lines": [
+  {
+   "src": "-",
+   "text": "दोस्ती के लिए, राम और सुग्रीव ने आग के फेरे क्यों लिए?"
+  },
+  {
+   "src": "-",
+   "text": "और उसी पल, तीन लोगों की बाईं आँख क्यों फड़की?"
+  },
+  {
+   "src": "V Kishk 5.11",
+   "text": "वाल्मीकि रामायण में, सुग्रीव ने हाथ बढ़ाया, मित्रता चाहिए, तो ये मेरा हाथ।"
+  },
+  {
+   "src": "V Kishk 5.13-15",
+   "text": "तब हनुमान जी ने दो लकड़ियाँ रगड़कर आग जलाई, और उसे दोनों के बीच रख दिया।"
+  },
+  {
+   "src": "V Kishk 5.15-16",
+   "text": "दोनों ने अग्नि को साक्षी मानकर, उसकी परिक्रमा की, और मित्र बन गए।"
+  },
+  {
+   "src": "V Kishk 5.17-18",
+   "text": "सुग्रीव बोले, आज से हमारे सुख और दुख एक हैं।"
+  },
+  {
+   "src": "V Kishk 5.25-26",
+   "text": "और श्रीराम ने वचन दिया, बाली का अंत मैं करूँगा।"
+  },
+  {
+   "src": "V Kishk 5.31",
+   "text": "ठीक उसी पल, सीता, बाली और रावण, तीनों की बाईं आँख फड़की, जैसे भाग्य बदलने वाला हो।"
+  },
+  {
+   "src": "-",
+   "text": "हमारी सीख: सच्चा मित्र, सुख ही नहीं, दुख भी बाँटता है।"
+  },
+  {
+   "src": "V Kishk 9",
+   "text": "पर सुग्रीव अपने ही भाई बाली से इतना डरते क्यों थे?"
+  },
+  {
+   "src": "-",
+   "text": "कमेंट में लिखिए, जय श्रीराम।"
+  },
+  {
+   "src": "-",
+   "text": "ॐ हं हनुमते नमः।"
+  }
+ ]
+}
