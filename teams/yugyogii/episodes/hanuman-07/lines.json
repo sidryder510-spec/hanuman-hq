@@ -1,0 +1,88 @@
+{
+ "id": "hanuman-07",
+ "title": "पहली मुलाकात में राम ने क्या पकड़ा?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 88.0,
+ "length_arm": "long (80-88 s; Facebook Reels cap 90 s), length test E3; Part 6 was the short arm",
+ "sources": "Valmiki Ramayana, Kishkindha Kanda 2-4 (valmikiramayan.net, read 14 Dec 2026). 4.2.1/2.3: Sugriva sees the two armed brothers and is frightened; 4.2.6/2.21: he suspects Vali sent them; 4.2.24-28: he sends Hanuman to find out; 4.3.2 'kapi rupam parityajya ... bhikshu rupam tato bheje': Hanuman takes a mendicant's form; he praises them and asks who they are; 4.3.22: he names himself Sugriva's minister, son of the wind god; 4.3.28 (three Vedas), 4.3.29 'nunam vyakaranam krtsnam anena bahudha shrutam, bahu vyaharatanena na kinchid apashabditam', 4.3.30 (no fault in face, eyes, brows), 4.3.33 (even an enemy with raised sword is won over): Rama to Lakshmana. Note: valmikiramayan.net marks 3.28-35 as present in the Eastern and Gorakhpur (Gita Press) texts and absent from the Baroda critical edition, which ends the sarga at 3.27. 4.4.34: Hanuman drops the disguise and carries both on his back to Sugriva. Line 13 links to Part 6 (grammar from the Sun, Uttara 36.42). Line 15 is the channel's own lesson. Line 16 is the cliffhanger: the fire-witness friendship (Kishkindha 5), answered by Part 8. Script NOT yet approved by Sid: shown with the render.",
+ "lesson_applied": "Traction plan 14 Dec: question hook + second open loop (disguise), no part number up front, long arm (Part 6 was short), takeaway then cliffhanger the next part answers exactly.",
+ "lines": [
+  {
+   "src": "-",
+   "text": "पहली ही मुलाकात में, श्रीराम ने हनुमान जी की कौन सी बात पकड़ ली?"
+  },
+  {
+   "src": "-",
+   "text": "और हनुमान जी उनसे मिलने भेस बदलकर क्यों गए?"
+  },
+  {
+   "src": "V Kishk 2.1",
+   "text": "वाल्मीकि रामायण के किष्किंधा कांड में, सुग्रीव ने दो धनुर्धारी वीरों को आते देखा, और डर गए।"
+  },
+  {
+   "src": "V Kishk 2.21",
+   "text": "उन्हें लगा, ये बाली के भेजे हुए हैं।"
+  },
+  {
+   "src": "V Kishk 2.24",
+   "text": "तो अपने मंत्री हनुमान जी को भेजा, जाकर पता लगाओ, ये कौन हैं।"
+  },
+  {
+   "src": "V Kishk 3.2",
+   "text": "हनुमान जी ने वानर रूप छोड़ा, और एक भिक्षु का रूप धर लिया।"
+  },
+  {
+   "src": "V Kishk 3",
+   "text": "आदर से दोनों भाइयों की प्रशंसा की, और पूछा, आप कौन हैं?"
+  },
+  {
+   "src": "V Kishk 3.22",
+   "text": "फिर बताया, मैं पवनपुत्र हनुमान हूँ, वानरराज सुग्रीव का मंत्री।"
+  },
+  {
+   "src": "V Kishk 3.28",
+   "text": "श्रीराम ने लक्ष्मण से कहा, जिसने तीनों वेद न पढ़े हों, वो ऐसे नहीं बोल सकता।"
+  },
+  {
+   "src": "V Kishk 3.29",
+   "text": "निश्चय ही इसने पूरा व्याकरण पढ़ा है। इतना बोला, पर एक भी शब्द गलत नहीं।"
+  },
+  {
+   "src": "V Kishk 3.30",
+   "text": "न मुख पर, न आँखों में, न भौंहों पर, कहीं कोई दोष नहीं।"
+  },
+  {
+   "src": "V Kishk 3.33",
+   "text": "ऐसी वाणी सुनकर, तलवार उठाए शत्रु का मन भी बदल जाए।"
+  },
+  {
+   "src": "-",
+   "text": "याद है, सूर्य से सीखा व्याकरण? उसकी पहली परीक्षा यहीं हुई।"
+  },
+  {
+   "src": "V Kishk 4.34",
+   "text": "फिर हनुमान जी ने भिक्षु का रूप छोड़ा, और दोनों वीरों को पीठ पर बिठाकर, सुग्रीव के पास ले चले।"
+  },
+  {
+   "src": "-",
+   "text": "हमारी सीख: पहली मुलाकात में, आपकी वाणी ही आपका परिचय है।"
+  },
+  {
+   "src": "V Kishk 5",
+   "text": "पर राम और सुग्रीव की मित्रता, किसको साक्षी मानकर हुई?"
+  },
+  {
+   "src": "-",
+   "text": "कमेंट में लिखिए, जय श्रीराम।"
+  },
+  {
+   "src": "-",
+   "text": "ॐ हं हनुमते नमः।"
+  }
+ ]
+}

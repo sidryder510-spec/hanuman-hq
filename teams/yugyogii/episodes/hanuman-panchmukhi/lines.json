@@ -1,0 +1,64 @@
+{
+ "id": "hanuman-panchmukhi",
+ "title": "हनुमान जी के पाँच मुख क्यों?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.6,
+ "max_total_s": 52.0,
+ "length_arm": "standalone hook test (~46 s)",
+ "sources": "Not in Valmiki Ramayana. Ahiravana episode from regional Ramayana retellings; the five-faced form is described in the Tantric Hanumat Rahasyam (Panchamukha Hanumat Kavacham). Wikipedia 'Panchamukha' (read 14 Dec 2026): Ahiravana carried Rama and Lakshmana to Patala to offer them; Hanuman killed him by putting out five lamps at once, taking five faces: Hanuman east, Narasimha south, Garuda west, Varaha north, Hayagriva upward. Line 3 says aloud that it is not Valmiki. Line 10 is the channel's own lesson. Script NOT yet approved by Sid: shown with the render.",
+ "lesson_applied": "Stand-out test 14 Dec: hidden 'why' about a known form (outlier pattern b), second open loop on line 2, viewer-own-life comment question at the end; companion to the Makardhwaj reel (same Ahiravana episode) a day later.",
+ "lines": [
+  {
+   "src": "-",
+   "text": "हनुमान जी के पाँच मुख क्यों हैं?"
+  },
+  {
+   "src": "-",
+   "text": "और पाँचों मुख एक साथ क्यों प्रकट हुए?"
+  },
+  {
+   "src": "-",
+   "text": "ये कथा वाल्मीकि रामायण में नहीं, लोक परंपरा में मिलती है।"
+  },
+  {
+   "src": "F",
+   "text": "पाताल का राजा अहिरावण, राम और लक्ष्मण को उठा ले गया।"
+  },
+  {
+   "src": "F",
+   "text": "उसके प्राण पाँच दीपकों में थे, जो पाँच दिशाओं में जल रहे थे।"
+  },
+  {
+   "src": "F",
+   "text": "पाँचों एक साथ बुझें, तभी उसका अंत हो सकता था।"
+  },
+  {
+   "src": "F",
+   "text": "तब हनुमान जी ने पाँच मुख धारण किए।"
+  },
+  {
+   "src": "F",
+   "text": "पूर्व में हनुमान, दक्षिण में नरसिंह, पश्चिम में गरुड़, उत्तर में वराह, और ऊपर हयग्रीव।"
+  },
+  {
+   "src": "F",
+   "text": "एक ही पल में, पाँचों दीपक बुझ गए, और अहिरावण का अंत हुआ।"
+  },
+  {
+   "src": "-",
+   "text": "हमारी सीख: संकट हर दिशा से आए, तो सामना भी हर दिशा से।"
+  },
+  {
+   "src": "-",
+   "text": "आपके घर में पंचमुखी हनुमान जी हैं? कमेंट में लिखिए।"
+  },
+  {
+   "src": "-",
+   "text": "ॐ हं हनुमते नमः।"
+  }
+ ]
+}
