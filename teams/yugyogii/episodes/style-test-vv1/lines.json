@@ -1,0 +1,26 @@
+{
+ "id": "style-test-vv1",
+ "title": "Style test: Vedas to Vikings look (not for posting)",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "gap_s": 0.6,
+ "max_total_s": 24.0,
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "sources": "Valmiki Ramayana, Sundara Kanda sarga 1: 5-1-8 (anjali to Surya, Mahendra/Indra, Pavana, Svayambhu), 5-1-11 (pressed the mountain with hands and feet), 5-1-12 (the mountain shook for a moment and all the blossoms fell). Checked 14 Dec 2026 on valmikiramayan.net. Style test only, never posted.",
+ "lines": [
+  {
+   "src": "5-1",
+   "text": "सौ योजन का समुद्र, और उस पार माता सीता।"
+  },
+  {
+   "src": "5-1-8",
+   "text": "महेन्द्र पर्वत पर हनुमान जी ने सूर्य, इन्द्र, पवन और ब्रह्मा को हाथ जोड़कर प्रणाम किया।"
+  },
+  {
+   "src": "5-1-11,12",
+   "text": "फिर हाथों और पैरों से पर्वत को दबाया, पर्वत काँप उठा, और पेड़ों के सारे फूल झड़ गए।"
+  }
+ ]
+}
