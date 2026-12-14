@@ -18,7 +18,7 @@ const BEATS = [
   {t: L[2], e: nx(2), pills: [['व्याकरण सीखने', L[2]], ['मुख सूर्य की ओर', L[2] + 1.6]], cap: ['To learn grammar, he set out ', {k: 'facing the sun'}, '.']},
   {t: L[3], e: nx(3), pills: [['पीठ आगे', L[3]], ['उदयाचल से अस्ताचल', L[3] + 1.8]], cap: ['Walking backward, ', {k: 'from the rising to the setting mountain'}, '.']},
   {t: L[4], e: nx(4), pills: [['महान ग्रंथ', L[4]]], cap: ['Holding ', {k: 'a great book'}, ' in his hands.']},
-  {t: L[5], e: nx(5), pills: [['पराक्रम', L[5] + 1.6], ['बुद्धि', L[5] + 2.4], ['धैर्य', L[5] + 3.2]], cap: ['Agastya asks: who is greater than Hanuman in ', {k: 'valour, wisdom and steadiness'}, '?']},
+  {t: L[5], e: nx(5), pills: [['पराक्रम · बुद्धि · धैर्य', L[5] + 1.6]], cap: ['Agastya asks: who is greater than Hanuman in ', {k: 'valour, wisdom and steadiness'}, '?']},
   {t: L[6], e: nx(6), pills: [['हमारी सीख', L[6]], ['गुरु के साथ चलो', L[6] + 1.6]], cap: ['Our lesson: the teacher does not stop, ', {k: 'so the student walks with him'}, '.']},
   {t: L[7], e: nx(7), pills: [['कमेंट कीजिए', L[7]]], cap: ['Comment ', {k: 'Jai Bajrangbali'}, '.']},
   {t: L[8], e: DUR + 1, pills: [['ॐ हं हनुमते नमः', L[8]], ['फ़ॉलो कीजिए', L[8] + 0.8]], cap: [{k: 'Om Ham Hanumate Namah'}]},
@@ -262,9 +262,9 @@ const Short = () => {
             </g>
             <g transform={`translate(${hx - 20} ${FLOOR - 300}) scale(${0.55 + 0.15 * bookA})`} opacity={bookA}><Book glow={0.5 + 0.3 * qA} /></g>
             <g opacity={qA}>
-              <g transform="translate(220 620) scale(0.75)" opacity={ramp(t, L[5] + 1.6, L[5] + 2.0)}><Boon kind="mace" glow={0.5} /></g>
-              <g transform="translate(540 520) scale(0.75)" opacity={ramp(t, L[5] + 2.4, L[5] + 2.8)}><Boon kind="lotus" glow={0.5} /></g>
-              <g transform="translate(860 620) scale(0.75)" opacity={ramp(t, L[5] + 3.2, L[5] + 3.6)}><Boon kind="q" glow={0.5} /></g>
+              <g transform="translate(220 660) scale(0.7)" opacity={ramp(t, L[5] + 1.6, L[5] + 2.0)}><Boon kind="mace" glow={0.5} /></g>
+              <g transform="translate(220 860) scale(0.7)" opacity={ramp(t, L[5] + 2.4, L[5] + 2.8)}><Boon kind="lotus" glow={0.5} /></g>
+              <g transform="translate(220 1060) scale(0.7)" opacity={ramp(t, L[5] + 3.2, L[5] + 3.6)}><Boon kind="q" glow={0.5} /></g>
             </g>
           </g>
           {/* 7-8 finale */}
