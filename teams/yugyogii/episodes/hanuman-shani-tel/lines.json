@@ -1,0 +1,52 @@
+{
+ "id": "hanuman-shani-tel",
+ "title": "शनि देव पर तेल क्यों चढ़ता है?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.8,
+ "max_total_s": 46.0,
+ "length_arm": "short",
+ "sources": "Lok katha (folk tradition), not Valmiki: Ravana held Shani captive in Lanka; Hanuman, in Lanka searching for Sita, freed him; Shani promised that those who worship Hanuman would not suffer his harsh effects. Versions differ on details (some have Hanuman soothe Shani's wounds with oil, some tie the oil to a different episode). Read 14 Dec 2026: Patrika 'lord-hanuman-worship-on-saturday' (Ravana captive, Lanka, promise about Saturday worship) and inkl/MyLifeXP 'what hanuman did that changed shani dev forever' (wounds, mustard oil, promise). Script says 'लोक कथा' on line 3 and 'मान्यता' on line 8; caption says versions differ. Line 9 is the channel's own lesson. No remedy or result is promised. Script NOT yet approved by Sid: shown with the render.",
+ "lesson_applied": "Stand-out test 14 Dec: practice question about something viewers already do (outlier pattern a), quick answer tease by ~5 s that opens a second question (Sabarimala outlier, 2.24M on a 12.8K channel), no part number, short arm.",
+ "lines": [
+  {
+   "src": "-",
+   "text": "शनि देव पर तेल क्यों चढ़ता है?"
+  },
+  {
+   "src": "-",
+   "text": "इसकी असली वजह हनुमान जी से जुड़ी है।"
+  },
+  {
+   "src": "lok",
+   "text": "लोक कथा के अनुसार, रावण ने शनि देव को लंका में बंदी बना रखा था।"
+  },
+  {
+   "src": "lok",
+   "text": "सीता जी को खोजते हुए हनुमान जी लंका पहुँचे, और शनि देव को मुक्त किया।"
+  },
+  {
+   "src": "lok",
+   "text": "उनके घावों पर हनुमान जी ने तेल लगाया, और पीड़ा शांत हुई।"
+  },
+  {
+   "src": "lok",
+   "text": "शनि देव ने वचन दिया: जो हनुमान जी को भजेगा, उसे मैं कष्ट नहीं दूँगा।"
+  },
+  {
+   "src": "lok",
+   "text": "इसीलिए मान्यता है: शनि देव को तेल, और शनिवार को हनुमान जी की पूजा।"
+  },
+  {
+   "src": "-",
+   "text": "हमारी सीख: किसी का दर्द कम करना भी पूजा है।"
+  },
+  {
+   "src": "-",
+   "text": "कमेंट में लिखिए, जय बजरंगबली।"
+  }
+ ]
+}

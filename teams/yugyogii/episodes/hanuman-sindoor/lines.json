@@ -1,0 +1,56 @@
+{
+ "id": "hanuman-sindoor",
+ "title": "हनुमान जी पर सिंदूर क्यों चढ़ता है?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.8,
+ "max_total_s": 46.0,
+ "length_arm": "short",
+ "sources": "Lok katha / popular tradition (no single scripture named): Hanuman sees Sita apply sindoor in her parting, asks why; she says it is for Shri Ram's long life; Hanuman covers his whole body in sindoor; Ram laughs and is pleased with his devotion. Read 14 Dec 2026: Aaj Tak 'why we offer sindoor to hanuman' (frames it as मान्यता, names no text). Script says 'मान्यता है' on line 3. The boon some versions add (troubles removed for those who offer sindoor) is left out: no result is promised. Line 9 is the channel's own lesson. Script NOT yet approved by Sid: shown with the render.",
+ "lesson_applied": "Stand-out test 14 Dec: practice question (outlier pattern a), answer tease by ~5 s naming Sita's answer as the hidden reason, no part number, short arm.",
+ "lines": [
+  {
+   "src": "-",
+   "text": "हनुमान जी पर सिंदूर क्यों चढ़ता है?"
+  },
+  {
+   "src": "-",
+   "text": "इसकी वजह है सीता जी का एक जवाब।"
+  },
+  {
+   "src": "lok",
+   "text": "मान्यता है, एक दिन हनुमान जी ने सीता जी को माँग में सिंदूर भरते देखा।"
+  },
+  {
+   "src": "lok",
+   "text": "उन्होंने पूछा, माता, ये सिंदूर क्यों?"
+  },
+  {
+   "src": "lok",
+   "text": "सीता जी बोलीं, इससे मेरे स्वामी श्रीराम की आयु लंबी होती है।"
+  },
+  {
+   "src": "lok",
+   "text": "हनुमान जी ने सोचा, ज़रा से सिंदूर से इतना लाभ, तो पूरे शरीर पर लगाऊँ तो?"
+  },
+  {
+   "src": "lok",
+   "text": "और उन्होंने पूरे शरीर पर सिंदूर लगा लिया। श्रीराम हँस पड़े, और उनकी भक्ति से प्रसन्न हुए।"
+  },
+  {
+   "src": "lok",
+   "text": "तभी से भक्त हनुमान जी को सिंदूर का चोला चढ़ाते हैं।"
+  },
+  {
+   "src": "-",
+   "text": "हमारी सीख: सच्चा प्रेम हिसाब नहीं लगाता।"
+  },
+  {
+   "src": "-",
+   "text": "कमेंट में लिखिए, जय बजरंगबली।"
+  }
+ ]
+}

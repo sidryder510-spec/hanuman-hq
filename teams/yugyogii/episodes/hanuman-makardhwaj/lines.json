@@ -1,0 +1,92 @@
+{
+ "id": "hanuman-makardhwaj",
+ "title": "ब्रह्मचारी हनुमान जी का पुत्र कैसे हुआ?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 90.0,
+ "length_arm": "long (80-90 s; Facebook Reels cap 90 s), length test E3",
+ "sources": "Not in Valmiki Ramayana; regional Ramayana retellings and folk tradition (Ahiravana/Patala episode). Wikipedia 'Makaradhwaja' (read 14 Dec 2026): after burning Lanka Hanuman cooled off in the sea; a drop of his sweat was swallowed by a makara; the child Makaradhwaja was raised by Ahiravana and made guard of Patala's gate; when Ahiravana carried Rama and Lakshmana to Patala, Makaradhwaja stopped Hanuman and said he was Hanuman's son; Hanuman said he was a lifelong celibate, then saw the birth in meditation; Makaradhwaja asked for his blessing but said he must fight, since he would not betray Ahiravana; Hanuman defeated him, tied him up and went on to kill Ahiravana and free Rama and Lakshmana. Line 3 says on screen and aloud that it is not Valmiki. Kingship of Patala is left out (Wikipedia does not support it). Line 18 is the channel's own lesson. Script NOT yet approved by Sid: shown with the render.",
+ "lesson_applied": "Stand-out test 14 Dec: hidden fact about a known figure with a built-in paradox (outlier pattern b; 'हनुमान जी का पुत्र कौन था?' 7.7M at 173 s), second open loop on line 2, comment question at the end (Sabarimala outlier), long arm kept to 80-90 s for Facebook Reels.",
+ "lines": [
+  {
+   "src": "-",
+   "text": "ब्रह्मचारी हनुमान जी का पुत्र कैसे हुआ?"
+  },
+  {
+   "src": "-",
+   "text": "और वो पुत्र अपने ही पिता से युद्ध करने क्यों खड़ा हुआ?"
+  },
+  {
+   "src": "-",
+   "text": "ये कथा वाल्मीकि रामायण में नहीं, रामायण की लोक कथाओं में मिलती है।"
+  },
+  {
+   "src": "lok",
+   "text": "लंका जलाने के बाद, हनुमान जी ने अपनी पूँछ की आग समुद्र में बुझाई।"
+  },
+  {
+   "src": "lok",
+   "text": "थकान से उनके पसीने की एक बूँद समुद्र में गिरी, और एक विशाल मकर ने उसे निगल लिया।"
+  },
+  {
+   "src": "lok",
+   "text": "उसी से एक बालक जन्मा, आधा वानर, आधा मकर। नाम पड़ा, मकरध्वज।"
+  },
+  {
+   "src": "lok",
+   "text": "पाताल के राजा अहिरावण ने उसे पाला, और अपने द्वार का रक्षक बना दिया।"
+  },
+  {
+   "src": "lok",
+   "text": "युद्ध के समय, अहिरावण राम और लक्ष्मण को उठाकर पाताल ले गया।"
+  },
+  {
+   "src": "lok",
+   "text": "हनुमान जी पीछे पहुँचे, तो द्वार पर एक बलवान योद्धा खड़ा था।"
+  },
+  {
+   "src": "lok",
+   "text": "उसने कहा, मैं हनुमान का पुत्र मकरध्वज हूँ।"
+  },
+  {
+   "src": "lok",
+   "text": "हनुमान जी चौंक गए। बोले, हनुमान तो मैं हूँ, पर मैं तो ब्रह्मचारी हूँ।"
+  },
+  {
+   "src": "lok",
+   "text": "उन्होंने ध्यान लगाया, तो पसीने की उस बूँद की पूरी कथा दिख गई।"
+  },
+  {
+   "src": "lok",
+   "text": "मकरध्वज ने पिता को प्रणाम किया, पर कहा, मेरा धर्म इस द्वार की रक्षा है।"
+  },
+  {
+   "src": "lok",
+   "text": "पिता हों या कोई और, युद्ध के बिना भीतर नहीं जाने दूँगा।"
+  },
+  {
+   "src": "lok",
+   "text": "दोनों में युद्ध हुआ। हनुमान जी ने उसे हराकर बाँध दिया।"
+  },
+  {
+   "src": "lok",
+   "text": "फिर भीतर जाकर अहिरावण का अंत किया, और राम-लक्ष्मण को मुक्त कराया।"
+  },
+  {
+   "src": "-",
+   "text": "हमारी सीख: अपना कर्तव्य, रिश्तों से भी ऊपर रखा गया।"
+  },
+  {
+   "src": "-",
+   "text": "आप बताइए, मकरध्वज ने सही किया या नहीं? कमेंट में लिखिए।"
+  },
+  {
+   "src": "-",
+   "text": "जय बजरंगबली।"
+  }
+ ]
+}
