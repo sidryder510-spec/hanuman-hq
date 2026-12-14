@@ -12,6 +12,7 @@ import datetime as dt, json, os, sys, time, urllib.parse, urllib.request
 PAGE = "1500039859851414"  # YugYogi Facebook Page
 G = "https://graph.facebook.com/v27.0"
 GV = "https://graph-video.facebook.com/v27.0"
+RU = "https://rupload.facebook.com/video-upload/v27.0"
 Q = "teams/yugyogii/meta_queue.json"
 TOK = os.environ.get("META_PUBLISH_TOKEN_YUGYOGI", "")
 if not TOK:
@@ -55,6 +56,27 @@ def fb_photos(x):
     ids = [api("POST", f"{G}/{PAGE}/photos", url=u, published="false")["id"] for u in x["images"]]
     att = {f"attached_media[{i}]": json.dumps({"media_fbid": m}) for i, m in enumerate(ids)}
     return api("POST", f"{G}/{PAGE}/feed", message=x["caption"], **att)["id"]
+
+
+def fb_reel(x):
+    """Facebook Reel via the Reels Publishing API (start -> rupload file_url -> finish PUBLISHED).
+    Why (14 Dec 2026): Page videos posted with /{page}/videos from 12 Dec got 0 FB Reels plays (4 of 4), while every
+    earlier reel got 214-245+. Reels must be 3-90 s, 9:16. Returns the video id. Docs:
+    https://developers.facebook.com/docs/video-api/guides/reels-publishing"""
+    vid = api("POST", f"{G}/{PAGE}/video_reels", upload_phase="start")["video_id"]
+    req = urllib.request.Request(f"{RU}/{vid}", method="POST", data=b"",
+                                 headers={"Authorization": f"OAuth {TOK}", "file_url": x["video"]})
+    try:
+        r = json.load(urllib.request.urlopen(req, timeout=300))
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"rupload -> {e.code} {e.read().decode()[:500]}") from None
+    if not r.get("success"):
+        raise RuntimeError(f"rupload failed: {r}")
+    r = api("POST", f"{G}/{PAGE}/video_reels", upload_phase="finish", video_id=vid, video_state="PUBLISHED",
+            description=x["caption"])
+    if not r.get("success"):
+        raise RuntimeError(f"reel finish failed: {r}")
+    return vid
 
 
 def live_reel(x, ig):
@@ -150,7 +172,12 @@ for x in items:
             if x.get("images"):
                 vid = fb_photos(x)
             else:
-                vid = api("POST", f"{GV}/{PAGE}/videos", file_url=x["video"], title=x["title"], description=x["caption"])["id"]
+                try:
+                    vid = fb_reel(x)
+                    print("facebook reel (Reels API) published:", x["id"], vid, flush=True)
+                except Exception as e:  # e.g. over 90 s: still post to the Page, as a Page video (gets far less reach)
+                    print("FACEBOOK REEL FAILED, posting as Page video instead:", x["id"], e, flush=True)
+                    vid = api("POST", f"{GV}/{PAGE}/videos", file_url=x["video"], title=x["title"], description=x["caption"])["id"]
             done["fb"] = vid
             print("facebook", "photos" if x.get("images") else "video", "posted:", x["id"], vid, flush=True)
             fbc = x.get("fb_first_comment") or x.get("first_comment")

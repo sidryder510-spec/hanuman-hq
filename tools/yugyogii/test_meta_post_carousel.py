@@ -30,6 +30,13 @@ def run(entry):
             r = {"id": f"P{len(calls)}"}
         elif u.endswith("/feed"):
             r = {"id": "PAGEPOST"}
+        elif u.endswith("/video_reels") and body.get("upload_phase") == "start":
+            r = {"video_id": "REEL", "upload_url": "https://rupload.facebook.com/video-upload/v27.0/REEL"}
+        elif "rupload" in u:
+            calls[-1] = (req.get_method(), u, {"file_url": req.get_header("File_url"), "auth": req.get_header("Authorization")})
+            r = {"success": True}
+        elif u.endswith("/video_reels"):
+            r = {"success": True}
         else:
             r = {"id": "VID"}
         return io.BytesIO(json.dumps(r).encode())
@@ -81,9 +88,15 @@ def test_reel_unchanged():
     posts = [c for c in calls if c[0] == "POST"]
     reel = [c for c in posts if c[2].get("media_type") == "REELS"][0]
     assert reel[2]["video_url"] == e["video"] and reel[2]["is_ai_generated"] == "true"
-    assert any(c[1].endswith("/videos") and c[2]["file_url"] == e["video"] for c in posts)
+    # Facebook goes out as a Reel (Reels Publishing API), not a Page video
+    assert not any(c[1].endswith("/videos") for c in posts)
+    up = [c for c in posts if "rupload" in c[1]][0]
+    assert up[2] == {"file_url": e["video"], "auth": "OAuth test"}
+    fin = [c for c in posts if c[1].endswith("/video_reels") and c[2].get("upload_phase") == "finish"][0]
+    assert fin[2]["video_id"] == "REEL" and fin[2]["video_state"] == "PUBLISHED" and fin[2]["description"] == "cap"
+    assert ("POST", "/REEL/comments", {"message": "fc"}) in posts
     assert sum(c[1].endswith("/comments") for c in posts) == 2
-    assert done["ig"] == "IGPOST" and done["fb"] == "VID"
+    assert done["ig"] == "IGPOST" and done["fb"] == "REEL"
 
 
 if __name__ == "__main__":
