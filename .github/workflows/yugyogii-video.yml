@@ -23,7 +23,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: yugyogii-kaggle
+  group: yugyogii-kaggle-${{ github.ref }}  # style-test branch: own group so it never touches main runs
   cancel-in-progress: false
 
 jobs:
