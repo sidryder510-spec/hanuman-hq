@@ -68,3 +68,6 @@ Lesson: no new plan until one post is confirmed; if still 13 on 12 Dec, shrink t
 Hypothesis: shipping a 2-still tram post (media_count 13 -> 14) earns reach 30+ and 1+ save/share/comment within 48 h (baseline reach 2-3). Judge Mon 14 Dec.
 RCA: 19-day gap is a shipping problem: each new plan replaced the unfinished one.
 Lesson: one piece at a time, oldest finished first; plan sizes that fit one sitting.
+
+## 2026-12-14 — Vishnu
+Hypothesis: a 5-still "Milan, 7 a.m. to midnight" reel with a question hook on screen and movement from frame 0 gets published (shipping is the bottleneck) and earns FB plays above 30 in 48 h plus one save, share or comment. Judge Wed 16 Dec ~20:15 IST. No Mira analytics available (Meta token missing, Windsor paused): direction only.
