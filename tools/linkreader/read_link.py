@@ -349,12 +349,18 @@ def duration(video: pathlib.Path) -> float:
 
 def transcribe(video: pathlib.Path, work: pathlib.Path, model_name: str) -> tuple[str, list[str]]:
     wav = work / "audio.wav"
-    p = run(["ffmpeg", "-y", "-v", "error", "-i", str(video), "-ac", "1", "-ar", "16000", str(wav)])
+    p = run(["ffmpeg", "-y", "-v", "error", "-i", str(video), "-ac", "1", "-ar", "16000", "-c:a", "pcm_s16le",
+             str(wav)])
     if p.returncode != 0 or not wav.exists():
         return "", ["(no audio track)"]
     from faster_whisper import WhisperModel
     model = WhisperModel(model_name, device="cpu", compute_type="int8")
-    segs, inf = model.transcribe(str(wav), vad_filter=True, beam_size=1)
+    # Decode the 16 kHz mono wav ourselves: newer PyAV releases break faster-whisper's own decoder.
+    import wave
+    import numpy as np
+    with wave.open(str(wav)) as w:
+        audio = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768.0
+    segs, inf = model.transcribe(audio, vad_filter=True, beam_size=1)
     lines = [f"[{s.start:5.1f}-{s.end:5.1f}] {s.text.strip()}" for s in segs]
     wav.unlink(missing_ok=True)
     lang = f"{inf.language} ({inf.language_probability:.0%})"
