@@ -1,0 +1,10 @@
+# पहली मुलाकात में राम ने क्या पकड़ा? — Mahadev role log
+Run by the "Make every post stand out" task (Sid, 14 Dec 2026; two videos a day from 15 Dec). Nothing is queued before Sid's OK on the MP4.
+
+**1. Scout.** Hook pattern (a) question about a known figure's hidden detail, plus a second open loop by ~3 s (why the disguise). Series slot: answers what Part 6's grammar was for.
+**2. Script.** 18 lines, about 212 words, long arm (aim about 81 s at Charon's 2.3-2.7 words/s). No part number up front. Takeaway line 14, cliffhanger line 15 (friendship with Agni as witness, Kishkindha 5) for the next part.
+**3. Source check.** Read on valmikiramayan.net (14 Dec): Kishkindha 2.1 Sugriva sees the two archers and fears; 2.21 thinks Vali sent them; 2.24-28 sends Hanuman to find out; 3.2 Hanuman takes a mendicant's form; 3.22 names himself Sugriva's minister, son of Vayu; 3.28-33 Rama to Lakshmana: no one without the three Vedas could speak so, he has studied grammar, not one word wrong, no fault in face, eyes or brows, such speech would calm even an enemy with sword raised; 4.34 Hanuman drops the disguise and carries both brothers to Sugriva. Caveat: the site notes 3.28-35 are in the Gorakhpur and Eastern texts, not in the Baroda critical edition; this is written in the YouTube description. Pass.
+**4. Voice.** Charon, one request (voice run started 14 Dec 19:00Z). Length to record here.
+**5. Visual Designer.** h07p.jsx: hook on Ram and the monk with a ring on the hidden tail; Rishyamuka peak, archers walk in, Vali's shadow; the monk transformation; the meeting; Ram's praise as three Veda books, grammar book with a tick, three ticks on face, eyes and brows, a sword tipping down; the Sun callback to Part 6; Hanuman carries both brothers up the peak; lesson; Agni with Ram and Sugriva and "?"; "जय श्रीराम" bubble; mala finale. Cover "राम ने क्या पकड़ लिया?" + series pill at y 455-715. Checked locally: no runtime errors on any sampled frame; still sheet reads.
+**6. Editor.** To fill after the render's QA sheet.
+**7. Publisher.** PUBLISH_PACK.md written. Not queued.
