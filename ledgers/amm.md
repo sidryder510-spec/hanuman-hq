@@ -67,3 +67,6 @@ Lesson: no M6 files exist in the AMM repo; bank 3 scripts behind M6; fallback ho
 Hypothesis: banking 3-4 rendered Shorts ahead of time keeps 7d views above 400 (judge: 40+ views, 25%+ held, 1+ comment per video; n under 100 = direction only).
 RCA: reach follows uploads only (4 subs); supply gated by one chain. M6 FSA already uploaded and scheduled 12 Dec 06:00 IST (AMM repo state), earlier "render go pending" lines were stale.
 Lesson: read the AMM repo PROJECT_STATE before reporting AMM status.
+
+## 2026-12-14 — Brahma
+Hypothesis: M11 (2027 401(k) limit, 21 Dec) with a question hook spoken and the contradiction (401(k) up $1,000, IRA flat $7,500) on screen from frame 0 holds 35%+. Judge 7 d after publish; under 100 views = direction only. Figures verified on IRS IR-2026-136. Needs Sid's script and hook-wording OK; not scheduled.
