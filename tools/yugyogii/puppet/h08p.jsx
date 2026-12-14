@@ -74,15 +74,15 @@ const Royal = ({skin, robe, dhoti, trim = '#f4d35e', crown, beard, braid, folded
   </g>
 );
 
-const Hanuman = ({t, swing = 0, folded = 0, c = '#c0502d'}) => (
+const Hanuman = ({t, swing = 0, folded = 0, c = '#c0502d', robe = '#d0613a', dhoti = '#e8892f', sash = '#f4d35e'}) => (
   <g>
     <path d={`M-40 -120 Q -170 -110 -160 -240 Q -150 -${330 + Math.sin(t * 3) * 15} -60 -320`} stroke={c} strokeWidth="24" fill="none" strokeLinecap="round" />
     <Limb x={-28} y={-190} len={190} w={36} rot={6} color={c} />
     <Limb x={28} y={-190} len={190} w={36} rot={-6} color={c} />
-    <path d="M-80 -260 L80 -260 L90 -170 L-90 -170Z" fill="#e8892f" />
+    <path d="M-80 -260 L80 -260 L90 -170 L-90 -170Z" fill={dhoti} />
     <Stitch d="M-70 -250 L-80 -180 M70 -250 L80 -180" />
-    <path d="M-70 -470 Q 0 -495 70 -470 L 80 -260 L -80 -260Z" fill="#d0613a" />
-    <path d="M-70 -440 L80 -300" stroke="#f4d35e" strokeWidth="12" />
+    <path d="M-70 -470 Q 0 -495 70 -470 L 80 -260 L -80 -260Z" fill={robe} />
+    <path d="M-70 -440 L80 -300" stroke={sash} strokeWidth="12" />
     {folded > 0.5 ? (
       <g>
         <Limb x={70} y={-455} len={90} rot={-125} color={c}><Limb x={0} y={90} len={75} rot={-80} color={c} /></Limb>
@@ -155,6 +155,7 @@ const Cloud = ({x, y, s = 1, t}) => (
 const Ram = (p) => <Royal skin="#4f93b8" robe="#e8c24a" dhoti="#f4f1e8" crown="prince" {...p} />;
 const Lakshman = (p) => <Royal skin="#e6b98f" robe="#d8573a" dhoti="#f4f1e8" crown="prince" {...p} />;
 const Enemy = (p) => <Royal skin="#5a4a6a" robe="#3a1a2a" dhoti="#2a1a2a" trim="#8a6a4a" crown="king" {...p} />;
+const Dark = (p) => <Hanuman c="#1a1024" robe="#1a1024" dhoti="#1a1024" sash="#2a1a34" {...p} />;
 const Sugriva = ({t, point = 0, folded = 0}) => <Hanuman t={t} c="#9a6a3a" swing={point} folded={folded} />;
 // a bow slung on the shoulder (drawn in front of a Royal, at its side)
 const Bow = ({x = 95, y = -560, s = 1}) => (
@@ -193,7 +194,7 @@ const Bhikshu = ({t, folded = 1, tail = 1}) => (
 );
 // Vali's shadow over the hills
 const ValiShadow = ({t, o}) => (
-  <g opacity={o} transform={`translate(540 ${1300 + 6 * Math.sin(t * 2)}) scale(1.6)`}><Hanuman t={t} c="#1a1024" /></g>
+  <g opacity={o} transform={`translate(540 ${1300 + 6 * Math.sin(t * 2)}) scale(1.6)`}><Dark t={t} /></g>
 );
 // an upraised sword that tips down and drops
 const Sword = ({k}) => (
@@ -393,9 +394,9 @@ const Short = () => {
           </g>
           {/* 9 cliffhanger: Vali's shadow looms, Sugriva trembles */}
           <g opacity={clA}>
-            <g transform={`translate(540 ${1260}) scale(1.9)`} opacity="0.75"><Hanuman t={t} c="#1a1024" /></g>
-            <g transform={`translate(${760 + tremble} ${FLOOR}) scale(-0.7 0.7)`}><Shadow><Sugriva t={t} folded={1} /></Shadow></g>
-            <g transform="translate(250 700)"><Q t={t} s={1} /></g>
+            <g transform={`translate(640 ${1330}) scale(1.5)`} opacity="0.75"><Dark t={t} swing={0.6} /></g>
+            <g transform={`translate(${230 + tremble} ${FLOOR}) scale(0.7)`}><Shadow><Sugriva t={t} folded={1} /></Shadow></g>
+            <g transform="translate(240 780)"><Q t={t} s={1} /></g>
           </g>
           {/* 10-11 finale */}
           <g opacity={finA}>
