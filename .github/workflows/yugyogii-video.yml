@@ -36,6 +36,21 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 2
+      - name: Kaggle check (style-test branch only, episode "diag")
+        if: inputs.episode == 'diag'
+        run: |
+          pip install --quiet "kaggle>=1.8.0" six
+          echo "== quota"; kaggle quota || true
+          echo "== my kernels"; kaggle kernels list --mine --page-size 20 || true
+          for k in yy-video-style-test-vv1 yy-video-hanuman-01; do
+            echo "== status $k"; kaggle kernels status "sidbhatt27/$k" || true
+          done
+          echo "== tiny GPU test push"
+          d=$(mktemp -d); printf 'import subprocess\nprint(subprocess.run(["nvidia-smi"],capture_output=True,text=True).stdout)\n' > $d/gpu.py
+          printf '{"id":"sidbhatt27/yy-gpu-check","title":"yy-gpu-check","code_file":"gpu.py","language":"python","kernel_type":"script","is_private":"true","enable_gpu":"true","enable_internet":"false","machine_shape":"NvidiaTeslaT4"}' > $d/kernel-metadata.json
+          kaggle kernels push -p $d || true
+          for i in $(seq 1 12); do sleep 30; echo "$(date -u +%H:%M:%S) $(kaggle kernels status sidbhatt27/yy-gpu-check 2>&1)"; done
+          exit 1   # stop here on purpose
       - name: Pick episode
         id: ep
         env:
