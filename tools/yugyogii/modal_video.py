@@ -5,7 +5,7 @@
 
 Same clips.json and model settings as kaggle_video.py; clips land in <episode>/videos/<still>.mp4.
 Needs MODAL_TOKEN_ID / MODAL_TOKEN_SECRET. Runs on Modal's free monthly credit; Sid keeps the workspace spend
-limit at $0 (or, with no card, Modal's own $1 cap) so nothing is ever charged. One GPU container (T4 unless YY_GPU says otherwise), hard 75-minute cap per run. Never posts anything.
+limit at $0 (or, with no card, Modal's own $1 cap) so nothing is ever charged. One GPU container (L40S unless YY_GPU says otherwise), hard 75-minute cap per run. Never posts anything.
 """
 import json, os, pathlib, time, zlib
 
@@ -25,11 +25,11 @@ image = (
 app = modal.App("yy-clips-styletest", image=image)
 
 
-GPU = os.environ.get("YY_GPU", "T4")  # L40S and L4 need a card on file (Modal, 14 Dec); T4 is 16 GB at ~$0.54/h, as on Kaggle. The remote container sees the default, so change both together
+GPU = os.environ.get("YY_GPU", "L40S")  # every Modal GPU needs a card on file (Sid added one with a $0 spend limit, 14 Dec); L40S is 48 GB at ~$2/h. The remote container sees the default, so change both together
 BIG = GPU.upper() in ("L40S", "A100", "A100-80GB", "H100")
 
 
-@app.function(gpu=GPU, timeout=75 * 60)  # the no-card workspace stops at $1 anyway (~80 min of L4)
+@app.function(gpu=GPU, timeout=40 * 60)  # caps one run at ~$1.40 of the free credit
 def make(jobs: list):  # yields each clip as soon as it is made, so a run cut short by the credit cap keeps what it finished
     import io, tempfile
     import torch
