@@ -15,6 +15,6 @@ Run by the "Put the traction plan into action on all three channels" task (Sid, 
 
 **5. Visual Designer (14 Dec).** h06p.jsx on kit.jsx; Hanuman, BigSun, Book, Peak, Boon copied from h05p.jsx, new oil lamp. Scenes: hook with the sun racing along its arc and "?" (moving at frame 0); the telling (glowing book and lamp); one continuous walk where the sun crosses from the rising to the setting mountain and Hanuman stays ahead of it, facing back at it, the book appearing at line 5; three medallions for valour, wisdom, steadiness at Agastya's question; "जय बजरंगबली" bubble; mantra with mala. Cover: "चलते सूर्य से पढ़ाई?" + "हनुमान: अनसुनी कथाएँ" pill, all inside y 420-1500.
 
-**6. Editor.** Render 1 (8cea996, 43.2 s): hook moves at frame 0, cover text inside the centre band. Fix: at Agastya's question the third pill and the middle medallion sat on the sun; now one pill "पराक्रम · बुद्धि · धैर्य" and the three medallions in a column on the left. Render 2 started.
+**6. Editor.** Render 1 (8cea996, 43.2 s): hook moves at frame 0, cover text inside the centre band. Fix: at Agastya's question the third pill and the middle medallion sat on the sun; now one pill "पराक्रम · बुद्धि · धैर्य" and the three medallions in a column on the left. Render 2 (e3d5fda, 43.2 s): fixed, the qualities sit in one pill and the medallions are clear of the sun. Pass for Sid's review.
 
 **7. Publisher.** PUBLISH_PACK.md written. Nothing queued until Sid's OK.
