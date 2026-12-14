@@ -75,7 +75,7 @@ const Royal = ({skin, robe, dhoti, trim = '#f4d35e', crown, beard, braid, folded
   </g>
 );
 
-const Hanuman = ({t, swing = 0, folded = 0, c = '#c0502d', robe = '#d0613a', dhoti = '#e8892f', sash = '#f4d35e'}) => (
+const Hanuman = ({t, swing = 0, folded = 0, angry = 0, c = '#c0502d', robe = '#d0613a', dhoti = '#e8892f', sash = '#f4d35e'}) => (
   <g>
     <path d={`M-40 -120 Q -170 -110 -160 -240 Q -150 -${330 + Math.sin(t * 3) * 15} -60 -320`} stroke={c} strokeWidth="24" fill="none" strokeLinecap="round" />
     <Limb x={-28} y={-190} len={190} w={36} rot={6} color={c} />
@@ -109,7 +109,8 @@ const Hanuman = ({t, swing = 0, folded = 0, c = '#c0502d', robe = '#d0613a', dho
       <ellipse cx="10" cy="16" rx="46" ry="38" fill="#f0c9a0" />
       <ellipse cx="18" cy="36" rx="32" ry="20" fill="#e8b48a" />
       <circle cx="0" cy="-2" r="6" fill="#2b1a10" /><circle cx="32" cy="-2" r="6" fill="#2b1a10" />
-      <path d="M8 40 q 14 8 28 0" stroke="#2b1a10" strokeWidth="4" fill="none" />
+      {angry ? <path d="M8 46 q 14 -10 28 0" stroke="#2b1a10" strokeWidth="5" fill="none" /> : <path d="M8 40 q 14 8 28 0" stroke="#2b1a10" strokeWidth="4" fill="none" />}
+      {angry ? <path d="M-14 -20 L 10 -10 M 48 -20 L 24 -10" stroke="#2b1a10" strokeWidth="6" strokeLinecap="round" /> : null}
       <path d="M-50 -40 L-30 -96 L-10 -60 L10 -110 L30 -60 L50 -96 L62 -40Z" fill="#f4d35e" stroke="#b8860b" strokeWidth="4" />
       <path d="M16 -56 v 26" stroke="#c43c3c" strokeWidth="7" strokeLinecap="round" />
     </g>
@@ -249,7 +250,7 @@ const Blood = ({k, t}) => (
     {Array.from({length: 7}, (_, i) => <circle key={i} cx={(i - 3) * (40 + 60 * k)} cy={22 + 30 * k + 6 * Math.sin(t * 4 + i)} r={10 + 4 * Math.sin(t * 5 + i * 2)} fill="#f2d6d6" opacity="0.8" />)}
   </g>
 );
-const Vali = ({t, swing = 0, folded = 0}) => <Hanuman t={t} c="#c9a13a" robe="#7a1d12" dhoti="#4a1a1a" swing={swing} folded={folded} />;
+const Vali = ({t, swing = 0, folded = 0, angry = 0}) => <Hanuman t={t} angry={angry} c="#c9a13a" robe="#7a1d12" dhoti="#4a1a1a" swing={swing} folded={folded} />;
 const Sugriva = ({t, swing = 0, folded = 0}) => <Hanuman t={t} c="#9a6a3a" robe="#2f7a5a" dhoti="#e8dcc8" sash="#c9e8a0" swing={swing} folded={folded} />;
 const Minister = ({t}) => <Hanuman t={t} c="#7a5a4a" robe="#5a4a7a" folded={1} />;
 const Dark = (p) => <Hanuman c="#1a1024" robe="#1a1024" dhoti="#1a1024" sash="#2a1a34" {...p} />;
@@ -376,7 +377,7 @@ const Short = () => {
             <g transform={`translate(300 ${FLOOR})`}><Cave s={0.7} /></g>
             <g transform={`translate(${300 + 220 * push} ${FLOOR}) scale(0.65)`}><Boulder rot={60 * push} /></g>
             <Aura cx={300} cy={FLOOR - 300} r={260} o={push * 0.7} />
-            <g transform={`translate(300 ${FLOOR}) scale(${0.45 + 0.35 * push})`} opacity={push}><Shadow><Vali t={t} swing={0.8} /></Shadow></g>
+            <g transform={`translate(300 ${FLOOR}) scale(${0.45 + 0.35 * push})`} opacity={push}><Shadow><Vali t={t} swing={0.8} angry={1} /></Shadow></g>
             <g transform={`translate(850 ${FLOOR}) scale(0.55)`}><Throne /></g>
             <g transform={`translate(850 ${FLOOR - 80}) scale(0.42)`}><Sugriva t={t} folded={1} /></g>
           </g>
@@ -389,7 +390,7 @@ const Short = () => {
           {/* 11 what Vali believes: shut in for the throne */}
           <g opacity={A(11)}>
             <Aura cx={300} cy={FLOOR - 350} r={300} o={0.5} />
-            <g transform={`translate(300 ${FLOOR}) scale(0.9)`}><Shadow><Vali t={t} swing={0.3 + 0.2 * Math.abs(Math.sin(t * 4))} /></Shadow></g>
+            <g transform={`translate(300 ${FLOOR}) scale(0.9)`}><Shadow><Vali t={t} swing={0.3 + 0.2 * Math.abs(Math.sin(t * 4))} angry={1} /></Shadow></g>
             <g transform="translate(720 760)">
               <Thought o={k(11, 0.4, 1.0)}>
                 <g transform="translate(-80 110) scale(0.32)"><Cave /><g transform="translate(0 0)"><Boulder /></g></g>
@@ -401,7 +402,7 @@ const Short = () => {
           {/* 12 exiled in one cloth; his wife taken */}
           <g opacity={A(12)}>
             <g transform={`translate(130 ${FLOOR}) scale(0.62)`} opacity={ramp(t, L[12] + 2.8, L[12] + 3.6)}><Shadow><Ruma t={t} /></Shadow></g>
-            <g transform={`translate(330 ${FLOOR}) scale(0.9)`}><Shadow><Vali t={t} swing={1} /></Shadow></g>
+            <g transform={`translate(330 ${FLOOR}) scale(0.9)`}><Shadow><Vali t={t} swing={1} angry={1} /></Shadow></g>
             <g transform={`translate(${640 + 340 * exile} ${FLOOR - run * 0.5}) scale(${0.75 - 0.2 * exile})`} opacity={1 - Math.max(0, exile - 0.75) / 0.25}><Shadow><Sugriva t={t * 2} /></Shadow></g>
           </g>
           {/* 13 Rishyamuka: Sugriva on the peak, Vali stops at its foot */}
@@ -465,7 +466,7 @@ const Thumb = () => (
       <Defs />
       <g transform={`translate(540 ${FLOOR})`}><Cave s={0.8} /><g transform="translate(0 0) scale(0.7)"><Boulder /></g></g>
       <Aura cx={820} cy={FLOOR - 330} r={260} o={0.6} />
-      <g transform={`translate(830 ${FLOOR - 10}) scale(-0.92 0.92)`}><Shadow><Vali t={0.3} swing={0.9} /></Shadow></g>
+      <g transform={`translate(830 ${FLOOR - 10}) scale(-0.84 0.84)`}><Shadow><Vali t={0.3} swing={0.9} angry={1} /></Shadow></g>
       <g transform={`translate(240 ${FLOOR - 10}) scale(0.85)`}><Shadow><Sugriva t={0.3} folded={1} /></Shadow></g>
     </svg>
     <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(20,8,28,0) 15%, rgba(20,8,28,0.7) 24%, rgba(20,8,28,0.55) 33%, rgba(20,8,28,0) 40%)'}} />
