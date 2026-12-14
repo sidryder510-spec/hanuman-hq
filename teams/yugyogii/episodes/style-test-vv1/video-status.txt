@@ -1,5 +1,5 @@
-Mon Dec 14 12:30:57 UTC 2026
+Mon Dec 14 12:33:55 UTC 2026
 ✓ Initialized. View run at 
-https://modal.com/apps/sidryder510-spec/main/ap-tLUigP6EMJFQp70dTYWOsJ
-Stopping app - uncaught exception raised locally: InvalidError('Please add a payment method to use L4 GPU functions.').
-Error: Please add a payment method to use L4 GPU functions.
+https://modal.com/apps/sidryder510-spec/main/ap-dy0AKmAgjhDWMgsx6GucEQ
+Stopping app - uncaught exception raised locally: InvalidError('Please add a payment method to use T4 GPU functions.').
+Error: Please add a payment method to use T4 GPU functions.
