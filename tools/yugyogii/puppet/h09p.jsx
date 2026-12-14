@@ -314,7 +314,7 @@ const Short = () => {
           <Defs />
           {/* 0 hook: Sugriva already running, Vali's shadow behind him */}
           <g opacity={A(0)}>
-            <g transform={`translate(${hookX + 200} ${1330}) scale(1.55)`} opacity="0.6"><Dark t={t} swing={0.7} /></g>
+            <g transform={`translate(${Math.min(hookX + 200, 820)} ${1330}) scale(1.55)`} opacity="0.6"><Dark t={t} swing={0.7} /></g>
             <g transform={`translate(${hookX} ${FLOOR - run}) scale(-0.82 0.82)`}><Shadow><Sugriva t={t * 3} swing={0.3} /></Shadow></g>
             <g transform="translate(250 680)"><Q t={t} s={1.1} /></g>
           </g>
@@ -428,7 +428,7 @@ const Short = () => {
           <g opacity={A(15)}>
             <Peak x={700} y={FLOOR} s={1.4} c="#3a2a4a" />
             <path d={`M 260 ${FLOOR} Q 700 ${FLOOR - 800} 1140 ${FLOOR}`} stroke="#f5c542" strokeWidth="10" strokeDasharray="22 18" fill="none" opacity={0.5 + 0.4 * Math.sin(t * 5)} />
-            <g transform={`translate(200 ${1330}) scale(1.4)`} opacity="0.75"><Dark t={t} swing={0.6} /></g>
+            <g transform={`translate(330 ${1330}) scale(1.4)`} opacity="0.75"><Dark t={t} swing={0.6} /></g>
             <g transform="translate(910 780)"><Q t={t} s={1} /></g>
           </g>
           {/* 16-17 finale */}

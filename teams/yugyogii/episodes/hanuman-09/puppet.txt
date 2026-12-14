@@ -1,2 +1,2 @@
 h09p
-# render 1: Part 9 cave story
+# render 2: hook and cliff shadows kept inside the frame
