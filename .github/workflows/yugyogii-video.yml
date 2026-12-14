@@ -76,7 +76,7 @@ jobs:
           git add "teams/yugyogii/episodes/$ep"
           git diff --cached --quiet && { echo "nothing new"; exit 0; }
           git commit -qm "yugyogii: video clips for $ep (Kaggle, Wan 2.2 TI2V-5B)"
-          git pull --rebase -q origin main && git push origin HEAD:main
+          git pull --rebase -q origin styletest/vv1 && git push origin HEAD:styletest/vv1
       - name: On failure, leave the error in the repo
         if: failure()
         run: |
@@ -86,4 +86,4 @@ jobs:
           { date -u; tail -n 60 video.log 2>/dev/null; } > "teams/yugyogii/episodes/$ep/video-status.txt"
           git add "teams/yugyogii/episodes/$ep/video-status.txt"
           git commit -qm "yugyogii: video clips failed for $ep (see video-status.txt)" || exit 0
-          git pull --rebase -q origin main && git push origin HEAD:main
+          git pull --rebase -q origin styletest/vv1 && git push origin HEAD:styletest/vv1

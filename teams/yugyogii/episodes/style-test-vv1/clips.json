@@ -1,0 +1,30 @@
+{
+ "user": "sidbhatt27",
+ "clips": [
+  {
+   "image": "01a.png",
+   "seconds": 4,
+   "prompt": "Smooth 2D animated cartoon, the same flat illustrated style and colours as the image, no style change. A small figure sits still on a cliff above the sea at sunset. Gentle ocean waves roll and sparkle, the sun glows and its rays slowly turn, soft clouds drift across the sky, the camera slowly pushes in."
+  },
+  {
+   "image": "02a.png",
+   "seconds": 4,
+   "prompt": "Smooth 2D animated cartoon, the same flat illustrated style and colours as the image, no style change. Hanuman stands with palms joined in prayer, he blinks his eyes naturally twice, breathes gently, his chest rises and falls, the orange shawl and his hair flutter in the evening wind, light bokeh drifts behind him, the camera is steady."
+  },
+  {
+   "image": "02b.png",
+   "seconds": 4,
+   "prompt": "Smooth 2D animated cartoon, the same flat illustrated style and colours as the image, no style change. Hanuman with palms joined slowly bows his head forward in respect, closes his eyes, holds for a moment, then rises again and opens his eyes, his shawl moves in the wind, steady camera."
+  },
+  {
+   "image": "03a.png",
+   "seconds": 4,
+   "prompt": "Smooth 2D animated cartoon, the same flat illustrated style and colours as the image, no style change. Hanuman crouches on the mountain top, he blinks, turns his head slightly to look toward the sea, then his arms and hands press down firmly on the rock, his shoulders tense, the flowering trees sway in the wind, pink petals drift."
+  },
+  {
+   "image": "03b.png",
+   "seconds": 4,
+   "prompt": "Smooth 2D animated cartoon, the same flat illustrated style and colours as the image, no style change. Hanuman presses down hard on the mountain with both hands and feet, the whole mountain shakes and trembles, the flowering trees shake violently and pink blossoms fall like rain, dust rises from the rock, the camera shakes."
+  }
+ ]
+}
