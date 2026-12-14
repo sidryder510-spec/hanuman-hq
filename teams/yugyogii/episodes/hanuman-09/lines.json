@@ -1,0 +1,88 @@
+{
+  "id": "hanuman-09",
+  "title": "भाई से इतना डर क्यों?",
+  "voice": "Charon",
+  "rate": "",
+  "pitch": "",
+  "engine": "gemini",
+  "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+  "gap_s": 0.45,
+  "max_total_s": 88.0,
+  "length_arm": "long (aim 75-85 s, Facebook Reels cap 90 s), length test E3; Part 8 was the short arm",
+  "lesson_applied": "Traction plan 14 Dec: question hook + second open loop by ~4 s, no part number up front, long arm (Part 8 was short), answers Part 8's cliffhanger exactly, takeaway then cliffhanger.",
+  "sources": "Valmiki Ramayana, Kishkindha Kanda 9-10 (sanskritdocuments.org mirror of the roman text and the valmikiramayan.net prose, read 14 Dec 2026). 9.4 the asura Mayavi, Vali's enemy over a woman, challenges him at night; 9.5-12 Vali goes out, Sugriva follows, Mayavi flees into a cave; 9.13 Vali: 'stay here at the cave's mouth, Sugriva'; 9.15 more than a year passes; 9.17-18 foamy blood flows out, asuras roar, no sound of Vali; 9.19 Sugriva closes the cave with a mountain-sized rock; 9.20-21 returns, is made king; 9.22 Vali sees him crowned. 10.3-5 Sugriva offers back the umbrella, chowries and kingdom and begs pardon with folded hands; 10.15 Vali killed the asura and kin; 10.17-20 Vali found the cave's mouth closed and says Sugriva did it seeking the kingdom; 10.21 expels Sugriva with one cloth; 10.22 his wife seized; 10.23 Sugriva lives on Rishyamuka, which Vali cannot enter 'for another reason' (Kishkindha 11: Matanga's curse, the next part). Line 14 is the channel's own lesson. Script NOT yet approved by Sid: shown with the render.",
+  "lines": [
+    {
+      "src": "-",
+      "text": "सुग्रीव अपने ही भाई बाली से जान बचाकर क्यों भाग रहे थे?"
+    },
+    {
+      "src": "-",
+      "text": "और एक बंद गुफा ने, दो भाइयों को दुश्मन कैसे बनाया?"
+    },
+    {
+      "src": "V Kishk 9.4",
+      "text": "वाल्मीकि रामायण में, एक रात मायावी नाम का असुर, बाली को ललकारने आया।"
+    },
+    {
+      "src": "V Kishk 9.5-12",
+      "text": "बाली उसके पीछे दौड़े, सुग्रीव भी साथ गए, और असुर एक गुफा में घुस गया।"
+    },
+    {
+      "src": "V Kishk 9.13",
+      "text": "बाली बोले, सुग्रीव, तुम यहीं द्वार पर रुको, मैं उसे मारकर आता हूँ।"
+    },
+    {
+      "src": "V Kishk 9.15",
+      "text": "सुग्रीव रुके रहे, एक साल से भी ज़्यादा।"
+    },
+    {
+      "src": "V Kishk 9.17-18",
+      "text": "फिर गुफा से झाग वाला खून बहकर आया, और बाली की आवाज़ नहीं आई।"
+    },
+    {
+      "src": "V Kishk 9.18-19",
+      "text": "सुग्रीव ने समझा, भाई मारे गए, और असुर बाहर न आए, इसलिए पहाड़ जैसी शिला से गुफा बंद कर दी।"
+    },
+    {
+      "src": "V Kishk 9.20-21",
+      "text": "दुखी मन से वो लौटे, और मंत्रियों ने उन्हें राजा बना दिया।"
+    },
+    {
+      "src": "V Kishk 9.22, 10.15-19",
+      "text": "पर बाली जीवित थे। असुर को मारकर लौटे, तो सुग्रीव को राजा देखा।"
+    },
+    {
+      "src": "V Kishk 10.3-5",
+      "text": "सुग्रीव ने हाथ जोड़कर क्षमा माँगी, और राज्य लौटाने लगे।"
+    },
+    {
+      "src": "V Kishk 10.17-20",
+      "text": "पर बाली को लगा, सुग्रीव ने राज्य के लिए उन्हें गुफा में बंद किया।"
+    },
+    {
+      "src": "V Kishk 10.21-22",
+      "text": "उन्होंने सुग्रीव को, बस एक वस्त्र में निकाल दिया, और उनकी पत्नी भी छीन ली।"
+    },
+    {
+      "src": "V Kishk 10.23",
+      "text": "तब से सुग्रीव ऋष्यमूक पर्वत पर रहते थे, जहाँ बाली आ नहीं सकते थे।"
+    },
+    {
+      "src": "-",
+      "text": "हमारी सीख: बिना बात किए, एक गलतफहमी सगे भाइयों को भी दुश्मन बना देती है।"
+    },
+    {
+      "src": "V Kishk 11",
+      "text": "पर बाली ऋष्यमूक पर्वत पर क्यों नहीं जा सकते थे?"
+    },
+    {
+      "src": "-",
+      "text": "कमेंट में लिखिए, जय श्रीराम।"
+    },
+    {
+      "src": "-",
+      "text": "ॐ हं हनुमते नमः।"
+    }
+  ]
+}

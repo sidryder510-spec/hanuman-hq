@@ -1,0 +1,68 @@
+{
+  "id": "gita-surya",
+  "title": "गीता सबसे पहले किसे सुनाई गई?",
+  "voice": "Charon",
+  "rate": "",
+  "pitch": "",
+  "engine": "gemini",
+  "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+  "gap_s": 0.5,
+  "max_total_s": 62.0,
+  "length_arm": "standalone festival hook test (Sat 19 Dec 07:30, eve of Gita Jayanti)",
+  "lesson_applied": "Traction plan 14 Dec: hidden 'who first' detail about a text viewers revere (outlier pattern a), second open loop by ~3 s, festival tie-in a day early, bridge to the Hanuman series.",
+  "sources": "Bhagavad Gita 4.1-5 (holy-bhagavad-gita.org, read 14 Dec 2026). 4.1 'imaṁ vivasvate yogaṁ proktavān aham avyayam, vivasvān manave prāha manur ikṣvākave 'bravīt': I taught this imperishable yoga to Vivasvan (the Sun), Vivasvan to Manu, Manu to Ikshvaku; 4.2 handed down in succession, the royal sages knew it, but over long time it was lost; 4.3 that same ancient yoga I tell you today, for you are my devotee and friend; 4.4 Arjuna: your birth is later, Vivasvan's earlier, how could you have taught him first?; 4.5 'bahūni me vyatītāni janmāni tava cārjuna, tāny ahaṁ veda sarvāṇi na tvaṁ vettha': many births of mine and yours have passed; I know them all, you do not. Gita Jayanti: Sun 20 Dec 2026 (Mokshada Ekadashi; prokerala, hindutone, drikpanchang). 4.2 'evaṁ paramparā-prāptam ... sa kāleneha mahatā yogo naṣṭaḥ', 4.3 'sa evāyaṁ mayā te 'dya yogaḥ proktaḥ purātanaḥ, bhakto 'si me sakhā ceti', 4.4 'aparaṁ bhavato janma paraṁ janma vivasvataḥ' all checked on the same site 14 Dec 2026. Line 10 links to our Part 6 (Valmiki Uttara 36.42: Hanuman learned grammar facing the Sun). Line 9 is the channel's own lesson. Script NOT yet approved by Sid: shown with the render.",
+  "lines": [
+    {
+      "src": "-",
+      "text": "गीता सबसे पहले अर्जुन को नहीं, किसे सुनाई गई थी?"
+    },
+    {
+      "src": "-",
+      "text": "और ये बात, खुद श्रीकृष्ण ने गीता में क्यों बताई?"
+    },
+    {
+      "src": "-",
+      "text": "कल गीता जयंती है। गीता के चौथे अध्याय में, श्रीकृष्ण कहते हैं,"
+    },
+    {
+      "src": "BG 4.1",
+      "text": "ये अविनाशी योग, मैंने सबसे पहले सूर्य देव, विवस्वान को सुनाया था।"
+    },
+    {
+      "src": "BG 4.1",
+      "text": "विवस्वान ने मनु को बताया, और मनु ने राजा इक्ष्वाकु को।"
+    },
+    {
+      "src": "BG 4.2",
+      "text": "ये ज्ञान गुरु से शिष्य तक चला, पर समय के साथ खो गया।"
+    },
+    {
+      "src": "BG 4.3",
+      "text": "वही पुराना योग, आज मैं तुम्हें बता रहा हूँ, क्योंकि तुम मेरे भक्त और मित्र हो।"
+    },
+    {
+      "src": "BG 4.4",
+      "text": "अर्जुन ने पूछा, आपका जन्म तो अभी हुआ, सूर्य देव तो बहुत पहले के हैं।"
+    },
+    {
+      "src": "BG 4.5",
+      "text": "श्रीकृष्ण बोले, तुम्हारे और मेरे बहुत से जन्म बीत चुके हैं। मुझे सब याद हैं, तुम्हें नहीं।"
+    },
+    {
+      "src": "-",
+      "text": "हमारी सीख: गीता नई किताब नहीं, युगों से चला आ रहा ज्ञान है।"
+    },
+    {
+      "src": "V Uttara 36.42 (Part 6)",
+      "text": "और याद है, हनुमान जी ने भी, इन्हीं सूर्य देव से शिक्षा पाई थी।"
+    },
+    {
+      "src": "-",
+      "text": "कल गीता जयंती पर, कमेंट में लिखिए, जय श्रीकृष्ण।"
+    },
+    {
+      "src": "-",
+      "text": "ॐ नमो भगवते वासुदेवाय।"
+    }
+  ]
+}
