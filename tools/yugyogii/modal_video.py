@@ -5,9 +5,9 @@
 
 Same clips.json and model settings as kaggle_video.py; clips land in <episode>/videos/<still>.mp4.
 Needs MODAL_TOKEN_ID / MODAL_TOKEN_SECRET. Runs on Modal's free monthly credit; Sid keeps the workspace spend
-limit at $0 (or, with no card, Modal's own $1 cap) so nothing is ever charged. One GPU container, hard 40-minute cap per run. Never posts anything.
+limit at $0 (or, with no card, Modal's own $1 cap) so nothing is ever charged. One GPU container (L4 unless YY_GPU says otherwise), hard 75-minute cap per run. Never posts anything.
 """
-import json, pathlib, time, zlib
+import json, os, pathlib, time, zlib
 
 import modal
 
@@ -25,7 +25,11 @@ image = (
 app = modal.App("yy-clips-styletest", image=image)
 
 
-@app.function(gpu="L40S", timeout=40 * 60)  # 48 GB: whole model on the GPU, no offload. ~$2/h, so a capped run costs under $1.40
+GPU = os.environ.get("YY_GPU", "L4")  # L40S needs a card on file (Modal, 14 Dec); L4 is 24 GB at ~$0.74/h. The remote container sees the default, so change both together
+BIG = GPU.upper() in ("L40S", "A100", "A100-80GB", "H100")
+
+
+@app.function(gpu=GPU, timeout=75 * 60)  # the no-card workspace stops at $1 anyway (~80 min of L4)
 def make(jobs: list):  # yields each clip as soon as it is made, so a run cut short by the credit cap keeps what it finished
     import io, tempfile
     import torch
@@ -35,7 +39,11 @@ def make(jobs: list):  # yields each clip as soon as it is made, so a run cut sh
 
     t0 = time.time()
     vae = AutoencoderKLWan.from_pretrained(MID, subfolder="vae", torch_dtype=torch.float32)
-    pipe = WanImageToVideoPipeline.from_pretrained(MID, vae=vae, torch_dtype=torch.bfloat16).to("cuda")
+    pipe = WanImageToVideoPipeline.from_pretrained(MID, vae=vae, torch_dtype=torch.bfloat16)
+    if BIG:
+        pipe.to("cuda")
+    else:
+        pipe.enable_model_cpu_offload()  # 24 GB: text encoder and transformer take turns on the GPU
     pipe.vae.enable_tiling()
     print("model loaded", round(time.time() - t0), "s", flush=True)
     for j in jobs:
@@ -83,7 +91,7 @@ def main(episode: str, only: str = "", dry_run: bool = False):
         print("run stopped early:", repr(e)[:300], flush=True)
     missing = [j["name"] for j in jobs if j["name"] not in got]
     with open(out_dir / "PROVENANCE.md", "a") as f:
-        f.write(f"\n## Modal run {time.strftime('%Y-%m-%d')} (Wan 2.2 TI2V-5B, diffusers, {STEPS} steps, guidance {GUIDANCE}, {W}x{H}, {FPS} fps, L40S)\n")
+        f.write(f"\n## Modal run {time.strftime('%Y-%m-%d')} (Wan 2.2 TI2V-5B, diffusers, {STEPS} steps, guidance {GUIDANCE}, {W}x{H}, {FPS} fps, {GPU})\n")
         for j in jobs:
             f.write(f"- {j['name']}: seed {j['seed']}, {j['frames']} frames{' MISSING' if j['name'] in missing else ''}\n  prompt: {j['prompt']}\n")
     if missing:
