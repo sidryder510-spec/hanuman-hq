@@ -1,0 +1,92 @@
+{
+ "id": "hanuman-bhima",
+ "title": "भीम और बूढ़े वानर की पूँछ",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "gap_s": 0.45,
+ "max_total_s": 120.0,
+ "length_arm": "long (80-120 s), length test E3 (traction plan, Sid 14 Dec)",
+ "sources": "Mahabharata, Vana Parva, K. M. Ganguly translation sections 145 (Draupadi's thousand-petalled lotus, Gandhamadana, the plantain wood, the monkey across the narrow path with its tail raised like a banner, Bhima's thunder-like shout, 'Why hast thou awakened me?'), 146 ('Either give me passage or witness my prowess'; 'In consequence of age, I have no strength to get up'; 'go by overleaping me'; Bhima will not overleap because of the Supreme Soul; 'moving aside my tail'; left hand, then both arms, body covered with sweat, could not raise the tail; bashful, joined hands, 'I am a monkey, by name Hanuman') and 150 (embrace 'by his brother'; 'Remaining on the flagstaff of Arjuna's car will I emit fierce shouts that will damp the energy of thy foes'). Section numbers follow Ganguly; other editions differ. Checked 14 Dec 2026 on sacred-texts.com m03145, m03146 and ibiblio sripedia m03150. Bhima and Hanuman as sons of Vayu: Mahabharata Adi Parva and Valmiki tradition. Line 17 is the channel's own lesson and says so. Script NOT yet approved by Sid: shown with the render.",
+ "lesson_applied": "Traction plan 14 Dec: no part number up front, standalone story, hook = surprising detail (template 2), long arm of the length test.",
+ "lines": [
+  {
+   "src": "-",
+   "text": "भीम एक बूढ़े वानर की पूँछ क्यों नहीं हिला पाए?"
+  },
+  {
+   "src": "M Vana 145",
+   "text": "महाभारत के वन पर्व में, द्रौपदी ने एक दिव्य कमल देखा, हज़ार पंखुड़ियों वाला, सूर्य जैसा चमकता।"
+  },
+  {
+   "src": "M Vana 145",
+   "text": "उन्होंने भीम से कहा, ऐसे और कमल ले आइए।"
+  },
+  {
+   "src": "M Vana 145",
+   "text": "भीम गंधमादन पर्वत पर चढ़े, और केले के एक विशाल वन में पहुँचे।"
+  },
+  {
+   "src": "M Vana 145",
+   "text": "संकरे रास्ते पर एक वानर लेटा था, उसकी पूँछ ध्वज की तरह उठी थी।"
+  },
+  {
+   "src": "M Vana 145",
+   "text": "भीम ने बादल जैसी गर्जना की। वानर ने आधी आँखें खोलीं, और पूछा, मुझे क्यों जगाया?"
+  },
+  {
+   "src": "M Vana 146",
+   "text": "भीम बोले, या तो रास्ता दो, या मेरा बल देखो।"
+  },
+  {
+   "src": "M Vana 146",
+   "text": "वानर बोला, बुढ़ापे के कारण मुझमें उठने की शक्ति नहीं। जाना है, तो मुझे लाँघकर चले जाओ।"
+  },
+  {
+   "src": "M Vana 146",
+   "text": "भीम ने कहा, हर प्राणी में परमात्मा है, इसलिए मैं तुम्हें नहीं लाँघूँगा।"
+  },
+  {
+   "src": "M Vana 146",
+   "text": "वानर बोला, तो दया करके, मेरी पूँछ हटाकर निकल जाओ।"
+  },
+  {
+   "src": "M Vana 146",
+   "text": "भीम ने मुस्कुराकर, बाएँ हाथ से पूँछ पकड़ी। पूँछ हिली तक नहीं।"
+  },
+  {
+   "src": "M Vana 146",
+   "text": "फिर दोनों हाथों से पूरा ज़ोर लगाया। शरीर पसीने से भीग गया, पर पूँछ नहीं उठी।"
+  },
+  {
+   "src": "M Vana 146",
+   "text": "भीम ने सिर झुकाया, हाथ जोड़े, और पूछा, आप कौन हैं?"
+  },
+  {
+   "src": "M Vana 146",
+   "text": "उत्तर मिला, मैं हनुमान हूँ।"
+  },
+  {
+   "src": "M Vana 150",
+   "text": "दोनों पवन देव के पुत्र थे। हनुमान जी ने भीम को भाई की तरह गले लगाया,"
+  },
+  {
+   "src": "M Vana 150",
+   "text": "और वचन दिया, युद्ध में मैं अर्जुन के रथ की ध्वजा पर रहूँगा, और मेरी गर्जना तुम्हारे शत्रुओं का साहस तोड़ देगी।"
+  },
+  {
+   "src": "takeaway",
+   "text": "हमारी सीख: बल पर घमंड हो, तो एक पूँछ भी पहाड़ बन जाती है।"
+  },
+  {
+   "src": "-",
+   "text": "कमेंट में लिखिए, जय बजरंगबली।"
+  },
+  {
+   "src": "-",
+   "text": "ॐ हं हनुमते नमः।"
+  }
+ ],
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic."
+}
