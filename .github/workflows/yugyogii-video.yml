@@ -40,16 +40,15 @@ jobs:
         if: inputs.episode == 'diag'
         run: |
           pip install --quiet "kaggle>=1.8.0" six
-          echo "== quota"; kaggle quota || true
-          echo "== my kernels"; kaggle kernels list --mine --page-size 20 || true
-          for k in yy-video-style-test-vv1 yy-video-hanuman-01; do
+          for k in yy-gpu-check yy-gpu-probe mira-free-test yugyogi-zimage yy-video-style-test-vv1; do
             echo "== status $k"; kaggle kernels status "sidbhatt27/$k" || true
           done
-          echo "== tiny GPU test push"
-          d=$(mktemp -d); printf 'import subprocess\nprint(subprocess.run(["nvidia-smi"],capture_output=True,text=True).stdout)\n' > $d/gpu.py
-          printf '{"id":"sidbhatt27/yy-gpu-check","title":"yy-gpu-check","code_file":"gpu.py","language":"python","kernel_type":"script","is_private":"true","enable_gpu":"true","enable_internet":"false","machine_shape":"NvidiaTeslaT4"}' > $d/kernel-metadata.json
+          echo "== tiny CPU test push"
+          d=$(mktemp -d); printf 'print("cpu ok")\n' > $d/cpu.py
+          printf '{"id":"sidbhatt27/yy-cpu-check","title":"yy-cpu-check","code_file":"cpu.py","language":"python","kernel_type":"script","is_private":"true","enable_gpu":"false","enable_internet":"false"}' > $d/kernel-metadata.json
           kaggle kernels push -p $d || true
-          for i in $(seq 1 12); do sleep 30; echo "$(date -u +%H:%M:%S) $(kaggle kernels status sidbhatt27/yy-gpu-check 2>&1)"; done
+          for i in $(seq 1 8); do sleep 30; echo "$(date -u +%H:%M:%S) $(kaggle kernels status sidbhatt27/yy-cpu-check 2>&1)"; done
+          echo "== kernel output of gpu-probe"; mkdir -p o; kaggle kernels output sidbhatt27/yy-gpu-probe -p o 2>&1 | tail -3; tail -c 1500 o/*.log 2>/dev/null || true
           exit 1   # stop here on purpose
       - name: Pick episode
         id: ep
