@@ -1,4 +1,4 @@
-# ब्रह्मचारी हनुमान जी का पुत्र कैसे हुआ? — posting pack (stand-out test reel 3). NOT QUEUED: waiting for Sid's OK on the MP4.
+# ब्रह्मचारी हनुमान जी का पुत्र कैसे हुआ? — posting pack (stand-out test reel 3). QUEUED 16 Dec 19:30 IST on Sid's OK (15 Dec 00:24 IST). Buffer YouTube post 6b203b8ec797583a60cecffd; IG+FB via meta_queue.json.
 Slot asked for: Wed 16 Dec 2026, 19:30 IST (2026-12-16T14:00:00Z). YouTube Short + IG Reel + FB Reel (~84 s, inside Facebook's 90 s Reel limit).
 Test: paradox hook about a known figure (the niche outlier "Makardhwaj" pattern), second open loop by ~3 s ("पिता से युद्ध क्यों?"), comment-opinion CTA ("सही किया या नहीं?"). Long arm (80-90 s).
 Source framing: line 3 says it is not in Valmiki; folk and regional Ramayana tradition. Makardhwaj's later kingship of Patal left out.

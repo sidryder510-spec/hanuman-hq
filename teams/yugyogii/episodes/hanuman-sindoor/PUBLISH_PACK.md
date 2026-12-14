@@ -1,4 +1,4 @@
-# हनुमान जी पर सिंदूर क्यों चढ़ता है? — posting pack (stand-out test reel 2). NOT QUEUED: waiting for Sid's OK on the MP4.
+# हनुमान जी पर सिंदूर क्यों चढ़ता है? — posting pack (stand-out test reel 2). QUEUED 16 Dec 07:30 IST on Sid's OK (15 Dec 00:24 IST). Buffer YouTube post 6b203b8d845deeb5a691b15e; IG+FB via meta_queue.json.
 Slot asked for: Wed 16 Dec 2026, 07:30 IST (2026-12-16T02:00:00Z). YouTube Short + IG Reel + FB Reel.
 Test: practice-question hook (what viewers see at every Hanuman temple), answer tease by ~3 s ("सीता जी का एक जवाब"). Short arm (~44 s, inside 42-46 s).
 Source framing: मान्यता (popular tradition, retold widely; not in Valmiki). No boon or result promised to viewers.

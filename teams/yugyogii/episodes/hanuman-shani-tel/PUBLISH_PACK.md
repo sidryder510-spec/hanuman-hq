@@ -1,4 +1,4 @@
-# शनि देव पर तेल क्यों चढ़ता है? — posting pack (stand-out test reel 1). NOT QUEUED: waiting for Sid's OK on the MP4.
+# शनि देव पर तेल क्यों चढ़ता है? — posting pack (stand-out test reel 1). QUEUED 15 Dec 19:30 IST on Sid's OK (15 Dec 00:24 IST). Buffer YouTube post 6b203b8c22b5db086d3ee67a; IG+FB via meta_queue.json.
 Slot asked for: Tue 15 Dec 2026, 19:30 IST (2026-12-15T14:00:00Z). YouTube Short + IG Reel + FB Reel (FB now posts as a Reel, PR #9).
 Test (task "Make every post stand out", 14 Dec): hook type = practice question about something viewers do themselves (Shani's oil), answered with a hidden Hanuman link by ~3 s. Cover = the question itself, not the story name. Short arm (~39 s; Charon read faster than planned, under the 42-46 s band).
 Source framing: लोक कथा / मान्यता (not in Valmiki). Said on screen in line 3 ("लोक कथा के अनुसार").

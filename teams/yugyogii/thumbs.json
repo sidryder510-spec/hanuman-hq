@@ -55,5 +55,26 @@
   "first_comment": "आप सबसे ज़्यादा किससे सीखते हैं? 1 गुरु 2 किताबें 3 अपने अनुभव। नंबर लिखिए 🚩",
   "done": false,
   "note": "hanuman-06: Sid approved 14 Dec 09:05 IST (\"Post both\"); Buffer YouTube scheduled 15 Dec 07:30 IST (post 6b1f642c5f81751efe474299)"
+ },
+ {
+  "match": "शनि देव पर तेल क्यों चढ़ता",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-shani-tel-puppet-thumb.png",
+  "first_comment": "शनिवार को आप क्या करते हैं? 1 शनि देव को तेल 2 हनुमान चालीसा 3 दोनों। नंबर लिखिए 🚩",
+  "done": false,
+  "note": "hanuman-shani-tel: Sid approved 15 Dec 00:24 IST (\"Post the three test Short\"); Buffer YouTube scheduled 15 Dec 19:30 IST (post 6b203b8c22b5db086d3ee67a)"
+ },
+ {
+  "match": "हनुमान जी पर सिंदूर क्यों",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-sindoor-puppet-thumb.png",
+  "first_comment": "आपने हनुमान जी को सिंदूर का चोला चढ़ाया है? 1 हाँ 2 अभी नहीं 3 करूँगा। नंबर लिखिए 🚩",
+  "done": false,
+  "note": "hanuman-sindoor: Sid approved 15 Dec 00:24 IST (\"Post the three test Short\"); Buffer YouTube scheduled 16 Dec 07:30 IST (post 6b203b8d845deeb5a691b15e)"
+ },
+ {
+  "match": "ब्रह्मचारी हनुमान जी का पुत्र",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-makardhwaj-puppet-thumb.png",
+  "first_comment": "मकरध्वज ने पिता से युद्ध करके सही किया? 1 हाँ, कर्तव्य पहले 2 नहीं, पिता पहले। नंबर लिखिए 🚩",
+  "done": false,
+  "note": "hanuman-makardhwaj: Sid approved 15 Dec 00:24 IST (\"Post the three test Short\"); Buffer YouTube scheduled 16 Dec 19:30 IST (post 6b203b8ec797583a60cecffd)"
  }
 ]
