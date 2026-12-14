@@ -5,6 +5,17 @@
 - AI glamour influencer. End goal: monetization (brand deals, subscriptions, sending followers to places that earn; Facebook ads only after about 10,000 followers).
 - A personality, not just photo shoots: into fashion, travels the world, shows her lifestyle and circle. Posts follow a story journey (current arc: Milan week). The "supermodel" name must be earned by the content.
 
+
+## Traction plan in force (Sid, 14 Dec 2026: "Follow all the recommendation")
+Source: Claude Doc "Traction plan: YugYogii, AMM and Mira Noir" (13 Dec). Where an older line below differs, this section wins.
+1. **3 short travel-moment reels a week (Mon, Wed, Fri), stills slideshows with movement in the first second**, from hook library templates 9-10.
+   Replaces daily posting and the Mon/Wed/Fri/Sun reel cadence. Judged on Facebook first (FB plays), then Instagram.
+2. **Sid only, by 19 Dec:** confirm Instagram Account Status shows Mira as an "AI-generated profile".
+3. **E5:** about 13 reels to 15 Jan, FB median plays toward 300.
+4. **Review 15 Jan 2027:** under 100 followers across Instagram and Facebook means pause Mira until image making is automated at the same quality,
+   and give that time to YugYogii.
+Prompts stay private (never in this public repo). Every post still gets Sid's OK; Sid publishes.
+
 ## Production is by hand
 Sid makes the images and clips himself. Vishnu's team therefore delivers **by 09:30 IST**:
 1. Today's post plan (format, story beat, location, outfit, expression, camera angle).
@@ -18,7 +29,7 @@ When Sid sends the images, the team rates each one (bar **9.5/10**), asks for sp
 - Realistic, candid phone-style shots (looking back, mirror selfie, café, walking, laughing, night flash), not polished studio AI looks. Video: fun, natural body movement; no slow AI head-turns; crop tool watermarks.
 - Music on every post; her own voice/original sound kept in Reels. Everything goes to Instagram and the Facebook Page.
 - AI stated in the bio; no separate AI line in every caption. Apply Meta's AI label where Meta requires it.
-- Cadence: post every day; **Reels on Mon, Wed, Fri, Sun until the skip rate is under 60%**, stills/carousels on other days.
+- Cadence (14 Dec): 3 travel-moment reels a week, Mon/Wed/Fri (see Traction plan in force). Old: daily, reels Mon/Wed/Fri/Sun.
 - Publishing: as of 23 Nov Sid publishes manually (Metricool account-limit issue). Prepare the full pack; schedule in Metricool only if Sid switches back.
 - **Metricool free budget = 20 published posts per calendar month** (only published posts count; resets on the 1st). Spend it on Instagram Reels only (about 17 a month at Mon/Wed/Fri/Sun). Facebook copies go through Instagram's own "share to Facebook" setting, not Metricool. Stills, carousels and Stories go to Sid as ready packs for the Instagram app's built-in scheduler. Track the month's count in every report and stop at 20.
 - Sid's improvement protocol: learn from analytics, find where Mira lags, fix it in the next batch, research comparable accounts. The weekly Sunday summaries (existing scheduled tasks at 10:47 and 18:59 IST) continue; Vishnu reads their output.

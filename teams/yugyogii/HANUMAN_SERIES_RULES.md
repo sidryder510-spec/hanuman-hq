@@ -1,15 +1,23 @@
 # Hanuman series "हनुमान: अनसुनी कथाएँ": plan, fact rules, format (copied from the claude.ai project, 11 Dec 2026)
 
+**From 14 Dec 2026 (Sid: "Follow all the recommendation", traction plan 13 Dec), these override the lines below:**
+- **No "भाग N" up front.** Titles (YouTube, IG, FB), the thumbnail, the first spoken line and the first caption line carry the part's own surprising
+  hook, never the part number. Each part is a complete story that works for someone who never saw the others. The number appears only on the
+  end card (follow pill) and in the caption's last line. The thumbnail's red pill reads "हनुमान: अनसुनी कथाएँ" with no number.
+- **Length test E3:** alternate 80-120 s parts (about 180-260 words, `max_total_s` 120) with 42-46 s parts until 4 of each have run; log each part's
+  length arm in its PUBLISH_PACK. Decide 2 Jan 2027 on average seconds watched and Page follows per 1,000 FB plays.
+- **Facebook first:** the FB caption's first line is a Hindi hook about what the story means for the viewer's own life.
+
 Read this before writing any part. Sid decided (10 Dec): 43 Shorts, under 1 minute, numbered "हनुमान · भाग N", a cliffhanger
 each part, format locked to the Shani Margi Short. Live: Part 1 (9 Dec), Part 2 (10 Dec), Part 3 (11 Dec, ends on the gods sending Surasa to test Hanuman).
 Next: **Part 4 = Surasa's test** (Sundara 1), because Part 3 promised it. After that, the order below resumes from the
 first part not yet made, and each part's last line must set up the part that actually comes next.
 
 ## Script rules
-- **42 to 46 s, about 95 spoken words** (Sid, 11 Dec: tested against the 50-58 s parts, judged at 48 h on average watch %), Charon voice only
+- **42 to 46 s, about 95 spoken words** for the control arm of the 14 Dec length test (Sid, 11 Dec: tested against the 50-58 s parts, judged at 48 h on average watch %), Charon voice only
   (Gemini, kathavachak style; copy `engine`, `voice`, `style` from episodes/hanuman-02/lines.json), one steady pace (even_pace.py enforces it).
   **Never fall back to edge-tts Madhur** (Part 3 did and Sid found it slow with pronunciation errors): if Gemini is out of quota, the part waits
-  for the reset (about 13:30 IST) and Hanuman tells Sid. Set `max_total_s` to 46 in lines.json.
+  for the reset (about 13:30 IST) and Hanuman tells Sid. Set `max_total_s` to 46 in lines.json (120 for the long arm).
 - Hook in 2 s, a new turn every 4-6 s, curiosity cut, punch, **cliffhanger the next part answers exactly as asked**,
   "कमेंट में लिखिए, जय बजरंगबली", mantra "ॐ हं हनुमते नमः".
 - **Follow line (Sid, 12 Dec 09:13 IST), from Part 4 on, visual only (no spoken words, length unchanged):** the mantra beat gets a second pill
@@ -67,6 +75,6 @@ zero, stop and rework the format.
 ## Format (locked to the Shani Short; change one thing at a time, only on data)
 Dusk gradient with hills and bunting; diya strip at the bottom; flat puppets standing full-figure, calm and dignified; a Hindi
 title pill per beat (2-4 words) at top-centre; simple explainer props; English caption box above the diyas with yellow key
-words (Sid may switch to Hindi); soft fades; mantra card at the end. Thumbnail: question title, red "हनुमान · भाग N" pill,
+words (Sid may switch to Hindi); soft fades; mantra card at the end. Thumbnail: question title, red "हनुमान: अनसुनी कथाएँ" pill (no part number, 14 Dec),
 diya strip, whole design inside the centre 1:1 so YouTube, the Instagram grid and the Facebook Page show all of it (Sid's rule).
 Hanuman's puppet is one design for all parts; other characters are designed once in the kit and reused.

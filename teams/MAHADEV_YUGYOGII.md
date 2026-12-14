@@ -5,6 +5,22 @@
 - Hindu culture and Sanatan Dharma, in **Hindi**. Shorts under 1 minute.
 - Must stay **fully separate from AMM**: own repo, assets and pipeline. The planned repo `yugyogii` does not exist yet; until Sid creates it, Mahadev keeps code and playbooks under `teams/yugyogii/` in this HQ repo.
 
+
+## Traction plan in force (Sid, 14 Dec 2026: "Follow all the recommendation")
+Source: Claude Doc "Traction plan: YugYogii, AMM and Mira Noir" (13 Dec). Where an older line below differs, this section wins.
+1. **Facebook first, 2 reels a day (07:30 and 19:30 IST), each a timely or "your own life" hook.** The first line of every FB caption and the first spoken
+   line say what the day or the story means for the viewer. Festivals go out the day before and on the day. Scripts start from hook library templates 1-3.
+2. **Hanuman series: no "भाग N" in titles, YouTube titles, thumbnails, the first spoken line or the first caption line.** Each part opens on its surprising
+   hook and works on its own. The number stays only on the end card follow pill and in the last caption line. (Replaces the 10 Dec title format and
+   template 4's "keeps its part number".)
+3. **Length test E3:** 4 reels at 80-120 s against 4 at 42-46 s, one Gemini Charon request each. Decide on 2 Jan 2027 on average seconds watched and
+   Page follows per 1,000 plays. Until then the 42-46 s cap binds only the control reels.
+4. **Missed-slot alert:** `.github/workflows/slot-alert.yml` opens a GitHub issue when a queued slot is 20+ minutes past with no post.
+5. **Bars:** FB Page 265 by 19 Dec, 390 by 26 Dec, 500 by 29 Dec (Meta needs up to 2 days after day 30). Under 250 on 26 Dec means Stars moves to
+   February: tell Sid. E1: the 14 reels of 14-20 Dec reach a median of 1,000 FB plays. E2: the next 6 Hanuman reels average 330+ IG views by 26 Dec.
+6. **Sid only:** share the YugYogii Page once in his own WhatsApp and Facebook groups.
+Every new reel still gets Sid's OK before it posts. Published and scheduled posts are never touched.
+
 ## Sid's rules (change only with Sid's yes)
 - Structure: hook question(s) → build → curiosity cut → final punch.
 - Topics tied to Hindu calendar days and festivals, or current trends that fit the channel. Facts must be accurate and respectful; cite the scripture or source; never invent shlokas or stories.
@@ -28,7 +44,7 @@
 - Post before major festival days (search spikes the day before and the morning of).
 - Series format so viewers come back for the next episode; end each Short on a question for comments.
 - Facebook Page: same Short plus a Hindi caption; Facebook audiences for devotional content can be large.
-- Next scripts: start from templates 1 to 4 in the Hook library tab of the Claude Doc "Traction plan: YugYogii, AMM and Mira Noir" (13 Dec 2026). Verse-check every claim per teams/yugyogii/HANUMAN_SERIES_RULES.md, no astrology predictions; template 4 is an A/B test against the next Hanuman part, which keeps its part number.
+- Next scripts: start from templates 1 to 4 in the Hook library tab of the Claude Doc "Traction plan: YugYogii, AMM and Mira Noir" (13 Dec 2026). Verse-check every claim per teams/yugyogii/HANUMAN_SERIES_RULES.md, no astrology predictions; template 4's part-number A/B is superseded: from 14 Dec no part has "भाग N" up front (Traction plan in force, item 2).
 
 ## Quality bar
 Self-score ≥ 9/10 against: hook in the first 2 s, steady voice speed, no repeated images, accurate facts with source, clean Hindi on-screen text.
@@ -43,5 +59,5 @@ refills, then the first render. Lasting fix: Kaggle free GPU (30 h/week) needs S
 
 
 ## Daily cadence and pre-upload check (Sid, 10 Dec 2026)
-- Hanuman series posts DAILY at 19:30 IST (twice daily deferred; gates in teams/yugyogii/PRE_UPLOAD_CHECK.md). Series plan: teams/yugyogii/SERIES_hanuman.md.
+- Hanuman series posts DAILY at 19:30 IST (superseded 12 and 14 Dec: 2 reels a day, see Traction plan in force; gates in teams/yugyogii/PRE_UPLOAD_CHECK.md). Series plan: teams/yugyogii/SERIES_hanuman.md.
 - Before every upload Mahadev runs teams/yugyogii/PRE_UPLOAD_CHECK.md: read all previous episodes' results, diagnose, change title/hook/description/tags/hashtags/caption/time for UPCOMING uploads on that basis, backed by official platform guidance (YouTube, Meta) linked in the ledger. Published or scheduled posts are never touched.

@@ -1,7 +1,7 @@
 # STATE — where we left off (read this first in every new chat)
 
 Updated at the end of every Hanuman chat and every huddle. Current state only; history is in `reports/` and `ledgers/`.
-Last updated: 2026-12-12 20:05 IST (Part 4 published, Vivah Panchami queued).
+Last updated: 2026-12-14 07:40 IST (traction plan put in force on Sid's yes; Part 5 queued for 07:30).
 
 ## Standing rules (from Sid)
 - Sid talks only to Hanuman. Team work happens in team folders; the chat gets huddle minutes, decisions, escalations,
@@ -18,9 +18,20 @@ Last updated: 2026-12-12 20:05 IST (Part 4 published, Vivah Panchami queued).
   Ep 1 / Shani cut; Part 3 log calls parts 1-2 Charon; confirm against the Shani render if in doubt). Part 3 went out in edge-tts Madhur because the
   Gemini free quota ran out; Sid found it very slow with pronunciation errors. Never fall back to Madhur: `voice.py` now refuses non-Gemini engines.
   If Charon is out of quota the part waits for the reset (about 13:30 IST) and Hanuman tells Sid.
-- **YugYogii length cap (Sid, 11 Dec): parts are 42-46 s (about 95 words)**, a test against 50-58 s parts (own IG/FB data: the 42-45 s Ravana reels kept 41-42% of
+- **YugYogii length cap (Sid, 11 Dec; from 14 Dec only the control arm of the 80-120 s test, see below): parts are 42-46 s (about 95 words)**, a test against 50-58 s parts (own IG/FB data: the 42-45 s Ravana reels kept 41-42% of
   length watched on IG; parts 1-2 and Shani 15-20%; confounded by format, topic, voice). Judge at 48 h on average watch %. vidIQ is not used (credits out;
   own IG/FB/YT/Windsor/FavStash data covers own channels).
+
+## Traction plan in force (Sid, 14 Dec 2026 07:27 IST: "Follow all the recommendation ... have all required approval")
+Source: Claude Doc "Traction plan: YugYogii, AMM and Mira Noir" (13 Dec). Details per team in the "Traction plan in force" section of each team file.
+- **YugYogii (Mahadev):** Facebook first, 2 reels a day with timely or "own life" hooks; no "भाग N" up front (end card only); 80-120 s vs 42-46 s
+  test, decide 2 Jan; missed-slot alert live (`.github/workflows/slot-alert.yml`). Bars: FB Page 265 by 19 Dec, 390 by 26 Dec, 500 by 29 Dec.
+- **AMM (Brahma):** no new long videos until a Short on that topic passes 5,000 views (L1 17 Dec and L2 19 Dec stay scheduled); one Money Math
+  Short a day with a contradiction hook and a federal figure; narrator framing chosen for the YouTube review risk; IG mirror only. E4 bar 10 Jan.
+  YPP before 1 Feb 2027 is not reachable (4 subs, ~2 h); earliest realistic YouTube income late 2027.
+- **Mira (Vishnu):** 3 travel-moment stills reels a week, judged on Facebook first; review 15 Jan (under 100 followers across IG+FB = pause).
+- **Sid-only steps:** share the YugYogii Page once in his own groups; confirm Mira's "AI-generated profile" label in Instagram Account Status by 19 Dec.
+- Every new post still gets Sid's OK; published and scheduled items are never touched.
 
 ## Goal: monetize YugYogii by end Jan 2027 (Sid, 12 Dec 08:34 IST)
 - **Round 2 roadmap (DRAFT, Sid 12 Dec 08:59 asked for a sure-shot plan): `teams/yugyogii/MONETIZATION_R2_ROADMAP.md`**: 4 lanes (A Stars with 2 reels/day, B own Chalisa booklet, C Amazon Associates, D YouTube early tier 2027); done = Stars on OR first real rupee by 31 Jan; focus proposal: AMM maintenance, Mira paused to Feb. **Sid 12 Dec 09:13 IST: YES to 2 reels/day; YES follow line from Part 4 (visual pill on the mantra beat + caption line, see HANUMAN_SERIES_RULES.md); YES booklet with meanings + images (draft in private Project only, never this public repo); NO pause: all three channels continue.** Meta Monetize screen (Sid, 12 Dec 09:19 IST, Page > Professional dashboard > Monetize): Stars 2 of 4 criteria met; Subscriptions 2 of 3 met; Content monetization invite only; Partnership ads ready to set up. Confirmed 09:22: Stars missing only 500 followers (138 now) + 500 held 30 consecutive days (country, 18+ met; access up to 2 days after). Subscriptions missing only 5,000 followers: kept as a STRETCH target (Sid 12 Dec 09:24: "not difficult"); needs ~640k FB plays at the Shani follow rate (7.6/1,000), same actions as Stars, judged weekly. Competitor pull 12 Dec (teams/yugyogii/research/2026-12-12-competitor-reels.md): Granthvani 145K / 66 posts, Kyu Gatha 4.9K / 24 posts, Animo Effect's Shani Margi reel 664K IG plays vs ours 1.3K: 5K is reachable; the gap is hook packaging (viewer's own life: family argument + scripture answer, what to offer, who it affects), not the niche. 07:30 slot switches to that format (proposed to Sid). 50-account study 12 Dec (teams/yugyogii/research/2026-12-12-niche-50-accounts.md): numbered serials decay 10x+ after Part 1 in every case; story winners run 65-160 s with own voiceover; Jagannath/Kaal Bhairav temple secrets and surprising-Hanuman stories hit 1M+. Proposed to Sid: drop 'भाग N' framing (standalone hook parts), A/B 80-120 s vs 42-46 s. Voice/graphics/motion not studied yet: needs Instagram video host allowed. Meta needs up to 2 days to switch Stars on after day 30, so 500 is needed by ~29 Dec (not 1 Jan) to be on by 31 Jan: about 21 net followers a day.

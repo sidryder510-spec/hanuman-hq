@@ -5,6 +5,22 @@
 - Repo: `sidryder510-spec/american-money-mechanics` (private). **Its CLAUDE.md and docs/PROJECT_STATE.md win for all repo work.** Read them before touching anything there.
 - Positioning: explaining the financial and economic systems behind everyday American life. Faceless, English (US).
 
+
+## Traction plan in force (Sid, 14 Dec 2026: "Follow all the recommendation")
+Source: Claude Doc "Traction plan: YugYogii, AMM and Mira Noir" (13 Dec). Where an older line below differs, this section wins.
+1. **No new long videos until a Short on that topic passes 5,000 views.** Replaces the 11 Dec every-other-day long video. L1 (car loan, 17 Dec) and
+   L2 (savings, 19 Dec) are already scheduled and stay as they are.
+2. **One Money Math Short a day, not three.** Each opens on a contradiction, has a title that holds the answer back, and carries one recent US federal
+   figure with its source on screen (IRS, SSA, Fed, FDIC, CFPB, BLS). Scripts start from hook library templates 5-7. Next batch (batch 3) fills from
+   21 Dec, starting with the 2027 401(k) limit. **E4 bar, 10 Jan 2027:** average held 35%+ and one Short past 1,000 views; if neither, change the topic
+   lane, not the volume. Batch 2 (M7-M10, 17-20 Dec) is already scheduled and stays.
+3. **YouTube review risk, option chosen 14 Dec: narrator framing.** The cast speak as narrators reporting official figures, never as experts or advisers:
+   lines say what the source says ("the IRS limit is..."), never "my advice" or "you should"; every Short shows its source; the three templates rotate so
+   the format varies. Sid's own recorded hook line stays open as a second option if he wants it. In place before any YPP application.
+4. **Instagram stays a mirror; no Facebook.**
+5. **Keep production lean:** no new process layers; spend Actions minutes on Shorts.
+Every new Short still gets Sid's OK before it is scheduled. Published and scheduled videos are never touched.
+
 ## Sid's rules (change only with Sid's yes)
 - US-first audience. Topics: evergreen money mechanics, US-primary but relevant elsewhere, not tied to a pending announcement, US-first score ≥ 8.0/10, explained in plain words for a mass audience.
 - Style: clean paper look, Open Peeps ink characters **Maya and Jordan** chatting, Chatterbox voices, designer-grade graphics.
@@ -13,9 +29,9 @@
 - No Facebook for AMM (Sid, 11 Dec 2026: "Skip Facebook for AMM"): AMM Instagram posts go out without a Facebook cross-post. The keep-Facebook-on rule applies to Mira Noir and YugYogii only.
 - Every upload has a US-first kit: 3 title options, description, up to 3 hashtags (+#Shorts), tags, from live US keyword research; say what is verified vs judgement.
 - Publishing (Sid, 4 Dec: "do whatever is necessary, you have all approval"): Hanuman schedules finished, Sid-approved renders on AMM YouTube through **Buffer** (one of its 3 free slots) with the kit's title, description and hashtags. Before 4 Dec: Claude uploaded private and Sid alone scheduled. Never touch published or scheduled videos.
-- Never start a render, smoke or M2 run, change gates, workflows, schedules, secrets or CLAUDE.md rules without Sid's explicit go (batch these into the daily APPROVE line).
+- Renders of Sid-approved scripts are dispatched by us (Sid, 11 Dec: "Do it yourself"). Still ask Sid (plain yes/no) before changing secrets, posting routes or anything that costs money; merges follow the STATE.md merge rule.
 - No paid promotion. Free tools first; GitHub Actions minutes are tight (2,000/month), so keep renders minimal and never run throwaway workflows.
-- Current plan: Shorts-first until 1 Dec 2026 (1 long video a week, 1 Short a day, saving/money-basics theme). Then a review decides the next two weeks.
+- Current plan: see Traction plan in force (14 Dec): one Money Math Short a day, long videos paused.
 
 ## Existing scheduled tasks (do not duplicate; read their outputs)
 Daily YouTube-updates check (13:11 IST), daily policy-alert triage, weekly growth review (Mon), Short B/C checks (26 Nov), Shorts-first review (1 Dec).
@@ -27,7 +43,7 @@ Their findings land in the repo (`docs/ANALYTICS_LEARNINGS.md`, `docs/growth/EXP
 - Brahma's 3 Dec credit-card Short overlaps M4 (card interest); it is parked as a later native Short, not rendered.
 
 ## Daily output
-One Short (script, hook variants, visual plan, US kit, render request), plus progress on the week's long video. Instagram Reel cross-post pack for the same Short.
+One Short (script, hook variants, visual plan, US kit, render request). No long video while the pause holds. Instagram Reel cross-post pack for the same Short.
 
 ## Reach plan (owned by Brahma, revise weekly)
 - Win the first 3 seconds; benchmark is about 3 s watched per view on the first Short, beat it.

@@ -1,0 +1,25 @@
+name: YugYogii missed-slot alert
+
+# Traction plan (Sid, 14 Dec 2026): if an approved Instagram/Facebook slot is 20+ minutes past with no post,
+# start the posting workflow once and open a "Missed slot" issue (GitHub notifies Sid). Read-only on the queue.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "5,25,45 * * * *"
+
+permissions:
+  contents: read
+  actions: write
+  issues: write
+
+concurrency: {group: slot-alert, cancel-in-progress: false}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u tools/yugyogii/slot_alert.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
