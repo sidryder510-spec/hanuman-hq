@@ -1,10 +1,10 @@
-name: YugYogii video clips (Kaggle free GPU, Wan 2.2)
+name: YugYogii video clips (Modal GPU on the style-test branch, Wan 2.2)
 
-# Turns an episode's stills into moving clips on Kaggle (Wan 2.2 TI2V-5B image-to-video, free T4) and commits them to
+# Style-test branch copy: turns an episode's stills into moving clips on Modal (Wan 2.2 TI2V-5B image-to-video, L40S) and commits them to
 # teams/yugyogii/episodes/<id>/videos/. Never posts or schedules: Sid approves before anything goes out.
 # Trigger: commit teams/yugyogii/episodes/<id>/clips.json, or the Actions tab (optionally only some stills, e.g. 01a,01b).
 # On failure it commits video-status.txt with the error so nobody has to read logs.
-# Actions minutes: public repo, so free; the job mostly waits for Kaggle. Kaggle: free GPU quota (about 30 h/week).
+# Actions minutes: public repo, so free. Modal: free monthly credit; Sid keeps the spend limit at $0. Main's copy still uses Kaggle.
 
 on:
   workflow_dispatch:
@@ -29,21 +29,21 @@ concurrency:
 jobs:
   video:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 60
     env:
-      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}        # style-test branch runs on Modal (Kaggle queues stuck since Dec)
+      MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 2
-      - name: Kaggle check (style-test branch only, episode "diag")
-        if: inputs.episode == 'diag'
+      - name: Modal check (style-test branch only, episode "modalcheck")
+        if: inputs.episode == 'modalcheck'
         run: |
-          pip install --quiet "kaggle>=1.8.0" six
-          echo "== remove my two test jobs (yy-gpu-check, yy-cpu-check) only"
-          for k in yy-gpu-check yy-cpu-check; do kaggle kernels delete -y "sidbhatt27/$k" 2>&1 || true; done
-          echo "== clip job still queued?"; kaggle kernels status sidbhatt27/yy-video-style-test-vv1 || true
-          echo "== my kernels now"; kaggle kernels list --mine 2>&1 | head -20 || true
+          pip install --quiet modal
+          echo "== key works?"; modal app list
+          echo "== this month's billing (credits, spend, limit)"; modal billing summary || true
+          modal billing summary --json || true
           exit 1   # stop here on purpose
       - name: Pick episode
         id: ep
@@ -62,12 +62,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install Kaggle CLI
-        run: pip install --quiet "kaggle>=1.8.0" six  # kaggle imports six but does not list it
-      - name: Make clips on Kaggle
+      - name: Install Modal
+        run: pip install --quiet modal
+      - name: Make clips on Modal
         run: |
           set -o pipefail
-          python tools/yugyogii/kaggle_video.py "teams/yugyogii/episodes/${{ steps.ep.outputs.id }}" \
+          modal run tools/yugyogii/modal_video.py --episode "teams/yugyogii/episodes/${{ steps.ep.outputs.id }}" \
             --only "${{ steps.ep.outputs.only }}" 2>&1 | tee video.log
       - uses: actions/upload-artifact@v4
         if: always()
@@ -84,7 +84,7 @@ jobs:
           rm -f "teams/yugyogii/episodes/$ep/video-status.txt"
           git add "teams/yugyogii/episodes/$ep"
           git diff --cached --quiet && { echo "nothing new"; exit 0; }
-          git commit -qm "yugyogii: video clips for $ep (Kaggle, Wan 2.2 TI2V-5B)"
+          git commit -qm "yugyogii: video clips for $ep (Modal, Wan 2.2 TI2V-5B)"
           git pull --rebase -q origin styletest/vv1 && git push origin HEAD:styletest/vv1
       - name: On failure, leave the error in the repo
         if: failure()
