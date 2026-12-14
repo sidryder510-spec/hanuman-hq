@@ -1,0 +1,10 @@
+# गीता सबसे पहले किसे? — Mahadev role log
+Run by the "Make every post stand out" task (Sid, 14 Dec 2026; two videos a day from 15 Dec). Nothing is queued before Sid's OK on the MP4.
+
+**1. Scout.** Hook pattern (a) a hidden "who first" fact about a text viewers revere, plus a second open loop by ~4 s. Festival tie-in a day early (Gita Jayanti Sun 20 Dec 2026, checked on prokerala, drikpanchang and hindutone). Bridges to the Hanuman series through the Sun.
+**2. Script.** 13 lines, about 156 words. Takeaway line 9; line 10 recalls our Part 6; comment ask "जय श्रीकृष्ण".
+**3. Source check.** Read Gita 4.1-4.5 on holy-bhagavad-gita.org (14 Dec): 4.1 "imaṁ vivasvate yogaṁ proktavān aham avyayam, vivasvān manave prāha manur ikṣvākave 'bravīt"; 4.2 passed down through royal sages, lost over a long time; 4.3 the same ancient yoga told today, "bhakto 'si me sakhā ceti"; 4.4 Arjuna: your birth is later, Vivasvan's earlier; 4.5 "bahūni me vyatītāni janmāni ... tāny ahaṁ veda sarvāṇi na tvaṁ vettha". Line 10's Hanuman-Sun link is Valmiki Uttara 36.42 (our Part 6). Pass.
+**4. Voice.** Charon, one request. 58.2 s of speech, about 60 s with the tail.
+**5. Visual Designer.** gsurya.jsx: frame-0 hook with the Sun god rising between Krishna and Arjuna and "?" over Arjuna; the glowing Gita; a "20 दिसंबर" calendar; a golden thread from Krishna to the Sun god; three medallions Sun → Manu → Ikshvaku; a line of kings passing the book while it fades; Krishna and Arjuna in warm light with the book; Arjuna's question with a small old Sun; Krishna's past births glowing behind him while Arjuna's are dim; lesson; Hanuman facing the Sun with a book; "जय श्रीकृष्ण" bubble; mala finale. Krishna blue-skinned with a peacock feather. Cover "गीता सबसे पहले किसे?" + pill "गीता जयंती विशेष", inside the centre 1:1. Checked locally: no runtime errors; moved the hook Sun above the heads and enlarged the medallion faces.
+**6. Editor.** To fill after the render's QA sheet.
+**7. Publisher.** PUBLISH_PACK.md written. Not queued.
