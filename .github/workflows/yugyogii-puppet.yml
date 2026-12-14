@@ -115,7 +115,8 @@ jobs:
           for x in l: print(round((x['start'] + x['end']) / 2, 2))
           PY
           i=0; while read -r s; do ffmpeg -loglevel error -y -ss "$s" -i "out/$EP-puppet.mp4" -frames:v 1 -vf scale=360:-1 "out/frames/$(printf %02d $i).png"; i=$((i+1)); done < times.txt
-          ffmpeg -loglevel error -y -pattern_type glob -i 'out/frames/*.png' -vf tile=7x2 "out/$EP-qa-sheet.png"
+          ROWS=$(( ($(wc -l < times.txt) + 6) / 7 ))  # long parts have more than 14 lines
+          ffmpeg -loglevel error -y -pattern_type glob -i 'out/frames/*.png' -vf "tile=7x$ROWS" -frames:v 1 -update 1 "out/$EP-qa-sheet.png"
           ffprobe -v error -show_entries format=duration -of csv=p=0 "out/$EP-puppet.mp4" | tee -a "$GITHUB_STEP_SUMMARY"
           ffmpeg -nostats -i "out/$EP-puppet.mp4" -af ebur128 -f null - 2>&1 | grep -A2 "Integrated loudness" | tee -a "$GITHUB_STEP_SUMMARY"
 
