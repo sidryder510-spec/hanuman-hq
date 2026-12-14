@@ -6,6 +6,11 @@
 - Positioning: explaining the financial and economic systems behind everyday American life. Faceless, English (US).
 
 
+## PAUSED (Sid, 14 Dec 2026: "Amm schedule all that is made till now and then pause")
+Until after the Fri 18 Dec follower check: no new scripts, renders, packs or huddle builds for this channel. Items already scheduled keep posting
+as set; published and scheduled items are not touched. Huddle line for this team: "paused". Sid decides after 18 Dec whether it restarts.
+Scheduled: YouTube Shorts through 20 Dec, L1 17 Dec, L2 19 Dec. Batch 3 (21-23 Dec) and M11 are not built while paused.
+
 ## Traction plan in force (Sid, 14 Dec 2026: "Follow all the recommendation")
 Source: Claude Doc "Traction plan: YugYogii, AMM and Mira Noir" (13 Dec). Where an older line below differs, this section wins.
 1. **No new long videos until a Short on that topic passes 5,000 views.** Replaces the 11 Dec every-other-day long video. L1 (car loan, 17 Dec) and

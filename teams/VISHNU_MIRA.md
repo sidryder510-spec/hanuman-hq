@@ -6,6 +6,11 @@
 - A personality, not just photo shoots: into fashion, travels the world, shows her lifestyle and circle. Posts follow a story journey (current arc: Milan week). The "supermodel" name must be earned by the content.
 
 
+## PAUSED (Sid, 14 Dec 2026: "Amm schedule all that is made till now and then pause and socwith mira")
+Until after the Fri 18 Dec follower check: no new scripts, renders, packs or huddle builds for this channel. Items already scheduled keep posting
+as set; published and scheduled items are not touched. Huddle line for this team: "paused". Sid decides after 18 Dec whether it restarts.
+Scheduled in Metricool: Milan espresso Tue 15 Dec, Vienna 4 vs 5 pm Thu 17 Dec, mug deposit Sat 19 Dec, all 2 PM IST (IG + FB). No new week pack while paused.
+
 ## Traction plan in force (Sid, 14 Dec 2026: "Follow all the recommendation")
 Source: Claude Doc "Traction plan: YugYogii, AMM and Mira Noir" (13 Dec). Where an older line below differs, this section wins.
 1. **3 short travel-moment reels a week (Mon, Wed, Fri), stills slideshows with movement in the first second**, from hook library templates 9-10.

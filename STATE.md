@@ -1,7 +1,7 @@
 # STATE — where we left off (read this first in every new chat)
 
 Updated at the end of every Hanuman chat and every huddle. Current state only; history is in `reports/` and `ledgers/`.
-Last updated: 2026-12-14 07:40 IST (traction plan put in force on Sid's yes; Part 5 queued for 07:30).
+Last updated: 2026-12-15 IST (AMM and Mira production paused on Sid's word until after the 18 Dec check).
 
 ## Standing rules (from Sid)
 - Sid talks only to Hanuman. Team work happens in team folders; the chat gets huddle minutes, decisions, escalations,
@@ -32,6 +32,14 @@ Source: Claude Doc "Traction plan: YugYogii, AMM and Mira Noir" (13 Dec). Detail
 - **Mira (Vishnu):** 3 travel-moment stills reels a week, judged on Facebook first; review 15 Jan (under 100 followers across IG+FB = pause).
 - **Sid-only steps:** share the YugYogii Page once in his own groups; confirm Mira's "AI-generated profile" label in Instagram Account Status by 19 Dec.
 - Every new post still gets Sid's OK; published and scheduled items are never touched.
+
+## AMM and Mira paused (Sid, 14 Dec 2026 18:59Z: "Amm schedule all that is made till now and then pause and socwith mira")
+Sid, 14 Dec 17:40Z: "U r right first let's focus on yugyogii". Until after the Fri 18 Dec follower check:
+- **AMM (Brahma) and Mira (Vishnu): no new scripts, renders, packs or huddle builds.** No batch 3 build, no M11, no new Mira week pack.
+- Everything already made and scheduled keeps posting as set (AMM YouTube to 20 Dec incl. L1 17 Dec and L2 19 Dec; Mira reels 15, 17, 19 Dec 2 PM IST).
+- The only AMM work left is mirroring already-finished Shorts to Instagram, if Sid says yes to that list.
+- Huddle: Brahma and Vishnu report "paused" only. YugYogii (Mahadev) gets the effort.
+- Sid decides after the 18 Dec check whether either restarts.
 
 ## Goal: monetize YugYogii by end Jan 2027 (Sid, 12 Dec 08:34 IST)
 - **Round 2 roadmap (DRAFT, Sid 12 Dec 08:59 asked for a sure-shot plan): `teams/yugyogii/MONETIZATION_R2_ROADMAP.md`**: 4 lanes (A Stars with 2 reels/day, B own Chalisa booklet, C Amazon Associates, D YouTube early tier 2027); done = Stars on OR first real rupee by 31 Jan; focus proposal: AMM maintenance, Mira paused to Feb. **Sid 12 Dec 09:13 IST: YES to 2 reels/day; YES follow line from Part 4 (visual pill on the mantra beat + caption line, see HANUMAN_SERIES_RULES.md); YES booklet with meanings + images (draft in private Project only, never this public repo); NO pause: all three channels continue.** Meta Monetize screen (Sid, 12 Dec 09:19 IST, Page > Professional dashboard > Monetize): Stars 2 of 4 criteria met; Subscriptions 2 of 3 met; Content monetization invite only; Partnership ads ready to set up. Confirmed 09:22: Stars missing only 500 followers (138 now) + 500 held 30 consecutive days (country, 18+ met; access up to 2 days after). Subscriptions missing only 5,000 followers: kept as a STRETCH target (Sid 12 Dec 09:24: "not difficult"); needs ~640k FB plays at the Shani follow rate (7.6/1,000), same actions as Stars, judged weekly. Competitor pull 12 Dec (teams/yugyogii/research/2026-12-12-competitor-reels.md): Granthvani 145K / 66 posts, Kyu Gatha 4.9K / 24 posts, Animo Effect's Shani Margi reel 664K IG plays vs ours 1.3K: 5K is reachable; the gap is hook packaging (viewer's own life: family argument + scripture answer, what to offer, who it affects), not the niche. 07:30 slot switches to that format (proposed to Sid). 50-account study 12 Dec (teams/yugyogii/research/2026-12-12-niche-50-accounts.md): numbered serials decay 10x+ after Part 1 in every case; story winners run 65-160 s with own voiceover; Jagannath/Kaal Bhairav temple secrets and surprising-Hanuman stories hit 1M+. Proposed to Sid: drop 'भाग N' framing (standalone hook parts), A/B 80-120 s vs 42-46 s. Voice/graphics/motion not studied yet: needs Instagram video host allowed. Meta needs up to 2 days to switch Stars on after day 30, so 500 is needed by ~29 Dec (not 1 Jan) to be on by 31 Jan: about 21 net followers a day.
