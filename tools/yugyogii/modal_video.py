@@ -5,7 +5,7 @@
 
 Same clips.json and model settings as kaggle_video.py; clips land in <episode>/videos/<still>.mp4.
 Needs MODAL_TOKEN_ID / MODAL_TOKEN_SECRET. Runs on Modal's free monthly credit; Sid keeps the workspace spend
-limit at $0 (or, with no card, Modal's own $1 cap) so nothing is ever charged. One GPU container (L4 unless YY_GPU says otherwise), hard 75-minute cap per run. Never posts anything.
+limit at $0 (or, with no card, Modal's own $1 cap) so nothing is ever charged. One GPU container (T4 unless YY_GPU says otherwise), hard 75-minute cap per run. Never posts anything.
 """
 import json, os, pathlib, time, zlib
 
@@ -25,7 +25,7 @@ image = (
 app = modal.App("yy-clips-styletest", image=image)
 
 
-GPU = os.environ.get("YY_GPU", "L4")  # L40S needs a card on file (Modal, 14 Dec); L4 is 24 GB at ~$0.74/h. The remote container sees the default, so change both together
+GPU = os.environ.get("YY_GPU", "T4")  # L40S and L4 need a card on file (Modal, 14 Dec); T4 is 16 GB at ~$0.54/h, as on Kaggle. The remote container sees the default, so change both together
 BIG = GPU.upper() in ("L40S", "A100", "A100-80GB", "H100")
 
 

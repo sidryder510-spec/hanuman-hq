@@ -1,6 +1,6 @@
 name: YugYogii video clips (Modal GPU on the style-test branch, Wan 2.2)
 
-# Style-test branch copy: turns an episode's stills into moving clips on Modal (Wan 2.2 TI2V-5B image-to-video, L4) and commits them to
+# Style-test branch copy: turns an episode's stills into moving clips on Modal (Wan 2.2 TI2V-5B image-to-video, T4) and commits them to
 # teams/yugyogii/episodes/<id>/videos/. Never posts or schedules: Sid approves before anything goes out.
 # Trigger: commit teams/yugyogii/episodes/<id>/clips.json, or the Actions tab (optionally only some stills, e.g. 01a,01b).
 # On failure it commits video-status.txt with the error so nobody has to read logs.
