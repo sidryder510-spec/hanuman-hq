@@ -1,0 +1,10 @@
+# दोस्ती के लिए आग के फेरे क्यों? — Mahadev role log
+Run by the "Make every post stand out" task (Sid, 14 Dec 2026; two videos a day from 15 Dec). Nothing is queued before Sid's OK on the MP4.
+
+**1. Scout.** Hook pattern (a) a "why" about a known moment, plus a second open loop by ~4 s (three left eyes). Series slot: answers Part 7's cliffhanger exactly.
+**2. Script.** 12 lines. First draft 132 words ran 53.2 s; cut to about 117 words and 0.5 s gaps for the short arm. No part number up front. Takeaway line 8, cliffhanger line 9 (why Sugriva feared Vali, Kishkindha 9) for the next part.
+**3. Source check.** Read on valmikiramayan.net (14 Dec): Kishkindha 5.11 Sugriva offers his hand; 5.13-15 Hanuman kindles fire with two sticks and places it between them; 5.15-16 they circle the fire and make the pact; 5.17-18 joys and sorrows the same; 5.25-26 Rama vows to kill Vali; 5.31 left eyes of Sita, Vali and Ravana throb. Caveats in the description: "अग्नि को साक्षी मानकर" is the traditional phrasing; "भाग्य बदलने वाला था" follows the commentary. Pass.
+**4. Voice.** Charon, one request. 42.6 s after the trim (first take 53.2 s). Inside the 42-46 s short arm.
+**5. Visual Designer.** h08p.jsx: frame-0 hook with Ram and Sugriva already circling a flickering fire and "?"; three throbbing eyes on line 1; Sugriva and Ram greet with a glow between them; Hanuman rubs two sticks, the fire grows and is set between them; the two circle the fire (front and back on an ellipse); a sun and a raincloud drift into one; Ram's vow with Vali's faint shadow; three medallions (Sita, Vali, Ravana) each with a throbbing eye; lesson; Vali's shadow looming over a trembling Sugriva with "?"; "जय श्रीराम" bubble; mala finale. Cover "आग के फेरे क्यों?" + series pill at y 455-715, three eyes at y 850, figures inside the centre 1:1. Checked locally: no runtime errors on any frame; moved the sticks off Hanuman's head, Sugriva greets with folded hands instead of pointing his mace.
+**6. Editor.** To fill after the render's QA sheet.
+**7. Publisher.** PUBLISH_PACK.md written. Not queued.
