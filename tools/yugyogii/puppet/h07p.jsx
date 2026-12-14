@@ -278,7 +278,7 @@ const Short = () => {
             <g transform={`translate(300 ${FLOOR}) scale(0.95)`}><Shadow><Ram t={t} /></Shadow><Bow /></g>
             <g transform={`translate(780 ${FLOOR}) scale(-0.95 0.95)`}><Shadow><Bhikshu t={t} tail={t < L[1] ? 0.35 : 1} /></Shadow></g>
             <g transform="translate(300 600)"><Q t={t} s={1.1} /></g>
-            <g transform="translate(900 1350)" opacity={vis(t, L[1], L[2] + 0.2)}><circle r="80" fill="none" stroke="#f5c542" strokeWidth="8" /></g>
+            <g transform="translate(675 1375)" opacity={vis(t, L[1], L[2] + 0.2)}><circle r="80" fill="none" stroke="#f5c542" strokeWidth="8" /></g>
           </g>
           {/* 2-4 Rishyamuka: Sugriva on the peak, two archers below, Vali's shadow */}
           <g opacity={rkA}>
@@ -397,7 +397,7 @@ const Thumb = () => (
       <Defs />
       <g transform={`translate(320 ${FLOOR - 10}) scale(1)`}><Shadow><Ram t={0.3} /></Shadow><Bow /></g>
       <g transform={`translate(770 ${FLOOR - 10}) scale(-1 1)`}><Shadow><Bhikshu t={0.3} /></Shadow></g>
-      <g transform="translate(900 1340)"><circle r="85" fill="none" stroke="#f5c542" strokeWidth="9" /></g>
+      <g transform="translate(665 1370)"><circle r="85" fill="none" stroke="#f5c542" strokeWidth="9" /></g>
     </svg>
     <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(20,8,28,0) 15%, rgba(20,8,28,0.7) 24%, rgba(20,8,28,0.55) 33%, rgba(20,8,28,0) 40%)'}} />
     <div style={{position: 'absolute', top: 455, width: W, textAlign: 'center', fontFamily: FONT, fontWeight: 800, fontSize: 96, lineHeight: 1.15, whiteSpace: 'nowrap', color: '#fff', WebkitTextStroke: '10px #1d1124', paintOrder: 'stroke fill'}}>राम ने क्या पकड़ लिया?</div>

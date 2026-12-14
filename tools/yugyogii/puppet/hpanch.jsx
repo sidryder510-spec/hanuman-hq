@@ -187,8 +187,8 @@ const MonkeyHead = () => (
 const FACES = [['पूर्व', 'हनुमान', MonkeyHead], ['दक्षिण', 'नरसिंह', Lion], ['पश्चिम', 'गरुड़', Eagle], ['उत्तर', 'वराह', Boar], ['ऊपर', 'हयग्रीव', Horse]];
 // Hanuman with the four extra heads fanned around his own (k: 0 = one face, 1 = all five)
 const Panch = ({t, k, folded = 1}) => {
-  const spots = [[-150, -560, 0.72], [150, -560, 0.72], [-235, -470, 0.6]];
-  const extra = [Lion, Eagle, Boar];
+  const spots = [[-170, -630, 0.8], [170, -630, 0.8], [-250, -460, 0.75], [255, -440, 0.75]]; // arc round the head, nothing above it (the cover pill sits there)
+  const extra = [Lion, Eagle, Boar, Horse];
   return (
     <g>
       <Aura cx={0} cy={-560} r={300} o={k} />
@@ -197,8 +197,7 @@ const Panch = ({t, k, folded = 1}) => {
         const E = extra[i];
         return <g key={i} transform={`translate(${x * kk} ${-545 + (y + 545) * kk}) scale(${s * kk})`} opacity={kk}><E /></g>;
       })}
-      <g opacity={Math.max(0, Math.min(1, k * 4 - 3))}><g transform={`translate(0 ${-700 - 20 * k}) scale(${0.62 * k})`}><Horse /></g></g>
-      <Hanuman t={t} folded={folded} />
+            <Hanuman t={t} folded={folded} />
     </g>
   );
 };
@@ -230,8 +229,9 @@ const Short = () => {
   const pmK = ramp(t, L[6] + 0.4, nx(6) - 0.2, 0, 1, ease);
   const dirK = (i) => ramp(t, sub(7, i, 5), sub(7, i, 5) + 0.4);
   const outA = vis(t, L[8], L[9] + 0.2);                              // 8 the lamps go out
-  const out = ramp(t, L[8] + 1.0, L[8] + 1.4);
-  const fall = ramp(t, L[8] + 1.8, L[8] + 3.0, 0, 1, ease);
+  const out = ramp(t, L[8] + 0.6, L[8] + 1.0);
+  const fall = ramp(t, L[8] + 1.0, L[8] + 2.0, 0, 1, ease);
+  const rise = ramp(t, L[8] + 2.0, L[8] + 2.5);
   const lsA = vis(t, L[9], L[10] + 0.2);
   const qA = vis(t, L[10], L[11] + 0.2);
   const bub = vis(t, L[10] + 0.4, L[11], 0.3);
@@ -277,8 +277,8 @@ const Short = () => {
           <g opacity={pmA}>
             <g opacity={1 - ramp(t, L[7], L[7] + 0.5)}><g transform={`translate(540 ${FLOOR}) scale(1.1)`}><Shadow><Panch t={t} k={pmK} /></Shadow></g></g>
             <g opacity={ramp(t, L[7], L[7] + 0.5)}>
-              <circle cx="540" cy="960" r="330" fill="none" stroke="#f4d35e" strokeWidth="5" strokeDasharray="4 16" />
-              {[[870, 960], [540, 1290], [210, 960], [540, 630], [540, 960]].map(([x, y], i) => {
+              <circle cx="540" cy="900" r="300" fill="none" stroke="#f4d35e" strokeWidth="5" strokeDasharray="4 16" />
+              {[[840, 900], [540, 1200], [240, 900], [540, 600], [540, 900]].map(([x, y], i) => {
                 const [dir, name, Hd] = FACES[i];
                 const k = dirK(i);
                 return (
@@ -289,14 +289,14 @@ const Short = () => {
                   </g>
                 );
               })}
-              <path d="M540 820 V 760 M 520 780 L 540 756 L 560 780" stroke="#f4d35e" strokeWidth="8" fill="none" opacity={dirK(4)} />
+              <path d="M540 770 V 715 M 520 735 L 540 711 L 560 735" stroke="#f4d35e" strokeWidth="8" fill="none" opacity={dirK(4)} />
             </g>
           </g>
           {/* 8 the lamps go out together, Ahiravan falls */}
           <g opacity={outA}>
             <g transform={`translate(540 ${FLOOR}) rotate(${-80 * fall} -40 0) scale(0.9)`} opacity={1 - fall}><Shadow><Ahiravan t={t} /></Shadow></g>
             {LAMPS.map(([x, y], i) => <g key={i} transform={`translate(${x} ${y})`}><LifeLamp t={t} i={i} lit={1 - out} /></g>)}
-            <g transform={`translate(540 ${FLOOR}) scale(0.85)`} opacity={fall}><Shadow><Panch t={t} k={1} /></Shadow></g>
+            <g transform={`translate(540 ${FLOOR}) scale(0.85)`} opacity={rise}><Shadow><Panch t={t} k={1} /></Shadow></g>
           </g>
           {/* 9 lesson: Panchmukhi facing every side */}
           <g opacity={lsA}>
@@ -319,7 +319,7 @@ const Short = () => {
           </g>
         </svg>
         {bub > 0 && (
-          <div style={{position: 'absolute', top: 640, width: W, display: 'flex', justifyContent: 'center', opacity: bub, transform: `scale(${0.85 + 0.15 * bub})`}}>
+          <div style={{position: 'absolute', top: 470, width: W, display: 'flex', justifyContent: 'center', opacity: bub, transform: `scale(${0.85 + 0.15 * bub})`}}>
             <div style={{position: 'relative', fontFamily: FONT, fontWeight: 800, fontSize: 76, color: '#a3241a', background: '#fff7e6', border: '6px solid #7a1d12', borderRadius: 30, padding: '24px 56px'}}>
               हाँ / नहीं?
               <div style={{position: 'absolute', bottom: -34, left: 120, width: 0, height: 0, borderLeft: '22px solid transparent', borderRight: '22px solid transparent', borderTop: '34px solid #7a1d12'}} />
@@ -344,7 +344,7 @@ const Thumb = () => (
     <Bunting t={0} />
     <svg width={W} height={H} style={{position: 'absolute'}}>
       <Defs />
-      <g transform={`translate(540 ${FLOOR + 30}) scale(1.12)`}><Shadow><Panch t={0.3} k={1} /></Shadow></g>
+      <g transform={`translate(540 ${FLOOR})`}><Shadow><Panch t={0.3} k={1} /></Shadow></g>
       {[[200, 1380], [880, 1380]].map(([x, y], i) => <g key={i} transform={`translate(${x} ${y})`}><LifeLamp t={0.3} i={i} /></g>)}
     </svg>
     <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(20,8,28,0) 15%, rgba(20,8,28,0.7) 24%, rgba(20,8,28,0.55) 33%, rgba(20,8,28,0) 40%)'}} />
