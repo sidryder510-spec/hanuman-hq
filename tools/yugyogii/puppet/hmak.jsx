@@ -184,14 +184,14 @@ const Drop = ({o = 1, s = 1}) => (
     <path d="M0 -40 Q 26 0 0 26 Q -26 0 0 -40Z" fill="#cfefff" stroke="#6ab0d0" strokeWidth="4" />
   </g>
 );
-const Gate = ({open = 0}) => (
+const Gate = ({open = 0, label = true}) => (
   <g>
     <rect x="-300" y="-900" width="600" height="900" fill="#2a1a2a" />
     <path d="M-340 -900 L 0 -1060 L 340 -900Z" fill="#5a2a3a" stroke="#c9a24a" strokeWidth="6" />
     <rect x={-240 - 200 * open} y="-760" width="240" height="760" fill="#4a2a1e" stroke="#c9a24a" strokeWidth="6" />
     <rect x={0 + 200 * open} y="-760" width="240" height="760" fill="#4a2a1e" stroke="#c9a24a" strokeWidth="6" />
     {[-160, 120].map((x) => <circle key={x} cx={x + (x < 0 ? -200 : 200) * open} cy="-400" r="16" fill="#c9a24a" />)}
-    <text x="0" y="-950" textAnchor="middle" fontFamily="Poppins" fontWeight="800" fontSize="56" fill="#f4d35e">पाताल</text>
+    {label && <text x="0" y="-950" textAnchor="middle" fontFamily="Poppins" fontWeight="800" fontSize="56" fill="#f4d35e">पाताल</text>}
   </g>
 );
 const Q = ({t, s = 1}) => <text x="0" y="0" textAnchor="middle" fontFamily="Poppins" fontWeight="800" fontSize={200 * s} fill="#f5c542" stroke="#1d1124" strokeWidth="10" paintOrder="stroke" opacity={0.7 + 0.3 * Math.sin(t * 4)}>?</text>;
@@ -233,12 +233,21 @@ const Short = () => {
   const lsA = vis(t, L[16], nx(17) + 0.2);
   const finA = ramp(t, L[18] - 0.3, L[18] + 0.3);
   const bub = ramp(t, L[18], L[18] + 0.4);
-  const camZ = 1 + 0.035 * Math.sin(t * 0.45);
+  // camera: push in on whoever speaks at the gate, so 8 lines in one place don't look the same
+  const CAM = [[0, 1, 540], [L[1], 1.08, 545], [nx(1), 1, 540], [L[8], 1, 540], [L[9] - 0.3, 1.22, 800], [L[10] - 0.3, 1.22, 300], [L[11] - 0.3, 1.15, 300],
+    [L[12] - 0.3, 1.22, 800], [L[14] - 0.3, 1.06, 560], [L[15], 1, 540], [L[16], 1, 540], [L[17], 1.1, 540], [L[18], 1, 540]];
+  let ci = 0;
+  while (ci + 1 < CAM.length && CAM[ci + 1][0] <= t) ci++;
+  const c0 = CAM[ci], c1 = CAM[Math.min(ci + 1, CAM.length - 1)];
+  const ck = ramp(t, c0[0], Math.min(c0[0] + 0.8, c1[0] > c0[0] ? c1[0] : c0[0] + 0.8), 0, 1, ease);
+  const pc = ci > 0 ? CAM[ci - 1] : c0;
+  const camS = pc[1] + (c0[1] - pc[1]) * ck, camX = pc[2] + (c0[2] - pc[2]) * ck;
+  const camZ = camS * (1 + 0.02 * Math.sin(t * 0.45));
   const sh = fight > 0 ? 10 * Math.sin(t * 30) * fight : 0;
 
   return (
     <AbsoluteFill style={{background: '#000'}}>
-      <AbsoluteFill style={{transform: `scale(${camZ})`, transformOrigin: '50% 58%'}}>
+      <AbsoluteFill style={{transform: `scale(${camZ})`, transformOrigin: `${camX}px 1113px`}}>
         <Sky cols={sky} t={t} />
         <Hills t={t} />
         <Bunting t={t} />
@@ -246,7 +255,7 @@ const Short = () => {
           <Defs />
           {/* 0-1 hook */}
           <g opacity={hookA}>
-            <g transform={`translate(540 ${FLOOR}) scale(0.9)`} opacity="0.55"><Gate /></g>
+            <g transform={`translate(540 ${FLOOR}) scale(0.9)`} opacity="0.55"><Gate label={false} /></g>
             <g transform={`translate(${300 + 40 * lunge} ${FLOOR}) scale(0.85)`}><Shadow><Hanuman t={t} /></Shadow></g>
             <g transform={`translate(${790 - 40 * lunge} ${FLOOR}) scale(-0.8 0.8)`}><Shadow><Makardhwaj t={t} /></Shadow></g>
             <g transform="translate(545 700)"><Q t={t} /></g>
@@ -328,7 +337,7 @@ const Thumb = () => (
     <Bunting t={0} />
     <svg width={W} height={H} style={{position: 'absolute'}}>
       <Defs />
-      <g transform={`translate(540 ${FLOOR}) scale(0.9)`} opacity="0.5"><Gate /></g>
+      <g transform={`translate(540 ${FLOOR}) scale(0.9)`} opacity="0.5"><Gate label={false} /></g>
       <g transform={`translate(300 ${FLOOR - 10}) scale(0.95)`}><Shadow><Hanuman t={0.3} /></Shadow></g>
       <g transform={`translate(790 ${FLOOR - 10}) scale(-0.9 0.9)`}><Shadow><Makardhwaj t={0.3} /></Shadow></g>
     </svg>

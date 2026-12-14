@@ -1,2 +1,2 @@
 hmak
-# render 1
+# render 2: camera push-ins on each speaker at the gate, no gate label behind the hook "?" or the cover title
