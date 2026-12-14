@@ -193,9 +193,9 @@ const Short = () => {
             <g transform={`translate(790 ${FLOOR}) scale(-0.85 0.85)`}><Shadow><Hanuman t={t} folded={1} /></Shadow></g>
             <Bubble x={820} y={560} o={askB} text={<text x="0" y="22" textAnchor="middle" fontFamily="Poppins" fontWeight="800" fontSize="70" fill="#a3241a">ये क्यों?</text>} />
             <g opacity={ramA}>
-              <Aura cx={360} cy={560} r={240} o={1} />
-              <g transform="translate(360 760) scale(0.5)"><Ram t={t} folded={1} /></g>
-              <g transform="translate(360 440)"><Halo r={70} t={t} o={0.8} /></g>
+              <Aura cx={560} cy={540} r={220} o={1} />
+              <g transform="translate(560 690) scale(0.42)"><Ram t={t} folded={1} /></g>
+              <g transform="translate(560 430)"><Halo r={60} t={t} o={0.8} /></g>
             </g>
             <Bubble x={800} y={560} o={thinkB} think text={<g transform={`translate(0 30) scale(${0.5 + 0.9 * thinkK})`}><SindoorBowl s={0.8} /></g>} />
           </g>
@@ -205,7 +205,7 @@ const Short = () => {
             <g transform={`translate(600 ${FLOOR - 300})`}><Puffs t={t} r={260} o={1 - ramp(t, L[6] + 2.4, L[6] + 3.4) * 0.6} /></g>
             <g transform={`translate(640 ${FLOOR}) scale(-0.95 0.95)`}><Shadow><Hanuman t={t} folded={red6 > 0.9 ? 1 : 0} c={mix(red6)} /></Shadow></g>
             <g opacity={ram6} transform={`translate(250 ${FLOOR}) scale(0.9)`}><Shadow><Ram t={t} arm={0.6 + 0.2 * Math.sin(t * 8)} /></Shadow></g>
-            <g opacity={ram6} transform="translate(250 330)"><text textAnchor="middle" fontFamily="Poppins" fontWeight="800" fontSize="64" fill="#fff6c8" stroke="#1d1124" strokeWidth="8" paintOrder="stroke">हा हा</text></g>
+            <g opacity={ram6} transform="translate(300 700)"><text textAnchor="middle" fontFamily="Poppins" fontWeight="800" fontSize="64" fill="#fff6c8" stroke="#1d1124" strokeWidth="8" paintOrder="stroke">हा हा</text></g>
           </g>
           {/* 7-8 the temple chola and the lesson */}
           <g opacity={tmA}>
