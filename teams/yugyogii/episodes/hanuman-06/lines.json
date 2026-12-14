@@ -1,0 +1,52 @@
+{
+ "id": "hanuman-06",
+ "title": "सूर्य रुकते नहीं, फिर पढ़ाई कैसे हुई?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "gap_s": 0.45,
+ "max_total_s": 46.0,
+ "length_arm": "short",
+ "sources": "Valmiki Ramayana, Uttara Kanda 36 (Agastya tells Rama). Verse 42: 'asau pura vyakaranam grahishyan suryonmukhah prshthagamah kapindrah, udyadgirer astagirim jagama grantham mahad dharayad aprameyah' (to learn grammar, facing the sun and moving backward, he went from the rising mountain to the setting mountain, holding a great book). Verse 41: who in the world surpasses Hanuman in valour, zeal, intellect, gentleness and steadiness. Checked 14 Dec 2026 on enjoylearningsanskrit.com (7.36.41-46). Line 7 is the channel's own lesson and says so. Answers the Part 5 cliffhanger. No part number up front (traction plan 14 Dec). Script NOT yet approved by Sid: shown with the render.",
+ "lesson_applied": "Traction plan 14 Dec: no 'भाग N' in the hook or first line; short arm of the length test (42-46 s).",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "lines": [
+  {
+   "src": "-",
+   "text": "सूर्य कभी रुकते नहीं, तो हनुमान जी ने उनसे पढ़ाई कैसे की?"
+  },
+  {
+   "src": "V Uttara 36",
+   "text": "वाल्मीकि रामायण के उत्तर कांड में, अगस्त्य मुनि श्रीराम को यह कथा सुनाते हैं।"
+  },
+  {
+   "src": "V Uttara 36.42",
+   "text": "व्याकरण सीखने के लिए, हनुमान जी सूर्य की ओर मुख करके चले।"
+  },
+  {
+   "src": "V Uttara 36.42",
+   "text": "पीठ आगे की ओर, मुख सूर्य की ओर, उदयाचल से अस्ताचल तक।"
+  },
+  {
+   "src": "V Uttara 36.42",
+   "text": "और हाथों में एक महान ग्रंथ धारण किए हुए।"
+  },
+  {
+   "src": "V Uttara 36.41",
+   "text": "इसीलिए अगस्त्य मुनि पूछते हैं, पराक्रम, बुद्धि और धैर्य में हनुमान जी से बढ़कर कौन है?"
+  },
+  {
+   "src": "-",
+   "text": "हमारी सीख: गुरु रुकते नहीं, तो शिष्य को उनके साथ चलना पड़ता है।"
+  },
+  {
+   "src": "-",
+   "text": "कमेंट में लिखिए, जय बजरंगबली।"
+  },
+  {
+   "src": "-",
+   "text": "ॐ हं हनुमते नमः।"
+  }
+ ]
+}
