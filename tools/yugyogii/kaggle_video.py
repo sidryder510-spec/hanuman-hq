@@ -9,7 +9,7 @@ Needs KAGGLE_API_TOKEN in the environment. Free: no card. Never posts anything.
 """
 import argparse, json, pathlib, re, subprocess, sys, time, zlib, shutil, tempfile
 
-REPO_RAW = "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/main/"
+REPO_RAW = "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/styletest/vv1/"  # style-test branch only, never merged
 W, H, FPS = 480, 832, 24  # 9:16, multiples of 32 (VAE 16 x patch 2)
 NEG = "blurry, low quality, distorted face, extra fingers, deformed hands, extra limbs, text, watermark, static frame, jitter"
 KERNEL = '''import json, subprocess, sys, time
