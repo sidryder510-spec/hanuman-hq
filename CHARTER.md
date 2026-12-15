@@ -90,6 +90,7 @@ Escalations go at the top of the daily message, marked **ACTION NEEDED**. Anythi
 - Never touch secrets, billing or account settings. Never install anything paid.
 - Free tools first. Track GitHub Actions minutes and image/video tool credits and stop before a limit is hit.
 - Never build a home-made YouTube uploader: uploads from an unaudited API project are locked private. Publish through audited tools (Buffer, Metricool, FavStash) or YouTube Studio.
+  Exceptions Sid made himself: AMM (11 Dec 2026, "Yes, build it") and YugYogii (15 Dec 2026, "Build direct upload", because Buffer free allows one YugYogii YouTube post a day). Each direct uploader checks after every slot that the video went public and opens a GitHub issue if YouTube locked it private.
 
 ## Reach (where "whatever it takes" goes)
 
