@@ -1,7 +1,7 @@
 # STATE — where we left off (read this first in every new chat)
 
 Updated at the end of every Hanuman chat and every huddle. Current state only; history is in `reports/` and `ledgers/`.
-Last updated: 2026-12-15 IST (AMM and Mira production paused on Sid's word until after the 18 Dec check).
+Last updated: 2026-12-15 IST (AMM and Mira paused until after the 18 Dec check).
 
 ## Standing rules (from Sid)
 - Sid talks only to Hanuman. Team work happens in team folders; the chat gets huddle minutes, decisions, escalations,
@@ -123,3 +123,5 @@ Sid, 14 Dec 17:40Z: "U r right first let's focus on yugyogii". Until after the F
 - 13 Dec 07:30-07:45 IST: **Vivah Panchami published.** YouTube eIMtS7psxro via Buffer 07:30 (thumbnail + first comment set by a hand-started thumbs run). GitHub stopped firing scheduled runs after ~22:30 IST 12 Dec, so the Meta job was started by hand: IG Reel 18035539916916254 and FB video 2517633995311710 at ~07:40 with first comments. Buffer reads isAiGenerated false after sending (true when scheduled), same as Part 2; Correction 13 Dec 08:25 IST: the YouTube API never returns containsSyntheticMedia on a read (only in write replies), so whether Buffer's label reached YouTube cannot be checked from here. Sid: "Switch it on" -> ai_label.py (thumbs workflow) switched it on for Vivah eIMtS7psxro and Part 4 ony8XGhjmBM; YouTube's update reply confirmed true. Other uploads untouched. 13 Dec 08:12 IST Sid: "Switch on for new uploads": ai_label.py also switches it on for every upload published from 13 Dec 08:12 IST (NEW_FROM); the thumbs workflow now also runs 07:30-09:15 IST so morning posts get it the same morning. Each video is set once and recorded in teams/yugyogii/ai_label_done.json.
 
 - 14 Dec 09:05 IST huddle: Bhima (hanuman-bhima, Mon 14 Dec 19:30) and 'सूर्य रुकते नहीं' (hanuman-06, Tue 15 Dec 07:30) rendered, awaiting Sid's 'approve' (not queued). Tue 15 Dec 19:30 and 16-20 Dec slots empty: Part 7 planned for 15 Dec 19:30. Part 2 YT 8 views: needs Sid's Studio read. AMM M11 (401k, IRS-verified) needs Sid's script/hook OK.
+
+- 15 Dec 09:00 IST huddle: queue (meta_queue) holds every slot to Sat 19 Dec 19:30, all rendered; nothing new made. FB copies of 12-14 Dec posted as Page videos (0 Reels plays); Reels route live from 15 Dec 07:30: check plays above 0 after each slot. Empty slots from Sun 20 Dec: picks A (Ekadashi rice practice question, 07:30) and B (Part 10, 19:30) to be made at the 19 Dec huddle. Part 2 Studio read still with Sid.

@@ -114,3 +114,10 @@ LESSON 2026-12-14 (Vivah Panchami, 1 d): FB 0 plays, 0 follows; the post went ou
 
 ## 2026-12-14 — Mahadev
 Hypothesis: YT reach follows comparison-question titles naming one figure (Bhima today 19:30 tests it: a question about a famous strongman); FB follows dated, own-life hooks. Judge Bhima at 48 h on YT views, FB plays and follows per 1,000 plays (long arm of the E3 test; n<100 = direction only).
+
+LESSON 2026-12-15 (Hanuman Part 4, 48 h): YT 109 views, IG 177 at 8.5 s avg (about 21% of 40.4 s), 0 saves/shares, FB 0 plays (Page-video route, fixed 14 Dec 23:15 IST by PR #9). Root cause (direction only, n<200): hook asks "why did X enter Surasa's mouth" about a figure casual viewers do not know, with no personal stake or paradox; Part 3's comparison question (YT 1,105) and Bhima's strongman question name figures people know. Change: from Part 7 the hook names a known figure or a viewer-life practice plus a paradox; a lesser-known figure gets a one-line "who is she" tease by 3 s. Check FB Reels plays above 0 two hours after each slot. YT % viewed still missing, so voice/length effects are unread.
+
+## 2026-12-15 — Mahadev
+Finding: the four reels of 12-14 Dec (Part 4, Vivah, Part 5, Bhima) got 0 FB Reels plays: they posted as Page videos until PR #9. Today's 07:30 (hanuman-06) is the first on the Reels route; judge FB plays above 0 by about 09:30 and 48 h later.
+Hypothesis: a viewer-life practice question with the date on screen (Ekadashi rice, Sun 20 Dec 07:30) reaches IG 456+ (Part 5) and FB Reels 214+ (pre-Shani baseline); judge 22 Dec at 48 h; under 100 views = direction only. Not scripted yet (made at the 19 Dec huddle; Drik Panchang date check first; rice reason labelled मान्यता).
+Part 2 fix-first: repo cannot show impressions, traffic, restrictions or AI label (Part 2 id not in ai_label_done/thumbs). Sid reads Studio once.
