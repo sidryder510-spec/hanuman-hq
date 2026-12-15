@@ -53,8 +53,10 @@
   "match": "उनसे पढ़ाई कैसे की",
   "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-06-puppet-thumb.png",
   "first_comment": "आप सबसे ज़्यादा किससे सीखते हैं? 1 गुरु 2 किताबें 3 अपने अनुभव। नंबर लिखिए 🚩",
-  "done": false,
-  "note": "hanuman-06: Sid approved 14 Dec 09:05 IST (\"Post both\"); Buffer YouTube scheduled 15 Dec 07:30 IST (post 6b1f642c5f81751efe474299)"
+  "done": true,
+  "note": "hanuman-06: Sid approved 14 Dec 09:05 IST (\"Post both\"); Buffer YouTube scheduled 15 Dec 07:30 IST (post 6b1f642c5f81751efe474299)",
+  "videoId": "_-7mWN5SpCA",
+  "commented": true
  },
  {
   "match": "शनि देव पर तेल क्यों चढ़ता",
