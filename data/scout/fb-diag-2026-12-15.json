@@ -1,0 +1,2950 @@
+{
+ "run_utc": "2026-12-15T12:52",
+ "page": {
+  "name": "YugYogi",
+  "is_published": true,
+  "verification_status": "not_verified",
+  "has_transitioned_to_new_page_experience": true,
+  "category": "Digital creator",
+  "category_list": [
+   {
+    "id": "2347428775505624",
+    "name": "ડિજિટલ ક્રિએટર"
+   },
+   {
+    "id": "5400587326627101",
+    "name": "ઇતિહાસ અને દર્શન"
+   }
+  ],
+  "followers_count": 139,
+  "fan_count": 139,
+  "is_owned": true,
+  "is_permanently_closed": false,
+  "is_unclaimed": false,
+  "is_webhooks_subscribed": false,
+  "link": "https://www.facebook.com/1500039859851414",
+  "was_here_count": {
+   "_error": "(#100) Tried accessing nonexisting field (was_here_count)"
+  },
+  "is_eligible_for_branded_content": false,
+  "is_messenger_platform_bot": false,
+  "has_whatsapp_number": null,
+  "connected_instagram_account": {
+   "id": "17841465964250799"
+  },
+  "created_time": {
+   "_error": "(#100) Tried accessing nonexisting field (created_time)"
+  }
+ },
+ "page_metrics_21d": {
+  "page_impressions_unique": "(#100) The value must be a valid insights metric",
+  "page_posts_impressions_organic_unique": "(#100) The value must be a valid insights metric",
+  "page_video_views": [
+   [
+    "2026-11-26",
+    53
+   ],
+   [
+    "2026-11-27",
+    34
+   ],
+   [
+    "2026-11-28",
+    20
+   ],
+   [
+    "2026-11-29",
+    158
+   ],
+   [
+    "2026-11-30",
+    31
+   ],
+   [
+    "2026-12-01",
+    0
+   ],
+   [
+    "2026-12-02",
+    0
+   ],
+   [
+    "2026-12-03",
+    0
+   ],
+   [
+    "2026-12-04",
+    81
+   ],
+   [
+    "2026-12-05",
+    52
+   ],
+   [
+    "2026-12-06",
+    2
+   ],
+   [
+    "2026-12-07",
+    103
+   ],
+   [
+    "2026-12-08",
+    1
+   ],
+   [
+    "2026-12-09",
+    0
+   ],
+   [
+    "2026-12-10",
+    524
+   ],
+   [
+    "2026-12-11",
+    6618
+   ],
+   [
+    "2026-12-12",
+    243
+   ],
+   [
+    "2026-12-13",
+    15
+   ],
+   [
+    "2026-12-14",
+    7
+   ]
+  ],
+  "page_daily_follows_unique": [
+   [
+    "2026-11-26",
+    0
+   ],
+   [
+    "2026-11-27",
+    0
+   ],
+   [
+    "2026-11-28",
+    0
+   ],
+   [
+    "2026-11-29",
+    0
+   ],
+   [
+    "2026-11-30",
+    0
+   ],
+   [
+    "2026-12-01",
+    0
+   ],
+   [
+    "2026-12-02",
+    0
+   ],
+   [
+    "2026-12-03",
+    0
+   ],
+   [
+    "2026-12-04",
+    0
+   ],
+   [
+    "2026-12-05",
+    0
+   ],
+   [
+    "2026-12-06",
+    0
+   ],
+   [
+    "2026-12-07",
+    0
+   ],
+   [
+    "2026-12-08",
+    0
+   ],
+   [
+    "2026-12-09",
+    0
+   ],
+   [
+    "2026-12-10",
+    8
+   ],
+   [
+    "2026-12-11",
+    125
+   ],
+   [
+    "2026-12-12",
+    4
+   ],
+   [
+    "2026-12-13",
+    0
+   ],
+   [
+    "2026-12-14",
+    0
+   ]
+  ],
+  "page_media_view": [
+   [
+    "2026-11-26",
+    222
+   ],
+   [
+    "2026-11-27",
+    84
+   ],
+   [
+    "2026-11-28",
+    41
+   ],
+   [
+    "2026-11-29",
+    337
+   ],
+   [
+    "2026-11-30",
+    99
+   ],
+   [
+    "2026-12-01",
+    1
+   ],
+   [
+    "2026-12-02",
+    0
+   ],
+   [
+    "2026-12-03",
+    0
+   ],
+   [
+    "2026-12-04",
+    398
+   ],
+   [
+    "2026-12-05",
+    225
+   ],
+   [
+    "2026-12-06",
+    4
+   ],
+   [
+    "2026-12-07",
+    223
+   ],
+   [
+    "2026-12-08",
+    1
+   ],
+   [
+    "2026-12-09",
+    2
+   ],
+   [
+    "2026-12-10",
+    1548
+   ],
+   [
+    "2026-12-11",
+    15077
+   ],
+   [
+    "2026-12-12",
+    697
+   ],
+   [
+    "2026-12-13",
+    60
+   ],
+   [
+    "2026-12-14",
+    21
+   ]
+  ],
+  "page_total_media_view_unique": [
+   [
+    "2026-11-26",
+    206
+   ],
+   [
+    "2026-11-27",
+    69
+   ],
+   [
+    "2026-11-28",
+    39
+   ],
+   [
+    "2026-11-29",
+    301
+   ],
+   [
+    "2026-11-30",
+    91
+   ],
+   [
+    "2026-12-01",
+    1
+   ],
+   [
+    "2026-12-02",
+    0
+   ],
+   [
+    "2026-12-03",
+    0
+   ],
+   [
+    "2026-12-04",
+    372
+   ],
+   [
+    "2026-12-05",
+    209
+   ],
+   [
+    "2026-12-06",
+    4
+   ],
+   [
+    "2026-12-07",
+    209
+   ],
+   [
+    "2026-12-08",
+    1
+   ],
+   [
+    "2026-12-09",
+    2
+   ],
+   [
+    "2026-12-10",
+    1380
+   ],
+   [
+    "2026-12-11",
+    13259
+   ],
+   [
+    "2026-12-12",
+    580
+   ],
+   [
+    "2026-12-13",
+    48
+   ],
+   [
+    "2026-12-14",
+    20
+   ]
+  ],
+  "page_post_engagements": [
+   [
+    "2026-11-26",
+    2
+   ],
+   [
+    "2026-11-27",
+    2
+   ],
+   [
+    "2026-11-28",
+    1
+   ],
+   [
+    "2026-11-29",
+    2
+   ],
+   [
+    "2026-11-30",
+    0
+   ],
+   [
+    "2026-12-01",
+    0
+   ],
+   [
+    "2026-12-02",
+    0
+   ],
+   [
+    "2026-12-03",
+    0
+   ],
+   [
+    "2026-12-04",
+    9
+   ],
+   [
+    "2026-12-05",
+    3
+   ],
+   [
+    "2026-12-06",
+    0
+   ],
+   [
+    "2026-12-07",
+    1
+   ],
+   [
+    "2026-12-08",
+    1
+   ],
+   [
+    "2026-12-09",
+    0
+   ],
+   [
+    "2026-12-10",
+    42
+   ],
+   [
+    "2026-12-11",
+    505
+   ],
+   [
+    "2026-12-12",
+    22
+   ],
+   [
+    "2026-12-13",
+    5
+   ],
+   [
+    "2026-12-14",
+    1
+   ]
+  ],
+  "page_views_total": [
+   [
+    "2026-11-26",
+    0
+   ],
+   [
+    "2026-11-27",
+    0
+   ],
+   [
+    "2026-11-28",
+    1
+   ],
+   [
+    "2026-11-29",
+    0
+   ],
+   [
+    "2026-11-30",
+    0
+   ],
+   [
+    "2026-12-01",
+    0
+   ],
+   [
+    "2026-12-02",
+    0
+   ],
+   [
+    "2026-12-03",
+    0
+   ],
+   [
+    "2026-12-04",
+    0
+   ],
+   [
+    "2026-12-05",
+    0
+   ],
+   [
+    "2026-12-06",
+    0
+   ],
+   [
+    "2026-12-07",
+    0
+   ],
+   [
+    "2026-12-08",
+    0
+   ],
+   [
+    "2026-12-09",
+    0
+   ],
+   [
+    "2026-12-10",
+    10
+   ],
+   [
+    "2026-12-11",
+    101
+   ],
+   [
+    "2026-12-12",
+    6
+   ],
+   [
+    "2026-12-13",
+    0
+   ],
+   [
+    "2026-12-14",
+    0
+   ]
+  ],
+  "page_video_views_organic": [
+   [
+    "2026-11-26",
+    53
+   ],
+   [
+    "2026-11-27",
+    34
+   ],
+   [
+    "2026-11-28",
+    20
+   ],
+   [
+    "2026-11-29",
+    158
+   ],
+   [
+    "2026-11-30",
+    31
+   ],
+   [
+    "2026-12-01",
+    0
+   ],
+   [
+    "2026-12-02",
+    0
+   ],
+   [
+    "2026-12-03",
+    0
+   ],
+   [
+    "2026-12-04",
+    81
+   ],
+   [
+    "2026-12-05",
+    52
+   ],
+   [
+    "2026-12-06",
+    2
+   ],
+   [
+    "2026-12-07",
+    103
+   ],
+   [
+    "2026-12-08",
+    1
+   ],
+   [
+    "2026-12-09",
+    0
+   ],
+   [
+    "2026-12-10",
+    524
+   ],
+   [
+    "2026-12-11",
+    6618
+   ],
+   [
+    "2026-12-12",
+    243
+   ],
+   [
+    "2026-12-13",
+    15
+   ],
+   [
+    "2026-12-14",
+    7
+   ]
+  ]
+ },
+ "videos": {
+  "ours_part6": {
+   "description": "जिनसे सीखना है वो आपके लिए रुकेंगे नहीं, ये कथा याद रखिए 🚩 सूर्य देव एक पल नहीं रुकते, फिर भी हनुमान जी ने उनसे पूरा व्याकरण सीखा: मुख सूर्य की ओर, पीठ आगे, उदयाचल से अस्ताचल तक। वाल्मीकि रामायण, उत्तर कांड से। आप किससे सीखते हैं: 1 गुरु 2 किताबें 3 अनुभव? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayan\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
+   "title": null,
+   "from": {
+    "name": "YugYogi",
+    "id": "1500039859851414"
+   },
+   "published": true,
+   "privacy": {
+    "allow": "",
+    "deny": "",
+    "description": "સાર્વજનિક",
+    "friends": "",
+    "networks": "",
+    "value": "EVERYONE"
+   },
+   "is_crossposting_eligible": true,
+   "is_episode": false,
+   "embeddable": true,
+   "content_category": "OTHER",
+   "content_tags": null,
+   "custom_labels": null,
+   "backdated_time": null,
+   "universal_video_id": null,
+   "post_views": 1,
+   "views": 1,
+   "is_reference_only": {
+    "_error": "(#100) The page is not qualified to use Video Copyright API. Please verify that the page has completed Video Copyright API onboarding process."
+   },
+   "secret": {
+    "_error": "(#100) Tried accessing nonexisting field (secret)"
+   },
+   "source_type": {
+    "_error": "(#100) Tried accessing nonexisting field (source_type)"
+   },
+   "spherical": false,
+   "format": [
+    {
+     "width": 130,
+     "height": 231,
+     "filter": "130x130"
+    },
+    {
+     "width": 480,
+     "height": 853,
+     "filter": "480x480"
+    },
+    {
+     "width": 720,
+     "height": 1280,
+     "filter": "720x720"
+    },
+    {
+     "width": 1080,
+     "height": 1920,
+     "filter": "native"
+    }
+   ],
+   "thumbnails": {
+    "data": [
+     {
+      "is_preferred": true,
+      "height": 1920,
+      "width": 1080,
+      "id": "1535105521831703"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1535105605165028"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1535105618498360"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1535105621831693"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1535105601831695"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1535105611831694"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1535105615165027"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1535105598498362"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1535105608498361"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1535105595165029"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1535105591831696"
+     }
+    ]
+   },
+   "permalink_url": "/reel/1118535457839686/",
+   "post_id": "122113197885561434",
+   "updated_time": "2026-12-15T02:02:28+0000",
+   "insights": {
+    "fb_reels_total_plays": [
+     1
+    ],
+    "fb_reels_replay_count": [
+     0
+    ],
+    "blue_reels_play_count": [
+     1
+    ],
+    "post_impressions_unique": "(#100) The value must be a valid insights metric",
+    "total_video_impressions_unique": "(#100) The value must be a valid insights metric",
+    "total_video_views": [],
+    "post_video_avg_time_watched": [
+     4058
+    ],
+    "post_video_view_time": [
+     4058
+    ],
+    "post_video_reach": "(#100) The value must be a valid insights metric",
+    "post_video_followers": [
+     0
+    ]
+   },
+   "post": {
+    "is_eligible_for_promotion": true,
+    "promotable_id": "1500039859851414_122113197885561434",
+    "is_hidden": false,
+    "is_published": true,
+    "timeline_visibility": "normal",
+    "feed_targeting": null,
+    "targeting": null,
+    "privacy": {
+     "value": "EVERYONE",
+     "description": "સાર્વજનિક",
+     "friends": "",
+     "allow": "",
+     "deny": ""
+    },
+    "status_type": "added_video",
+    "application": {
+     "id": "2056145965064317",
+     "name": "YugYogi Publisher",
+     "link": "https://www.facebook.com/games/?app_id=2056145965064317"
+    },
+    "message": "जिनसे सीखना है वो आपके लिए रुकेंगे नहीं, ये कथा याद रखिए 🚩 सूर्य देव एक पल नहीं रुकते, फिर भी हनुमान जी ने उनसे पूरा व्याकरण सीखा: मुख सूर्य की ओर, पीठ आगे, उदयाचल से अस्ताचल तक। वाल्मीकि रामायण, उत्तर कांड से। आप किससे सीखते हैं: 1 गुरु 2 किताबें 3 अनुभव? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayan\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
+    "attachments": {
+     "data": [
+      {
+       "type": "video_inline",
+       "media_type": "video",
+       "target": {
+        "id": "1118535457839686",
+        "url": "https://www.facebook.com/reel/1118535457839686/"
+       }
+      }
+     ]
+    },
+    "comments": {
+     "data": [
+      {
+       "id": "122113197885561434_1169908022419567",
+       "message": "आप सबसे ज़्यादा किससे सीखते हैं? 1 गुरु 2 किताबें 3 अपने अनुभव। नंबर लिखिए 🚩",
+       "created_time": "2026-12-15T02:01:42+0000",
+       "from": {
+        "id": "1500039859851414",
+        "name": "YugYogi"
+       }
+      }
+     ],
+     "summary": {
+      "order": "ranked",
+      "total_count": 1,
+      "can_comment": true
+     },
+     "paging": {
+      "cursors": {
+       "before": "MQZDZD",
+       "after": "MQZDZD"
+      }
+     }
+    },
+    "shares": null,
+    "is_instagram_eligible": true,
+    "is_popular": false,
+    "is_spherical": false,
+    "properties": [
+     {
+      "name": "Length",
+      "text": "00:44"
+     }
+    ]
+   }
+  },
+  "ours_bhima": {
+   "description": "किसी को कमज़ोर समझने से पहले ये कथा एक बार देख लीजिए 🚩 महाबली भीम एक बूढ़े वानर की पूँछ तक नहीं हिला पाए, और फिर पता चला वो कौन थे। महाभारत, वन पर्व से। आपकी पसंद: 1 पूँछ का न हिलना 2 भीम का सिर झुकाना 3 अर्जुन की ध्वजा का वचन। दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Mahabharat\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
+   "title": "भीम एक बूढ़े वानर की पूँछ क्यों नहीं हिला पाए? 🚩 Bhima Hanuman Story",
+   "from": {
+    "name": "YugYogi",
+    "id": "1500039859851414"
+   },
+   "published": true,
+   "privacy": {
+    "allow": "",
+    "deny": "",
+    "description": "સાર્વજનિક",
+    "friends": "",
+    "networks": "",
+    "value": "EVERYONE"
+   },
+   "is_crossposting_eligible": true,
+   "is_episode": false,
+   "embeddable": true,
+   "content_category": "OTHER",
+   "content_tags": null,
+   "custom_labels": null,
+   "backdated_time": null,
+   "universal_video_id": null,
+   "post_views": 1,
+   "views": 2,
+   "is_reference_only": {
+    "_error": "(#100) The page is not qualified to use Video Copyright API. Please verify that the page has completed Video Copyright API onboarding process."
+   },
+   "secret": {
+    "_error": "(#100) Tried accessing nonexisting field (secret)"
+   },
+   "source_type": {
+    "_error": "(#100) Tried accessing nonexisting field (source_type)"
+   },
+   "spherical": false,
+   "format": [
+    {
+     "width": 130,
+     "height": 231,
+     "filter": "130x130"
+    },
+    {
+     "width": 480,
+     "height": 853,
+     "filter": "480x480"
+    },
+    {
+     "width": 720,
+     "height": 1280,
+     "filter": "720x720"
+    },
+    {
+     "width": 1080,
+     "height": 1920,
+     "filter": "native"
+    }
+   ],
+   "thumbnails": {
+    "data": [
+     {
+      "is_preferred": true,
+      "height": 1920,
+      "width": 1080,
+      "id": "2032610477698199"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "2032610911031489"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "2032610941031486"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "2032610937698153"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "2032610934364820"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "2032610927698154"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "2032610931031487"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "2032610924364821"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "2032610921031488"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "2032610917698155"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "2032610914364822"
+     }
+    ]
+   },
+   "permalink_url": "/reel/1792552772449506/",
+   "post_id": "122113021491561434",
+   "updated_time": "2026-12-14T14:03:21+0000",
+   "insights": {
+    "fb_reels_total_plays": [
+     2
+    ],
+    "fb_reels_replay_count": [
+     1
+    ],
+    "blue_reels_play_count": [
+     1
+    ],
+    "post_impressions_unique": "(#100) The value must be a valid insights metric",
+    "total_video_impressions_unique": "(#100) The value must be a valid insights metric",
+    "total_video_views": [],
+    "post_video_avg_time_watched": [
+     10318
+    ],
+    "post_video_view_time": [
+     10318
+    ],
+    "post_video_reach": "(#100) The value must be a valid insights metric",
+    "post_video_followers": [
+     0
+    ]
+   },
+   "post": {
+    "is_eligible_for_promotion": true,
+    "promotable_id": "1500039859851414_122113021491561434",
+    "is_hidden": false,
+    "is_published": true,
+    "timeline_visibility": "normal",
+    "feed_targeting": null,
+    "targeting": null,
+    "privacy": {
+     "value": "EVERYONE",
+     "description": "સાર્વજનિક",
+     "friends": "",
+     "allow": "",
+     "deny": ""
+    },
+    "status_type": "added_video",
+    "application": {
+     "id": "2056145965064317",
+     "name": "YugYogi Publisher",
+     "link": "https://www.facebook.com/games/?app_id=2056145965064317"
+    },
+    "message": "किसी को कमज़ोर समझने से पहले ये कथा एक बार देख लीजिए 🚩 महाबली भीम एक बूढ़े वानर की पूँछ तक नहीं हिला पाए, और फिर पता चला वो कौन थे। महाभारत, वन पर्व से। आपकी पसंद: 1 पूँछ का न हिलना 2 भीम का सिर झुकाना 3 अर्जुन की ध्वजा का वचन। दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Mahabharat\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
+    "attachments": {
+     "data": [
+      {
+       "type": "video_inline",
+       "media_type": "video",
+       "target": {
+        "id": "1792552772449506",
+        "url": "https://www.facebook.com/reel/1792552772449506/"
+       }
+      }
+     ]
+    },
+    "comments": {
+     "data": [
+      {
+       "id": "122113021491561434_29829609416663576",
+       "message": "इस कथा में सबसे अच्छा क्या लगा? 1 पूँछ का न हिलना 2 भीम का सिर झुकाना 3 अर्जुन की ध्वजा का वचन। नंबर लिखिए 🚩",
+       "created_time": "2026-12-14T14:02:16+0000",
+       "from": {
+        "id": "1500039859851414",
+        "name": "YugYogi"
+       }
+      }
+     ],
+     "summary": {
+      "order": "ranked",
+      "total_count": 1,
+      "can_comment": true
+     },
+     "paging": {
+      "cursors": {
+       "before": "MQZDZD",
+       "after": "MQZDZD"
+      }
+     }
+    },
+    "shares": null,
+    "is_instagram_eligible": true,
+    "is_popular": false,
+    "is_spherical": false,
+    "properties": [
+     {
+      "name": "Length",
+      "text": "01:35"
+     }
+    ]
+   }
+  },
+  "ours_part5": {
+   "description": "सूर्य को फल समझकर पकड़ने उछले बाल हनुमान ने उन्हीं को गुरु क्यों बनाया? 🚩 वाल्मीकि रामायण, उत्तर कांड 35-36 से। आपकी पसंद: 1 फल समझना 2 सूर्य का वचन 3 सीखने की लगन। भाग 6 में: सूर्य रुकते नहीं, फिर पढ़ाई कैसे हुई? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayana\nअगला भाग कल: Page फ़ॉलो कीजिए 🙏",
+   "title": "हनुमान जी ने सूर्य को ही गुरु क्यों बनाया? 🚩 हनुमान · भाग 5 | Hanuman Surya",
+   "from": {
+    "name": "YugYogi",
+    "id": "1500039859851414"
+   },
+   "published": true,
+   "privacy": {
+    "allow": "",
+    "deny": "",
+    "description": "સાર્વજનિક",
+    "friends": "",
+    "networks": "",
+    "value": "EVERYONE"
+   },
+   "is_crossposting_eligible": true,
+   "is_episode": false,
+   "embeddable": true,
+   "content_category": "OTHER",
+   "content_tags": null,
+   "custom_labels": null,
+   "backdated_time": null,
+   "universal_video_id": null,
+   "post_views": 1,
+   "views": 2,
+   "is_reference_only": {
+    "_error": "(#100) The page is not qualified to use Video Copyright API. Please verify that the page has completed Video Copyright API onboarding process."
+   },
+   "secret": {
+    "_error": "(#100) Tried accessing nonexisting field (secret)"
+   },
+   "source_type": {
+    "_error": "(#100) Tried accessing nonexisting field (source_type)"
+   },
+   "spherical": false,
+   "format": [
+    {
+     "width": 130,
+     "height": 231,
+     "filter": "130x130"
+    },
+    {
+     "width": 480,
+     "height": 853,
+     "filter": "480x480"
+    },
+    {
+     "width": 720,
+     "height": 1280,
+     "filter": "720x720"
+    },
+    {
+     "width": 1080,
+     "height": 1920,
+     "filter": "native"
+    }
+   ],
+   "thumbnails": {
+    "data": [
+     {
+      "is_preferred": true,
+      "height": 1920,
+      "width": 1080,
+      "id": "1204005822195460"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1204005838862125"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1204005868862122"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1204005865528789"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1204005862195456"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1204005858862123"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1204005852195457"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1204005855528790"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1204005848862124"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1204005845528791"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1204005842195458"
+     }
+    ]
+   },
+   "permalink_url": "/reel/1549358363704903/",
+   "post_id": "122112813771561434",
+   "updated_time": "2026-12-14T02:06:39+0000",
+   "insights": {
+    "fb_reels_total_plays": [
+     2
+    ],
+    "fb_reels_replay_count": [
+     1
+    ],
+    "blue_reels_play_count": [
+     1
+    ],
+    "post_impressions_unique": "(#100) The value must be a valid insights metric",
+    "total_video_impressions_unique": "(#100) The value must be a valid insights metric",
+    "total_video_views": [],
+    "post_video_avg_time_watched": [
+     4481
+    ],
+    "post_video_view_time": [
+     4481
+    ],
+    "post_video_reach": "(#100) The value must be a valid insights metric",
+    "post_video_followers": [
+     0
+    ]
+   },
+   "post": {
+    "is_eligible_for_promotion": true,
+    "promotable_id": "1500039859851414_122112813771561434",
+    "is_hidden": false,
+    "is_published": true,
+    "timeline_visibility": "normal",
+    "feed_targeting": null,
+    "targeting": null,
+    "privacy": {
+     "value": "EVERYONE",
+     "description": "સાર્વજનિક",
+     "friends": "",
+     "allow": "",
+     "deny": ""
+    },
+    "status_type": "added_video",
+    "application": {
+     "id": "2056145965064317",
+     "name": "YugYogi Publisher",
+     "link": "https://www.facebook.com/games/?app_id=2056145965064317"
+    },
+    "message": "सूर्य को फल समझकर पकड़ने उछले बाल हनुमान ने उन्हीं को गुरु क्यों बनाया? 🚩 वाल्मीकि रामायण, उत्तर कांड 35-36 से। आपकी पसंद: 1 फल समझना 2 सूर्य का वचन 3 सीखने की लगन। भाग 6 में: सूर्य रुकते नहीं, फिर पढ़ाई कैसे हुई? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayana\nअगला भाग कल: Page फ़ॉलो कीजिए 🙏",
+    "attachments": {
+     "data": [
+      {
+       "type": "video_inline",
+       "media_type": "video",
+       "target": {
+        "id": "1549358363704903",
+        "url": "https://www.facebook.com/reel/1549358363704903/"
+       }
+      }
+     ]
+    },
+    "comments": {
+     "data": [
+      {
+       "id": "122112813771561434_1845273556678399",
+       "message": "इस कथा में सबसे अच्छा क्या लगा? 1 सूर्य को फल समझना 2 सूर्य देव का वचन 3 सीखने की लगन। नंबर लिखिए 🚩",
+       "created_time": "2026-12-14T02:05:48+0000",
+       "from": {
+        "id": "1500039859851414",
+        "name": "YugYogi"
+       }
+      }
+     ],
+     "summary": {
+      "order": "ranked",
+      "total_count": 1,
+      "can_comment": true
+     },
+     "paging": {
+      "cursors": {
+       "before": "MQZDZD",
+       "after": "MQZDZD"
+      }
+     }
+    },
+    "shares": null,
+    "is_instagram_eligible": true,
+    "is_popular": false,
+    "is_spherical": false,
+    "properties": [
+     {
+      "name": "Length",
+      "text": "00:43"
+     }
+    ]
+   }
+  },
+  "ours_vivah": {
+   "description": "पाँच हज़ार लोग जिस धनुष को खींच लाए, राम ने उसे कैसे उठाया? 🚩 विवाह पंचमी 14 दिसंबर। वाल्मीकि रामायण, बालकांड 66-67 से। आपका प्रिय क्षण: 1 धनुष 2 प्रण 3 विवाह। दृश्य और आवाज़ AI से बने हैं।\n#विवाहपंचमी #जयसियाराम #Ramayana",
+   "title": "14 दिसंबर विवाह पंचमी: राम ने शिव का धनुष कैसे उठाया? 🚩 Vivah Panchami 2026",
+   "from": {
+    "name": "YugYogi",
+    "id": "1500039859851414"
+   },
+   "published": true,
+   "privacy": {
+    "allow": "",
+    "deny": "",
+    "description": "સાર્વજનિક",
+    "friends": "",
+    "networks": "",
+    "value": "EVERYONE"
+   },
+   "is_crossposting_eligible": true,
+   "is_episode": false,
+   "embeddable": true,
+   "content_category": "OTHER",
+   "content_tags": null,
+   "custom_labels": null,
+   "backdated_time": null,
+   "universal_video_id": null,
+   "post_views": 0,
+   "views": 1,
+   "is_reference_only": {
+    "_error": "(#100) The page is not qualified to use Video Copyright API. Please verify that the page has completed Video Copyright API onboarding process."
+   },
+   "secret": {
+    "_error": "(#100) Tried accessing nonexisting field (secret)"
+   },
+   "source_type": {
+    "_error": "(#100) Tried accessing nonexisting field (source_type)"
+   },
+   "spherical": false,
+   "format": [
+    {
+     "width": 130,
+     "height": 231,
+     "filter": "130x130"
+    },
+    {
+     "width": 480,
+     "height": 853,
+     "filter": "480x480"
+    },
+    {
+     "width": 720,
+     "height": 1280,
+     "filter": "720x720"
+    },
+    {
+     "width": 1080,
+     "height": 1920,
+     "filter": "native"
+    }
+   ],
+   "thumbnails": {
+    "data": [
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1849304459526342"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1849304462859675"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1849304466193008"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1849304469526341"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1849304472859674"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1849304476193007"
+     },
+     {
+      "is_preferred": true,
+      "height": 1920,
+      "width": 1080,
+      "id": "1849304479526340"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1849304482859673"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1849304486193006"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1849304489526339"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1849304539526334"
+     }
+    ]
+   },
+   "permalink_url": "/reel/2517633995311710/",
+   "post_id": "122112458055561434",
+   "updated_time": "2026-12-13T02:07:48+0000",
+   "insights": {
+    "fb_reels_total_plays": [
+     1
+    ],
+    "fb_reels_replay_count": [
+     0
+    ],
+    "blue_reels_play_count": [
+     1
+    ],
+    "post_impressions_unique": "(#100) The value must be a valid insights metric",
+    "total_video_impressions_unique": "(#100) The value must be a valid insights metric",
+    "total_video_views": [],
+    "post_video_avg_time_watched": [
+     1946
+    ],
+    "post_video_view_time": [
+     1946
+    ],
+    "post_video_reach": "(#100) The value must be a valid insights metric",
+    "post_video_followers": [
+     0
+    ]
+   },
+   "post": {
+    "is_eligible_for_promotion": true,
+    "promotable_id": "1500039859851414_122112458055561434",
+    "is_hidden": false,
+    "is_published": true,
+    "timeline_visibility": "normal",
+    "feed_targeting": null,
+    "targeting": null,
+    "privacy": {
+     "value": "EVERYONE",
+     "description": "સાર્વજનિક",
+     "friends": "",
+     "allow": "",
+     "deny": ""
+    },
+    "status_type": "added_video",
+    "application": {
+     "id": "2056145965064317",
+     "name": "YugYogi Publisher",
+     "link": "https://www.facebook.com/games/?app_id=2056145965064317"
+    },
+    "message": "पाँच हज़ार लोग जिस धनुष को खींच लाए, राम ने उसे कैसे उठाया? 🚩 विवाह पंचमी 14 दिसंबर। वाल्मीकि रामायण, बालकांड 66-67 से। आपका प्रिय क्षण: 1 धनुष 2 प्रण 3 विवाह। दृश्य और आवाज़ AI से बने हैं।\n#विवाहपंचमी #जयसियाराम #Ramayana",
+    "attachments": {
+     "data": [
+      {
+       "type": "video_inline",
+       "media_type": "video",
+       "target": {
+        "id": "2517633995311710",
+        "url": "https://www.facebook.com/reel/2517633995311710/"
+       }
+      }
+     ]
+    },
+    "comments": {
+     "data": [
+      {
+       "id": "122112458055561434_1538187491546316",
+       "message": "आपको कथा का कौन-सा क्षण सबसे प्रिय है? 1 धनुष का टूटना 2 जनक जी का प्रण 3 राम-सीता का विवाह। नंबर लिखिए 🚩",
+       "created_time": "2026-12-13T02:07:00+0000",
+       "from": {
+        "id": "1500039859851414",
+        "name": "YugYogi"
+       }
+      }
+     ],
+     "summary": {
+      "order": "ranked",
+      "total_count": 1,
+      "can_comment": true
+     },
+     "paging": {
+      "cursors": {
+       "before": "MQZDZD",
+       "after": "MQZDZD"
+      }
+     }
+    },
+    "shares": null,
+    "is_instagram_eligible": true,
+    "is_popular": false,
+    "is_spherical": false,
+    "properties": [
+     {
+      "name": "Length",
+      "text": "00:43"
+     }
+    ]
+   }
+  },
+  "ours_part4": {
+   "description": "सागर पार करते हनुमान जी की परीक्षा किसने ली? 🚩 वाल्मीकि रामायण, सुंदर काण्ड 1 से। आपकी पसंद: 1 छोटा रूप 2 सुरसा का वर 3 बुद्धि की सीख। भाग 5 में: ऐसी बुद्धि उन्होंने किससे सीखी? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayana",
+   "title": "सुरसा के मुँह में हनुमान जी क्यों गए? 🚩 हनुमान · भाग 4 | Hanuman Surasa",
+   "from": {
+    "name": "YugYogi",
+    "id": "1500039859851414"
+   },
+   "published": true,
+   "privacy": {
+    "allow": "",
+    "deny": "",
+    "description": "સાર્વજનિક",
+    "friends": "",
+    "networks": "",
+    "value": "EVERYONE"
+   },
+   "is_crossposting_eligible": true,
+   "is_episode": false,
+   "embeddable": true,
+   "content_category": "OTHER",
+   "content_tags": null,
+   "custom_labels": null,
+   "backdated_time": null,
+   "universal_video_id": null,
+   "post_views": 0,
+   "views": 1,
+   "is_reference_only": {
+    "_error": "(#100) The page is not qualified to use Video Copyright API. Please verify that the page has completed Video Copyright API onboarding process."
+   },
+   "secret": {
+    "_error": "(#100) Tried accessing nonexisting field (secret)"
+   },
+   "source_type": {
+    "_error": "(#100) Tried accessing nonexisting field (source_type)"
+   },
+   "spherical": false,
+   "format": [
+    {
+     "width": 130,
+     "height": 231,
+     "filter": "130x130"
+    },
+    {
+     "width": 480,
+     "height": 853,
+     "filter": "480x480"
+    },
+    {
+     "width": 720,
+     "height": 1280,
+     "filter": "720x720"
+    },
+    {
+     "width": 1080,
+     "height": 1920,
+     "filter": "native"
+    }
+   ],
+   "thumbnails": {
+    "data": [
+     {
+      "is_preferred": true,
+      "height": 1920,
+      "width": 1080,
+      "id": "2253006142233461"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "2253006328900109"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "2253006318900110"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "2253006322233443"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "2253006315566777"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "2253006312233444"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "2253006332233442"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "2253006325566776"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "2253006308900111"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "2253006335566775"
+     },
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "2253006305566778"
+     }
+    ]
+   },
+   "permalink_url": "/reel/2637536886660414/",
+   "post_id": "122112287127561434",
+   "updated_time": "2026-12-12T14:25:09+0000",
+   "insights": {
+    "fb_reels_total_plays": [
+     1
+    ],
+    "fb_reels_replay_count": [
+     0
+    ],
+    "blue_reels_play_count": [
+     1
+    ],
+    "post_impressions_unique": "(#100) The value must be a valid insights metric",
+    "total_video_impressions_unique": "(#100) The value must be a valid insights metric",
+    "total_video_views": [],
+    "post_video_avg_time_watched": [
+     1355
+    ],
+    "post_video_view_time": [
+     1355
+    ],
+    "post_video_reach": "(#100) The value must be a valid insights metric",
+    "post_video_followers": [
+     0
+    ]
+   },
+   "post": {
+    "is_eligible_for_promotion": true,
+    "promotable_id": "1500039859851414_122112287127561434",
+    "is_hidden": false,
+    "is_published": true,
+    "timeline_visibility": "normal",
+    "feed_targeting": null,
+    "targeting": null,
+    "privacy": {
+     "value": "EVERYONE",
+     "description": "સાર્વજનિક",
+     "friends": "",
+     "allow": "",
+     "deny": ""
+    },
+    "status_type": "added_video",
+    "application": {
+     "id": "2056145965064317",
+     "name": "YugYogi Publisher",
+     "link": "https://www.facebook.com/games/?app_id=2056145965064317"
+    },
+    "message": "सागर पार करते हनुमान जी की परीक्षा किसने ली? 🚩 वाल्मीकि रामायण, सुंदर काण्ड 1 से। आपकी पसंद: 1 छोटा रूप 2 सुरसा का वर 3 बुद्धि की सीख। भाग 5 में: ऐसी बुद्धि उन्होंने किससे सीखी? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayana",
+    "attachments": {
+     "data": [
+      {
+       "type": "video_inline",
+       "media_type": "video",
+       "target": {
+        "id": "2637536886660414",
+        "url": "https://www.facebook.com/reel/2637536886660414/"
+       }
+      }
+     ]
+    },
+    "comments": {
+     "data": [
+      {
+       "id": "122112287127561434_3432363860279628",
+       "message": "सुरसा की परीक्षा में सबसे अच्छा क्या लगा? 1 हनुमान जी का अँगूठे जितना छोटा होना 2 सुरसा का वर 3 बल नहीं, बुद्धि की सीख। नंबर लिखिए 🚩",
+       "created_time": "2026-12-12T14:24:31+0000",
+       "from": {
+        "id": "1500039859851414",
+        "name": "YugYogi"
+       }
+      }
+     ],
+     "summary": {
+      "order": "ranked",
+      "total_count": 1,
+      "can_comment": true
+     },
+     "paging": {
+      "cursors": {
+       "before": "MQZDZD",
+       "after": "MQZDZD"
+      }
+     }
+    },
+    "shares": null,
+    "is_instagram_eligible": true,
+    "is_popular": false,
+    "is_spherical": false,
+    "properties": [
+     {
+      "name": "Length",
+      "text": "00:41"
+     }
+    ]
+   }
+  },
+  "buffer_11dec": {
+   "description": "सबसे बड़ा वरदान किसका था? 🚩\nबाल हनुमान को देवताओं के वरदान, वाल्मीकि रामायण (उत्तर काण्ड 36) से। आपकी राय कमेंट में: 1 ब्रह्मा 2 इंद्र 3 सूर्य।\nभाग 4: सुरसा की परीक्षा। दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #ramayana #hanumanji",
+   "title": null,
+   "from": {
+    "name": "YugYogi",
+    "id": "1500039859851414"
+   },
+   "published": true,
+   "privacy": {
+    "allow": "",
+    "deny": "",
+    "description": "સાર્વજનિક",
+    "friends": "",
+    "networks": "",
+    "value": "EVERYONE"
+   },
+   "is_crossposting_eligible": true,
+   "is_episode": false,
+   "embeddable": true,
+   "content_category": "OTHER",
+   "content_tags": null,
+   "custom_labels": null,
+   "backdated_time": null,
+   "universal_video_id": null,
+   "post_views": 58,
+   "views": 242,
+   "is_reference_only": {
+    "_error": "(#100) The page is not qualified to use Video Copyright API. Please verify that the page has completed Video Copyright API onboarding process."
+   },
+   "secret": {
+    "_error": "(#100) Tried accessing nonexisting field (secret)"
+   },
+   "source_type": {
+    "_error": "(#100) Tried accessing nonexisting field (source_type)"
+   },
+   "spherical": false,
+   "format": [
+    {
+     "width": 130,
+     "height": 231,
+     "filter": "130x130"
+    },
+    {
+     "width": 480,
+     "height": 853,
+     "filter": "480x480"
+    },
+    {
+     "width": 720,
+     "height": 1280,
+     "filter": "720x720"
+    },
+    {
+     "width": 1080,
+     "height": 1920,
+     "filter": "native"
+    }
+   ],
+   "thumbnails": {
+    "data": [
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1870161047339019"
+     },
+     {
+      "is_preferred": true,
+      "height": 1920,
+      "width": 1080,
+      "id": "1870161050672352"
+     }
+    ]
+   },
+   "permalink_url": "/reel/1184083297391493/",
+   "post_id": "122111888721561434",
+   "updated_time": "2026-12-11T14:00:56+0000",
+   "insights": {
+    "fb_reels_total_plays": [
+     242
+    ],
+    "fb_reels_replay_count": [
+     15
+    ],
+    "blue_reels_play_count": [
+     227
+    ],
+    "post_impressions_unique": "(#100) The value must be a valid insights metric",
+    "total_video_impressions_unique": "(#100) The value must be a valid insights metric",
+    "total_video_views": [],
+    "post_video_avg_time_watched": [
+     4039
+    ],
+    "post_video_view_time": [
+     917008
+    ],
+    "post_video_reach": "(#100) The value must be a valid insights metric",
+    "post_video_followers": [
+     0
+    ]
+   },
+   "post": {
+    "is_eligible_for_promotion": true,
+    "promotable_id": "1500039859851414_122111888721561434",
+    "is_hidden": false,
+    "is_published": true,
+    "timeline_visibility": "normal",
+    "feed_targeting": null,
+    "targeting": null,
+    "privacy": {
+     "value": "EVERYONE",
+     "description": "સાર્વજનિક",
+     "friends": "",
+     "allow": "",
+     "deny": ""
+    },
+    "status_type": "added_video",
+    "application": null,
+    "message": "सबसे बड़ा वरदान किसका था? 🚩\nबाल हनुमान को देवताओं के वरदान, वाल्मीकि रामायण (उत्तर काण्ड 36) से। आपकी राय कमेंट में: 1 ब्रह्मा 2 इंद्र 3 सूर्य।\nभाग 4: सुरसा की परीक्षा। दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #ramayana #hanumanji",
+    "attachments": {
+     "data": [
+      {
+       "type": "video_inline",
+       "media_type": "video",
+       "target": {
+        "id": "1184083297391493",
+        "url": "https://www.facebook.com/reel/1184083297391493/"
+       }
+      }
+     ]
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "shares": null,
+    "is_instagram_eligible": true,
+    "is_popular": false,
+    "is_spherical": false,
+    "properties": [
+     {
+      "name": "Length",
+      "text": "00:53"
+     }
+    ]
+   }
+  },
+  "buffer_10dec_pm": {
+   "description": "दुनिया का सबसे बलशाली वानर अपनी ही शक्ति कैसे भूल गया? 🚩\nबाल हनुमान की शरारत, भृगु और अंगिरा वंश के ऋषियों का शाप, और वह शर्त जो आगे चलकर रामायण का मोड़ बनी।\n\nसीरीज़ \"हनुमान: अनसुनी कथाएँ\", भाग 2। अगला भाग: देवताओं के वरदानों में सबसे बड़ा वरदान किसका था?\n\nस्रोत: वाल्मीकि रामायण, उत्तर काण्ड सर्ग 36 (सर्ग संख्या संस्करण के अनुसार भिन्न हो सकती है)।\nचित्र, एनिमेशन और आवाज़ AI की मदद से बनाए गए हैं।\n\nकमेंट में लिखिए: जय बजरंगबली 🙏\n\n#hanuman #hanumanji #bajrangbali #ramayan #sanatandharma",
+   "title": null,
+   "from": {
+    "name": "YugYogi",
+    "id": "1500039859851414"
+   },
+   "published": true,
+   "privacy": {
+    "allow": "",
+    "deny": "",
+    "description": "સાર્વજનિક",
+    "friends": "",
+    "networks": "",
+    "value": "EVERYONE"
+   },
+   "is_crossposting_eligible": true,
+   "is_episode": false,
+   "embeddable": true,
+   "content_category": "OTHER",
+   "content_tags": null,
+   "custom_labels": null,
+   "backdated_time": null,
+   "universal_video_id": null,
+   "post_views": 77,
+   "views": 223,
+   "is_reference_only": {
+    "_error": "(#100) The page is not qualified to use Video Copyright API. Please verify that the page has completed Video Copyright API onboarding process."
+   },
+   "secret": {
+    "_error": "(#100) Tried accessing nonexisting field (secret)"
+   },
+   "source_type": {
+    "_error": "(#100) Tried accessing nonexisting field (source_type)"
+   },
+   "spherical": false,
+   "format": [
+    {
+     "width": 130,
+     "height": 231,
+     "filter": "130x130"
+    },
+    {
+     "width": 480,
+     "height": 853,
+     "filter": "480x480"
+    },
+    {
+     "width": 720,
+     "height": 1280,
+     "filter": "720x720"
+    },
+    {
+     "width": 1080,
+     "height": 1920,
+     "filter": "native"
+    }
+   ],
+   "thumbnails": {
+    "data": [
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1600270228799183"
+     },
+     {
+      "is_preferred": true,
+      "height": 1920,
+      "width": 1080,
+      "id": "1600270232132516"
+     }
+    ]
+   },
+   "permalink_url": "/reel/1183130950817807/",
+   "post_id": "122111439261561434",
+   "updated_time": "2026-12-10T23:07:01+0000",
+   "insights": {
+    "fb_reels_total_plays": [
+     223
+    ],
+    "fb_reels_replay_count": [
+     16
+    ],
+    "blue_reels_play_count": [
+     207
+    ],
+    "post_impressions_unique": "(#100) The value must be a valid insights metric",
+    "total_video_impressions_unique": "(#100) The value must be a valid insights metric",
+    "total_video_views": [],
+    "post_video_avg_time_watched": [
+     4672
+    ],
+    "post_video_view_time": [
+     967121
+    ],
+    "post_video_reach": "(#100) The value must be a valid insights metric",
+    "post_video_followers": [
+     1
+    ]
+   },
+   "post": {
+    "is_eligible_for_promotion": true,
+    "promotable_id": "1500039859851414_122111439261561434",
+    "is_hidden": false,
+    "is_published": true,
+    "timeline_visibility": "normal",
+    "feed_targeting": null,
+    "targeting": null,
+    "privacy": {
+     "value": "EVERYONE",
+     "description": "સાર્વજનિક",
+     "friends": "",
+     "allow": "",
+     "deny": ""
+    },
+    "status_type": "added_video",
+    "application": null,
+    "message": "दुनिया का सबसे बलशाली वानर अपनी ही शक्ति कैसे भूल गया? 🚩\nबाल हनुमान की शरारत, भृगु और अंगिरा वंश के ऋषियों का शाप, और वह शर्त जो आगे चलकर रामायण का मोड़ बनी।\n\nसीरीज़ \"हनुमान: अनसुनी कथाएँ\", भाग 2। अगला भाग: देवताओं के वरदानों में सबसे बड़ा वरदान किसका था?\n\nस्रोत: वाल्मीकि रामायण, उत्तर काण्ड सर्ग 36 (सर्ग संख्या संस्करण के अनुसार भिन्न हो सकती है)।\nचित्र, एनिमेशन और आवाज़ AI की मदद से बनाए गए हैं।\n\nकमेंट में लिखिए: जय बजरंगबली 🙏\n\n#hanuman #hanumanji #bajrangbali #ramayan #sanatandharma",
+    "attachments": {
+     "data": [
+      {
+       "type": "video_inline",
+       "media_type": "video",
+       "target": {
+        "id": "1183130950817807",
+        "url": "https://www.facebook.com/reel/1183130950817807/"
+       }
+      }
+     ]
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "shares": null,
+    "is_instagram_eligible": true,
+    "is_popular": false,
+    "is_spherical": false,
+    "properties": [
+     {
+      "name": "Length",
+      "text": "00:51"
+     }
+    ]
+   }
+  },
+  "buffer_10dec_16k": {
+   "description": "11 दिसंबर 2026 की सुबह शनि देव मार्गी होंगे (27 जुलाई से वक्री थे)। तीन बातें: वक्री होना सिर्फ़ दिखता है; वे उत्तर भाद्रपद में मार्गी होंगे, जिसके स्वामी स्वयं शनि हैं; और लोक कथा में हनुमान जी ने शनि देव को रावण की कैद से छुड़ाया। शनिवार की शाम हनुमान चालीसा और पीपल के नीचे सरसों के तेल का दीया (लोक परंपरा)। अंत में मंत्र: ॐ शं शनैश्चराय नमः।\n\nतिथि स्रोत: द्रिक पंचांग (नई दिल्ली)।\nचित्र, एनिमेशन और आवाज़ AI की मदद से बनाए गए हैं।\n\n#shanidev #shanimargi #shani #sanatan",
+   "title": null,
+   "from": {
+    "name": "YugYogi",
+    "id": "1500039859851414"
+   },
+   "published": true,
+   "privacy": {
+    "allow": "",
+    "deny": "",
+    "description": "સાર્વજનિક",
+    "friends": "",
+    "networks": "",
+    "value": "EVERYONE"
+   },
+   "is_crossposting_eligible": true,
+   "is_episode": false,
+   "embeddable": true,
+   "content_category": "OTHER",
+   "content_tags": null,
+   "custom_labels": null,
+   "backdated_time": null,
+   "universal_video_id": null,
+   "post_views": 7253,
+   "views": 16688,
+   "is_reference_only": {
+    "_error": "(#100) The page is not qualified to use Video Copyright API. Please verify that the page has completed Video Copyright API onboarding process."
+   },
+   "secret": {
+    "_error": "(#100) Tried accessing nonexisting field (secret)"
+   },
+   "source_type": {
+    "_error": "(#100) Tried accessing nonexisting field (source_type)"
+   },
+   "spherical": false,
+   "format": [
+    {
+     "width": 130,
+     "height": 231,
+     "filter": "130x130"
+    },
+    {
+     "width": 480,
+     "height": 853,
+     "filter": "480x480"
+    },
+    {
+     "width": 720,
+     "height": 1280,
+     "filter": "720x720"
+    },
+    {
+     "width": 1080,
+     "height": 1920,
+     "filter": "native"
+    }
+   ],
+   "thumbnails": {
+    "data": [
+     {
+      "is_preferred": false,
+      "height": 1920,
+      "width": 1080,
+      "id": "1079483368498452"
+     },
+     {
+      "is_preferred": true,
+      "height": 1920,
+      "width": 1080,
+      "id": "1079483371831785"
+     }
+    ]
+   },
+   "permalink_url": "/reel/1174386721732032/",
+   "post_id": "122111216253561434",
+   "updated_time": "2026-12-13T15:37:25+0000",
+   "insights": {
+    "fb_reels_total_plays": [
+     16688
+    ],
+    "fb_reels_replay_count": [
+     2198
+    ],
+    "blue_reels_play_count": [
+     14490
+    ],
+    "post_impressions_unique": "(#100) The value must be a valid insights metric",
+    "total_video_impressions_unique": "(#100) The value must be a valid insights metric",
+    "total_video_views": [],
+    "post_video_avg_time_watched": [
+     14728
+    ],
+    "post_video_view_time": [
+     213422926
+    ],
+    "post_video_reach": "(#100) The value must be a valid insights metric",
+    "post_video_followers": [
+     127
+    ]
+   },
+   "post": {
+    "is_eligible_for_promotion": true,
+    "promotable_id": "1500039859851414_122111216253561434",
+    "is_hidden": false,
+    "is_published": true,
+    "timeline_visibility": "normal",
+    "feed_targeting": null,
+    "targeting": null,
+    "privacy": {
+     "value": "EVERYONE",
+     "description": "સાર્વજનિક",
+     "friends": "",
+     "allow": "",
+     "deny": ""
+    },
+    "status_type": "added_video",
+    "application": null,
+    "message": "11 दिसंबर 2026 की सुबह शनि देव मार्गी होंगे (27 जुलाई से वक्री थे)। तीन बातें: वक्री होना सिर्फ़ दिखता है; वे उत्तर भाद्रपद में मार्गी होंगे, जिसके स्वामी स्वयं शनि हैं; और लोक कथा में हनुमान जी ने शनि देव को रावण की कैद से छुड़ाया। शनिवार की शाम हनुमान चालीसा और पीपल के नीचे सरसों के तेल का दीया (लोक परंपरा)। अंत में मंत्र: ॐ शं शनैश्चराय नमः।\n\nतिथि स्रोत: द्रिक पंचांग (नई दिल्ली)।\nचित्र, एनिमेशन और आवाज़ AI की मदद से बनाए गए हैं।\n\n#shanidev #shanimargi #shani #sanatan",
+    "attachments": {
+     "data": [
+      {
+       "type": "video_inline",
+       "media_type": "video",
+       "target": {
+        "id": "1174386721732032",
+        "url": "https://www.facebook.com/reel/1174386721732032/"
+       }
+      }
+     ]
+    },
+    "comments": {
+     "data": [
+      {
+       "id": "122111216253561434_1146403391598261",
+       "message": "Jay shani dev🙏🙏🙏🙏",
+       "created_time": "2026-12-10T14:00:45+0000"
+      },
+      {
+       "id": "122111216253561434_2124019718225278",
+       "message": "ਜੈਸਨੀਦੇਵ",
+       "created_time": "2026-12-10T08:58:02+0000"
+      },
+      {
+       "id": "122111216253561434_3060305480811095",
+       "message": "Jai shree Ram Ram Ram Ram Ram Ram Ram",
+       "created_time": "2026-12-11T02:12:15+0000"
+      }
+     ],
+     "summary": {
+      "order": "ranked",
+      "total_count": 6,
+      "can_comment": true
+     },
+     "paging": {
+      "cursors": {
+       "before": "NgZDZD",
+       "after": "NAZDZD"
+      },
+      "next": "https://graph.facebook.com/v27.0/1500039859851414_122111216253561434/comments?access_token=EAAdODcnaoH0BTBjzGaMpZBKqzlkChiGlRUHE2ZCMhtalyS4r3iVuZBhoEiKQUoTGlfRs1zZAUCwld0o8Dnm7pjUcswRJdzR80ZAsLmI9jm5Rf9BC3d2DjEqfr0AFaRFPHVSmLcUplLg4PKyf77CeyW4wxn0bPQRLMYaHFaZALvEBAlUabB0jkJPkfiVwi6vleBRnsH&fields=from%2Cmessage%2Ccreated_time&summary=true&limit=3&after=NAZDZD"
+     }
+    },
+    "shares": {
+     "count": 15
+    },
+    "is_instagram_eligible": true,
+    "is_popular": false,
+    "is_spherical": false,
+    "properties": [
+     {
+      "name": "Length",
+      "text": "00:59"
+     }
+    ]
+   }
+  }
+ },
+ "edges": {
+  "videos": [
+   {
+    "id": "1118535457839686",
+    "created_time": "2026-12-15T02:01:33+0000",
+    "length": 43.2,
+    "description": "जिनसे सीखना है वो आपके लिए रुकेंगे नहीं, ये कथा याद रखिए 🚩 सूर्य देव एक पल नहीं रुकते, फिर भी हनुमान जी ने उनसे पूरा व्याकरण सीखा: मुख सूर्य की ओर, पीठ आगे, उदयाचल से अस्ताचल तक। वाल्मीकि रामायण, उत्तर कांड से। आप किससे सीखते हैं: 1 गुरु 2 किताबें 3 अनुभव? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayan\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏"
+   },
+   {
+    "id": "1792552772449506",
+    "created_time": "2026-12-14T14:02:10+0000",
+    "length": 94.8,
+    "description": "किसी को कमज़ोर समझने से पहले ये कथा एक बार देख लीजिए 🚩 महाबली भीम एक बूढ़े वानर की पूँछ तक नहीं हिला पाए, और फिर पता चला वो कौन थे। महाभारत, वन पर्व से। आपकी पसंद: 1 पूँछ का न हिलना 2 भीम का सिर झुकाना 3 अर्जुन की ध्वजा का वचन। दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Mahabharat\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏"
+   },
+   {
+    "id": "1549358363704903",
+    "created_time": "2026-12-14T02:05:42+0000",
+    "length": 42.7,
+    "description": "सूर्य को फल समझकर पकड़ने उछले बाल हनुमान ने उन्हीं को गुरु क्यों बनाया? 🚩 वाल्मीकि रामायण, उत्तर कांड 35-36 से। आपकी पसंद: 1 फल समझना 2 सूर्य का वचन 3 सीखने की लगन। भाग 6 में: सूर्य रुकते नहीं, फिर पढ़ाई कैसे हुई? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayana\nअगला भाग कल: Page फ़ॉलो कीजिए 🙏"
+   },
+   {
+    "id": "2517633995311710",
+    "created_time": "2026-12-13T02:06:55+0000",
+    "length": 43,
+    "description": "पाँच हज़ार लोग जिस धनुष को खींच लाए, राम ने उसे कैसे उठाया? 🚩 विवाह पंचमी 14 दिसंबर। वाल्मीकि रामायण, बालकांड 66-67 से। आपका प्रिय क्षण: 1 धनुष 2 प्रण 3 विवाह। दृश्य और आवाज़ AI से बने हैं।\n#विवाहपंचमी #जयसियाराम #Ramayana"
+   },
+   {
+    "id": "2637536886660414",
+    "created_time": "2026-12-12T14:24:24+0000",
+    "length": 40.4,
+    "description": "सागर पार करते हनुमान जी की परीक्षा किसने ली? 🚩 वाल्मीकि रामायण, सुंदर काण्ड 1 से। आपकी पसंद: 1 छोटा रूप 2 सुरसा का वर 3 बुद्धि की सीख। भाग 5 में: ऐसी बुद्धि उन्होंने किससे सीखी? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayana"
+   },
+   {
+    "id": "1184083297391493",
+    "created_time": "2026-12-11T14:00:12+0000",
+    "length": 52.821,
+    "description": "सबसे बड़ा वरदान किसका था? 🚩\nबाल हनुमान को देवताओं के वरदान, वाल्मीकि रामायण (उत्तर काण्ड 36) से। आपकी राय कमेंट में: 1 ब्रह्मा 2 इंद्र 3 सूर्य।\nभाग 4: सुरसा की परीक्षा। दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #ramayana #hanumanji"
+   },
+   {
+    "id": "1183130950817807",
+    "created_time": "2026-12-10T14:00:12+0000",
+    "length": 50.41,
+    "description": "दुनिया का सबसे बलशाली वानर अपनी ही शक्ति कैसे भूल गया? 🚩\nबाल हनुमान की शरारत, भृगु और अंगिरा वंश के ऋषियों का शाप, और वह शर्त जो आगे चलकर रामायण का मोड़ बनी।\n\nसीरीज़ \"हनुमान: अनसुनी कथाएँ\", भाग 2। अगला भाग: देवताओं के वरदानों में सबसे बड़ा वरदान किसका था?\n\nस्रोत: वाल्मीकि रामायण, उत्तर काण्ड सर्ग 36 (सर्ग संख्या संस्करण के अनुसार भिन्न हो सकती है)।\nचित्र, एनिमेशन और आवाज़ AI की मदद से बनाए गए हैं।\n\nकमेंट में लिखिए: जय बजरंगबली 🙏\n\n#hanuman #hanumanji #bajrangbali #ramayan #sanatandharma"
+   },
+   {
+    "id": "1174386721732032",
+    "created_time": "2026-12-10T02:10:10+0000",
+    "length": 58.51,
+    "description": "11 दिसंबर 2026 की सुबह शनि देव मार्गी होंगे (27 जुलाई से वक्री थे)। तीन बातें: वक्री होना सिर्फ़ दिखता है; वे उत्तर भाद्रपद में मार्गी होंगे, जिसके स्वामी स्वयं शनि हैं; और लोक कथा में हनुमान जी ने शनि देव को रावण की कैद से छुड़ाया। शनिवार की शाम हनुमान चालीसा और पीपल के नीचे सरसों के तेल का दीया (लोक परंपरा)। अंत में मंत्र: ॐ शं शनैश्चराय नमः।\n\nतिथि स्रोत: द्रिक पंचांग (नई दिल्ली)।\nचित्र, एनिमेशन और आवाज़ AI की मदद से बनाए गए हैं।\n\n#shanidev #shanimargi #shani #sanatan"
+   },
+   {
+    "id": "1825176068710415",
+    "created_time": "2026-12-09T14:00:12+0000",
+    "length": 58.51,
+    "description": "बाल हनुमान ने उगते सूरज को पका फल समझकर छलांग लगाई। राहु डरकर भागा, इंद्र ऐरावत पर आए, और वज्र चला। उसी हनु (जबड़े) से नाम पड़ा: हनुमान। अंत में मंत्र: ॐ हं हनुमते नमः।\n\nस्रोत: वाल्मीकि रामायण, किष्किन्धा काण्ड सर्ग 66; उत्तर काण्ड सर्ग 35-36।\nचित्र, एनिमेशन और आवाज़ AI की मदद से बनाए गए हैं।\nअगला भाग: हनुमान जी अपनी शक्ति क्यों भूल गए? 🚩\n\n#hanuman #hanumanji #bajrangbali #ramayan #sanatan"
+   },
+   {
+    "id": "1332274202889488",
+    "created_time": "2026-12-06T14:00:12+0000",
+    "length": 55.703,
+    "description": "एक स्त्री के बाल छुए, और रावण की मौत लिख गई। 🔥\nवही वेदवती आगे चलकर सीता बनीं। रावण की कहानी यहीं पूरी हुई।\nआपको रावण की सबसे बड़ी भूल कौन सी लगी? कमेंट में बताइए।\nअगली कथा: हनुमान की, फ़ॉलो करें।\nVedavati Ravana Sita Ramayana\n#Ravana #Ramayana #sitaram"
+   },
+   {
+    "id": "1914685636357445",
+    "created_time": "2026-12-04T14:08:02+0000",
+    "length": 49.896,
+    "description": "रावण ने कैलाश उठाया, और खुद फँस गया। 🔥\nनंदी का श्राप, शिव का अँगूठा, और एक नया नाम: रावण।\nअगला भाग: वेदवती का प्रण। पूरी कहानी के लिए फ़ॉलो करें।\nRavana Nandi curse Kailash Shiva\n#Ravana #Ramayana #Shiva"
+   },
+   {
+    "id": "1676878107180023",
+    "created_time": "2026-12-04T02:26:13+0000",
+    "length": 50.521,
+    "description": "देवता दीवाली 15 दिन बाद क्यों मनाते हैं? 🪔\n\nएक वरदान, एक शर्त, तीन उड़ते नगर… और महादेव का एक ही बाण 🔱\nइस मंगलवार, 24 नवंबर को है देव दीपावली (कार्तिक पूर्णिमा)।\n\nDev Deepawali | Dev Diwali 2026 | Tripurasur ki katha\n\nजो काशी की देव दीपावली देखना चाहता है, उसे ये भेजें 🙏\n\n#devdeepawali #kartikpurnima #mahadev"
+   },
+   {
+    "id": "1770537594012778",
+    "created_time": "2026-12-04T02:26:08+0000",
+    "length": 51.021,
+    "description": "हनुमान जी आज भी जीवित हैं, किसके वरदान से? 🚩\n\nअशोक वाटिका का एक आँसू, सीता माँ का आशीर्वाद, और श्री राम का वरदान 🙏\n\nHanuman Chiranjeevi | Ajar Amar | Sundarkand katha\n\nजिसे हनुमान चालीसा याद है, उसे ये भेजें 🙏\n\n#hanuman #jaishreeram #ʙᴀᴊʀᴀɴɢʙᴀʟɪ"
+   },
+   {
+    "id": "1155871693713351",
+    "created_time": "2026-12-03T14:00:08+0000",
+    "length": 43.763,
+    "description": "जंगल में रावण को मिली अपनी रानी, और साथ में एक शक्तिशाली भाला। 🔥\nमेघनाद का नाम कैसे पड़ा, जानते हैं? कमेंट करें 👇\n\nRavana Mandodari story | Meghanada birth | Ramayana\n\n#Ravana #Ramayana #hindimythology"
+   },
+   {
+    "id": "3740823652732131",
+    "created_time": "2026-11-29T14:00:13+0000",
+    "length": 42.021,
+    "description": "रावण ने अपने ही भाई की लंका ले ली, और फिर उनका पुष्पक विमान भी। 🔥\nआपको क्या लगता है, कुबेर का बिना लड़े जाना सही था? कमेंट करें 👇\n\nRavana Kubera Lanka story | Pushpaka Vimana | Ramayana\n\n#ravana #ramayana #hindimythology"
+   },
+   {
+    "id": "2133022237321896",
+    "created_time": "2026-11-28T14:00:16+0000",
+    "length": 45.227,
+    "description": "रावण ने नौ बार अपना सिर अग्नि में चढ़ाया। 🔥\nपर वरदान माँगते समय उसने एक नाम छोड़ दिया। कौन सा? कमेंट करें 👇\n\nRavana ka Brahma boon | Gokarna tapasya | Ramayana\n\n#Ravana #Ramayana #HindiMythology"
+   },
+   {
+    "id": "1864904317883088",
+    "created_time": "2026-11-27T17:22:11+0000",
+    "length": 49.621,
+    "description": "रावण का असली नाम, रावण था ही नहीं। 👀\nजन्म का नाम था दशग्रीव। फिर महादेव ने उसे नया नाम दिया, और वजह थी एक चीख़।\n\nअगली कहानी कौन सी सुनें? कमेंट करें 👇\n\nRavana ka asli naam | Dashagriva | Ramayana story\n\n#Ravana #ramayana"
+   },
+   {
+    "id": "1786589239099654",
+    "created_time": "2026-11-26T14:00:13+0000",
+    "length": 58.121,
+    "description": "जिस चाँद से कलंक लगता है, संकष्टी पर उसी की पूजा क्यों? 🌕\n\nकथा है मोदक, मूषक और चंद्रमा की एक हँसी की 🐭\nसंकष्टी चतुर्थी: शुक्रवार, 27 नवंबर।\n\nSankashti Chaturthi | Ganesh ji aur Chandrama ki katha\n\nजो संकष्टी का व्रत रखता है, उसे ये भेजें 🙏\n\n#sankashtichaturthi #lordganesha #ganpatibappamorya"
+   },
+   {
+    "id": "2289333911845238",
+    "created_time": "2026-11-25T14:00:10+0000",
+    "length": 44.721,
+    "description": "हम खुद को मानव क्यों कहते हैं? 🐟\n\nदशावतार की पहली कथा: मत्स्य अवतार 🙏\n\nMatsya Avatar | Dashavatar series | Vishnu avatar katha\n\nकमेंट में बताइए, अगला अवतार कौन सा? 👇\n\n#matsyaavatar #dashavatar #vishnu"
+   },
+   {
+    "id": "1741515620833248",
+    "created_time": "2026-11-24T16:48:10+0000",
+    "length": 46.121,
+    "description": "एक माला के अपमान से, लक्ष्मी जी स्वर्ग क्यों छोड़ गईं? 🪷\n\nदुर्वासा का श्राप, समुद्र मंथन, और एक वरमाला 🙏\n\nSamudra Manthan | Lakshmi ji ki katha | Durvasa\n\nशुक्रवार की इस कथा को उसे भेजें, जिसके घर लक्ष्मी पूजा होती है 🪷\n\n#lakshmi #samudramanthan #vishnu"
+   },
+   {
+    "id": "1156929940138638",
+    "created_time": "2026-11-23T15:00:37+0000",
+    "length": 58.121,
+    "description": "ब्रह्मा जी के पाँच मुख थे, अब चार क्यों हैं? 🔱\n\nएक घमंड, एक अपमान, और कालभैरव का एक ही वार ⚔️\nकालभैरव जयंती: मंगलवार, 1 दिसंबर।\n\nKalabhairav Jayanti | Kaal Bhairav katha | Kashi ke Kotwal\n\nजो कालभैरव को मानता है, उसे ये भेजें 🙏\n\n#kalabhairav #kalabhairavjayanti #mahadev"
+   }
+  ],
+  "video_reels": [
+   {
+    "id": "1118535457839686",
+    "created_time": "2026-12-15T02:01:33+0000",
+    "description": "जिनसे सीखना है वो आपके लिए रुकेंगे नहीं, ये कथा याद रखिए 🚩 सूर्य देव एक पल नहीं रुकते, फिर भी हनुमान जी ने उनसे पूरा व्याकरण सीखा: मुख सूर्य की ओर, पीठ आगे, उदयाचल से अस्ताचल तक। वाल्मीकि रामायण, उत्तर कांड से। आप किससे सीखते हैं: 1 गुरु 2 किताबें 3 अनुभव? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayan\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏"
+   },
+   {
+    "id": "1792552772449506",
+    "created_time": "2026-12-14T14:02:10+0000",
+    "description": "किसी को कमज़ोर समझने से पहले ये कथा एक बार देख लीजिए 🚩 महाबली भीम एक बूढ़े वानर की पूँछ तक नहीं हिला पाए, और फिर पता चला वो कौन थे। महाभारत, वन पर्व से। आपकी पसंद: 1 पूँछ का न हिलना 2 भीम का सिर झुकाना 3 अर्जुन की ध्वजा का वचन। दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Mahabharat\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏"
+   },
+   {
+    "id": "1549358363704903",
+    "created_time": "2026-12-14T02:05:42+0000",
+    "description": "सूर्य को फल समझकर पकड़ने उछले बाल हनुमान ने उन्हीं को गुरु क्यों बनाया? 🚩 वाल्मीकि रामायण, उत्तर कांड 35-36 से। आपकी पसंद: 1 फल समझना 2 सूर्य का वचन 3 सीखने की लगन। भाग 6 में: सूर्य रुकते नहीं, फिर पढ़ाई कैसे हुई? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayana\nअगला भाग कल: Page फ़ॉलो कीजिए 🙏"
+   },
+   {
+    "id": "2517633995311710",
+    "created_time": "2026-12-13T02:06:55+0000",
+    "description": "पाँच हज़ार लोग जिस धनुष को खींच लाए, राम ने उसे कैसे उठाया? 🚩 विवाह पंचमी 14 दिसंबर। वाल्मीकि रामायण, बालकांड 66-67 से। आपका प्रिय क्षण: 1 धनुष 2 प्रण 3 विवाह। दृश्य और आवाज़ AI से बने हैं।\n#विवाहपंचमी #जयसियाराम #Ramayana"
+   },
+   {
+    "id": "2637536886660414",
+    "created_time": "2026-12-12T14:24:24+0000",
+    "description": "सागर पार करते हनुमान जी की परीक्षा किसने ली? 🚩 वाल्मीकि रामायण, सुंदर काण्ड 1 से। आपकी पसंद: 1 छोटा रूप 2 सुरसा का वर 3 बुद्धि की सीख। भाग 5 में: ऐसी बुद्धि उन्होंने किससे सीखी? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayana"
+   },
+   {
+    "id": "1184083297391493",
+    "created_time": "2026-12-11T14:00:12+0000",
+    "description": "सबसे बड़ा वरदान किसका था? 🚩\nबाल हनुमान को देवताओं के वरदान, वाल्मीकि रामायण (उत्तर काण्ड 36) से। आपकी राय कमेंट में: 1 ब्रह्मा 2 इंद्र 3 सूर्य।\nभाग 4: सुरसा की परीक्षा। दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #ramayana #hanumanji"
+   },
+   {
+    "id": "1183130950817807",
+    "created_time": "2026-12-10T14:00:12+0000",
+    "description": "दुनिया का सबसे बलशाली वानर अपनी ही शक्ति कैसे भूल गया? 🚩\nबाल हनुमान की शरारत, भृगु और अंगिरा वंश के ऋषियों का शाप, और वह शर्त जो आगे चलकर रामायण का मोड़ बनी।\n\nसीरीज़ \"हनुमान: अनसुनी कथाएँ\", भाग 2। अगला भाग: देवताओं के वरदानों में सबसे बड़ा वरदान किसका था?\n\nस्रोत: वाल्मीकि रामायण, उत्तर काण्ड सर्ग 36 (सर्ग संख्या संस्करण के अनुसार भिन्न हो सकती है)।\nचित्र, एनिमेशन और आवाज़ AI की मदद से बनाए गए हैं।\n\nकमेंट में लिखिए: जय बजरंगबली 🙏\n\n#hanuman #hanumanji #bajrangbali #ramayan #sanatandharma"
+   },
+   {
+    "id": "1174386721732032",
+    "created_time": "2026-12-10T02:10:10+0000",
+    "description": "11 दिसंबर 2026 की सुबह शनि देव मार्गी होंगे (27 जुलाई से वक्री थे)। तीन बातें: वक्री होना सिर्फ़ दिखता है; वे उत्तर भाद्रपद में मार्गी होंगे, जिसके स्वामी स्वयं शनि हैं; और लोक कथा में हनुमान जी ने शनि देव को रावण की कैद से छुड़ाया। शनिवार की शाम हनुमान चालीसा और पीपल के नीचे सरसों के तेल का दीया (लोक परंपरा)। अंत में मंत्र: ॐ शं शनैश्चराय नमः।\n\nतिथि स्रोत: द्रिक पंचांग (नई दिल्ली)।\nचित्र, एनिमेशन और आवाज़ AI की मदद से बनाए गए हैं।\n\n#shanidev #shanimargi #shani #sanatan"
+   },
+   {
+    "id": "1825176068710415",
+    "created_time": "2026-12-09T14:00:12+0000",
+    "description": "बाल हनुमान ने उगते सूरज को पका फल समझकर छलांग लगाई। राहु डरकर भागा, इंद्र ऐरावत पर आए, और वज्र चला। उसी हनु (जबड़े) से नाम पड़ा: हनुमान। अंत में मंत्र: ॐ हं हनुमते नमः।\n\nस्रोत: वाल्मीकि रामायण, किष्किन्धा काण्ड सर्ग 66; उत्तर काण्ड सर्ग 35-36।\nचित्र, एनिमेशन और आवाज़ AI की मदद से बनाए गए हैं।\nअगला भाग: हनुमान जी अपनी शक्ति क्यों भूल गए? 🚩\n\n#hanuman #hanumanji #bajrangbali #ramayan #sanatan"
+   },
+   {
+    "id": "1332274202889488",
+    "created_time": "2026-12-06T14:00:12+0000",
+    "description": "एक स्त्री के बाल छुए, और रावण की मौत लिख गई। 🔥\nवही वेदवती आगे चलकर सीता बनीं। रावण की कहानी यहीं पूरी हुई।\nआपको रावण की सबसे बड़ी भूल कौन सी लगी? कमेंट में बताइए।\nअगली कथा: हनुमान की, फ़ॉलो करें।\nVedavati Ravana Sita Ramayana\n#Ravana #Ramayana #sitaram"
+   },
+   {
+    "id": "1914685636357445",
+    "created_time": "2026-12-04T14:08:02+0000",
+    "description": "रावण ने कैलाश उठाया, और खुद फँस गया। 🔥\nनंदी का श्राप, शिव का अँगूठा, और एक नया नाम: रावण।\nअगला भाग: वेदवती का प्रण। पूरी कहानी के लिए फ़ॉलो करें।\nRavana Nandi curse Kailash Shiva\n#Ravana #Ramayana #Shiva"
+   },
+   {
+    "id": "1676878107180023",
+    "created_time": "2026-12-04T02:26:13+0000",
+    "description": "देवता दीवाली 15 दिन बाद क्यों मनाते हैं? 🪔\n\nएक वरदान, एक शर्त, तीन उड़ते नगर… और महादेव का एक ही बाण 🔱\nइस मंगलवार, 24 नवंबर को है देव दीपावली (कार्तिक पूर्णिमा)।\n\nDev Deepawali | Dev Diwali 2026 | Tripurasur ki katha\n\nजो काशी की देव दीपावली देखना चाहता है, उसे ये भेजें 🙏\n\n#devdeepawali #kartikpurnima #mahadev"
+   },
+   {
+    "id": "1770537594012778",
+    "created_time": "2026-12-04T02:26:08+0000",
+    "description": "हनुमान जी आज भी जीवित हैं, किसके वरदान से? 🚩\n\nअशोक वाटिका का एक आँसू, सीता माँ का आशीर्वाद, और श्री राम का वरदान 🙏\n\nHanuman Chiranjeevi | Ajar Amar | Sundarkand katha\n\nजिसे हनुमान चालीसा याद है, उसे ये भेजें 🙏\n\n#hanuman #jaishreeram #ʙᴀᴊʀᴀɴɢʙᴀʟɪ"
+   },
+   {
+    "id": "1155871693713351",
+    "created_time": "2026-12-03T14:00:08+0000",
+    "description": "जंगल में रावण को मिली अपनी रानी, और साथ में एक शक्तिशाली भाला। 🔥\nमेघनाद का नाम कैसे पड़ा, जानते हैं? कमेंट करें 👇\n\nRavana Mandodari story | Meghanada birth | Ramayana\n\n#Ravana #Ramayana #hindimythology"
+   },
+   {
+    "id": "3740823652732131",
+    "created_time": "2026-11-29T14:00:13+0000",
+    "description": "रावण ने अपने ही भाई की लंका ले ली, और फिर उनका पुष्पक विमान भी। 🔥\nआपको क्या लगता है, कुबेर का बिना लड़े जाना सही था? कमेंट करें 👇\n\nRavana Kubera Lanka story | Pushpaka Vimana | Ramayana\n\n#ravana #ramayana #hindimythology"
+   },
+   {
+    "id": "2133022237321896",
+    "created_time": "2026-11-28T14:00:16+0000",
+    "description": "रावण ने नौ बार अपना सिर अग्नि में चढ़ाया। 🔥\nपर वरदान माँगते समय उसने एक नाम छोड़ दिया। कौन सा? कमेंट करें 👇\n\nRavana ka Brahma boon | Gokarna tapasya | Ramayana\n\n#Ravana #Ramayana #HindiMythology"
+   },
+   {
+    "id": "1864904317883088",
+    "created_time": "2026-11-27T17:22:11+0000",
+    "description": "रावण का असली नाम, रावण था ही नहीं। 👀\nजन्म का नाम था दशग्रीव। फिर महादेव ने उसे नया नाम दिया, और वजह थी एक चीख़।\n\nअगली कहानी कौन सी सुनें? कमेंट करें 👇\n\nRavana ka asli naam | Dashagriva | Ramayana story\n\n#Ravana #ramayana"
+   },
+   {
+    "id": "1786589239099654",
+    "created_time": "2026-11-26T14:00:13+0000",
+    "description": "जिस चाँद से कलंक लगता है, संकष्टी पर उसी की पूजा क्यों? 🌕\n\nकथा है मोदक, मूषक और चंद्रमा की एक हँसी की 🐭\nसंकष्टी चतुर्थी: शुक्रवार, 27 नवंबर।\n\nSankashti Chaturthi | Ganesh ji aur Chandrama ki katha\n\nजो संकष्टी का व्रत रखता है, उसे ये भेजें 🙏\n\n#sankashtichaturthi #lordganesha #ganpatibappamorya"
+   },
+   {
+    "id": "2289333911845238",
+    "created_time": "2026-11-25T14:00:10+0000",
+    "description": "हम खुद को मानव क्यों कहते हैं? 🐟\n\nदशावतार की पहली कथा: मत्स्य अवतार 🙏\n\nMatsya Avatar | Dashavatar series | Vishnu avatar katha\n\nकमेंट में बताइए, अगला अवतार कौन सा? 👇\n\n#matsyaavatar #dashavatar #vishnu"
+   },
+   {
+    "id": "1741515620833248",
+    "created_time": "2026-11-24T16:48:10+0000",
+    "description": "एक माला के अपमान से, लक्ष्मी जी स्वर्ग क्यों छोड़ गईं? 🪷\n\nदुर्वासा का श्राप, समुद्र मंथन, और एक वरमाला 🙏\n\nSamudra Manthan | Lakshmi ji ki katha | Durvasa\n\nशुक्रवार की इस कथा को उसे भेजें, जिसके घर लक्ष्मी पूजा होती है 🪷\n\n#lakshmi #samudramanthan #vishnu"
+   },
+   {
+    "id": "1156929940138638",
+    "created_time": "2026-11-23T15:00:37+0000",
+    "description": "ब्रह्मा जी के पाँच मुख थे, अब चार क्यों हैं? 🔱\n\nएक घमंड, एक अपमान, और कालभैरव का एक ही वार ⚔️\nकालभैरव जयंती: मंगलवार, 1 दिसंबर।\n\nKalabhairav Jayanti | Kaal Bhairav katha | Kashi ke Kotwal\n\nजो कालभैरव को मानता है, उसे ये भेजें 🙏\n\n#kalabhairav #kalabhairavjayanti #mahadev"
+   }
+  ],
+  "published_posts": [
+   {
+    "id": "1500039859851414_122113197885561434",
+    "created_time": "2026-12-15T02:02:06+0000",
+    "status_type": "added_video",
+    "application": {
+     "link": "https://www.facebook.com/games/?app_id=2056145965064317",
+     "name": "YugYogi Publisher",
+     "id": "2056145965064317"
+    },
+    "message": "जिनसे सीखना है वो आपके लिए रुकेंगे नहीं, ये कथा याद रखिए 🚩 सूर्य देव एक पल नहीं रुकते, फिर भी हनुमान जी ने उनसे पूरा व्याकरण सीखा: मुख सूर्य की ओर, पीठ आगे, उदयाचल से अस्ताचल तक। वाल्मीकि रामायण, उत्तर कांड से। आप किससे सीखते हैं: 1 गुरु 2 किताबें 3 अनुभव? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayan\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏"
+   },
+   {
+    "id": "1500039859851414_122113021491561434",
+    "created_time": "2026-12-14T14:02:51+0000",
+    "status_type": "added_video",
+    "application": {
+     "link": "https://www.facebook.com/games/?app_id=2056145965064317",
+     "name": "YugYogi Publisher",
+     "id": "2056145965064317"
+    },
+    "message": "किसी को कमज़ोर समझने से पहले ये कथा एक बार देख लीजिए 🚩 महाबली भीम एक बूढ़े वानर की पूँछ तक नहीं हिला पाए, और फिर पता चला वो कौन थे। महाभारत, वन पर्व से। आपकी पसंद: 1 पूँछ का न हिलना 2 भीम का सिर झुकाना 3 अर्जुन की ध्वजा का वचन। दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Mahabharat\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏"
+   },
+   {
+    "id": "1500039859851414_122112813771561434",
+    "created_time": "2026-12-14T02:06:13+0000",
+    "status_type": "added_video",
+    "application": {
+     "link": "https://www.facebook.com/games/?app_id=2056145965064317",
+     "name": "YugYogi Publisher",
+     "id": "2056145965064317"
+    },
+    "message": "सूर्य को फल समझकर पकड़ने उछले बाल हनुमान ने उन्हीं को गुरु क्यों बनाया? 🚩 वाल्मीकि रामायण, उत्तर कांड 35-36 से। आपकी पसंद: 1 फल समझना 2 सूर्य का वचन 3 सीखने की लगन। भाग 6 में: सूर्य रुकते नहीं, फिर पढ़ाई कैसे हुई? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayana\nअगला भाग कल: Page फ़ॉलो कीजिए 🙏"
+   },
+   {
+    "id": "1500039859851414_122112458055561434",
+    "created_time": "2026-12-13T02:07:25+0000",
+    "status_type": "added_video",
+    "application": {
+     "link": "https://www.facebook.com/games/?app_id=2056145965064317",
+     "name": "YugYogi Publisher",
+     "id": "2056145965064317"
+    },
+    "message": "पाँच हज़ार लोग जिस धनुष को खींच लाए, राम ने उसे कैसे उठाया? 🚩 विवाह पंचमी 14 दिसंबर। वाल्मीकि रामायण, बालकांड 66-67 से। आपका प्रिय क्षण: 1 धनुष 2 प्रण 3 विवाह। दृश्य और आवाज़ AI से बने हैं।\n#विवाहपंचमी #जयसियाराम #Ramayana"
+   },
+   {
+    "id": "1500039859851414_122112287127561434",
+    "created_time": "2026-12-12T14:24:49+0000",
+    "status_type": "added_video",
+    "application": {
+     "link": "https://www.facebook.com/games/?app_id=2056145965064317",
+     "name": "YugYogi Publisher",
+     "id": "2056145965064317"
+    },
+    "message": "सागर पार करते हनुमान जी की परीक्षा किसने ली? 🚩 वाल्मीकि रामायण, सुंदर काण्ड 1 से। आपकी पसंद: 1 छोटा रूप 2 सुरसा का वर 3 बुद्धि की सीख। भाग 5 में: ऐसी बुद्धि उन्होंने किससे सीखी? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayana"
+   },
+   {
+    "id": "1500039859851414_122111888721561434",
+    "created_time": "2026-12-11T14:00:21+0000",
+    "status_type": "added_video",
+    "message": "सबसे बड़ा वरदान किसका था? 🚩\nबाल हनुमान को देवताओं के वरदान, वाल्मीकि रामायण (उत्तर काण्ड 36) से। आपकी राय कमेंट में: 1 ब्रह्मा 2 इंद्र 3 सूर्य।\nभाग 4: सुरसा की परीक्षा। दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #ramayana #hanumanji"
+   },
+   {
+    "id": "1500039859851414_122111439261561434",
+    "created_time": "2026-12-10T14:00:22+0000",
+    "status_type": "added_video",
+    "message": "दुनिया का सबसे बलशाली वानर अपनी ही शक्ति कैसे भूल गया? 🚩\nबाल हनुमान की शरारत, भृगु और अंगिरा वंश के ऋषियों का शाप, और वह शर्त जो आगे चलकर रामायण का मोड़ बनी।\n\nसीरीज़ \"हनुमान: अनसुनी कथाएँ\", भाग 2। अगला भाग: देवताओं के वरदानों में सबसे बड़ा वरदान किसका था?\n\nस्रोत: वाल्मीकि रामायण, उत्तर काण्ड सर्ग 36 (सर्ग संख्या संस्करण के अनुसार भिन्न हो सकती है)।\nचित्र, एनिमेशन और आवाज़ AI की मदद से बनाए गए हैं।\n\nकमेंट में लिखिए: जय बजरंगबली 🙏\n\n#hanuman #hanumanji #bajrangbali #ramayan #sanatandharma"
+   },
+   {
+    "id": "1500039859851414_122111216253561434",
+    "created_time": "2026-12-10T02:10:17+0000",
+    "status_type": "added_video",
+    "message": "11 दिसंबर 2026 की सुबह शनि देव मार्गी होंगे (27 जुलाई से वक्री थे)। तीन बातें: वक्री होना सिर्फ़ दिखता है; वे उत्तर भाद्रपद में मार्गी होंगे, जिसके स्वामी स्वयं शनि हैं; और लोक कथा में हनुमान जी ने शनि देव को रावण की कैद से छुड़ाया। शनिवार की शाम हनुमान चालीसा और पीपल के नीचे सरसों के तेल का दीया (लोक परंपरा)। अंत में मंत्र: ॐ शं शनैश्चराय नमः।\n\nतिथि स्रोत: द्रिक पंचांग (नई दिल्ली)।\nचित्र, एनिमेशन और आवाज़ AI की मदद से बनाए गए हैं।\n\n#shanidev #shanimargi #shani #sanatan"
+   },
+   {
+    "id": "1500039859851414_122111002743561434",
+    "created_time": "2026-12-09T14:00:23+0000",
+    "status_type": "added_video",
+    "message": "बाल हनुमान ने उगते सूरज को पका फल समझकर छलांग लगाई। राहु डरकर भागा, इंद्र ऐरावत पर आए, और वज्र चला। उसी हनु (जबड़े) से नाम पड़ा: हनुमान। अंत में मंत्र: ॐ हं हनुमते नमः।\n\nस्रोत: वाल्मीकि रामायण, किष्किन्धा काण्ड सर्ग 66; उत्तर काण्ड सर्ग 35-36।\nचित्र, एनिमेशन और आवाज़ AI की मदद से बनाए गए हैं।\nअगला भाग: हनुमान जी अपनी शक्ति क्यों भूल गए? 🚩\n\n#hanuman #hanumanji #bajrangbali #ramayan #sanatan"
+   },
+   {
+    "id": "1500039859851414_122110366791561434",
+    "created_time": "2026-12-08T03:30:40+0000",
+    "status_type": "added_photos",
+    "application": {
+     "category": "Business",
+     "link": "https://windsor.ai/",
+     "name": "windsor",
+     "id": "1596993917028956"
+    },
+    "message": "हनुमान: अनसुनी कथाएँ — पहला एपिसोड इस हफ्ते।\nसवाल: इंद्र ने एक नन्हे बालक पर वज्र क्यों चलाया? अपना अंदाज़ा कमेंट में लिखिए। 🚩\n(AI से बनी छवि)"
+   },
+   {
+    "id": "1500039859851414_122109590439561434",
+    "created_time": "2026-12-06T14:00:18+0000",
+    "status_type": "added_video",
+    "message": "एक स्त्री के बाल छुए, और रावण की मौत लिख गई। 🔥\nवही वेदवती आगे चलकर सीता बनीं। रावण की कहानी यहीं पूरी हुई।\nआपको रावण की सबसे बड़ी भूल कौन सी लगी? कमेंट में बताइए।\nअगली कथा: हनुमान की, फ़ॉलो करें।\nVedavati Ravana Sita Ramayana\n#Ravana #Ramayana #sitaram"
+   },
+   {
+    "id": "1500039859851414_122107996173561434",
+    "created_time": "2026-12-04T14:08:09+0000",
+    "status_type": "added_video",
+    "message": "रावण ने कैलाश उठाया, और खुद फँस गया। 🔥\nनंदी का श्राप, शिव का अँगूठा, और एक नया नाम: रावण।\nअगला भाग: वेदवती का प्रण। पूरी कहानी के लिए फ़ॉलो करें।\nRavana Nandi curse Kailash Shiva\n#Ravana #Ramayana #Shiva"
+   },
+   {
+    "id": "1500039859851414_122107339863561434",
+    "created_time": "2026-12-04T02:26:19+0000",
+    "status_type": "added_video",
+    "message": "देवता दीवाली 15 दिन बाद क्यों मनाते हैं? 🪔\n\nएक वरदान, एक शर्त, तीन उड़ते नगर… और महादेव का एक ही बाण 🔱\nइस मंगलवार, 24 नवंबर को है देव दीपावली (कार्तिक पूर्णिमा)।\n\nDev Deepawali | Dev Diwali 2026 | Tripurasur ki katha\n\nजो काशी की देव दीपावली देखना चाहता है, उसे ये भेजें 🙏\n\n#devdeepawali #kartikpurnima #mahadev"
+   },
+   {
+    "id": "1500039859851414_122107339797561434",
+    "created_time": "2026-12-04T02:26:14+0000",
+    "status_type": "added_video",
+    "message": "हनुमान जी आज भी जीवित हैं, किसके वरदान से? 🚩\n\nअशोक वाटिका का एक आँसू, सीता माँ का आशीर्वाद, और श्री राम का वरदान 🙏\n\nHanuman Chiranjeevi | Ajar Amar | Sundarkand katha\n\nजिसे हनुमान चालीसा याद है, उसे ये भेजें 🙏\n\n#hanuman #jaishreeram #ʙᴀᴊʀᴀɴɢʙᴀʟɪ"
+   },
+   {
+    "id": "1500039859851414_122106832023561434",
+    "created_time": "2026-12-03T14:00:14+0000",
+    "status_type": "added_video",
+    "message": "जंगल में रावण को मिली अपनी रानी, और साथ में एक शक्तिशाली भाला। 🔥\nमेघनाद का नाम कैसे पड़ा, जानते हैं? कमेंट करें 👇\n\nRavana Mandodari story | Meghanada birth | Ramayana\n\n#Ravana #Ramayana #hindimythology"
+   },
+   {
+    "id": "1500039859851414_122103178479561434",
+    "created_time": "2026-11-29T14:00:21+0000",
+    "status_type": "added_video",
+    "message": "रावण ने अपने ही भाई की लंका ले ली, और फिर उनका पुष्पक विमान भी। 🔥\nआपको क्या लगता है, कुबेर का बिना लड़े जाना सही था? कमेंट करें 👇\n\nRavana Kubera Lanka story | Pushpaka Vimana | Ramayana\n\n#ravana #ramayana #hindimythology"
+   },
+   {
+    "id": "1500039859851414_122102297997561434",
+    "created_time": "2026-11-28T14:00:25+0000",
+    "status_type": "added_video",
+    "message": "रावण ने नौ बार अपना सिर अग्नि में चढ़ाया। 🔥\nपर वरदान माँगते समय उसने एक नाम छोड़ दिया। कौन सा? कमेंट करें 👇\n\nRavana ka Brahma boon | Gokarna tapasya | Ramayana\n\n#Ravana #Ramayana #HindiMythology"
+   },
+   {
+    "id": "1500039859851414_122101685805561434",
+    "created_time": "2026-11-27T17:22:16+0000",
+    "status_type": "added_video",
+    "message": "रावण का असली नाम, रावण था ही नहीं। 👀\nजन्म का नाम था दशग्रीव। फिर महादेव ने उसे नया नाम दिया, और वजह थी एक चीख़।\n\nअगली कहानी कौन सी सुनें? कमेंट करें 👇\n\nRavana ka asli naam | Dashagriva | Ramayana story\n\n#Ravana #ramayana"
+   },
+   {
+    "id": "1500039859851414_122100560997561434",
+    "created_time": "2026-11-26T14:00:22+0000",
+    "status_type": "added_video",
+    "message": "जिस चाँद से कलंक लगता है, संकष्टी पर उसी की पूजा क्यों? 🌕\n\nकथा है मोदक, मूषक और चंद्रमा की एक हँसी की 🐭\nसंकष्टी चतुर्थी: शुक्रवार, 27 नवंबर।\n\nSankashti Chaturthi | Ganesh ji aur Chandrama ki katha\n\nजो संकष्टी का व्रत रखता है, उसे ये भेजें 🙏\n\n#sankashtichaturthi #lordganesha #ganpatibappamorya"
+   },
+   {
+    "id": "1500039859851414_122099720307561434",
+    "created_time": "2026-11-25T14:00:18+0000",
+    "status_type": "added_video",
+    "message": "हम खुद को मानव क्यों कहते हैं? 🐟\n\nदशावतार की पहली कथा: मत्स्य अवतार 🙏\n\nMatsya Avatar | Dashavatar series | Vishnu avatar katha\n\nकमेंट में बताइए, अगला अवतार कौन सा? 👇\n\n#matsyaavatar #dashavatar #vishnu"
+   },
+   {
+    "id": "1500039859851414_122098963089561434",
+    "created_time": "2026-11-24T16:48:17+0000",
+    "status_type": "added_video",
+    "message": "एक माला के अपमान से, लक्ष्मी जी स्वर्ग क्यों छोड़ गईं? 🪷\n\nदुर्वासा का श्राप, समुद्र मंथन, और एक वरमाला 🙏\n\nSamudra Manthan | Lakshmi ji ki katha | Durvasa\n\nशुक्रवार की इस कथा को उसे भेजें, जिसके घर लक्ष्मी पूजा होती है 🪷\n\n#lakshmi #samudramanthan #vishnu"
+   },
+   {
+    "id": "1500039859851414_983647171098159",
+    "created_time": "2026-11-23T15:01:23+0000",
+    "status_type": "added_photos"
+   },
+   {
+    "id": "1500039859851414_122098084113561434",
+    "created_time": "2026-11-23T15:01:16+0000",
+    "status_type": "added_photos"
+   },
+   {
+    "id": "1500039859851414_122098083237561434",
+    "created_time": "2026-11-23T15:00:47+0000",
+    "status_type": "added_video",
+    "message": "ब्रह्मा जी के पाँच मुख थे, अब चार क्यों हैं? 🔱\n\nएक घमंड, एक अपमान, और कालभैरव का एक ही वार ⚔️\nकालभैरव जयंती: मंगलवार, 1 दिसंबर।\n\nKalabhairav Jayanti | Kaal Bhairav katha | Kashi ke Kotwal\n\nजो कालभैरव को मानता है, उसे ये भेजें 🙏\n\n#kalabhairav #kalabhairavjayanti #mahadev"
+   }
+  ],
+  "feed": [
+   {
+    "id": "1500039859851414_122113197885561434",
+    "created_time": "2026-12-15T02:02:06+0000",
+    "status_type": "added_video",
+    "application": {
+     "link": "https://www.facebook.com/games/?app_id=2056145965064317",
+     "name": "YugYogi Publisher",
+     "id": "2056145965064317"
+    }
+   },
+   {
+    "id": "1500039859851414_122113021491561434",
+    "created_time": "2026-12-14T14:02:51+0000",
+    "status_type": "added_video",
+    "application": {
+     "link": "https://www.facebook.com/games/?app_id=2056145965064317",
+     "name": "YugYogi Publisher",
+     "id": "2056145965064317"
+    }
+   },
+   {
+    "id": "1500039859851414_122112813771561434",
+    "created_time": "2026-12-14T02:06:13+0000",
+    "status_type": "added_video",
+    "application": {
+     "link": "https://www.facebook.com/games/?app_id=2056145965064317",
+     "name": "YugYogi Publisher",
+     "id": "2056145965064317"
+    }
+   },
+   {
+    "id": "1500039859851414_122112458055561434",
+    "created_time": "2026-12-13T02:07:25+0000",
+    "status_type": "added_video",
+    "application": {
+     "link": "https://www.facebook.com/games/?app_id=2056145965064317",
+     "name": "YugYogi Publisher",
+     "id": "2056145965064317"
+    }
+   },
+   {
+    "id": "1500039859851414_122112287127561434",
+    "created_time": "2026-12-12T14:24:49+0000",
+    "status_type": "added_video",
+    "application": {
+     "link": "https://www.facebook.com/games/?app_id=2056145965064317",
+     "name": "YugYogi Publisher",
+     "id": "2056145965064317"
+    }
+   },
+   {
+    "id": "1500039859851414_122111888721561434",
+    "created_time": "2026-12-11T14:00:21+0000",
+    "status_type": "added_video"
+   },
+   {
+    "id": "1500039859851414_122111439261561434",
+    "created_time": "2026-12-10T14:00:22+0000",
+    "status_type": "added_video"
+   },
+   {
+    "id": "1500039859851414_122111216253561434",
+    "created_time": "2026-12-10T02:10:17+0000",
+    "status_type": "added_video"
+   },
+   {
+    "id": "1500039859851414_122111002743561434",
+    "created_time": "2026-12-09T14:00:23+0000",
+    "status_type": "added_video"
+   },
+   {
+    "id": "1500039859851414_122110366791561434",
+    "created_time": "2026-12-08T03:30:40+0000",
+    "status_type": "added_photos",
+    "application": {
+     "category": "Business",
+     "link": "https://windsor.ai/",
+     "name": "windsor",
+     "id": "1596993917028956"
+    }
+   },
+   {
+    "id": "1500039859851414_122109590439561434",
+    "created_time": "2026-12-06T14:00:18+0000",
+    "status_type": "added_video"
+   },
+   {
+    "id": "1500039859851414_122107996173561434",
+    "created_time": "2026-12-04T14:08:09+0000",
+    "status_type": "added_video"
+   },
+   {
+    "id": "1500039859851414_122107339863561434",
+    "created_time": "2026-12-04T02:26:19+0000",
+    "status_type": "added_video"
+   },
+   {
+    "id": "1500039859851414_122107339797561434",
+    "created_time": "2026-12-04T02:26:14+0000",
+    "status_type": "added_video"
+   },
+   {
+    "id": "1500039859851414_122106832023561434",
+    "created_time": "2026-12-03T14:00:14+0000",
+    "status_type": "added_video"
+   },
+   {
+    "id": "1500039859851414_122103178479561434",
+    "created_time": "2026-11-29T14:00:21+0000",
+    "status_type": "added_video"
+   },
+   {
+    "id": "1500039859851414_122102297997561434",
+    "created_time": "2026-11-28T14:00:25+0000",
+    "status_type": "added_video"
+   },
+   {
+    "id": "1500039859851414_122101685805561434",
+    "created_time": "2026-11-27T17:22:16+0000",
+    "status_type": "added_video"
+   },
+   {
+    "id": "1500039859851414_122100560997561434",
+    "created_time": "2026-11-26T14:00:22+0000",
+    "status_type": "added_video"
+   },
+   {
+    "id": "1500039859851414_122099720307561434",
+    "created_time": "2026-11-25T14:00:18+0000",
+    "status_type": "added_video"
+   },
+   {
+    "id": "1500039859851414_122098963089561434",
+    "created_time": "2026-11-24T16:48:17+0000",
+    "status_type": "added_video"
+   },
+   {
+    "id": "1500039859851414_983647171098159",
+    "created_time": "2026-11-23T15:01:23+0000",
+    "status_type": "added_photos"
+   },
+   {
+    "id": "1500039859851414_122098084113561434",
+    "created_time": "2026-11-23T15:01:16+0000",
+    "status_type": "added_photos"
+   },
+   {
+    "id": "1500039859851414_122098083237561434",
+    "created_time": "2026-11-23T15:00:47+0000",
+    "status_type": "added_video"
+   }
+  ]
+ },
+ "all_recent_videos": [
+  {
+   "id": "1118535457839686",
+   "created": "2026-12-15T02:01:33+0000",
+   "len": 43.2,
+   "plays": [
+    1
+   ],
+   "desc": "जिनसे सीखना है वो आपके लिए रुकेंगे नहीं, ये कथा याद रखिए 🚩 सूर्य देव एक पल नहीं "
+  },
+  {
+   "id": "1792552772449506",
+   "created": "2026-12-14T14:02:10+0000",
+   "len": 94.8,
+   "plays": [
+    2
+   ],
+   "desc": "किसी को कमज़ोर समझने से पहले ये कथा एक बार देख लीजिए 🚩 महाबली भीम एक बूढ़े वानर "
+  },
+  {
+   "id": "1549358363704903",
+   "created": "2026-12-14T02:05:42+0000",
+   "len": 42.7,
+   "plays": [
+    2
+   ],
+   "desc": "सूर्य को फल समझकर पकड़ने उछले बाल हनुमान ने उन्हीं को गुरु क्यों बनाया? 🚩 वाल्मी"
+  },
+  {
+   "id": "2517633995311710",
+   "created": "2026-12-13T02:06:55+0000",
+   "len": 43,
+   "plays": [
+    1
+   ],
+   "desc": "पाँच हज़ार लोग जिस धनुष को खींच लाए, राम ने उसे कैसे उठाया? 🚩 विवाह पंचमी 14 दिस"
+  },
+  {
+   "id": "2637536886660414",
+   "created": "2026-12-12T14:24:24+0000",
+   "len": 40.4,
+   "plays": [
+    1
+   ],
+   "desc": "सागर पार करते हनुमान जी की परीक्षा किसने ली? 🚩 वाल्मीकि रामायण, सुंदर काण्ड 1 से"
+  },
+  {
+   "id": "1184083297391493",
+   "created": "2026-12-11T14:00:12+0000",
+   "len": 52.821,
+   "plays": [
+    242
+   ],
+   "desc": "सबसे बड़ा वरदान किसका था? 🚩\nबाल हनुमान को देवताओं के वरदान, वाल्मीकि रामायण (उत्"
+  },
+  {
+   "id": "1183130950817807",
+   "created": "2026-12-10T14:00:12+0000",
+   "len": 50.41,
+   "plays": [
+    223
+   ],
+   "desc": "दुनिया का सबसे बलशाली वानर अपनी ही शक्ति कैसे भूल गया? 🚩\nबाल हनुमान की शरारत, भृ"
+  },
+  {
+   "id": "1174386721732032",
+   "created": "2026-12-10T02:10:10+0000",
+   "len": 58.51,
+   "plays": [
+    16688
+   ],
+   "desc": "11 दिसंबर 2026 की सुबह शनि देव मार्गी होंगे (27 जुलाई से वक्री थे)। तीन बातें: व"
+  },
+  {
+   "id": "1825176068710415",
+   "created": "2026-12-09T14:00:12+0000",
+   "len": 58.51,
+   "plays": [
+    246
+   ],
+   "desc": "बाल हनुमान ने उगते सूरज को पका फल समझकर छलांग लगाई। राहु डरकर भागा, इंद्र ऐरावत "
+  },
+  {
+   "id": "1332274202889488",
+   "created": "2026-12-06T14:00:12+0000",
+   "len": 55.703,
+   "plays": [
+    230
+   ],
+   "desc": "एक स्त्री के बाल छुए, और रावण की मौत लिख गई। 🔥\nवही वेदवती आगे चलकर सीता बनीं। रा"
+  },
+  {
+   "id": "1914685636357445",
+   "created": "2026-12-04T14:08:02+0000",
+   "len": 49.896,
+   "plays": [
+    215
+   ],
+   "desc": "रावण ने कैलाश उठाया, और खुद फँस गया। 🔥\nनंदी का श्राप, शिव का अँगूठा, और एक नया न"
+  },
+  {
+   "id": "1676878107180023",
+   "created": "2026-12-04T02:26:13+0000",
+   "len": 50.521,
+   "plays": [
+    136
+   ],
+   "desc": "देवता दीवाली 15 दिन बाद क्यों मनाते हैं? 🪔\n\nएक वरदान, एक शर्त, तीन उड़ते नगर… और"
+  },
+  {
+   "id": "1770537594012778",
+   "created": "2026-12-04T02:26:08+0000",
+   "len": 51.021,
+   "plays": [
+    244
+   ],
+   "desc": "हनुमान जी आज भी जीवित हैं, किसके वरदान से? 🚩\n\nअशोक वाटिका का एक आँसू, सीता माँ क"
+  },
+  {
+   "id": "1155871693713351",
+   "created": "2026-12-03T14:00:08+0000",
+   "len": 43.763,
+   "plays": [
+    54
+   ],
+   "desc": "जंगल में रावण को मिली अपनी रानी, और साथ में एक शक्तिशाली भाला। 🔥\nमेघनाद का नाम क"
+  },
+  {
+   "id": "3740823652732131",
+   "created": "2026-11-29T14:00:13+0000",
+   "len": 42.021,
+   "plays": [
+    103
+   ],
+   "desc": "रावण ने अपने ही भाई की लंका ले ली, और फिर उनका पुष्पक विमान भी। 🔥\nआपको क्या लगता"
+  },
+  {
+   "id": "2133022237321896",
+   "created": "2026-11-28T14:00:16+0000",
+   "len": 45.227,
+   "plays": [
+    344
+   ],
+   "desc": "रावण ने नौ बार अपना सिर अग्नि में चढ़ाया। 🔥\nपर वरदान माँगते समय उसने एक नाम छोड़"
+  },
+  {
+   "id": "1864904317883088",
+   "created": "2026-11-27T17:22:11+0000",
+   "len": 49.621,
+   "plays": [
+    42
+   ],
+   "desc": "रावण का असली नाम, रावण था ही नहीं। 👀\nजन्म का नाम था दशग्रीव। फिर महादेव ने उसे न"
+  },
+  {
+   "id": "1786589239099654",
+   "created": "2026-11-26T14:00:13+0000",
+   "len": 58.121,
+   "plays": [
+    85
+   ],
+   "desc": "जिस चाँद से कलंक लगता है, संकष्टी पर उसी की पूजा क्यों? 🌕\n\nकथा है मोदक, मूषक और "
+  },
+  {
+   "id": "2289333911845238",
+   "created": "2026-11-25T14:00:10+0000",
+   "len": 44.721,
+   "plays": [
+    226
+   ],
+   "desc": "हम खुद को मानव क्यों कहते हैं? 🐟\n\nदशावतार की पहली कथा: मत्स्य अवतार 🙏\n\nMatsya Av"
+  },
+  {
+   "id": "1741515620833248",
+   "created": "2026-11-24T16:48:10+0000",
+   "len": 46.121,
+   "plays": [
+    44
+   ],
+   "desc": "एक माला के अपमान से, लक्ष्मी जी स्वर्ग क्यों छोड़ गईं? 🪷\n\nदुर्वासा का श्राप, समु"
+  },
+  {
+   "id": "1156929940138638",
+   "created": "2026-11-23T15:00:37+0000",
+   "len": 58.121,
+   "plays": [
+    265
+   ],
+   "desc": "ब्रह्मा जी के पाँच मुख थे, अब चार क्यों हैं? 🔱\n\nएक घमंड, एक अपमान, और कालभैरव का"
+  }
+ ]
+}
