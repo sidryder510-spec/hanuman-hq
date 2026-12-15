@@ -11,3 +11,11 @@ Sid's words: "U r right first let's focus on yugyogii" (14 Dec 17:40Z); "Amm sch
 - **Vishnu (Mira) check:** the 3 week-of-16-Dec reels are scheduled in Metricool (Sid moved them to 15, 17, 19 Dec 2 PM IST). Nothing else is finished
   (13 Dec Navigli reel never got images; Kaggle face test made nothing postable).
 - **Hanuman QA:** pause recorded in STATE.md and both team files; scheduled items untouched.
+
+## 15 Dec: AMM Instagram mirror scheduled (Sid: "Post all 9")
+- **Brahma publisher:** 9 reels scheduled in Buffer on AMM Instagram, one a day 16-24 Dec at 06:00 IST, kit captions + 3 hashtags, AI label on,
+  shared to feed, no Facebook. Order: $10,000, deposit, M8, M9, M10, M7, M6, car who-picks-rate, car rollover.
+- **Brahma editor:** Google Drive takes about 7 MB per file through the connector, so each video was re-encoded to about 6.5 MB for the hand-off
+  (SSIM 0.99 against the cover-safe master). Buffer kept its own copy; Drive copies trashed.
+- **Hanuman QA:** Buffer refused first comments (paid feature). Comment texts are kept outside this repo; each goes on its reel after it is live,
+  per Sid's first-comment rule.
