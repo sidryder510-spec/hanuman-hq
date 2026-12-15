@@ -1,4 +1,4 @@
-# भाई से इतना डर क्यों? — posting pack (Hanuman series, answers Part 8's cliffhanger). NOT QUEUED: waiting for Sid's OK on the MP4.
+# भाई से इतना डर क्यों? — posting pack (Hanuman series, answers Part 8's cliffhanger). QUEUED: Sid approved 15 Dec 08:10 IST ("Queue all six"); IG+FB via meta_queue, YouTube via Buffer 6b20a8da48a3319c551200a6.
 Slot asked for: Sat 19 Dec 2026, 19:30 IST (2026-12-19T14:00:00Z). YouTube Short + IG Reel + FB Reel (FB cross-post on). Evening arm of the 2-a-day slot test.
 Format: no part number up front. Cover "भाई से इतना डर क्यों?" + pill "हनुमान: अनसुनी कथाएँ". Long arm of the length test (about 82 s with the tail; FB Reels cap 90 s). Charon, one request.
 Series link: answers Part 8's "why did Sugriva fear his own brother Vali"; line 15 sets up the next part (why Vali could not enter Rishyamuka, Kishkindha 11: Matanga's curse).

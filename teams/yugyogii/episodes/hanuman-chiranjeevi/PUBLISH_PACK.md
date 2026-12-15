@@ -1,4 +1,4 @@
-# हनुमान जी आज भी जीवित क्यों माने जाते हैं? — posting pack (standalone hook test). NOT QUEUED: waiting for Sid's OK on the MP4.
+# हनुमान जी आज भी जीवित क्यों माने जाते हैं? — posting pack (standalone hook test). QUEUED: Sid approved 15 Dec 08:10 IST ("Queue all six"); IG+FB via meta_queue, YouTube via Buffer 6b20a8d948a3319c551200a5.
 Slot asked for: Fri 18 Dec 2026, 07:30 IST (2026-12-18T02:00:00Z). YouTube Short + IG Reel + FB Reel (FB cross-post on). Morning arm of the 2-a-day slot test.
 Format: standalone, no part number. Cover "आज भी जीवित क्यों?" + pill "हनुमान: अनसुनी कथाएँ". 46.6 s. Charon, one request.
 

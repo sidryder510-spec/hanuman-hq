@@ -1,4 +1,4 @@
-# दोस्ती के लिए आग के फेरे क्यों? — posting pack (Hanuman series, answers Part 7's cliffhanger). NOT QUEUED: waiting for Sid's OK on the MP4.
+# दोस्ती के लिए आग के फेरे क्यों? — posting pack (Hanuman series, answers Part 7's cliffhanger). QUEUED: Sid approved 15 Dec 08:10 IST ("Queue all six"); IG+FB via meta_queue, YouTube via Buffer 6b20a8d9de170f7913c4f4b6.
 Slot asked for: Fri 18 Dec 2026, 19:30 IST (2026-12-18T14:00:00Z). YouTube Short + IG Reel + FB Reel (FB cross-post on). Evening arm of the 2-a-day slot test.
 Format: no part number up front. Cover "आग के फेरे क्यों?" + pill "हनुमान: अनसुनी कथाएँ". Short arm of the length test (42.6 s). Charon, one request.
 Series link: answers Part 7's "what did Ram and Sugriva take as witness"; line 9 sets up the next part (why Sugriva feared Vali, Kishkindha 9-10) for Sat 19 Dec 19:30.

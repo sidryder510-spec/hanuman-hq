@@ -1,4 +1,4 @@
-# गीता सबसे पहले किसे? — posting pack (Gita Jayanti standalone, eve of Gita Jayanti). NOT QUEUED: waiting for Sid's OK on the MP4.
+# गीता सबसे पहले किसे? — posting pack (Gita Jayanti standalone, eve of Gita Jayanti). QUEUED: Sid approved 15 Dec 08:10 IST ("Queue all six"); IG+FB via meta_queue, YouTube via Buffer 6b20a8d9f00666398ba10236.
 Slot asked for: Sat 19 Dec 2026, 07:30 IST (2026-12-19T02:00:00Z). YouTube Short + IG Reel + FB Reel (FB cross-post on). Morning arm of the 2-a-day slot test.
 Gita Jayanti 2026: Sun 20 Dec (Mokshada Ekadashi). The video says "कल गीता जयंती है", so it must go out on Sat 19 Dec only; on any later day line 2 and line 11 are wrong.
 Format: standalone, not a Hanuman part. Cover "गीता सबसे पहले किसे?" + pill "गीता जयंती विशेष". About 60 s. Charon, one request. Line 10 links to our Hanuman Part 6 (Hanuman learned from the Sun).

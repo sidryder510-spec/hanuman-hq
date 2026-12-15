@@ -1,4 +1,4 @@
-# हनुमान जी के पाँच मुख क्यों? — posting pack (stand-out test reel 4, standalone). NOT QUEUED: waiting for Sid's OK on the MP4.
+# हनुमान जी के पाँच मुख क्यों? — posting pack (stand-out test reel 4, standalone). QUEUED: Sid approved 15 Dec 08:10 IST ("Queue all six"); IG+FB via meta_queue, YouTube via Buffer 6b20a8d8ac21d036a8d1eac0.
 Slot asked for: Thu 17 Dec 2026, 19:30 IST (2026-12-17T14:00:00Z). YouTube Short + IG Reel + FB Reel (FB cross-post on). Evening arm of the 2-a-day slot test.
 Test: "why" hook about something viewers see at home (Panchmukhi idols and photos), second open loop by ~3 s ("एक साथ क्यों?"), comment CTA about their own home. Short arm (aim about 47 s). Follows Wednesday evening's Makardhwaj reel (same Ahiravan episode), so returning viewers get the other half of the story.
 Source framing: line 2 says it is not in Valmiki; folk tradition. Five faces and directions as in the Panchamukha Hanumat Kavacham tradition.

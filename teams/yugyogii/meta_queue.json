@@ -1,133 +1,205 @@
 [
- {
-  "id": "hanuman-04",
-  "at": "2026-12-12T19:52:00+05:30",
-  "video": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-04-puppet.mp4",
-  "cover": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-04-puppet-thumb.png",
-  "title": "सुरसा के मुँह में हनुमान जी क्यों गए? 🚩 हनुमान · भाग 4 | Hanuman Surasa",
-  "caption": "सागर पार करते हनुमान जी की परीक्षा किसने ली? 🚩 वाल्मीकि रामायण, सुंदर काण्ड 1 से। आपकी पसंद: 1 छोटा रूप 2 सुरसा का वर 3 बुद्धि की सीख। भाग 5 में: ऐसी बुद्धि उन्होंने किससे सीखी? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayana",
-  "first_comment": "सुरसा की परीक्षा में सबसे अच्छा क्या लगा? 1 हनुमान जी का अँगूठे जितना छोटा होना 2 सुरसा का वर 3 बल नहीं, बुद्धि की सीख। नंबर लिखिए 🚩",
-  "done": {
-   "fb": "2637536886660414",
-   "ig": "18084005633736884",
-   "ig_comment": true
+  {
+    "id": "hanuman-04",
+    "at": "2026-12-12T19:52:00+05:30",
+    "video": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-04-puppet.mp4",
+    "cover": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-04-puppet-thumb.png",
+    "title": "सुरसा के मुँह में हनुमान जी क्यों गए? 🚩 हनुमान · भाग 4 | Hanuman Surasa",
+    "caption": "सागर पार करते हनुमान जी की परीक्षा किसने ली? 🚩 वाल्मीकि रामायण, सुंदर काण्ड 1 से। आपकी पसंद: 1 छोटा रूप 2 सुरसा का वर 3 बुद्धि की सीख। भाग 5 में: ऐसी बुद्धि उन्होंने किससे सीखी? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayana",
+    "first_comment": "सुरसा की परीक्षा में सबसे अच्छा क्या लगा? 1 हनुमान जी का अँगूठे जितना छोटा होना 2 सुरसा का वर 3 बल नहीं, बुद्धि की सीख। नंबर लिखिए 🚩",
+    "done": {
+      "fb": "2637536886660414",
+      "ig": "18084005633736884",
+      "ig_comment": true
+    },
+    "note": "IG publish call returned a 500 but the Reel went live (14:24 UTC, seen in insights); ig id set by hand so it is not posted twice. IG first comment not posted."
   },
-  "note": "IG publish call returned a 500 but the Reel went live (14:24 UTC, seen in insights); ig id set by hand so it is not posted twice. IG first comment not posted."
- },
- {
-  "id": "vivah-panchami-2026",
-  "at": "2026-12-13T07:30:00+05:30",
-  "video": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/vivah-panchami-2026-puppet.mp4",
-  "cover": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/vivah-panchami-2026-puppet-thumb.png",
-  "title": "14 दिसंबर विवाह पंचमी: राम ने शिव का धनुष कैसे उठाया? 🚩 Vivah Panchami 2026",
-  "caption": "पाँच हज़ार लोग जिस धनुष को खींच लाए, राम ने उसे कैसे उठाया? 🚩 विवाह पंचमी 14 दिसंबर। वाल्मीकि रामायण, बालकांड 66-67 से। आपका प्रिय क्षण: 1 धनुष 2 प्रण 3 विवाह। दृश्य और आवाज़ AI से बने हैं।\n#विवाहपंचमी #जयसियाराम #Ramayana",
-  "first_comment": "आपको कथा का कौन-सा क्षण सबसे प्रिय है? 1 धनुष का टूटना 2 जनक जी का प्रण 3 राम-सीता का विवाह। नंबर लिखिए 🚩",
-  "done": {
-   "ig": "18035539916916254",
-   "ig_comment": true,
-   "fb": "2517633995311710"
+  {
+    "id": "vivah-panchami-2026",
+    "at": "2026-12-13T07:30:00+05:30",
+    "video": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/vivah-panchami-2026-puppet.mp4",
+    "cover": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/vivah-panchami-2026-puppet-thumb.png",
+    "title": "14 दिसंबर विवाह पंचमी: राम ने शिव का धनुष कैसे उठाया? 🚩 Vivah Panchami 2026",
+    "caption": "पाँच हज़ार लोग जिस धनुष को खींच लाए, राम ने उसे कैसे उठाया? 🚩 विवाह पंचमी 14 दिसंबर। वाल्मीकि रामायण, बालकांड 66-67 से। आपका प्रिय क्षण: 1 धनुष 2 प्रण 3 विवाह। दृश्य और आवाज़ AI से बने हैं।\n#विवाहपंचमी #जयसियाराम #Ramayana",
+    "first_comment": "आपको कथा का कौन-सा क्षण सबसे प्रिय है? 1 धनुष का टूटना 2 जनक जी का प्रण 3 राम-सीता का विवाह। नंबर लिखिए 🚩",
+    "done": {
+      "ig": "18035539916916254",
+      "ig_comment": true,
+      "fb": "2517633995311710"
+    }
+  },
+  {
+    "id": "hanuman-05",
+    "at": "2026-12-14T07:30:00+05:30",
+    "video": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-05-puppet.mp4",
+    "cover": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-05-puppet-thumb.png",
+    "title": "हनुमान जी ने सूर्य को ही गुरु क्यों बनाया? 🚩 हनुमान · भाग 5 | Hanuman Surya",
+    "caption": "सूर्य को फल समझकर पकड़ने उछले बाल हनुमान ने उन्हीं को गुरु क्यों बनाया? 🚩 वाल्मीकि रामायण, उत्तर कांड 35-36 से। आपकी पसंद: 1 फल समझना 2 सूर्य का वचन 3 सीखने की लगन। भाग 6 में: सूर्य रुकते नहीं, फिर पढ़ाई कैसे हुई? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayana\nअगला भाग कल: Page फ़ॉलो कीजिए 🙏",
+    "ig_caption": "पढ़ाई में मन नहीं लगता? हनुमान जी की ये बात सेव कर लीजिए 🚩 गुरु का वचन मिला, पर सीखने की लगन अपनी थी। वाल्मीकि रामायण, उत्तर कांड 35-36 से। आपकी पसंद: 1 फल समझना 2 सूर्य का वचन 3 सीखने की लगन। दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayana\nअगला भाग कल: Page फ़ॉलो कीजिए 🙏",
+    "first_comment": "इस कथा में सबसे अच्छा क्या लगा? 1 सूर्य को फल समझना 2 सूर्य देव का वचन 3 सीखने की लगन। नंबर लिखिए 🚩",
+    "done": {
+      "ig": "17944381257416372",
+      "ig_comment": true,
+      "fb": "1549358363704903"
+    }
+  },
+  {
+    "id": "hanuman-bhima",
+    "at": "2026-12-14T19:30:00+05:30",
+    "video": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-bhima-puppet.mp4",
+    "cover": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-bhima-puppet-thumb.png",
+    "title": "भीम एक बूढ़े वानर की पूँछ क्यों नहीं हिला पाए? 🚩 Bhima Hanuman Story",
+    "caption": "किसी को कमज़ोर समझने से पहले ये कथा एक बार देख लीजिए 🚩 महाबली भीम एक बूढ़े वानर की पूँछ तक नहीं हिला पाए, और फिर पता चला वो कौन थे। महाभारत, वन पर्व से। आपकी पसंद: 1 पूँछ का न हिलना 2 भीम का सिर झुकाना 3 अर्जुन की ध्वजा का वचन। दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Mahabharat\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
+    "ig_caption": "ताकत पर घमंड हो, तो ये कथा सेव कर लीजिए 🚩 बल भीम का था, पर पूँछ हनुमान जी की थी। महाभारत, वन पर्व से। आपकी पसंद: 1 पूँछ का न हिलना 2 भीम का सिर झुकाना 3 अर्जुन की ध्वजा का वचन। दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Mahabharat\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
+    "first_comment": "इस कथा में सबसे अच्छा क्या लगा? 1 पूँछ का न हिलना 2 भीम का सिर झुकाना 3 अर्जुन की ध्वजा का वचन। नंबर लिखिए 🚩",
+    "done": {
+      "ig": "18082187897578396",
+      "ig_comment": true,
+      "fb": "1792552772449506"
+    },
+    "note": "Sid approved 14 Dec 09:05 IST (\"Post both\")"
+  },
+  {
+    "id": "hanuman-06",
+    "at": "2026-12-15T07:30:00+05:30",
+    "video": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-06-puppet.mp4",
+    "cover": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-06-puppet-thumb.png",
+    "title": "सूर्य रुकते नहीं, तो हनुमान जी ने उनसे पढ़ाई कैसे की? 🚩 Hanuman Surya Story",
+    "caption": "जिनसे सीखना है वो आपके लिए रुकेंगे नहीं, ये कथा याद रखिए 🚩 सूर्य देव एक पल नहीं रुकते, फिर भी हनुमान जी ने उनसे पूरा व्याकरण सीखा: मुख सूर्य की ओर, पीठ आगे, उदयाचल से अस्ताचल तक। वाल्मीकि रामायण, उत्तर कांड से। आप किससे सीखते हैं: 1 गुरु 2 किताबें 3 अनुभव? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayan\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
+    "ig_caption": "पढ़ाई में मन न लगे, तो ये कथा सेव कर लीजिए 🚩 हनुमान जी ने चलते सूर्य के साथ उल्टे चलकर व्याकरण सीखा। वाल्मीकि रामायण, उत्तर कांड से। आप किससे सीखते हैं: 1 गुरु 2 किताबें 3 अनुभव? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayan\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
+    "first_comment": "आप सबसे ज़्यादा किससे सीखते हैं? 1 गुरु 2 किताबें 3 अपने अनुभव। नंबर लिखिए 🚩",
+    "done": {
+      "ig": "18139568950680416",
+      "ig_comment": true,
+      "fb": "1118535457839686"
+    },
+    "note": "Sid approved 14 Dec 09:05 IST (\"Post both\")"
+  },
+  {
+    "id": "hanuman-shani-tel",
+    "at": "2026-12-15T19:30:00+05:30",
+    "video": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-shani-tel-puppet.mp4",
+    "cover": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-shani-tel-puppet-thumb.png",
+    "title": "शनि देव पर तेल क्यों चढ़ता है? असली वजह हनुमान जी हैं 🚩 Shani Dev Oil Story",
+    "caption": "शनिवार को तेल चढ़ाते हैं? तो इसकी असली वजह भी जान लीजिए 🚩 लोक कथा के अनुसार रावण ने शनि देव को लंका में बंदी बनाया था, और हनुमान जी ने उन्हें छुड़ाकर उनके घावों पर तेल लगाया। आप शनिवार को क्या करते हैं: 1 तेल 2 हनुमान चालीसा 3 दोनों? दृश्य और आवाज़ AI से बने हैं।\n#शनिदेव #हनुमान #Hanuman #जयश्रीराम\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
+    "ig_caption": "अगले शनिवार से पहले ये सेव कर लीजिए 🚩 शनि देव पर तेल चढ़ने की वजह हनुमान जी से जुड़ी है। लोक कथा के अनुसार, लंका में उन्होंने शनि देव के घावों पर तेल लगाया था। आप शनिवार को क्या करते हैं: 1 तेल 2 हनुमान चालीसा 3 दोनों? दृश्य और आवाज़ AI से बने हैं।\n#शनिदेव #हनुमान #Hanuman #जयश्रीराम\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
+    "first_comment": "शनिवार को आप क्या करते हैं? 1 शनि देव को तेल 2 हनुमान चालीसा 3 दोनों। नंबर लिखिए 🚩",
+    "done": {},
+    "note": "Sid approved 15 Dec 00:24 IST (\"Post the three test Short\"); stand-out hook test"
+  },
+  {
+    "id": "hanuman-sindoor",
+    "at": "2026-12-16T07:30:00+05:30",
+    "video": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-sindoor-puppet.mp4",
+    "cover": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-sindoor-puppet-thumb.png",
+    "title": "हनुमान जी पर सिंदूर क्यों चढ़ता है? सीता जी का एक जवाब 🚩 Hanuman Sindoor Story",
+    "caption": "मंदिर में हनुमान जी को सिंदूर चढ़ाते हैं? इसके पीछे सीता जी का एक जवाब है 🚩 मान्यता है कि हनुमान जी ने सीता जी से पूछा, माता ये सिंदूर क्यों, और जवाब सुनकर पूरे शरीर पर सिंदूर लगा लिया। आपने सिंदूर का चोला चढ़ाया है: 1 हाँ 2 अभी नहीं? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayan\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
+    "ig_caption": "अगली बार मंदिर जाएँ, तो ये कथा याद रखिए 🚩 हनुमान जी के सिंदूर के पीछे सीता जी का एक जवाब है। सच्चा प्रेम हिसाब नहीं लगाता। आपने सिंदूर का चोला चढ़ाया है: 1 हाँ 2 अभी नहीं? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayan\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
+    "first_comment": "आपने हनुमान जी को सिंदूर का चोला चढ़ाया है? 1 हाँ 2 अभी नहीं 3 करूँगा। नंबर लिखिए 🚩",
+    "done": {},
+    "note": "Sid approved 15 Dec 00:24 IST (\"Post the three test Short\"); stand-out hook test"
+  },
+  {
+    "id": "hanuman-makardhwaj",
+    "at": "2026-12-16T19:30:00+05:30",
+    "video": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-makardhwaj-puppet.mp4",
+    "cover": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-makardhwaj-puppet-thumb.png",
+    "title": "ब्रह्मचारी हनुमान जी का पुत्र कैसे हुआ? मकरध्वज की कथा 🚩 Makardhwaj Story",
+    "caption": "कभी कर्तव्य और अपनों में से एक चुनना पड़ा है? मकरध्वज को अपने ही पिता हनुमान जी के सामने चुनना पड़ा 🚩 ब्रह्मचारी हनुमान जी का पुत्र कैसे हुआ, और वो पाताल के द्वार पर उनसे क्यों लड़ा, पूरी कथा देखिए। आप क्या चुनते: 1 कर्तव्य 2 पिता? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #मकरध्वज #जयश्रीराम\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
+    "ig_caption": "हनुमान जी ब्रह्मचारी थे, फिर पुत्र कैसे? 🚩 पसीने की एक बूँद, एक मकर, और पाताल के द्वार पर पिता-पुत्र का युद्ध। मकरध्वज ने सही किया या नहीं: 1 हाँ 2 नहीं? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #मकरध्वज #जयश्रीराम\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
+    "first_comment": "मकरध्वज ने पिता से युद्ध करके सही किया? 1 हाँ, कर्तव्य पहले 2 नहीं, पिता पहले। नंबर लिखिए 🚩",
+    "done": {},
+    "note": "Sid approved 15 Dec 00:24 IST (\"Post the three test Short\"); stand-out hook test"
+  },
+  {
+    "id": "hanuman-07",
+    "at": "2026-12-17T07:30:00+05:30",
+    "video": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-07-puppet.mp4",
+    "cover": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-07-puppet-thumb.png",
+    "title": "पहली मुलाकात में श्रीराम ने हनुमान जी की कौन सी बात पकड़ ली? 🚩 Ram Hanuman First Meeting",
+    "caption": "किसी से पहली बार मिलें, तो आपकी कौन सी बात सबसे पहले बोलती है? 🚩 हनुमान जी भिक्षु बनकर श्रीराम से मिले, और कुछ ही वाक्यों में श्रीराम ने पहचान लिया कि सामने कौन है। वाल्मीकि रामायण, किष्किंधा कांड से। आप क्या देखते हैं: 1 बोलचाल 2 आँखें 3 व्यवहार? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayan\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
+    "ig_caption": "इंटरव्यू या पहली मुलाकात से पहले ये कथा सेव कर लीजिए 🚩 श्रीराम ने हनुमान जी को पहली बार सुना और कहा: एक भी शब्द गलत नहीं। वाल्मीकि रामायण, किष्किंधा कांड से। आप पहले क्या देखते हैं: 1 बोलचाल 2 आँखें 3 व्यवहार? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayan\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
+    "first_comment": "पहली मुलाकात में आप किसी की कौन सी बात सबसे पहले देखते हैं? 1 बोलचाल 2 आँखें 3 व्यवहार। नंबर लिखिए 🚩",
+    "done": {},
+    "note": "Sid approved 15 Dec 08:10 IST (\"Queue all six\"); puppet style (v3 held till Fri)"
+  },
+  {
+    "id": "hanuman-panchmukhi",
+    "at": "2026-12-17T19:30:00+05:30",
+    "video": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-panchmukhi-puppet.mp4",
+    "cover": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-panchmukhi-puppet-thumb.png",
+    "title": "हनुमान जी के पाँच मुख क्यों हैं? पंचमुखी हनुमान की कथा 🚩 Panchmukhi Hanuman Story",
+    "caption": "घर में पंचमुखी हनुमान जी की तस्वीर है, पर पाँच मुखों का कारण पता है? 🚩 अहिरावण के प्राण पाँच दिशाओं के पाँच दीपकों में थे, और हनुमान जी ने एक ही पल में पाँचों बुझाए। आपके घर में पंचमुखी हनुमान जी हैं: 1 हाँ 2 नहीं? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #पंचमुखीहनुमान #जयश्रीराम\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
+    "ig_caption": "पंचमुखी हनुमान जी के पाँचों मुख कौन से हैं? 🚩 पूर्व हनुमान, दक्षिण नरसिंह, पश्चिम गरुड़, उत्तर वराह, ऊपर हयग्रीव, और इन्हें एक साथ धरने की कथा। आपके घर में हैं: 1 हाँ 2 नहीं? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #पंचमुखीहनुमान #जयश्रीराम\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
+    "first_comment": "आपके घर या पास के मंदिर में पंचमुखी हनुमान जी हैं? 1 हाँ 2 नहीं, पर दर्शन किए हैं 3 पहली बार सुना। नंबर लिखिए 🚩",
+    "done": {},
+    "note": "Sid approved 15 Dec 08:10 IST (\"Queue all six\"); puppet style (v3 held till Fri)"
+  },
+  {
+    "id": "hanuman-chiranjeevi",
+    "at": "2026-12-18T07:30:00+05:30",
+    "video": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-chiranjeevi-puppet.mp4",
+    "cover": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-chiranjeevi-puppet-thumb.png",
+    "title": "हनुमान जी आज भी जीवित क्यों माने जाते हैं? 🚩 Hanuman Chiranjeevi Boon",
+    "caption": "आपके घर में हनुमान चालीसा या राम कथा कब होती है? 🚩 मान्यता है कि वहाँ हनुमान जी आते हैं। इसकी वजह है वो वरदान, जो उन्होंने श्रीराम से माँगा था। वाल्मीकि रामायण, उत्तर कांड से। दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayan\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
+    "ig_caption": "अगली बार हनुमान चालीसा पढ़ें, तो ये कथा याद रखिए 🚩 हनुमान जी ने अमरता नहीं, राम कथा माँगी थी। वाल्मीकि रामायण, उत्तर कांड से। दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayan\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
+    "first_comment": "आपके घर में राम कथा या हनुमान चालीसा कब होती है? 1 रोज़ 2 मंगलवार 3 त्योहार पर। नंबर लिखिए 🚩",
+    "done": {},
+    "note": "Sid approved 15 Dec 08:10 IST (\"Queue all six\"); puppet style (v3 held till Fri)"
+  },
+  {
+    "id": "gita-jayanti-carousel",
+    "at": "2026-12-18T12:30:00+05:30",
+    "images": [
+      "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/gita-carousel/slide1.jpg",
+      "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/gita-carousel/slide2.jpg",
+      "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/gita-carousel/slide3.jpg",
+      "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/gita-carousel/slide4.jpg",
+      "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/gita-carousel/slide5.jpg",
+      "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/gita-carousel/slide6.jpg",
+      "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/gita-carousel/slide7.jpg"
+    ],
+    "title": "गीता के 5 श्लोक जो रोज़ काम आते हैं | गीता जयंती 20 दिसंबर",
+    "caption": "परीक्षा का डर, गुस्सा, बेचैन मन... गीता में हर दिन के लिए एक श्लोक है। 20 दिसंबर गीता जयंती से पहले ये 5 सेव कर लीजिए।\nपूरे 11 श्लोक अर्थ सहित: लिंक पहले कमेंट में।\nस्रोत: श्रीमद्भगवद्गीता 2.14, 2.47, 2.63, 6.5, 6.35।\n#गीताजयंती #भगवद्गीता #GitaJayanti\nPage फ़ॉलो कीजिए 🙏",
+    "ig_caption": "परीक्षा का डर, गुस्सा, बेचैन मन... गीता में हर दिन के लिए एक श्लोक है। 20 दिसंबर गीता जयंती से पहले ये 5 सेव कर लीजिए।\nपूरे 11 श्लोक अर्थ सहित चाहिए? कमेंट में लिखिए GITA, गाइड DM में आ जाएगी।\nस्रोत: श्रीमद्भगवद्गीता 2.14, 2.47, 2.63, 6.5, 6.35।\n#गीताजयंती #भगवद्गीता #GitaJayanti\nPage फ़ॉलो कीजिए 🙏",
+    "first_comment": "कौन-सा श्लोक आपके सबसे काम का है? नंबर लिखिए: 1 कर्म 2 क्रोध 3 मन 4 बुरा समय 5 भरोसा 🙏",
+    "fb_first_comment": "पूरे 11 श्लोक अर्थ सहित (PDF): https://drive.google.com/file/d/1GmxikvwxdmOV5G7NiRW44wWHu5UzyBnr/view",
+    "done": {}
+  },
+  {
+    "id": "hanuman-08",
+    "at": "2026-12-18T19:30:00+05:30",
+    "video": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-08-puppet.mp4",
+    "cover": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-08-puppet-thumb.png",
+    "title": "दोस्ती के लिए राम और सुग्रीव ने आग के फेरे क्यों लिए? 🚩 Ram Sugriva Friendship",
+    "caption": "आपके दुख में कौन साथ खड़ा होता है? 🚩 राम और सुग्रीव ने अग्नि की परिक्रमा कर दोस्ती की, और वचन दिया कि सुख-दुख एक होंगे। उसी पल तीन लोगों की बाईं आँख फड़की। वाल्मीकि रामायण, किष्किंधा कांड से। दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayan\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
+    "ig_caption": "उस दोस्त को भेजिए जो दुख में भी साथ रहा 🚩 राम और सुग्रीव की दोस्ती अग्नि के सामने हुई, और उसी पल सीता, बाली और रावण की बाईं आँख फड़की। वाल्मीकि रामायण, किष्किंधा कांड से। दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayan\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
+    "first_comment": "आपके दुख के दिन में कौन सबसे पहले साथ खड़ा हुआ? बस उनका पहला अक्षर लिखिए 🚩",
+    "done": {},
+    "note": "Sid approved 15 Dec 08:10 IST (\"Queue all six\"); puppet style (v3 held till Fri)"
+  },
+  {
+    "id": "gita-surya",
+    "at": "2026-12-19T07:30:00+05:30",
+    "video": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/gita-surya-puppet.mp4",
+    "cover": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/gita-surya-puppet-thumb.png",
+    "title": "गीता सबसे पहले अर्जुन को नहीं, किसे सुनाई गई? 🙏 Gita Jayanti",
+    "caption": "कल गीता जयंती है 🙏 पर क्या आप जानते हैं, गीता सबसे पहले अर्जुन को नहीं, सूर्य देव को सुनाई गई थी? ये बात खुद श्रीकृष्ण ने गीता के चौथे अध्याय में बताई है। दृश्य और आवाज़ AI से बने हैं।\n#गीताजयंती #GitaJayanti #श्रीकृष्ण #BhagavadGita\nऐसी और कथाएँ: Page फ़ॉलो कीजिए 🙏",
+    "ig_caption": "गीता जयंती पर ये उस को भेजिए जो रोज़ गीता पढ़ता है 🙏 गीता सबसे पहले सूर्य देव को सुनाई गई, फिर मनु और इक्ष्वाकु को। श्रीमद्भगवद्गीता 4.1-5। दृश्य और आवाज़ AI से बने हैं।\n#गीताजयंती #GitaJayanti #श्रीकृष्ण #BhagavadGita\nऐसी और कथाएँ: Page फ़ॉलो कीजिए 🙏",
+    "first_comment": "गीता की कौन सी बात आपके जीवन में सबसे काम आई? एक शब्द में लिखिए 🙏",
+    "done": {},
+    "note": "Sid approved 15 Dec 08:10 IST (\"Queue all six\"); puppet style (v3 held till Fri)"
+  },
+  {
+    "id": "hanuman-09",
+    "at": "2026-12-19T19:30:00+05:30",
+    "video": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-09-puppet.mp4",
+    "cover": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-09-puppet-thumb.png",
+    "title": "सुग्रीव अपने ही भाई बाली से क्यों डरते थे? 🚩 Vali Sugriva Story",
+    "caption": "एक बात न करने से रिश्ते टूट जाते हैं 🚩 सुग्रीव ने भाई को मरा समझकर गुफा बंद की, और बाली ने समझा कि राज्य के लिए धोखा हुआ। वाल्मीकि रामायण, किष्किंधा कांड से। दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayan\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
+    "ig_caption": "उस भाई या बहन को भेजिए जिससे आज बात करनी है 🚩 एक बंद गुफा और एक गलतफहमी ने बाली और सुग्रीव को दुश्मन बना दिया। वाल्मीकि रामायण, किष्किंधा कांड से। दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayan\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
+    "first_comment": "क्या कभी एक गलतफहमी ने आपका कोई रिश्ता बिगाड़ा? बस हाँ या ना लिखिए 🚩",
+    "done": {},
+    "note": "Sid approved 15 Dec 08:10 IST (\"Queue all six\"); puppet style (v3 held till Fri)"
   }
- },
- {
-  "id": "hanuman-05",
-  "at": "2026-12-14T07:30:00+05:30",
-  "video": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-05-puppet.mp4",
-  "cover": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-05-puppet-thumb.png",
-  "title": "हनुमान जी ने सूर्य को ही गुरु क्यों बनाया? 🚩 हनुमान · भाग 5 | Hanuman Surya",
-  "caption": "सूर्य को फल समझकर पकड़ने उछले बाल हनुमान ने उन्हीं को गुरु क्यों बनाया? 🚩 वाल्मीकि रामायण, उत्तर कांड 35-36 से। आपकी पसंद: 1 फल समझना 2 सूर्य का वचन 3 सीखने की लगन। भाग 6 में: सूर्य रुकते नहीं, फिर पढ़ाई कैसे हुई? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayana\nअगला भाग कल: Page फ़ॉलो कीजिए 🙏",
-  "ig_caption": "पढ़ाई में मन नहीं लगता? हनुमान जी की ये बात सेव कर लीजिए 🚩 गुरु का वचन मिला, पर सीखने की लगन अपनी थी। वाल्मीकि रामायण, उत्तर कांड 35-36 से। आपकी पसंद: 1 फल समझना 2 सूर्य का वचन 3 सीखने की लगन। दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayana\nअगला भाग कल: Page फ़ॉलो कीजिए 🙏",
-  "first_comment": "इस कथा में सबसे अच्छा क्या लगा? 1 सूर्य को फल समझना 2 सूर्य देव का वचन 3 सीखने की लगन। नंबर लिखिए 🚩",
-  "done": {
-   "ig": "17944381257416372",
-   "ig_comment": true,
-   "fb": "1549358363704903"
-  }
- },
- {
-  "id": "hanuman-bhima",
-  "at": "2026-12-14T19:30:00+05:30",
-  "video": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-bhima-puppet.mp4",
-  "cover": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-bhima-puppet-thumb.png",
-  "title": "भीम एक बूढ़े वानर की पूँछ क्यों नहीं हिला पाए? 🚩 Bhima Hanuman Story",
-  "caption": "किसी को कमज़ोर समझने से पहले ये कथा एक बार देख लीजिए 🚩 महाबली भीम एक बूढ़े वानर की पूँछ तक नहीं हिला पाए, और फिर पता चला वो कौन थे। महाभारत, वन पर्व से। आपकी पसंद: 1 पूँछ का न हिलना 2 भीम का सिर झुकाना 3 अर्जुन की ध्वजा का वचन। दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Mahabharat\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
-  "ig_caption": "ताकत पर घमंड हो, तो ये कथा सेव कर लीजिए 🚩 बल भीम का था, पर पूँछ हनुमान जी की थी। महाभारत, वन पर्व से। आपकी पसंद: 1 पूँछ का न हिलना 2 भीम का सिर झुकाना 3 अर्जुन की ध्वजा का वचन। दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Mahabharat\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
-  "first_comment": "इस कथा में सबसे अच्छा क्या लगा? 1 पूँछ का न हिलना 2 भीम का सिर झुकाना 3 अर्जुन की ध्वजा का वचन। नंबर लिखिए 🚩",
-  "done": {
-   "ig": "18082187897578396",
-   "ig_comment": true,
-   "fb": "1792552772449506"
-  },
-  "note": "Sid approved 14 Dec 09:05 IST (\"Post both\")"
- },
- {
-  "id": "hanuman-06",
-  "at": "2026-12-15T07:30:00+05:30",
-  "video": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-06-puppet.mp4",
-  "cover": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-06-puppet-thumb.png",
-  "title": "सूर्य रुकते नहीं, तो हनुमान जी ने उनसे पढ़ाई कैसे की? 🚩 Hanuman Surya Story",
-  "caption": "जिनसे सीखना है वो आपके लिए रुकेंगे नहीं, ये कथा याद रखिए 🚩 सूर्य देव एक पल नहीं रुकते, फिर भी हनुमान जी ने उनसे पूरा व्याकरण सीखा: मुख सूर्य की ओर, पीठ आगे, उदयाचल से अस्ताचल तक। वाल्मीकि रामायण, उत्तर कांड से। आप किससे सीखते हैं: 1 गुरु 2 किताबें 3 अनुभव? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayan\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
-  "ig_caption": "पढ़ाई में मन न लगे, तो ये कथा सेव कर लीजिए 🚩 हनुमान जी ने चलते सूर्य के साथ उल्टे चलकर व्याकरण सीखा। वाल्मीकि रामायण, उत्तर कांड से। आप किससे सीखते हैं: 1 गुरु 2 किताबें 3 अनुभव? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayan\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
-  "first_comment": "आप सबसे ज़्यादा किससे सीखते हैं? 1 गुरु 2 किताबें 3 अपने अनुभव। नंबर लिखिए 🚩",
-  "done": {
-   "ig": "18139568950680416",
-   "ig_comment": true,
-   "fb": "1118535457839686"
-  },
-  "note": "Sid approved 14 Dec 09:05 IST (\"Post both\")"
- },
- {
-  "id": "hanuman-shani-tel",
-  "at": "2026-12-15T19:30:00+05:30",
-  "video": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-shani-tel-puppet.mp4",
-  "cover": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-shani-tel-puppet-thumb.png",
-  "title": "शनि देव पर तेल क्यों चढ़ता है? असली वजह हनुमान जी हैं 🚩 Shani Dev Oil Story",
-  "caption": "शनिवार को तेल चढ़ाते हैं? तो इसकी असली वजह भी जान लीजिए 🚩 लोक कथा के अनुसार रावण ने शनि देव को लंका में बंदी बनाया था, और हनुमान जी ने उन्हें छुड़ाकर उनके घावों पर तेल लगाया। आप शनिवार को क्या करते हैं: 1 तेल 2 हनुमान चालीसा 3 दोनों? दृश्य और आवाज़ AI से बने हैं।\n#शनिदेव #हनुमान #Hanuman #जयश्रीराम\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
-  "ig_caption": "अगले शनिवार से पहले ये सेव कर लीजिए 🚩 शनि देव पर तेल चढ़ने की वजह हनुमान जी से जुड़ी है। लोक कथा के अनुसार, लंका में उन्होंने शनि देव के घावों पर तेल लगाया था। आप शनिवार को क्या करते हैं: 1 तेल 2 हनुमान चालीसा 3 दोनों? दृश्य और आवाज़ AI से बने हैं।\n#शनिदेव #हनुमान #Hanuman #जयश्रीराम\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
-  "first_comment": "शनिवार को आप क्या करते हैं? 1 शनि देव को तेल 2 हनुमान चालीसा 3 दोनों। नंबर लिखिए 🚩",
-  "done": {},
-  "note": "Sid approved 15 Dec 00:24 IST (\"Post the three test Short\"); stand-out hook test"
- },
- {
-  "id": "hanuman-sindoor",
-  "at": "2026-12-16T07:30:00+05:30",
-  "video": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-sindoor-puppet.mp4",
-  "cover": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-sindoor-puppet-thumb.png",
-  "title": "हनुमान जी पर सिंदूर क्यों चढ़ता है? सीता जी का एक जवाब 🚩 Hanuman Sindoor Story",
-  "caption": "मंदिर में हनुमान जी को सिंदूर चढ़ाते हैं? इसके पीछे सीता जी का एक जवाब है 🚩 मान्यता है कि हनुमान जी ने सीता जी से पूछा, माता ये सिंदूर क्यों, और जवाब सुनकर पूरे शरीर पर सिंदूर लगा लिया। आपने सिंदूर का चोला चढ़ाया है: 1 हाँ 2 अभी नहीं? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayan\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
-  "ig_caption": "अगली बार मंदिर जाएँ, तो ये कथा याद रखिए 🚩 हनुमान जी के सिंदूर के पीछे सीता जी का एक जवाब है। सच्चा प्रेम हिसाब नहीं लगाता। आपने सिंदूर का चोला चढ़ाया है: 1 हाँ 2 अभी नहीं? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #जयश्रीराम #Ramayan\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
-  "first_comment": "आपने हनुमान जी को सिंदूर का चोला चढ़ाया है? 1 हाँ 2 अभी नहीं 3 करूँगा। नंबर लिखिए 🚩",
-  "done": {},
-  "note": "Sid approved 15 Dec 00:24 IST (\"Post the three test Short\"); stand-out hook test"
- },
- {
-  "id": "hanuman-makardhwaj",
-  "at": "2026-12-16T19:30:00+05:30",
-  "video": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-makardhwaj-puppet.mp4",
-  "cover": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-makardhwaj-puppet-thumb.png",
-  "title": "ब्रह्मचारी हनुमान जी का पुत्र कैसे हुआ? मकरध्वज की कथा 🚩 Makardhwaj Story",
-  "caption": "कभी कर्तव्य और अपनों में से एक चुनना पड़ा है? मकरध्वज को अपने ही पिता हनुमान जी के सामने चुनना पड़ा 🚩 ब्रह्मचारी हनुमान जी का पुत्र कैसे हुआ, और वो पाताल के द्वार पर उनसे क्यों लड़ा, पूरी कथा देखिए। आप क्या चुनते: 1 कर्तव्य 2 पिता? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #मकरध्वज #जयश्रीराम\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
-  "ig_caption": "हनुमान जी ब्रह्मचारी थे, फिर पुत्र कैसे? 🚩 पसीने की एक बूँद, एक मकर, और पाताल के द्वार पर पिता-पुत्र का युद्ध। मकरध्वज ने सही किया या नहीं: 1 हाँ 2 नहीं? दृश्य और आवाज़ AI से बने हैं।\n#हनुमान #Hanuman #मकरध्वज #जयश्रीराम\nऐसी और अनसुनी कथाएँ: Page फ़ॉलो कीजिए 🙏",
-  "first_comment": "मकरध्वज ने पिता से युद्ध करके सही किया? 1 हाँ, कर्तव्य पहले 2 नहीं, पिता पहले। नंबर लिखिए 🚩",
-  "done": {},
-  "note": "Sid approved 15 Dec 00:24 IST (\"Post the three test Short\"); stand-out hook test"
- },
- {
-  "id": "gita-jayanti-carousel",
-  "at": "2026-12-18T12:30:00+05:30",
-  "images": [
-   "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/gita-carousel/slide1.jpg",
-   "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/gita-carousel/slide2.jpg",
-   "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/gita-carousel/slide3.jpg",
-   "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/gita-carousel/slide4.jpg",
-   "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/gita-carousel/slide5.jpg",
-   "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/gita-carousel/slide6.jpg",
-   "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/gita-carousel/slide7.jpg"
-  ],
-  "title": "गीता के 5 श्लोक जो रोज़ काम आते हैं | गीता जयंती 20 दिसंबर",
-  "caption": "परीक्षा का डर, गुस्सा, बेचैन मन... गीता में हर दिन के लिए एक श्लोक है। 20 दिसंबर गीता जयंती से पहले ये 5 सेव कर लीजिए।\nपूरे 11 श्लोक अर्थ सहित: लिंक पहले कमेंट में।\nस्रोत: श्रीमद्भगवद्गीता 2.14, 2.47, 2.63, 6.5, 6.35।\n#गीताजयंती #भगवद्गीता #GitaJayanti\nPage फ़ॉलो कीजिए 🙏",
-  "ig_caption": "परीक्षा का डर, गुस्सा, बेचैन मन... गीता में हर दिन के लिए एक श्लोक है। 20 दिसंबर गीता जयंती से पहले ये 5 सेव कर लीजिए।\nपूरे 11 श्लोक अर्थ सहित चाहिए? कमेंट में लिखिए GITA, गाइड DM में आ जाएगी।\nस्रोत: श्रीमद्भगवद्गीता 2.14, 2.47, 2.63, 6.5, 6.35।\n#गीताजयंती #भगवद्गीता #GitaJayanti\nPage फ़ॉलो कीजिए 🙏",
-  "first_comment": "कौन-सा श्लोक आपके सबसे काम का है? नंबर लिखिए: 1 कर्म 2 क्रोध 3 मन 4 बुरा समय 5 भरोसा 🙏",
-  "fb_first_comment": "पूरे 11 श्लोक अर्थ सहित (PDF): https://drive.google.com/file/d/1GmxikvwxdmOV5G7NiRW44wWHu5UzyBnr/view",
-  "done": {}
- }
 ]

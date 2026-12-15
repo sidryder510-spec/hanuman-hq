@@ -1,4 +1,4 @@
-# पहली मुलाकात में राम ने क्या पकड़ा? — posting pack (Hanuman series, answers Part 6's grammar story). NOT QUEUED: waiting for Sid's OK on the MP4.
+# पहली मुलाकात में राम ने क्या पकड़ा? — posting pack (Hanuman series, answers Part 6's grammar story). QUEUED: Sid approved 15 Dec 08:10 IST ("Queue all six"); IG+FB via meta_queue, YouTube via Buffer 6b20a8d8de170f7913c4f375.
 Slot asked for: Thu 17 Dec 2026, 07:30 IST (2026-12-17T02:00:00Z). YouTube Short + IG Reel + FB Reel (FB cross-post on). Morning arm of the 2-a-day slot test.
 Format: no part number up front. Cover pill "हनुमान: अनसुनी कथाएँ". Long arm of the length test (aim about 81 s, inside Facebook's 90 s Reel limit). Charon, one request.
 Series link: line 12 calls back Part 6 (grammar learned from the Sun); line 15 sets up the next part (Ram and Sugriva's friendship with Agni as witness, Kishkindha 5) for Fri 18 Dec 19:30.
