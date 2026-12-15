@@ -32,7 +32,7 @@ jobs:
       - run: python -u tools/yugyogii/yt_upload.py
         env:
           WRITE: ${{ (github.ref == 'refs/heads/main' && github.event.inputs.dry_run != 'true') && '1' || '0' }}
-          YUGYOGII_CHANNEL_ID: ""
+          YUGYOGII_CHANNEL_ID: UCrCXXY4hrZnEMtEknk4fMYQ  # YugYogi; the job refuses any other channel
           GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
           GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
           YT_WRITE_TOKEN_YUGYOGII: ${{ secrets.YT_WRITE_TOKEN_YUGYOGII }}
