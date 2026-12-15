@@ -1,5 +1,7 @@
 # Agent roles (shared definitions, run separately per team)
 
+> **Any session starting or stopping work (Claude Duet or Claude Code) reads and updates [`HANDOFF.md`](HANDOFF.md) first.**
+
 Each strategist spawns these agents **for their own channel only**. An agent sees only its brief,
 its team file, the craft playbook and the inputs it needs. Agents are **adaptive**: they do not
 follow a fixed template. Each brief carries the latest ledger lessons, and every agent must say

@@ -1,0 +1,74 @@
+# HANDOFF — who is in charge, and where to pick up
+
+Sid's plan (15 Dec 2026): the **Claude Duet chat** runs the channels while its credit lasts. When that credit runs out,
+Sid asks **Claude Code** to take over until it refreshes; then Claude Duet takes over again from where Claude Code stopped.
+Neither can see the other's chats, so this file, `STATE.md` and the commit history are the only bridge.
+
+## The rule for every session
+1. **Before acting:** read this file, then `STATE.md`, then `git log --oneline -30` and any open GitHub issues
+   (missed-slot, Facebook Reel failed, YouTube locked-private alerts open there).
+2. **Before stopping** (credit out, session ending, hand-over): add a dated entry at the top of "Last sessions" below:
+   what was done, what is in flight (runs started, PRs open), what is next, anything waiting on Sid. Update `STATE.md`
+   if the state of a channel changed. Commit and push to `main`.
+3. Keep entries short. Current state only; history belongs in `reports/`, `ledgers/` and team role logs.
+4. No secrets, keys or tokens in this repo: it is public.
+
+## Sid's standing rules (all sessions, all channels)
+- **Every video needs Sid's posting OK** before it is queued or uploaded. Never edit or delete a published or scheduled item.
+- **Free tools only, no spend** without Sid's yes.
+- **First comment on every post by default** (YouTube via `thumbs.json` / AMM `youtube-comments.yml`; IG + FB via
+  `meta_queue.json`; AMM IG via `instagram-comments.yml`). No API can pin: pinning is a tap for Sid in YouTube Studio.
+- **Facebook cross-post always on** for every Instagram post, **except AMM** (no AMM Facebook).
+- **Covers:** text and faces inside the centre 1:1 of the 9:16 frame; check at 9:16, 3:4 and 1:1 before posting.
+- **AMM is always in English.** **YugYogii voice is Gemini Charon only** (never Madhur/edge-tts; wait for the ~13:30 IST quota reset).
+- **Merges:** never make Sid type a commit hash; ask as a plain yes/no naming the change. Merge non-architecture changes
+  yourself after review and tests, and tell Sid in one line. Still ask first for anything that changes how or where things
+  post or upload, credentials/secrets/scopes, anything that could cost money, or repo/pipeline structure.
+- **Teams:** follow `AGENTS.md`, `CHARTER.md` and `teams/<TEAM>.md`; every leg of a video is done by its team role, with a
+  role log per item. Brahma = AMM, Vishnu = Mira Noir, Mahadev = YugYogii.
+- Sid wants the least manual work: use the connected tools and GitHub Actions yourself instead of asking him to click.
+- Talk to Sid with decisions, escalations and short daytime updates; daily huddle minutes end with his actionables per channel.
+
+## Where each channel stands (15 Dec 2026, ~20:30 IST)
+**Focus is YugYogii.** AMM and Mira Noir: no new scripts, renders or packs until after Sid's **Fri 18 Dec follower check**;
+what is already scheduled keeps posting.
+
+**YugYogii (Mahadev)** — `teams/yugyogii/`
+- 2 Shorts a day, **07:30 and 19:30 IST**, on YouTube, Instagram and Facebook. Every slot to **Sat 19 Dec 19:30** is
+  approved, rendered and in `meta_queue.json`. Empty from Sun 20 Dec: picks A (Ekadashi rice, 07:30) and B (Part 10, 19:30)
+  are to be made at the 19 Dec huddle, and each still needs Sid's OK.
+- **Instagram + Facebook:** `yugyogii-meta.yml` posts due queue entries (IG Reel with AI label, cover, first comment;
+  FB Reel). GitHub cron is unreliable, so `yugyogii-slot-keeper.yml` dispatches the poster, the YouTube upload and the
+  thumbnail job at each slot. `slot-alert.yml` opens a "Missed slot" issue 20+ min after a missed slot.
+  A failed FB Reel is retried once, then marked skipped with an issue (no Page-video fallback).
+- **Meta app "YugYogi Publisher"** was published (Live) by Sid ~20:00 IST 15 Dec. While unpublished, FB reels got 1-2
+  plays. **Watch FB plays** on the next slots (insights job `yugyogii-meta-insights.yml`, daily 07:40 IST).
+- **YouTube now uploads directly** (`yugyogii-youtube.yml` + `tools/yugyogii/yt_upload.py`, merged 15 Dec on Sid's "Merge"),
+  because Buffer's free plan allows one YugYogii YouTube post a day. Entries with `yt_description` upload scheduled up to
+  48 h ahead; done ids in `yt_done.json`. A video still private 10 min after its slot opens a "locked private" issue.
+  First live run: Shani oil Short, 15 Dec 19:30. AI label is switched on by `ai_label.py` (thumbs workflow).
+- **Buffer leftovers:** the 4 Shorts of **18-19 Dec** (chiranjeevi, part 8, gita-surya, part 9) still have Buffer
+  YouTube copies. A Claude Duet check at ~14:00 IST **16 Dec** removes each once its direct upload is scheduled, so nothing
+  posts twice. If you are in charge then and it hasn't happened, check `yt_done.json` and Buffer and finish it (Sid already
+  approved the move: "Build direct upload").
+- **Gita Jayanti carousel:** Instagram, **Fri 18 Dec 12:30 IST** (queue entry `gita-jayanti-carousel`). Its caption asks
+  people to comment **GITA** for the guide by DM: once it is live, set up the GITA comment-to-DM on that post.
+- Running tests: Instagram-only caption (from Part 5), 80-120 s vs 42-46 s length (decide 2 Jan), morning vs evening slot.
+- Goal: Facebook Stars (500 Page followers held 30 days) — pace bars FB Page 265 by 19 Dec, 390 by 26 Dec, 500 by 29 Dec.
+
+**AMM (Brahma)** — repo `sidryder510-spec/american-money-mechanics` (its own strict `CLAUDE.md`)
+- Paused for new work. Scheduled YouTube posts run to 20 Dec (incl. long L1 17 Dec, L2 19 Dec) via the repo's
+  `youtube-upload.yml`; first comments by `youtube-comments.yml`.
+- **Instagram:** 9 Shorts mirrored via Buffer, 06:00 IST **16-24 Dec** (no Facebook for AMM). First comments by
+  `instagram-comments.yml` at 06:15 and 08:45 IST; first live run Wed 16 Dec 06:15 IST — check it posted.
+
+**Mira Noir (Vishnu)** — paused for new work; reels already scheduled (15, 17, 19 Dec, 2 PM IST) post as set.
+Prompts are private; images are made by Sid.
+
+## Last sessions
+<!-- Newest first. One entry per session: date/time IST, who (Claude Duet or Claude Code), done, in flight, next, waiting on Sid. -->
+- **15 Dec 2026, ~20:30 IST, Claude Duet:** wrote this file and linked it from `AGENTS.md`. Today: YugYogii direct YouTube
+  upload merged and live; FB Reel retry/alert live; Meta app published by Sid. Next: check 16 Dec 07:30 and 19:30 slots
+  (YouTube public on time, FB Reel plays above 1-2), AMM IG first comment at 06:15, Buffer leftovers at ~14:00.
+  Waiting on Sid: Part 2 YouTube Studio read; share the YugYogii Page once in his own groups;
+  confirm Mira's "AI-generated profile" label in Instagram Account Status by 19 Dec.
