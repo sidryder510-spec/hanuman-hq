@@ -116,6 +116,16 @@ def pull_youtube(refresh_token: str, today: dt.date) -> dict:
         out["top_videos_28d"] = top
     except requests.HTTPError as e:
         out["errors"].append(f"videos: {e.response.status_code} {e.response.text[:200]}")
+    # Where views come from (Shorts feed, search, browse, external...). Read-only. Added 15 Dec 2026 for the views-gap study.
+    try:
+        start = (today - dt.timedelta(days=28)).isoformat()
+        out["traffic_sources_28d"] = yt_report(token, start, end, ["views", "estimatedMinutesWatched"],
+                                               dimensions="insightTrafficSourceType", sort="-views")
+        out["traffic_sources_by_video_28d"] = yt_report(token, start, end, ["views"],
+                                                        dimensions="video,insightTrafficSourceType", sort="-views",
+                                                        maxResults="200")
+    except requests.HTTPError as e:
+        out["errors"].append(f"traffic: {e.response.status_code} {e.response.text[:200]}")
     return out
 
 
