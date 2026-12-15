@@ -1,124 +1,124 @@
 [
-  {
-    "match": "भाग 2",
-    "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-02-puppet-thumb.png",
-    "done": true,
-    "note": "Part 2, live 10 Dec 19:30 IST (manual trigger 19:55)",
-    "videoId": "uQ73bCQnftQ"
-  },
-  {
-    "match": "भाग 3",
-    "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-03-madhur-puppet-thumb.png",
-    "done": true,
-    "note": "Part 3, Buffer post scheduled 11 Dec 19:30 IST (Sid approved option 1, Madhur voice)",
-    "videoId": "sKYNpYtFxDQ"
-  },
-  {
-    "match": "भाग 4",
-    "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-04-puppet-thumb.png",
-    "first_comment": "सुरसा की परीक्षा में सबसे अच्छा क्या लगा? 1 हनुमान जी का अँगूठे जितना छोटा होना 2 सुरसा का वर 3 बल नहीं, बुद्धि की सीख। नंबर लिखिए 🚩",
-    "done": true,
-    "note": "hanuman-04: Sid approved 12 Dec 19:49 IST; Buffer YouTube shared now 19:51 IST",
-    "videoId": "ony8XGhjmBM",
-    "commented": true
-  },
-  {
-    "match": "Vivah Panchami 2026",
-    "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/vivah-panchami-2026-puppet-thumb.png",
-    "first_comment": "आपको कथा का कौन-सा क्षण सबसे प्रिय है? 1 धनुष का टूटना 2 जनक जी का प्रण 3 राम-सीता का विवाह। नंबर लिखिए 🚩",
-    "done": true,
-    "note": "vivah-panchami-2026: Sid approved 12 Dec 19:49 IST; Buffer YouTube scheduled 13 Dec 07:30 IST",
-    "videoId": "eIMtS7psxro",
-    "commented": true
-  },
-  {
-    "match": "सूर्य को ही गुरु",
-    "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-05-puppet-thumb.png",
-    "first_comment": "इस कथा में सबसे अच्छा क्या लगा? 1 सूर्य को फल समझना 2 सूर्य देव का वचन 3 सीखने की लगन। नंबर लिखिए 🚩",
-    "done": true,
-    "note": "hanuman-05: Sid approved 13 Dec 11:00 IST (\"Queue, keep number\"); Buffer YouTube scheduled 14 Dec 07:30 IST (post 6b1e2d924e5641fbcca24f03)",
-    "videoId": "2leTLkBw8Ig",
-    "commented": true
-  },
-  {
-    "match": "पूँछ क्यों नहीं हिला पाए",
-    "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-bhima-puppet-thumb.png",
-    "first_comment": "इस कथा में सबसे अच्छा क्या लगा? 1 पूँछ का न हिलना 2 भीम का सिर झुकाना 3 अर्जुन की ध्वजा का वचन। नंबर लिखिए 🚩",
-    "done": true,
-    "note": "hanuman-bhima: Sid approved 14 Dec 09:05 IST (\"Post both\"); Buffer YouTube scheduled 14 Dec 19:30 IST (post 6b1f642b5f81751efe474298)",
-    "videoId": "gk_Lz8qqvgk",
-    "commented": true
-  },
-  {
-    "match": "उनसे पढ़ाई कैसे की",
-    "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-06-puppet-thumb.png",
-    "first_comment": "आप सबसे ज़्यादा किससे सीखते हैं? 1 गुरु 2 किताबें 3 अपने अनुभव। नंबर लिखिए 🚩",
-    "done": true,
-    "note": "hanuman-06: Sid approved 14 Dec 09:05 IST (\"Post both\"); Buffer YouTube scheduled 15 Dec 07:30 IST (post 6b1f642c5f81751efe474299)",
-    "videoId": "_-7mWN5SpCA",
-    "commented": true
-  },
-  {
-    "match": "शनि देव पर तेल क्यों चढ़ता",
-    "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-shani-tel-puppet-thumb.png",
-    "first_comment": "शनिवार को आप क्या करते हैं? 1 शनि देव को तेल 2 हनुमान चालीसा 3 दोनों। नंबर लिखिए 🚩",
-    "done": false,
-    "note": "hanuman-shani-tel: Sid approved 15 Dec 00:24 IST (\"Post the three test Short\"); Buffer YouTube scheduled 15 Dec 19:30 IST (post 6b203b8c22b5db086d3ee67a)"
-  },
-  {
-    "match": "हनुमान जी पर सिंदूर क्यों",
-    "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-sindoor-puppet-thumb.png",
-    "first_comment": "आपने हनुमान जी को सिंदूर का चोला चढ़ाया है? 1 हाँ 2 अभी नहीं 3 करूँगा। नंबर लिखिए 🚩",
-    "done": false,
-    "note": "hanuman-sindoor: Sid approved 15 Dec 00:24 IST (\"Post the three test Short\"); Buffer YouTube scheduled 16 Dec 07:30 IST (post 6b203b8d845deeb5a691b15e)"
-  },
-  {
-    "match": "ब्रह्मचारी हनुमान जी का पुत्र",
-    "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-makardhwaj-puppet-thumb.png",
-    "first_comment": "मकरध्वज ने पिता से युद्ध करके सही किया? 1 हाँ, कर्तव्य पहले 2 नहीं, पिता पहले। नंबर लिखिए 🚩",
-    "done": false,
-    "note": "hanuman-makardhwaj: Sid approved 15 Dec 00:24 IST (\"Post the three test Short\"); Buffer YouTube scheduled 16 Dec 19:30 IST (post 6b203b8ec797583a60cecffd)"
-  },
-  {
-    "match": "हनुमान जी की कौन सी बात पकड़ ली",
-    "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-07-puppet-thumb.png",
-    "first_comment": "पहली मुलाकात में आप किसी की कौन सी बात सबसे पहले देखते हैं? 1 बोलचाल 2 आँखें 3 व्यवहार। नंबर लिखिए 🚩",
-    "done": false,
-    "note": "hanuman-07: Sid approved 15 Dec 08:10 IST (\"Queue all six\"); Buffer YouTube scheduled 17 Dec 07:30 IST (post 6b20a8d8de170f7913c4f375)"
-  },
-  {
-    "match": "हनुमान जी के पाँच मुख क्यों",
-    "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-panchmukhi-puppet-thumb.png",
-    "first_comment": "आपके घर या पास के मंदिर में पंचमुखी हनुमान जी हैं? 1 हाँ 2 नहीं, पर दर्शन किए हैं 3 पहली बार सुना। नंबर लिखिए 🚩",
-    "done": false,
-    "note": "hanuman-panchmukhi: Sid approved 15 Dec 08:10 IST (\"Queue all six\"); Buffer YouTube scheduled 17 Dec 19:30 IST (post 6b20a8d8ac21d036a8d1eac0)"
-  },
-  {
-    "match": "आज भी जीवित क्यों माने जाते",
-    "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-chiranjeevi-puppet-thumb.png",
-    "first_comment": "आपके घर में राम कथा या हनुमान चालीसा कब होती है? 1 रोज़ 2 मंगलवार 3 त्योहार पर। नंबर लिखिए 🚩",
-    "done": false,
-    "note": "hanuman-chiranjeevi: Sid approved 15 Dec 08:10 IST (\"Queue all six\"); Buffer YouTube scheduled 18 Dec 07:30 IST (post 6b20a8d948a3319c551200a5)"
-  },
-  {
-    "match": "आग के फेरे क्यों लिए",
-    "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-08-puppet-thumb.png",
-    "first_comment": "आपके दुख के दिन में कौन सबसे पहले साथ खड़ा हुआ? बस उनका पहला अक्षर लिखिए 🚩",
-    "done": false,
-    "note": "hanuman-08: Sid approved 15 Dec 08:10 IST (\"Queue all six\"); Buffer YouTube scheduled 18 Dec 19:30 IST (post 6b20a8d9de170f7913c4f4b6)"
-  },
-  {
-    "match": "गीता सबसे पहले अर्जुन को नहीं",
-    "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/gita-surya-puppet-thumb.png",
-    "first_comment": "गीता की कौन सी बात आपके जीवन में सबसे काम आई? एक शब्द में लिखिए 🙏",
-    "done": false,
-    "note": "gita-surya: Sid approved 15 Dec 08:10 IST (\"Queue all six\"); Buffer YouTube scheduled 19 Dec 07:30 IST (post 6b20a8d9f00666398ba10236)"
-  },
-  {
-    "match": "अपने ही भाई बाली से क्यों डरते",
-    "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-09-puppet-thumb.png",
-    "first_comment": "क्या कभी एक गलतफहमी ने आपका कोई रिश्ता बिगाड़ा? बस हाँ या ना लिखिए 🚩",
-    "done": false,
-    "note": "hanuman-09: Sid approved 15 Dec 08:10 IST (\"Queue all six\"); Buffer YouTube scheduled 19 Dec 19:30 IST (post 6b20a8da48a3319c551200a6)"
-  }
+ {
+  "match": "भाग 2",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-02-puppet-thumb.png",
+  "done": true,
+  "note": "Part 2, live 10 Dec 19:30 IST (manual trigger 19:55)",
+  "videoId": "uQ73bCQnftQ"
+ },
+ {
+  "match": "भाग 3",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-03-madhur-puppet-thumb.png",
+  "done": true,
+  "note": "Part 3, Buffer post scheduled 11 Dec 19:30 IST (Sid approved option 1, Madhur voice)",
+  "videoId": "sKYNpYtFxDQ"
+ },
+ {
+  "match": "भाग 4",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-04-puppet-thumb.png",
+  "first_comment": "सुरसा की परीक्षा में सबसे अच्छा क्या लगा? 1 हनुमान जी का अँगूठे जितना छोटा होना 2 सुरसा का वर 3 बल नहीं, बुद्धि की सीख। नंबर लिखिए 🚩",
+  "done": true,
+  "note": "hanuman-04: Sid approved 12 Dec 19:49 IST; Buffer YouTube shared now 19:51 IST",
+  "videoId": "ony8XGhjmBM",
+  "commented": true
+ },
+ {
+  "match": "Vivah Panchami 2026",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/vivah-panchami-2026-puppet-thumb.png",
+  "first_comment": "आपको कथा का कौन-सा क्षण सबसे प्रिय है? 1 धनुष का टूटना 2 जनक जी का प्रण 3 राम-सीता का विवाह। नंबर लिखिए 🚩",
+  "done": true,
+  "note": "vivah-panchami-2026: Sid approved 12 Dec 19:49 IST; Buffer YouTube scheduled 13 Dec 07:30 IST",
+  "videoId": "eIMtS7psxro",
+  "commented": true
+ },
+ {
+  "match": "सूर्य को ही गुरु",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-05-puppet-thumb.png",
+  "first_comment": "इस कथा में सबसे अच्छा क्या लगा? 1 सूर्य को फल समझना 2 सूर्य देव का वचन 3 सीखने की लगन। नंबर लिखिए 🚩",
+  "done": true,
+  "note": "hanuman-05: Sid approved 13 Dec 11:00 IST (\"Queue, keep number\"); Buffer YouTube scheduled 14 Dec 07:30 IST (post 6b1e2d924e5641fbcca24f03)",
+  "videoId": "2leTLkBw8Ig",
+  "commented": true
+ },
+ {
+  "match": "पूँछ क्यों नहीं हिला पाए",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-bhima-puppet-thumb.png",
+  "first_comment": "इस कथा में सबसे अच्छा क्या लगा? 1 पूँछ का न हिलना 2 भीम का सिर झुकाना 3 अर्जुन की ध्वजा का वचन। नंबर लिखिए 🚩",
+  "done": true,
+  "note": "hanuman-bhima: Sid approved 14 Dec 09:05 IST (\"Post both\"); Buffer YouTube scheduled 14 Dec 19:30 IST (post 6b1f642b5f81751efe474298)",
+  "videoId": "gk_Lz8qqvgk",
+  "commented": true
+ },
+ {
+  "match": "उनसे पढ़ाई कैसे की",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-06-puppet-thumb.png",
+  "first_comment": "आप सबसे ज़्यादा किससे सीखते हैं? 1 गुरु 2 किताबें 3 अपने अनुभव। नंबर लिखिए 🚩",
+  "done": true,
+  "note": "hanuman-06: Sid approved 14 Dec 09:05 IST (\"Post both\"); Buffer YouTube scheduled 15 Dec 07:30 IST (post 6b1f642c5f81751efe474299)",
+  "videoId": "_-7mWN5SpCA",
+  "commented": true
+ },
+ {
+  "match": "शनि देव पर तेल क्यों चढ़ता",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-shani-tel-puppet-thumb.png",
+  "first_comment": "शनिवार को आप क्या करते हैं? 1 शनि देव को तेल 2 हनुमान चालीसा 3 दोनों। नंबर लिखिए 🚩",
+  "done": false,
+  "note": "hanuman-shani-tel: Sid approved 15 Dec 00:24 IST (\"Post the three test Short\"); Buffer YouTube scheduled 15 Dec 19:30 IST (post 6b203b8c22b5db086d3ee67a)"
+ },
+ {
+  "match": "हनुमान जी पर सिंदूर क्यों",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-sindoor-puppet-thumb.png",
+  "first_comment": "आपने हनुमान जी को सिंदूर का चोला चढ़ाया है? 1 हाँ 2 अभी नहीं 3 करूँगा। नंबर लिखिए 🚩",
+  "done": false,
+  "note": "hanuman-sindoor: Sid approved 15 Dec 00:24 IST (\"Post the three test Short\"); Buffer YouTube scheduled 16 Dec 07:30 IST (post 6b203b8d845deeb5a691b15e)"
+ },
+ {
+  "match": "ब्रह्मचारी हनुमान जी का पुत्र",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-makardhwaj-puppet-thumb.png",
+  "first_comment": "मकरध्वज ने पिता से युद्ध करके सही किया? 1 हाँ, कर्तव्य पहले 2 नहीं, पिता पहले। नंबर लिखिए 🚩",
+  "done": false,
+  "note": "hanuman-makardhwaj: Sid approved 15 Dec 00:24 IST (\"Post the three test Short\"); Buffer YouTube scheduled 16 Dec 19:30 IST (post 6b203b8ec797583a60cecffd)"
+ },
+ {
+  "match": "हनुमान जी की कौन सी बात पकड़ ली",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-07-puppet-thumb.png",
+  "first_comment": "पहली मुलाकात में आप किसी की कौन सी बात सबसे पहले देखते हैं? 1 बोलचाल 2 आँखें 3 व्यवहार। नंबर लिखिए 🚩",
+  "done": false,
+  "note": "hanuman-07: Sid approved 15 Dec 08:10 IST (\"Queue all six\"); Buffer YouTube scheduled 17 Dec 07:30 IST (post 6b20a8d8de170f7913c4f375)"
+ },
+ {
+  "match": "हनुमान जी के पाँच मुख क्यों",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-panchmukhi-puppet-thumb.png",
+  "first_comment": "आपके घर या पास के मंदिर में पंचमुखी हनुमान जी हैं? 1 हाँ 2 नहीं, पर दर्शन किए हैं 3 पहली बार सुना। नंबर लिखिए 🚩",
+  "done": false,
+  "note": "hanuman-panchmukhi: Sid approved 15 Dec 08:10 IST (\"Queue all six\"); Buffer YouTube scheduled 17 Dec 19:30 IST (post 6b20a8d8ac21d036a8d1eac0)"
+ },
+ {
+  "match": "आज भी जीवित क्यों माने जाते",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-chiranjeevi-puppet-thumb.png",
+  "first_comment": "आपके घर में राम कथा या हनुमान चालीसा कब होती है? 1 रोज़ 2 मंगलवार 3 त्योहार पर। नंबर लिखिए 🚩",
+  "done": false,
+  "note": "hanuman-chiranjeevi: Sid approved 15 Dec 08:10 IST (\"Queue all six\"); Buffer YouTube scheduled 18 Dec 07:30 IST (post 6b20a8d948a3319c551200a5)"
+ },
+ {
+  "match": "आग के फेरे क्यों लिए",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-08-puppet-thumb.png",
+  "first_comment": "आपके दुख के दिन में कौन सबसे पहले साथ खड़ा हुआ? बस उनका पहला अक्षर लिखिए 🚩",
+  "done": false,
+  "note": "hanuman-08: Sid approved 15 Dec 08:10 IST (\"Queue all six\"); Buffer YouTube scheduled 18 Dec 19:30 IST (post 6b20a8d9de170f7913c4f4b6)"
+ },
+ {
+  "match": "गीता सबसे पहले अर्जुन को नहीं",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/gita-surya-puppet-thumb.png",
+  "first_comment": "गीता की कौन सी बात आपके जीवन में सबसे काम आई? एक शब्द में लिखिए 🙏",
+  "done": false,
+  "note": "gita-surya: Sid approved 15 Dec 08:10 IST (\"Queue all six\"); Buffer YouTube scheduled 19 Dec 07:30 IST (post 6b20a8d9f00666398ba10236)"
+ },
+ {
+  "match": "अपने ही भाई बाली से क्यों डरते",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-09-puppet-thumb.png",
+  "first_comment": "क्या कभी एक गलतफहमी ने आपका कोई रिश्ता बिगाड़ा? बस हाँ या ना लिखिए 🚩",
+  "done": false,
+  "note": "hanuman-09: Sid approved 15 Dec 08:10 IST (\"Queue all six\"); Buffer YouTube scheduled 19 Dec 19:30 IST (post 6b20a8da48a3319c551200a6)"
+ }
 ]
