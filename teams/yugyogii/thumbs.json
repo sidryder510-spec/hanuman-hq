@@ -62,8 +62,10 @@
   "match": "शनि देव पर तेल क्यों चढ़ता",
   "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-shani-tel-puppet-thumb.png",
   "first_comment": "शनिवार को आप क्या करते हैं? 1 शनि देव को तेल 2 हनुमान चालीसा 3 दोनों। नंबर लिखिए 🚩",
-  "done": false,
-  "note": "hanuman-shani-tel: Sid approved 15 Dec 00:24 IST (\"Post the three test Short\"); Buffer YouTube scheduled 15 Dec 19:30 IST (post 6b203b8c22b5db086d3ee67a)"
+  "done": true,
+  "note": "hanuman-shani-tel: Sid approved 15 Dec 00:24 IST (\"Post the three test Short\"); Buffer YouTube scheduled 15 Dec 19:30 IST (post 6b203b8c22b5db086d3ee67a)",
+  "videoId": "sF0LztSCHtw",
+  "commented": true
  },
  {
   "match": "हनुमान जी पर सिंदूर क्यों",
