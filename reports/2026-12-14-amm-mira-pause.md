@@ -19,3 +19,7 @@ Sid's words: "U r right first let's focus on yugyogii" (14 Dec 17:40Z); "Amm sch
   (SSIM 0.99 against the cover-safe master). Buffer kept its own copy; Drive copies trashed.
 - **Hanuman QA:** Buffer refused first comments (paid feature). Comment texts are kept outside this repo; each goes on its reel after it is live,
   per Sid's first-comment rule.
+
+## 15 Dec: AMM Instagram first comments automated (Sid: "Add the key", "Merge")
+- Brahma publisher: Buffer free plan refuses first comments; built AMM PR #457 (instagram-comments.yml, 00:45 and 03:15 UTC, Instagram's own API, kit pinned_comment only, one per reel, AMM account only). Merged 15 Dec on Sid's yes after review fixes; CI green on the merged head.
+- Hanuman QA: comment text checked against each kit (9 of 9 match). Job says NOT READY until Sid adds secret AMM_IG_TOKEN; first live reel Dec 16 06:00 IST.
