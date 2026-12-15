@@ -121,9 +121,11 @@ def pull_youtube(refresh_token: str, today: dt.date) -> dict:
         start = (today - dt.timedelta(days=28)).isoformat()
         out["traffic_sources_28d"] = yt_report(token, start, end, ["views", "estimatedMinutesWatched"],
                                                dimensions="insightTrafficSourceType", sort="-views")
-        out["traffic_sources_by_video_28d"] = yt_report(token, start, end, ["views"],
-                                                        dimensions="video,insightTrafficSourceType", sort="-views",
-                                                        maxResults="200")
+        # Per video: the API takes one video per query (filters=video==ID), so only the 10 most viewed.
+        top = (out.get("top_videos_28d") or {}).get("rows") or []
+        out["traffic_sources_by_video_28d"] = {
+            row[0]: yt_report(token, start, end, ["views"], dimensions="insightTrafficSourceType",
+                              filters=f"video=={row[0]}", sort="-views")["rows"] for row in top[:10]}
     except requests.HTTPError as e:
         out["errors"].append(f"traffic: {e.response.status_code} {e.response.text[:200]}")
     return out

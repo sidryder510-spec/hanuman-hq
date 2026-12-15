@@ -1,0 +1,38 @@
+name: Views-gap study (read-only)
+
+# One-off study for the YugYogii views-gap task (15 Dec 2026): how winning mythology channels share their videos,
+# and why our Facebook Reels get almost no plays. Reads only; writes data/scout/views-gap-<date>.json.
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["tools/scout/views_gap.py"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-writers
+  cancel-in-progress: false
+
+jobs:
+  study:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet requests
+      - run: python -u tools/scout/views_gap.py
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          META_PUBLISH_TOKEN_YUGYOGI: ${{ secrets.META_PUBLISH_TOKEN_YUGYOGI }}
+      - name: Save
+        run: |
+          git config user.name "hanuman-scout"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/scout
+          git diff --cached --quiet || git commit -m "scout: views-gap study $(TZ=Asia/Kolkata date +%F)"
+          git pull --rebase -q && git push
