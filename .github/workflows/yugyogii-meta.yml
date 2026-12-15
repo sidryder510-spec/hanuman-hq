@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  issues: write  # alert issue when a Facebook Reel fails twice (Sid, 15 Dec 2026)
 
 concurrency: {group: yugyogii-meta, cancel-in-progress: false}
 
@@ -24,6 +25,7 @@ jobs:
       - run: python -u tools/yugyogii/meta_post.py
         env:
           META_PUBLISH_TOKEN_YUGYOGI: ${{ secrets.META_PUBLISH_TOKEN_YUGYOGI }}
+          GITHUB_TOKEN: ${{ github.token }}
       - name: Record what was posted
         if: always()
         run: |

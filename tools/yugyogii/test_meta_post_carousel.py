@@ -3,13 +3,13 @@ No token or network: urlopen is replaced by a fake Meta API.
 
   python tools/yugyogii/test_meta_post_carousel.py
 """
-import datetime as dt, io, json, os, sys, tempfile, urllib.parse, urllib.request
+import datetime as dt, io, json, os, sys, tempfile, urllib.error, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SCRIPT = os.path.join(HERE, "meta_post.py")
 
 
-def run(entry):
+def run(entry, reel_fails=False, live=None):
     calls = []
 
     def fake(req, timeout=0):
@@ -32,6 +32,13 @@ def run(entry):
             r = {"id": "PAGEPOST"}
         elif u.endswith("/video_reels") and body.get("upload_phase") == "start":
             r = {"video_id": "REEL", "upload_url": "https://rupload.facebook.com/video-upload/v27.0/REEL"}
+        elif u.endswith("/video_reels") and req.get_method() == "GET":
+            r = {"data": live or []}
+        elif "api.github.com" in u:
+            calls[-1] = ("POST", "ISSUE", json.loads(req.data.decode()))
+            r = {"number": 1}
+        elif "rupload" in u and reel_fails:
+            raise urllib.error.HTTPError(u, 400, "too long", {}, io.BytesIO(b"duration over 90 s"))
         elif "rupload" in u:
             calls[-1] = (req.get_method(), u, {"file_url": req.get_header("File_url"), "auth": req.get_header("Authorization")})
             r = {"success": True}
@@ -49,6 +56,7 @@ def run(entry):
         os.chdir(d)
         urllib.request.urlopen = fake
         os.environ["META_PUBLISH_TOKEN_YUGYOGI"] = "test"
+        os.environ["GITHUB_TOKEN"], os.environ["GITHUB_REPOSITORY"] = "gh", "o/r"
         try:
             exec(compile(open(SCRIPT, encoding="utf-8").read(), SCRIPT, "exec"), {"__name__": "__main__"})
             done = json.load(open(q, encoding="utf-8"))[0]["done"]
@@ -99,5 +107,34 @@ def test_reel_unchanged():
     assert done["ig"] == "IGPOST" and done["fb"] == "REEL"
 
 
+def test_reel_fail_retries_then_skips_and_alerts():
+    e = {"id": "f", "at": slot(), "video": "https://x/v.mp4", "cover": "https://x/c.png", "title": "t",
+         "caption": "cap", "first_comment": "fc", "done": {}}
+    calls, done = run(e, reel_fails=True)
+    posts = [c for c in calls if c[0] == "POST"]
+    assert not any(c[1].endswith("/videos") for c in posts)  # never a Page video
+    assert "fb" not in done and done["fb_reel_fails"] == 1 and not any(c[1] == "ISSUE" for c in calls)
+    e["done"] = done
+    calls, done = run(e, reel_fails=True)
+    posts = [c for c in calls if c[0] == "POST"]
+    assert not any(c[1].endswith("/videos") for c in posts)
+    assert done["fb"] == "skipped" and done["fb_reel_fails"] == 2
+    issue = [c for c in calls if c[1] == "ISSUE"]
+    assert len(issue) == 1 and issue[0][2]["title"].startswith("Facebook Reel failed: f")
+    assert not any(c[1].endswith("/comments") and "REEL" in c[1] for c in posts)
+    e["done"] = done
+    calls, done = run(e, reel_fails=True)  # done: nothing more happens
+    assert not any(c[0] == "POST" for c in calls) and done["fb"] == "skipped"
+
+
+def test_reel_retry_finds_live_reel():
+    e = {"id": "g", "at": slot(), "video": "https://x/v.mp4", "cover": "https://x/c.png", "title": "t",
+         "caption": "cap", "first_comment": "fc", "done": {"ig": "IGPOST", "ig_comment": True, "fb_reel_fails": 1}}
+    live = [{"id": "LIVE", "description": "cap", "created_time": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S+0000")}]
+    calls, done = run(e, live=live)
+    posts = [c for c in calls if c[0] == "POST"]
+    assert done["fb"] == "LIVE" and not any("video_reels" in c[1] or "rupload" in c[1] for c in posts)
+
+
 if __name__ == "__main__":
-    test_carousel(); test_reel_unchanged(); print("meta_post carousel tests: OK")
+    test_carousel(); test_reel_unchanged(); test_reel_fail_retries_then_skips_and_alerts(); test_reel_retry_finds_live_reel(); print("meta_post carousel tests: OK")
