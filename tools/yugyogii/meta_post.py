@@ -6,8 +6,10 @@ Carousel entries (Sid, 13 Dec 2026, "Yes, do both"): put "images": [<public jpg/
 Instagram gets a CAROUSEL post; Facebook gets one multi-photo Page post. "fb_first_comment" (optional) replaces "first_comment" on Facebook.
 "caption" goes to Facebook; Instagram uses "ig_caption" when present, else "caption" (Sid, 12 Dec 2026: Instagram-only caption test from Part 5).
 Every run first checks the token (Page name + linked Instagram id). Secret: META_PUBLISH_TOKEN_YUGYOGI (Page token).
-Sid's rule (11 Dec 2026): every Instagram post is also published to the Facebook Page, always. Do not add a way to skip Facebook."""
-import datetime as dt, json, os, sys, time, urllib.parse, urllib.request
+Sid's rule (11 Dec 2026): every Instagram post is also published to the Facebook Page, always. Do not add a way to skip Facebook.
+One exception, Sid 15 Dec 2026 ("Add the alert"): if the Facebook Reel fails twice, do not post it as a Page video (those got
+0 Reels plays); mark Facebook "skipped" for that entry and open a GitHub issue so Sid hears the same day."""
+import datetime as dt, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 
 PAGE = "1500039859851414"  # YugYogi Facebook Page
 G = "https://graph.facebook.com/v27.0"
@@ -77,6 +79,39 @@ def fb_reel(x):
     if not r.get("success"):
         raise RuntimeError(f"reel finish failed: {r}")
     return vid
+
+
+FB_REEL_TRIES = 2  # Sid, 15 Dec 2026: after this many failed Facebook Reel attempts, skip Facebook and alert
+
+
+def live_fb_reel(x):
+    """Before retrying a Facebook Reel, look for it on the Page: a failed finish call may still have published it.
+    Match: same description, created no earlier than 1 h before the slot. Returns the video id or None."""
+    slot = dt.datetime.fromisoformat(x["at"]) - dt.timedelta(hours=1)
+    try:
+        reels = api("GET", f"{G}/{PAGE}/video_reels", fields="id,description,created_time", limit="15").get("data", [])
+    except Exception as e:  # a failed check must not block the retry, skip and alert
+        return print("facebook live-reel check failed:", e, flush=True)
+    for v in reels:
+        ts = dt.datetime.strptime(v["created_time"], "%Y-%m-%dT%H:%M:%S%z")
+        if ts >= slot and _norm(v.get("description")) == _norm(x["caption"]):
+            return v["id"]
+    return None
+
+
+def alert(title, body):
+    """Open a GitHub issue (GitHub notifies Sid). Needs GITHUB_TOKEN + GITHUB_REPOSITORY (set in the workflow)."""
+    tok, repo = os.environ.get("GITHUB_TOKEN"), os.environ.get("GITHUB_REPOSITORY")
+    if not (tok and repo):
+        return print("ALERT (no GitHub token, not sent):", title, flush=True)
+    req = urllib.request.Request(f"https://api.github.com/repos/{repo}/issues", method="POST",
+                                 data=json.dumps({"title": title, "body": body}).encode(),
+                                 headers={"Authorization": f"Bearer {tok}", "Accept": "application/vnd.github+json"})
+    try:
+        urllib.request.urlopen(req, timeout=30).read()
+        print("alert issue opened:", title, flush=True)
+    except Exception as e:
+        print("ALERT FAILED:", title, e, flush=True)
 
 
 def live_reel(x, ig):
@@ -172,12 +207,29 @@ for x in items:
             if x.get("images"):
                 vid = fb_photos(x)
             else:
-                try:
-                    vid = fb_reel(x)
-                    print("facebook reel (Reels API) published:", x["id"], vid, flush=True)
-                except Exception as e:  # e.g. over 90 s: still post to the Page, as a Page video (gets far less reach)
-                    print("FACEBOOK REEL FAILED, posting as Page video instead:", x["id"], e, flush=True)
-                    vid = api("POST", f"{GV}/{PAGE}/videos", file_url=x["video"], title=x["title"], description=x["caption"])["id"]
+                vid = live_fb_reel(x) if done.get("fb_reel_fails") else None  # never post the Reel twice
+                if vid:
+                    print("facebook reel already live, not posting again:", x["id"], vid, flush=True)
+                else:
+                    try:
+                        vid = fb_reel(x)
+                        print("facebook reel (Reels API) published:", x["id"], vid, flush=True)
+                    except Exception as e:  # e.g. over 90 s. No Page-video fallback (Sid, 15 Dec 2026): retry, then skip + alert
+                        done["fb_reel_fails"] = done.get("fb_reel_fails", 0) + 1
+                        done["fb_reel_error"] = str(e)[:300]
+                        print("FACEBOOK REEL FAILED:", x["id"], done["fb_reel_fails"], e, flush=True)
+                        if done["fb_reel_fails"] < FB_REEL_TRIES:
+                            changed = True
+                            continue  # the next run (or the slot keeper's retry) tries again
+                        done["fb"] = "skipped"
+                        changed = True
+                        alert(f"Facebook Reel failed: {x['id']} ({x['at']})",
+                              f"The Facebook Reel for `{x['id']}` failed {done['fb_reel_fails']} times, so it was **not** posted "
+                              f"to the Facebook Page (no Page-video fallback, Sid 15 Dec 2026). Instagram is not affected.\n\n"
+                              f"Last error: `{done['fb_reel_error']}`\n\nCommon cause: the video is over 90 s (Reels limit). "
+                              "To post it: fix the video, then in teams/yugyogii/meta_queue.json remove `fb`, `fb_reel_fails` and "
+                              "`fb_reel_error` from this entry's `done` and keep the slot within 6 h. Close this issue when done.")
+                        continue
             done["fb"] = vid
             print("facebook", "photos" if x.get("images") else "video", "posted:", x["id"], vid, flush=True)
             fbc = x.get("fb_first_comment") or x.get("first_comment")
