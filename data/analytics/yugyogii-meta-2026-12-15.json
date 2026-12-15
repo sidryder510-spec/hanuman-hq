@@ -135,6 +135,46 @@
   },
   "recent_videos": [
    {
+    "id": "1795879468144400",
+    "created_time": "2026-12-15T14:01:51+0000",
+    "length": 38.6,
+    "permalink_url": "/reel/1795879468144400/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       195
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       205
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       4015
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
+   {
     "id": "1118535457839686",
     "created_time": "2026-12-15T02:01:33+0000",
     "length": 43.2,
@@ -225,19 +265,19 @@
      "blue_reels_play_count": [
       [
        "",
-       1
+       2
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       2
+       3
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       4481
+       3075
       ]
      ],
      "post_video_followers": [
@@ -423,13 +463,13 @@
      "blue_reels_play_count": [
       [
        "",
-       14489
+       14493
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       16687
+       16692
       ]
      ],
      "post_video_avg_time_watched": [
@@ -492,57 +532,19 @@
       ]
      ]
     }
-   },
-   {
-    "id": "1332274202889488",
-    "created_time": "2026-12-06T14:00:12+0000",
-    "length": 55.703,
-    "permalink_url": "/reel/1332274202889488/",
-    "insights": {
-     "blue_reels_play_count": [
-      [
-       "",
-       215
-      ]
-     ],
-     "fb_reels_total_plays": [
-      [
-       "",
-       230
-      ]
-     ],
-     "post_video_avg_time_watched": [
-      [
-       "",
-       7615
-      ]
-     ],
-     "post_video_followers": [
-      [
-       "",
-       0
-      ]
-     ],
-     "post_video_social_actions": [
-      [
-       "",
-       {}
-      ]
-     ]
-    }
    }
   ]
  },
  "instagram": {
   "account": {
    "id": "17841465964250799",
-   "followers_count": 5,
-   "media_count": 24,
+   "followers_count": 6,
+   "media_count": 25,
    "username": "yug.yogii"
   },
   "last_7d": {
    "reach": 3041,
-   "views": 3588,
+   "views": 3589,
    "accounts_engaged": 179,
    "total_interactions": 233,
    "likes": 176,
@@ -555,10 +557,64 @@
   },
   "recent_media": [
    {
+    "id": "18514216144101125",
+    "caption": "अगले शनिवार से पहले ये सेव कर लीजिए 🚩 शनि देव पर तेल चढ़ने की वजह हनुमान जी से ज",
+    "comments_count": 1,
+    "like_count": 15,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/Dg-McE6A6Jl/",
+    "timestamp": "2026-12-15T14:01:35+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       163
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       150
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       16
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       6972
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       1045821
+      ]
+     ]
+    }
+   },
+   {
     "id": "18139568950680416",
     "caption": "पढ़ाई में मन न लगे, तो ये कथा सेव कर लीजिए 🚩 हनुमान जी ने चलते सूर्य के साथ उल्ट",
     "comments_count": 1,
-    "like_count": 12,
+    "like_count": 20,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/Dg86CEwBgbO/",
@@ -567,13 +623,13 @@
      "views": [
       [
        "",
-       265
+       393
       ]
      ],
      "reach": [
       [
        "",
-       229
+       354
       ]
      ],
      "saved": [
@@ -591,19 +647,19 @@
      "total_interactions": [
       [
        "",
-       14
+       22
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       12147
+       11203
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       2854652
+       4021970
       ]
      ]
     }
@@ -1306,60 +1362,6 @@
       [
        "",
        25862776
-      ]
-     ]
-    }
-   },
-   {
-    "id": "18289199860294886",
-    "caption": "रावण का असली नाम, रावण था ही नहीं। 👀\nजन्म का नाम था दशग्रीव। फिर महादेव ने उसे न",
-    "comments_count": 0,
-    "like_count": 29,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/DgQM-onooIv/",
-    "timestamp": "2026-11-27T17:22:09+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       1577
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       1418
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       2
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       2
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       34
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       21047
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       29782894
       ]
      ]
     }
