@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "window": "last 7 days to today 00:00",
  "facebook": {
   "page": {
@@ -13,10 +13,6 @@
   },
   "last_7d": {
    "page_post_engagements": [
-    [
-     "2026-12-08",
-     1
-    ],
     [
      "2026-12-09",
      0
@@ -40,13 +36,13 @@
     [
      "2026-12-14",
      1
+    ],
+    [
+     "2026-12-15",
+     3
     ]
    ],
    "page_video_views": [
-    [
-     "2026-12-08",
-     1
-    ],
     [
      "2026-12-09",
      0
@@ -70,13 +66,13 @@
     [
      "2026-12-14",
      7
+    ],
+    [
+     "2026-12-15",
+     13
     ]
    ],
    "page_follows": [
-    [
-     "2026-12-08",
-     2
-    ],
     [
      "2026-12-09",
      2
@@ -100,13 +96,13 @@
     [
      "2026-12-14",
      138
+    ],
+    [
+     "2026-12-15",
+     139
     ]
    ],
    "page_daily_follows_unique": [
-    [
-     "2026-12-08",
-     0
-    ],
     [
      "2026-12-09",
      0
@@ -130,10 +126,54 @@
     [
      "2026-12-14",
      0
+    ],
+    [
+     "2026-12-15",
+     1
     ]
    ]
   },
   "recent_videos": [
+   {
+    "id": "1118535457839686",
+    "created_time": "2026-12-15T02:01:33+0000",
+    "length": 43.2,
+    "permalink_url": "/reel/1118535457839686/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       1
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       1
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       4058
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
    {
     "id": "1792552772449506",
     "title": "भीम एक बूढ़े वानर की पूँछ क्यों नहीं हिला पाए? 🚩 Bhima Hanuman Story",
@@ -144,19 +184,19 @@
      "blue_reels_play_count": [
       [
        "",
-       0
+       1
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       0
+       2
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       0
+       10318
       ]
      ],
      "post_video_followers": [
@@ -185,19 +225,19 @@
      "blue_reels_play_count": [
       [
        "",
-       0
+       1
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       0
+       2
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       0
+       4481
       ]
      ],
      "post_video_followers": [
@@ -226,19 +266,19 @@
      "blue_reels_play_count": [
       [
        "",
-       0
+       1
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       0
+       1
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       0
+       1946
       ]
      ],
      "post_video_followers": [
@@ -267,19 +307,19 @@
      "blue_reels_play_count": [
       [
        "",
-       0
+       1
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       0
+       1
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       0
+       1355
       ]
      ],
      "post_video_followers": [
@@ -307,19 +347,19 @@
      "blue_reels_play_count": [
       [
        "",
-       226
+       227
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       241
+       242
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       4048
+       4039
       ]
      ],
      "post_video_followers": [
@@ -345,19 +385,19 @@
      "blue_reels_play_count": [
       [
        "",
-       206
+       207
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       222
+       223
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       4691
+       4672
       ]
      ],
      "post_video_followers": [
@@ -383,19 +423,19 @@
      "blue_reels_play_count": [
       [
        "",
-       14480
+       14489
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       16678
+       16687
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       14737
+       14729
       ]
      ],
      "post_video_followers": [
@@ -424,19 +464,19 @@
      "blue_reels_play_count": [
       [
        "",
-       242
+       243
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       245
+       246
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       2199
+       2197
       ]
      ],
      "post_video_followers": [
@@ -462,57 +502,19 @@
      "blue_reels_play_count": [
       [
        "",
-       214
+       215
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       229
+       230
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       7641
-      ]
-     ],
-     "post_video_followers": [
-      [
-       "",
-       0
-      ]
-     ],
-     "post_video_social_actions": [
-      [
-       "",
-       {}
-      ]
-     ]
-    }
-   },
-   {
-    "id": "1914685636357445",
-    "created_time": "2026-12-04T14:08:02+0000",
-    "length": 49.896,
-    "permalink_url": "/reel/1914685636357445/",
-    "insights": {
-     "blue_reels_play_count": [
-      [
-       "",
-       201
-      ]
-     ],
-     "fb_reels_total_plays": [
-      [
-       "",
-       214
-      ]
-     ],
-     "post_video_avg_time_watched": [
-      [
-       "",
-       6485
+       7615
       ]
      ],
      "post_video_followers": [
@@ -535,28 +537,82 @@
   "account": {
    "id": "17841465964250799",
    "followers_count": 5,
-   "media_count": 23,
+   "media_count": 24,
    "username": "yug.yogii"
   },
   "last_7d": {
-   "reach": 2559,
-   "views": 2987,
-   "accounts_engaged": 159,
-   "total_interactions": 205,
-   "likes": 155,
-   "comments": 6,
-   "shares": 20,
-   "saves": 18,
+   "reach": 3041,
+   "views": 3588,
+   "accounts_engaged": 179,
+   "total_interactions": 233,
+   "likes": 176,
+   "comments": 8,
+   "shares": 24,
+   "saves": 19,
    "follows_and_unfollows": null,
-   "profile_views": 5,
+   "profile_views": 7,
    "follower_count_daily": null
   },
   "recent_media": [
    {
+    "id": "18139568950680416",
+    "caption": "पढ़ाई में मन न लगे, तो ये कथा सेव कर लीजिए 🚩 हनुमान जी ने चलते सूर्य के साथ उल्ट",
+    "comments_count": 1,
+    "like_count": 12,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/Dg86CEwBgbO/",
+    "timestamp": "2026-12-15T02:01:21+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       265
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       229
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       1
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       14
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       12147
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       2854652
+      ]
+     ]
+    }
+   },
+   {
     "id": "18082187897578396",
     "caption": "ताकत पर घमंड हो, तो ये कथा सेव कर लीजिए 🚩 बल भीम का था, पर पूँछ हनुमान जी की थी।",
     "comments_count": 1,
-    "like_count": 2,
+    "like_count": 5,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/Dg7nqEzhKqa/",
@@ -565,13 +621,13 @@
      "views": [
       [
        "",
-       37
+       120
       ]
      ],
      "reach": [
       [
        "",
-       24
+       105
       ]
      ],
      "saved": [
@@ -589,19 +645,19 @@
      "total_interactions": [
       [
        "",
-       3
+       6
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       18953
+       34621
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       473836
+       3773731
       ]
      ]
     }
@@ -610,7 +666,7 @@
     "id": "17944381257416372",
     "caption": "पढ़ाई में मन नहीं लगता? हनुमान जी की ये बात सेव कर लीजिए 🚩 गुरु का वचन मिला, पर ",
     "comments_count": 1,
-    "like_count": 15,
+    "like_count": 16,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/Dg6VtdjOGzb/",
@@ -619,13 +675,13 @@
      "views": [
       [
        "",
-       456
+       464
       ]
      ],
      "reach": [
       [
        "",
-       407
+       415
       ]
      ],
      "saved": [
@@ -637,25 +693,25 @@
      "shares": [
       [
        "",
-       3
+       4
       ]
      ],
      "total_interactions": [
       [
        "",
-       20
+       22
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       7904
+       8011
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       3304141
+       3437114
       ]
      ]
     }
@@ -703,13 +759,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       8641
+       8784
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1538189
+       1572469
       ]
      ]
     }
@@ -757,13 +813,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       8542
+       8449
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1409581
+       1411132
       ]
      ]
     }
@@ -811,13 +867,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       12943
+       12875
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1889705
+       1892645
       ]
      ]
     }
@@ -865,13 +921,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       9068
+       9060
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       7418153
+       7420889
       ]
      ]
     }
@@ -889,7 +945,7 @@
      "views": [
       [
        "",
-       1284
+       1285
       ]
      ],
      "reach": [
@@ -919,13 +975,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       11586
+       11597
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       13208040
+       13267555
       ]
      ]
     }
@@ -1243,13 +1299,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       19127
+       19115
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       25860660
+       25862776
       ]
      ]
     }
@@ -1297,67 +1353,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       21060
+       21047
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       29780067
-      ]
-     ]
-    }
-   },
-   {
-    "id": "17968085580236210",
-    "caption": "जिस चाँद से कलंक लगता है, संकष्टी पर उसी की पूजा क्यों? 🌕\n\nकथा है मोदक, मूषक और ",
-    "comments_count": 0,
-    "like_count": 7,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/DgNRQdAx_5E/",
-    "timestamp": "2026-11-26T14:00:05+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       145
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       129
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       0
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       0
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       7
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       13558
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       1803252
+       29782894
       ]
      ]
     }
