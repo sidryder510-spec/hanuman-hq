@@ -30,6 +30,11 @@ for x in todo:
     if not hit:
         print("not live yet:", x["match"]); continue
     vid = hit["snippet"]["resourceId"]["videoId"]
+    # Direct uploads (yt_upload.py) sit in the list as private until their slot; a comment there would fail, and the
+    # cover is already set at upload. Act only once the video is public (Sid 15 Dec 2026, "Build direct upload").
+    st = call(f"{API}/videos?part=status&id={vid}", headers=H)["items"][0]["status"]
+    if st.get("privacyStatus") != "public":
+        print("not public yet:", x["match"], st.get("privacyStatus")); continue
     img = urllib.request.urlopen(x["image"], timeout=60).read()
     assert len(img) < 2_000_000, "YouTube thumbnails must be under 2 MB"
     ctype = "image/png" if x["image"].endswith(".png") else "image/jpeg"

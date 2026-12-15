@@ -1,0 +1,239 @@
+"""Upload approved YugYogii Shorts straight to YouTube (Sid, 15 Dec 2026: "Build direct upload").
+
+Why: Buffer's free plan allows one YugYogii YouTube post a day; the 15 Dec 19:30 IST Short failed with
+"daily posting limit reached", so 2 a day (07:30 + 19:30 IST) needs a direct route. Instagram/Facebook are unchanged
+(meta_post.py).
+
+What it does, per run:
+- Reads teams/yugyogii/meta_queue.json. An entry is uploaded only when it has "video" and "yt_description" (opt-in;
+  entries are added only after Sid's posting OK) and no YouTube id yet in teams/yugyogii/yt_done.json.
+- Slot more than 15 min ahead (and within WINDOW): uploaded PRIVATE with status.publishAt = the slot, so YouTube itself
+  makes it public on time (no GitHub cron needed at the slot).
+- Slot within 15 min, or up to LATE_OK past: uploaded PUBLIC now.
+- Every upload: title = entry "title", description = "yt_description", category 24, Hindi, made-for-kids false,
+  altered/synthetic content label ON (containsSyntheticMedia), cover set as the thumbnail. The id goes to yt_done.json and
+  ai_label_done.json (label already set, so ai_label.py leaves it). The first comment stays with set_thumbs.py, which
+  posts it once the video is public.
+- Guards: YugYogii channel only, no upload when the same title is already on the channel, at most MAX_PER_RUN uploads
+  per run (API quota: 1,600 units an upload of 10,000 a day), only POST/PUT to the upload endpoints (no delete, no edit
+  of existing videos).
+- Lock check: uploads from an unaudited Google API project can be locked private. Any uploaded video still not public
+  10+ min after its slot opens a GitHub issue once ("YouTube upload locked private").
+Dry run (prints the plan, uploads nothing) unless WRITE=1; the workflow sets WRITE=1 only on main.
+Secrets: GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, YT_WRITE_TOKEN_YUGYOGII (youtube.force-ssl covers videos.insert)."""
+import datetime as dt, json, os, sys, urllib.error, urllib.parse, urllib.request
+
+Q = "teams/yugyogii/meta_queue.json"
+DONE = "teams/yugyogii/yt_done.json"
+AI_DONE = "teams/yugyogii/ai_label_done.json"
+API = "https://www.googleapis.com/youtube/v3"
+UP = "https://www.googleapis.com/upload/youtube/v3"
+CHANNEL_ID = os.environ.get("YUGYOGII_CHANNEL_ID", "")  # set in the workflow; the token must belong to this channel
+UPLOAD_SCOPES = {"https://www.googleapis.com/auth/youtube", "https://www.googleapis.com/auth/youtube.force-ssl",
+                 "https://www.googleapis.com/auth/youtube.upload"}
+MIN_LEAD = dt.timedelta(minutes=15)
+LATE_OK = dt.timedelta(hours=12)
+WINDOW = dt.timedelta(hours=48)
+LOCK_AFTER = dt.timedelta(minutes=10)
+MAX_PER_RUN = 3
+WRITE = os.environ.get("WRITE") == "1"
+
+
+def now():
+    return dt.datetime.now(dt.timezone.utc)
+
+
+def log(*a):
+    print(*a, flush=True)
+
+
+def load(path, default):
+    return json.load(open(path, encoding="utf-8")) if os.path.exists(path) else default
+
+
+def save(path, data):
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+
+
+def call(url, data=None, headers=None, method=None, raw=False):
+    req = urllib.request.Request(url, data=data, headers=headers or {}, method=method)
+    try:
+        r = urllib.request.urlopen(req, timeout=600)
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"{method or ('POST' if data else 'GET')} {url.split('?')[0]} -> {e.code} {e.read().decode()[:400]}") from None
+    return r if raw else json.load(r)
+
+
+def plan(q, done, t):
+    """[(entry, mode, slot)] to upload now; mode "schedule" (private + publishAt) or "public"."""
+    out = []
+    for e in q:
+        if not e.get("video") or not e.get("yt_description") or e["id"] in done:
+            continue
+        at = dt.datetime.fromisoformat(e["at"]).astimezone(dt.timezone.utc)
+        if at - t > WINDOW:
+            continue
+        if at - t >= MIN_LEAD:
+            out.append((e, "schedule", at))
+        elif t - at <= LATE_OK:
+            out.append((e, "public", at))
+        else:
+            log(f"skip {e['id']}: slot {at:%d %b %H:%MZ} is more than {LATE_OK} past; needs Sid")
+    return sorted(out, key=lambda x: x[2])
+
+
+def body(e, mode, at):
+    title = " ".join(e["title"].split())
+    desc = e["yt_description"].strip()
+    assert 0 < len(title) <= 100 and "<" not in title and ">" not in title, f"bad title for {e['id']}"
+    assert len(desc.encode()) <= 5000 and "<" not in desc and ">" not in desc, f"bad description for {e['id']}"
+    assert "AI" in desc, f"{e['id']}: description must carry the AI line"
+    st = {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True,
+          "embeddable": True, "license": "youtube", "publicStatsViewable": True}
+    if mode == "schedule":
+        st.update(privacyStatus="private", publishAt=at.strftime("%Y-%m-%dT%H:%M:%S.000Z"))
+    return {"snippet": {"title": title, "description": desc, "categoryId": "24", "defaultLanguage": "hi",
+                        "defaultAudioLanguage": "hi"}, "status": st}
+
+
+def token():
+    r = call("https://oauth2.googleapis.com/token", urllib.parse.urlencode({
+        "client_id": os.environ["GOOGLE_CLIENT_ID"], "client_secret": os.environ["GOOGLE_CLIENT_SECRET"],
+        "refresh_token": os.environ["YT_WRITE_TOKEN_YUGYOGII"], "grant_type": "refresh_token"}).encode())
+    print(f"::add-mask::{r['access_token']}")
+    scopes = set(r.get("scope", "").split())
+    log("token scopes:", " ".join(sorted(s.rsplit("/", 1)[-1] for s in scopes)))
+    if not scopes & UPLOAD_SCOPES:
+        sys.exit("NOT READY: the YugYogii YouTube key has no upload permission (needs youtube.force-ssl)")
+    return r["access_token"]
+
+
+def channel(H):
+    it = call(f"{API}/channels?part=snippet,contentDetails&mine=true", headers=H)["items"]
+    cid, name = it[0]["id"], it[0]["snippet"]["title"]
+    log(f"channel: {name} ({cid})")
+    if CHANNEL_ID and cid != CHANNEL_ID:
+        sys.exit(f"refusing: token is for {cid}, not YugYogii {CHANNEL_ID}")
+    return it[0]["contentDetails"]["relatedPlaylists"]["uploads"]
+
+
+def channel_titles(H, uploads, pages=10):
+    titles, page = {}, ""
+    for _ in range(pages):
+        d = call(f"{API}/playlistItems?part=snippet&maxResults=50&playlistId={uploads}{page}", headers=H)
+        for v in d.get("items", []):
+            titles[" ".join(v["snippet"]["title"].split())] = v["snippet"]["resourceId"]["videoId"]
+        if not d.get("nextPageToken"):
+            return titles
+        page = "&pageToken=" + d["nextPageToken"]
+    sys.exit("refusing: uploads list longer than expected; duplicate check could not finish")
+
+
+def upload(H, e, b):
+    video = urllib.request.urlopen(e["video"], timeout=300).read()
+    s = call(f"{UP}/videos?uploadType=resumable&part=snippet,status&notifySubscribers=false",
+             data=json.dumps(b).encode(), method="POST", raw=True,
+             headers={**H, "Content-Type": "application/json; charset=UTF-8", "X-Upload-Content-Type": "video/mp4",
+                      "X-Upload-Content-Length": str(len(video))})
+    loc = s.headers.get("Location", "")
+    assert loc.startswith(f"{UP}/videos?"), "no upload session"
+    out = call(loc, data=video, method="PUT", headers={**H, "Content-Type": "video/mp4"})
+    return out["id"], out.get("status", {})
+
+
+def thumbnail(H, vid, url):
+    img = urllib.request.urlopen(url, timeout=60).read()
+    if len(img) >= 2_000_000:
+        return log("thumbnail skipped: cover over 2 MB")
+    ctype = "image/png" if url.endswith(".png") else "image/jpeg"
+    call(f"{UP}/thumbnails/set?videoId={vid}", data=img, method="POST", headers={**H, "Content-Type": ctype})
+    log("thumbnail set")
+
+
+def issue(title, text):
+    tok, repo = os.environ.get("GITHUB_TOKEN"), os.environ.get("GITHUB_REPOSITORY")
+    if not (tok and repo and WRITE):
+        return log("(would open issue)", title)
+    hdr = {"Authorization": f"Bearer {tok}", "Accept": "application/vnd.github+json"}
+    q = urllib.parse.quote(f'repo:{repo} is:issue in:title "{title}"')
+    if call(f"https://api.github.com/search/issues?q={q}", headers=hdr).get("total_count"):
+        return
+    call(f"https://api.github.com/repos/{repo}/issues", data=json.dumps({"title": title, "body": text}).encode(),
+         method="POST", headers={**hdr, "Content-Type": "application/json"})
+    log("alert issue opened:", title)
+
+
+def lock_check(H, q, done, t):
+    due = {done[e["id"]]: e for e in q if e["id"] in done and
+           t - dt.datetime.fromisoformat(e["at"]).astimezone(dt.timezone.utc) > LOCK_AFTER}
+    ids = list(due)[-50:]
+    if not ids:
+        return
+    for v in call(f"{API}/videos?part=status&id={','.join(ids)}", headers=H).get("items", []):
+        st = v["status"]
+        if st.get("privacyStatus") != "public":
+            e = due[v["id"]]
+            log(f"LOCKED? {e['id']} {v['id']} is {st.get('privacyStatus')} after its slot")
+            issue(f"YouTube upload locked private: {e['id']}",
+                  f"{e['id']} ({v['id']}) was uploaded by yugyogii-youtube.yml for {e['at']} and is still "
+                  f"{st.get('privacyStatus')} (upload status {st.get('uploadStatus')}). If YouTube locked it, the Google "
+                  "API project needs YouTube's audit; until then post it from YouTube Studio.")
+
+
+def main():
+    if not os.environ.get("YT_WRITE_TOKEN_YUGYOGII"):
+        sys.exit(print("YT_WRITE_TOKEN_YUGYOGII not set; nothing to do") or 0)
+    t = now()
+    q, done, ai_done = load(Q, []), load(DONE, {}), load(AI_DONE, [])
+    todo = plan(q, done, t)
+    log(f"{'WRITE' if WRITE else 'DRY RUN'}: {len(todo)} to upload:",
+        ", ".join(f"{e['id']} ({m} {a:%d %b %H:%MZ})" for e, m, a in todo) or "none")
+    H = {"Authorization": f"Bearer {token()}"}
+    uploads = channel(H)
+    lock_check(H, q, done, t)
+    if not todo:
+        return
+    titles = channel_titles(H, uploads)
+    n = 0
+    for e, mode, at in todo:
+        b = body(e, mode, at)
+        if b["snippet"]["title"] in titles:
+            log(f"skip {e['id']}: same title already on the channel ({titles[b['snippet']['title']]})")
+            continue
+        if n >= MAX_PER_RUN:
+            log(f"later: {e['id']} (at most {MAX_PER_RUN} uploads a run)")
+            continue
+        if not WRITE:
+            log("would upload:", json.dumps({"id": e["id"], **b}, ensure_ascii=False))
+            n += 1
+            continue
+        try:
+            vid, st = upload(H, e, b)
+        except RuntimeError as err:
+            log(f"upload failed: {e['id']}: {err}")
+            if "quotaExceeded" in str(err) or "uploadLimitExceeded" in str(err):
+                break
+            continue
+        n += 1
+        done[e["id"]] = vid
+        if st.get("containsSyntheticMedia") is True and vid not in ai_done:
+            ai_done.append(vid)
+        save(DONE, done)
+        save(AI_DONE, ai_done)
+        log(f"UPLOADED {e['id']}: {vid} {st.get('privacyStatus')} publishAt={st.get('publishAt')} "
+            f"ai_label={st.get('containsSyntheticMedia')}")
+        if (st.get("privacyStatus") or "private") != b["status"]["privacyStatus"] or \
+                (mode == "schedule" and not st.get("publishAt")):
+            issue(f"YouTube upload locked private: {e['id']}",
+                  f"{e['id']} ({vid}) came back {st.get('privacyStatus')} without its schedule right after upload.")
+        if e.get("cover"):
+            try:
+                thumbnail(H, vid, e["cover"])
+            except RuntimeError as err:
+                log("thumbnail not set (set_thumbs.py retries):", err)
+
+
+if __name__ == "__main__":
+    main()

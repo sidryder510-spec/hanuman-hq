@@ -1,0 +1,46 @@
+name: YugYogii YouTube (direct upload, approved parts only)
+
+# Sid, 15 Dec 2026: "Build direct upload" (Buffer's free plan allows one YugYogii YouTube post a day).
+# Uploads approved entries of teams/yugyogii/meta_queue.json that carry "yt_description": scheduled (private +
+# publishAt at the slot) up to 48 h ahead, or public at once when the slot is now or just past. See tools/yugyogii/yt_upload.py.
+# Uploads only on main; a push to a claude/ branch runs a dry run that checks the key and the channel and prints the plan.
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only check and print the plan"
+        type: boolean
+        default: false
+  push:
+    branches: [main, "claude/**"]
+    paths: ["teams/yugyogii/meta_queue.json", "tools/yugyogii/yt_upload.py", ".github/workflows/yugyogii-youtube.yml"]
+  schedule:
+    - cron: "41 */4 * * *"  # backup; the slot keeper also starts it at every slot
+
+permissions:
+  contents: write
+  issues: write  # alert when an upload stays private after its slot (locked by YouTube)
+
+concurrency: {group: "yugyogii-youtube-${{ github.ref }}", cancel-in-progress: false}
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u tools/yugyogii/yt_upload.py
+        env:
+          WRITE: ${{ (github.ref == 'refs/heads/main' && github.event.inputs.dry_run != 'true') && '1' || '0' }}
+          YUGYOGII_CHANNEL_ID: UCrCXXY4hrZnEMtEknk4fMYQ  # YugYogi; the job refuses any other channel
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          YT_WRITE_TOKEN_YUGYOGII: ${{ secrets.YT_WRITE_TOKEN_YUGYOGII }}
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Record what was uploaded
+        if: always() && github.ref == 'refs/heads/main'
+        run: |
+          git add teams/yugyogii/yt_done.json teams/yugyogii/ai_label_done.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git config user.name hanuman && git config user.email hanuman@users.noreply.github.com
+          git commit -m "yugyogii: youtube uploaded" && git pull -q --rebase && git push

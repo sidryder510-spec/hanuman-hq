@@ -1,0 +1,106 @@
+"""Offline test for yt_upload.py (no token, no network): urlopen is replaced by a fake Google/YouTube API.
+
+  python tools/yugyogii/test_yt_upload.py
+"""
+import datetime as dt, importlib.util, io, json, os, sys, tempfile, urllib.request
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+
+def load(write):
+    os.environ.update(WRITE="1" if write else "0", GOOGLE_CLIENT_ID="c", GOOGLE_CLIENT_SECRET="s",
+                      YT_WRITE_TOKEN_YUGYOGII="r", YUGYOGII_CHANNEL_ID="UCyy")
+    spec = importlib.util.spec_from_file_location("yt", os.path.join(HERE, "yt_upload.py"))
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+class R(io.BytesIO):
+    def __init__(self, data, headers=None):
+        super().__init__(data)
+        self.headers = headers or {}
+
+
+def fake_api(calls, existing=(), public=()):
+    def urlopen(req, timeout=0):
+        url = req if isinstance(req, str) else req.full_url
+        method = "GET" if isinstance(req, str) else req.get_method()
+        calls.append((method, url.split("?")[0], None if isinstance(req, str) else req.data))
+        if "oauth2" in url:
+            return R(json.dumps({"access_token": "AT", "scope": "https://www.googleapis.com/auth/youtube.force-ssl"}).encode())
+        if "/channels" in url:
+            return R(json.dumps({"items": [{"id": "UCyy", "snippet": {"title": "YugYogii"},
+                                            "contentDetails": {"relatedPlaylists": {"uploads": "UUyy"}}}]}).encode())
+        if "/playlistItems" in url:
+            return R(json.dumps({"items": [{"snippet": {"title": t, "resourceId": {"videoId": "OLD"}}} for t in existing]}).encode())
+        if "/youtube/v3/videos?part=status" in url:
+            return R(json.dumps({"items": [{"id": i, "status": {"privacyStatus": "public" if i in public else "private"}}
+                                           for i in url.split("id=")[1].split(",")]}).encode())
+        if url.endswith(".mp4"):
+            return R(b"MP4")
+        if url.endswith(".png"):
+            return R(b"PNG")
+        if "uploadType=resumable" in url:
+            return R(b"", {"Location": "https://www.googleapis.com/upload/youtube/v3/videos?upload_id=X"})
+        if "upload_id=X" in url:
+            b = json.loads(calls[-2][2])  # the session body
+            return R(json.dumps({"id": f"V{len(calls)}", "status": b["status"]}).encode())
+        if "thumbnails/set" in url:
+            return R(b"{}")
+        raise AssertionError(url)
+    return urlopen
+
+
+def run(entries, write=True, done=None, existing=(), public=()):
+    d = tempfile.mkdtemp()
+    os.makedirs(f"{d}/teams/yugyogii")
+    json.dump(entries, open(f"{d}/teams/yugyogii/meta_queue.json", "w"))
+    json.dump(done or {}, open(f"{d}/teams/yugyogii/yt_done.json", "w"))
+    json.dump([], open(f"{d}/teams/yugyogii/ai_label_done.json", "w"))
+    cwd = os.getcwd()
+    os.chdir(d)
+    calls = []
+    urllib.request.urlopen = fake_api(calls, existing, public)
+    try:
+        load(write).main()
+    finally:
+        os.chdir(cwd)
+    return calls, json.load(open(f"{d}/teams/yugyogii/yt_done.json")), json.load(open(f"{d}/teams/yugyogii/ai_label_done.json"))
+
+
+def entry(i, hours, **kw):
+    at = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=hours)).astimezone(dt.timezone(dt.timedelta(hours=5, minutes=30)))
+    e = {"id": i, "at": at.isoformat(), "video": f"https://x/{i}.mp4", "cover": f"https://x/{i}.png", "title": f"T {i}",
+         "caption": "c", "yt_description": "d. दृश्य और आवाज़ AI से बने हैं।", "done": {}}
+    e.update(kw)
+    return e
+
+
+def sessions(calls):
+    return [json.loads(c[2]) for c in calls if c[0] == "POST" and c[1].endswith("/upload/youtube/v3/videos")]
+
+
+# 1. late slot -> public now; future slot -> private + publishAt; far slot and IG-only entries left alone
+calls, done, ai = run([entry("late", -0.5), entry("next", 10), entry("far", 60), entry("ig", 5, yt_description=None),
+                       {"id": "car", "at": entry("x", 1)["at"], "images": ["a"], "title": "c", "caption": "c"}])
+s = sessions(calls)
+assert [x["status"]["privacyStatus"] for x in s] == ["public", "private"], s
+assert "publishAt" in s[1]["status"] and "publishAt" not in s[0]["status"]
+assert all(x["status"]["containsSyntheticMedia"] and x["snippet"]["categoryId"] == "24" for x in s)
+assert set(done) == {"late", "next"} and len(ai) == 2
+assert sum(1 for c in calls if "thumbnails/set" in c[1]) == 2
+assert not any(c[0] in ("DELETE",) for c in calls)
+
+# 2. dry run uploads nothing and records nothing
+calls, done, _ = run([entry("next", 10)], write=False)
+assert not sessions(calls) and done == {}
+
+# 3. already done or same title on the channel -> skipped; at most 3 a run
+calls, done, _ = run([entry(f"e{i}", i + 1) for i in range(5)] + [entry("dup", 2)], done={"e0": "OLD0"}, existing=["T dup"])
+assert len(sessions(calls)) == 3 and "dup" not in done and "e0" in done
+
+# 4. lock check: an uploaded video still private after its slot is reported (no issue without a GitHub token)
+calls, done, _ = run([entry("old", -1)], done={"old": "VOLD"})
+assert any("/youtube/v3/videos" in c[1] and c[0] == "GET" for c in calls)
+print("yt_upload tests passed")

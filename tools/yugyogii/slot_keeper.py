@@ -1,7 +1,7 @@
 """Start the YugYogii Instagram/Facebook poster at each queued slot, because GitHub's own cron for it fires only about
 twice a day (seen 12-14 Dec 2026). Changes nothing about what or where we post: it only dispatches the existing
-yugyogii-meta.yml (which posts entries of teams/yugyogii/meta_queue.json whose "at" has come and that are not done)
-and then yugyogii-thumbs.yml twice (YouTube thumbnail, first comment, AI label after Buffer publishes the Short).
+yugyogii-meta.yml (which posts entries of teams/yugyogii/meta_queue.json whose "at" has come and that are not done),
+yugyogii-youtube.yml (direct YouTube uploads, 15 Dec 2026) and then yugyogii-thumbs.yml twice (YouTube thumbnail, first comment, AI label after Buffer publishes the Short).
 Runs inside one job for up to RUN_LIMIT, re-reading the queue from main every few minutes (so new entries are seen),
 then dispatches itself again while undone future entries remain. Added 14 Dec 2026 for Sid's "Post both"."""
 import datetime as dt, json, os, subprocess, sys, time, urllib.request
@@ -72,6 +72,7 @@ def main(start=None, clock=now, sleep=time.sleep):
                 continue
             handled.add(eid)
             dispatch("yugyogii-meta.yml")
+            dispatch("yugyogii-youtube.yml")  # uploads the next 48 h of YouTube Shorts (scheduled) and any due now
             tasks += [(at + d, "thumbs", eid) for d in THUMBS_AFTER] + [(t + RECHECK_AFTER, "recheck", eid)]
         for task in sorted(tasks):
             when, kind, eid = task
