@@ -30,7 +30,7 @@ Source: Claude Doc "Traction plan: YugYogii, AMM and Mira Noir" (13 Dec). Detail
   Short a day with a contradiction hook and a federal figure; narrator framing chosen for the YouTube review risk; IG mirror only. E4 bar 10 Jan.
   YPP before 1 Feb 2027 is not reachable (4 subs, ~2 h); earliest realistic YouTube income late 2027.
 - **Mira (Vishnu):** 3 travel-moment stills reels a week, judged on Facebook first; review 15 Jan (under 100 followers across IG+FB = pause).
-- **Sid-only steps:** share the YugYogii Page once in his own groups; confirm Mira's "AI-generated profile" label in Instagram Account Status by 19 Dec.
+- **Sid-only steps:** share the YugYogii Page once in his own groups; confirm Mira's "AI-generated profile" label by 19 Dec. Where (Instagram Help, read 16 Dec): profile > Edit profile > "AI-generated profile" toggle; Settings > Account Status shows any reach limit. Per post: "Add AI label" toggle when posting a reel/post. 16 Dec check: not confirmable from outside (no API field; public profile shows no label text, and the bio does not mention AI); asked Sid what he sees.
 - Every new post still gets Sid's OK; published and scheduled items are never touched.
 
 ## AMM and Mira paused (Sid, 14 Dec 2026 18:59Z: "Amm schedule all that is made till now and then pause and socwith mira")

@@ -71,6 +71,7 @@ Prompts are private; images are made by Sid.
 
 ## Last sessions
 <!-- Newest first. One entry per session: date/time IST, who (Claude Duet or Claude Code), done, in flight, next, waiting on Sid. -->
+- **16 Dec 2026, ~08:20 IST, Claude Duet (task "Confirm Mira's AI label"):** Mira's "AI-generated profile" label could not be confirmed from outside: the Graph API has no field for it, and the public profile read shows no label and a bio with no AI mention (team rule says AI is stated in the bio). Official place: profile > Edit profile > "AI-generated profile" toggle; Settings > Account Status for reach limits. Asked Sid what he sees; result goes here and in STATE.md before the Fri 18 Dec check. Also: Windsor reads are paused (free plan allows 1 account, 7 connected), so Windsor analytics are down for all three channels.
 - **16 Dec 2026, ~08:05 IST, Claude Duet:** Sindoor Short went out on time on all three (YouTube 07:30, IG/FB 07:32,
   AI label 07:42); posting watch routine ended after 4 on-time slots. Gita Jayanti: on Sid's pick the same 7 slides also go
   to YouTube as a 28 s Short on Fri 18 Dec 12:30 IST, and on 16 Dec Sid asked for music, so it now has an own-made
