@@ -74,6 +74,11 @@ Prompts are private; images are made by Sid.
 
 ## Last sessions
 <!-- Newest first. One entry per session: date/time IST, who (Claude Duet or Claude Code), done, in flight, next, waiting on Sid. -->
+- **16 Dec ~17:15 IST (Claude Duet, follow-ask task):** Sid: every video carries a follow/subscribe ask; YugYogii now, AMM and Mira only
+  after the Fri 18 Dec follower check. Done for YugYogii: new FB/IG follow line on the 7 unposted queue entries, YouTube subscribe line in
+  the descriptions of 08, Gita-Surya, 09 and on the YouTube first comment of all 7 (scheduled YouTube descriptions not edited). Rule now in
+  teams/MAHADEV_YUGYOGII.md ("Follow / subscribe ask on every video"), HANUMAN_SERIES_RULES.md and PRE_UPLOAD_CHECK.md. Role log:
+  teams/yugyogii/ROLE_LOG_follow-ask-2026-12-16.md. Next: same for AMM and Mira after Friday's check.
 - **16 Dec 2026, ~08:05 IST, Claude Duet:** Sindoor Short went out on time on all three (YouTube 07:30, IG/FB 07:32,
   AI label 07:42); posting watch routine ended after 4 on-time slots. Gita Jayanti: on Sid's pick the same 7 slides also go
   to YouTube as a 28 s Short on Fri 18 Dec 12:30 IST, and on 16 Dec Sid asked for music, so it now has an own-made
