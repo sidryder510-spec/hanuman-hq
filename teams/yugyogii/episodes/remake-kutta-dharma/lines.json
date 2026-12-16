@@ -1,0 +1,75 @@
+{
+ "id": "remake-kutta-dharma",
+ "title": "कुत्ता पालना पाप है या पुण्य?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 88.0,
+ "length_arm": "evening remake test 20-26 Dec (long arm, aim 70-85 s, Facebook Reels cap 90 s; all 7 remakes on the same arm so topic is the only change)",
+ "slot": "2026-12-23T19:30:00+05:30",
+ "remake_of": "'कुत्ता पालना पाप है या पुण्य?' (655x its channel median, 2.59M views; scout 13 Dec)",
+ "lesson_applied": "Evening remake test (Sid 16 Dec: 'Start Sun 20 Dec'): topic taken from a niche outlier from the free scout; own hook about the viewer's life or a hidden fact, own script from sources, own visuals; frame-0 question + second open loop by ~4 s; numbered comment ask; follow pill on screen (not spoken).",
+ "cover_text": [
+  "कुत्ता: पाप या पुण्य?",
+  "युधिष्ठिर का जवाब"
+ ],
+ "first_comment_question": "आपके घर में कोई पालतू है? 1 कुत्ता 2 बिल्ली 3 गाय 4 कोई नहीं। नंबर लिखिए 🚩",
+ "sources": "Mahabharata, Mahaprasthanika Parva sections 1-3 (K.M. Ganguli on sacred-texts.com, read 16 Dec 2026): the Pandavas and Draupadi set out north, a dog follows them; all fall on the way except Yudhishthira and the dog; Indra comes with his chariot to take him to heaven in his own body; Indra: there is no place in heaven for one with a dog, abandon it; Yudhishthira refuses to cast off one devoted to him ('I do not desire that union with prosperity for which I shall have to cast off one that is devoted to me'); the dog is revealed as Dharma, who praises him. Datta Jayanti Wed 23 Dec 2026 (prokerala, hindutone, drikpanchang). Dattatreya shown with four dogs = common iconography; 'four Vedas' reading said as मान्यता. Line 12 is the channel's own lesson; no pap/punya ruling is claimed for viewers. Script NOT yet approved by Sid: sent for his OK 16 Dec; render only after his yes.",
+ "lines": [
+  {
+   "src": "-",
+   "text": "कुत्ता पालना पाप है या पुण्य?"
+  },
+  {
+   "src": "-",
+   "text": "महाभारत में इसका जवाब, एक राजा ने स्वर्ग ठुकराकर दिया था।"
+  },
+  {
+   "src": "MB 17.1",
+   "text": "महाप्रस्थानिक पर्व: युधिष्ठिर भाइयों और द्रौपदी के साथ, अंतिम यात्रा पर हिमालय की ओर निकले।"
+  },
+  {
+   "src": "MB 17.1",
+   "text": "रास्ते भर, एक कुत्ता उनके पीछे-पीछे चलता रहा।"
+  },
+  {
+   "src": "MB 17.2",
+   "text": "एक-एक करके सब गिर गए। बस युधिष्ठिर बचे, और वो कुत्ता।"
+  },
+  {
+   "src": "MB 17.3",
+   "text": "तभी इंद्र अपना रथ लेकर आए: चलो राजन, इसी शरीर से स्वर्ग चलो।"
+  },
+  {
+   "src": "MB 17.3",
+   "text": "युधिष्ठिर बोले: ये कुत्ता मेरा भक्त है, ये भी साथ चलेगा।"
+  },
+  {
+   "src": "MB 17.3",
+   "text": "इंद्र ने कहा: स्वर्ग में कुत्ते वालों की जगह नहीं। इसे यहीं छोड़ दो।"
+  },
+  {
+   "src": "MB 17.3",
+   "text": "युधिष्ठिर ने कहा: जो मुझ पर आश्रित है, उसे छोड़कर मुझे स्वर्ग भी नहीं चाहिए।"
+  },
+  {
+   "src": "MB 17.3",
+   "text": "उसी पल वो कुत्ता बदल गया। वो स्वयं धर्मराज थे, जो परीक्षा ले रहे थे।"
+  },
+  {
+   "src": "-",
+   "text": "और आज दत्त जयंती है। भगवान दत्तात्रेय के साथ भी चार श्वान दिखाए जाते हैं, मान्यता है, चार वेदों के रूप में।"
+  },
+  {
+   "src": "-",
+   "text": "हमारी सीख: पाप-पुण्य जानवर में नहीं, हमारे बर्ताव में है। जो आश्रित है, उसे निभाना ही धर्म है।"
+  },
+  {
+   "src": "-",
+   "text": "आपके घर में कोई पालतू है? 1 कुत्ता, 2 बिल्ली, 3 गाय, या 4 कोई नहीं?"
+  }
+ ]
+}
