@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "window": "last 7 days to today 00:00",
  "facebook": {
   "page": {
@@ -13,10 +13,6 @@
   },
   "last_7d": {
    "page_post_engagements": [
-    [
-     "2026-12-09",
-     0
-    ],
     [
      "2026-12-10",
      42
@@ -40,13 +36,13 @@
     [
      "2026-12-15",
      3
+    ],
+    [
+     "2026-12-16",
+     5
     ]
    ],
    "page_video_views": [
-    [
-     "2026-12-09",
-     0
-    ],
     [
      "2026-12-10",
      524
@@ -70,13 +66,13 @@
     [
      "2026-12-15",
      13
+    ],
+    [
+     "2026-12-16",
+     42
     ]
    ],
    "page_follows": [
-    [
-     "2026-12-09",
-     2
-    ],
     [
      "2026-12-10",
      10
@@ -100,13 +96,13 @@
     [
      "2026-12-15",
      139
+    ],
+    [
+     "2026-12-16",
+     139
     ]
    ],
    "page_daily_follows_unique": [
-    [
-     "2026-12-09",
-     0
-    ],
     [
      "2026-12-10",
      8
@@ -130,10 +126,54 @@
     [
      "2026-12-15",
      1
+    ],
+    [
+     "2026-12-16",
+     0
     ]
    ]
   },
   "recent_videos": [
+   {
+    "id": "1994410141518208",
+    "created_time": "2026-12-16T02:02:01+0000",
+    "length": 43.6,
+    "permalink_url": "/reel/1994410141518208/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       0
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
    {
     "id": "1795879468144400",
     "created_time": "2026-12-15T14:01:51+0000",
@@ -143,19 +183,19 @@
      "blue_reels_play_count": [
       [
        "",
-       195
+       197
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       205
+       207
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       4015
+       4004
       ]
      ],
      "post_video_followers": [
@@ -463,19 +503,19 @@
      "blue_reels_play_count": [
       [
        "",
-       14493
+       14494
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       16692
+       16693
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       14729
+       14728
       ]
      ],
      "post_video_followers": [
@@ -494,44 +534,6 @@
       ]
      ]
     }
-   },
-   {
-    "id": "1825176068710415",
-    "created_time": "2026-12-09T14:00:12+0000",
-    "length": 58.51,
-    "permalink_url": "/reel/1825176068710415/",
-    "insights": {
-     "blue_reels_play_count": [
-      [
-       "",
-       243
-      ]
-     ],
-     "fb_reels_total_plays": [
-      [
-       "",
-       246
-      ]
-     ],
-     "post_video_avg_time_watched": [
-      [
-       "",
-       2197
-      ]
-     ],
-     "post_video_followers": [
-      [
-       "",
-       0
-      ]
-     ],
-     "post_video_social_actions": [
-      [
-       "",
-       {}
-      ]
-     ]
-    }
    }
   ]
  },
@@ -539,16 +541,16 @@
   "account": {
    "id": "17841465964250799",
    "followers_count": 6,
-   "media_count": 25,
+   "media_count": 26,
    "username": "yug.yogii"
   },
   "last_7d": {
-   "reach": 3041,
-   "views": 3589,
-   "accounts_engaged": 179,
-   "total_interactions": 233,
-   "likes": 176,
-   "comments": 8,
+   "reach": 3391,
+   "views": 3982,
+   "accounts_engaged": 208,
+   "total_interactions": 265,
+   "likes": 205,
+   "comments": 10,
    "shares": 24,
    "saves": 19,
    "follows_and_unfollows": null,
@@ -556,6 +558,60 @@
    "follower_count_daily": null
   },
   "recent_media": [
+   {
+    "id": "18344026348275768",
+    "caption": "अगली बार मंदिर जाएँ, तो ये कथा याद रखिए 🚩 हनुमान जी के सिंदूर के पीछे सीता जी का",
+    "comments_count": 1,
+    "like_count": 4,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/Dg_e4EsC-Tm/",
+    "timestamp": "2026-12-16T02:01:50+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       65
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       0
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       5
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       0
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       0
+      ]
+     ]
+    }
+   },
    {
     "id": "18514216144101125",
     "caption": "अगले शनिवार से पहले ये सेव कर लीजिए 🚩 शनि देव पर तेल चढ़ने की वजह हनुमान जी से ज",
@@ -569,13 +625,13 @@
      "views": [
       [
        "",
-       163
+       166
       ]
      ],
      "reach": [
       [
        "",
-       150
+       152
       ]
      ],
      "saved": [
@@ -599,13 +655,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       6972
+       6932
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1045821
+       1053786
       ]
      ]
     }
@@ -614,7 +670,7 @@
     "id": "18139568950680416",
     "caption": "पढ़ाई में मन न लगे, तो ये कथा सेव कर लीजिए 🚩 हनुमान जी ने चलते सूर्य के साथ उल्ट",
     "comments_count": 1,
-    "like_count": 20,
+    "like_count": 22,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/Dg86CEwBgbO/",
@@ -623,13 +679,13 @@
      "views": [
       [
        "",
-       393
+       405
       ]
      ],
      "reach": [
       [
        "",
-       354
+       360
       ]
      ],
      "saved": [
@@ -647,19 +703,19 @@
      "total_interactions": [
       [
        "",
-       22
+       25
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       11203
+       11212
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       4021970
+       4137409
       ]
      ]
     }
@@ -1308,60 +1364,6 @@
       [
        "",
        22609438
-      ]
-     ]
-    }
-   },
-   {
-    "id": "17965680752996980",
-    "caption": "रावण ने नौ बार अपना सिर अग्नि में चढ़ाया। 🔥\nपर वरदान माँगते समय उसने एक नाम छोड़",
-    "comments_count": 0,
-    "like_count": 25,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/DgSa1x8xsOG/",
-    "timestamp": "2026-11-28T14:00:09+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       1559
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       1351
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       2
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       0
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       27
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       19115
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       25862776
       ]
      ]
     }
