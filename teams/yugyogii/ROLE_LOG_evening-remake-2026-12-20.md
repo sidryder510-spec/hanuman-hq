@@ -32,14 +32,34 @@ on Krishna's palace" claim dropped (no source); undersea finds said as some scho
 dogs as Vedas said as मान्यता; women-entry dispute left out; gotra law line from the 1946 Act text. To recheck on vedabase before voice:
 Bhagavata 3.12.56 and 3.13.11 (manav script). Score 8.5/10.
 
-**4. Voice.** Pending Sid's OK. Gemini Charon, one request per video, after the ~13:30 IST quota reset; check each take is under 88 s.
+**4. Voice.** Done 16 Dec (Sid's "Render all 7", 12:14Z). Gemini Charon, one take per video, all under 88 s: gita-akela 68.4 s,
+gotra 55.7, narak-dwar 70.6, kutta-dharma 69.8, dwarka 62.0, manav 55.2, sabarimala 73.7 (commit 085c2fe). Score 8/10 (gotra and manav
+came out shorter than the 65 s aim; kept, since the scripts are approved and length is the same arm for all).
 
-**5. Visual Designer.** Pending OK. New puppet scenes, cover = cover_text in the centre 1:1 (y 420-1500), checked at 9:16, 3:4, 1:1;
-end pill "फ़ॉलो कीजिए" at the last line +0.8 s.
+**4a. Analyst check before render** (Sid asked 16 Dec 12:24Z). Fresh Meta insights (baaa7fd): this week's evening reels hold 7-11 s on
+IG and ~4 s on FB, with saves, shares and follows near zero; the 95 s Bhima reel held 35 s. No drop-off curve in the API. Kept the
+lengths; added a second pill teasing the answer at ~1.6 s in all 7 so the reason to stay is on screen before the 4 s mark.
 
-**6. Editor.** Pending OK. render.py + qa.py, AI label.
+**5. Visual Designer.** Done 16 Dec. One puppet scene per spoken line (12-14 scenes each) in tools/yugyogii/puppet/r*.jsx on kit.jsx
+(new cast and props, additive; old comps still bundle). Each reel: frame-0 question pill + answer tease at ~1.6 s, source pills,
+English captions, numbered options card, "कमेंट कीजिए" then "फ़ॉलो कीजिए" at the last line +0.8 s. Covers: cover_text title + pill at
+y 450-760, figures below, all inside the centre 1:1 (y 420-1500). Checked every line's frame and the cover in a local contact sheet
+(text drawn as bars there, no Devanagari font); fixes made: dark-self box became a shadow, CTA figures shrunk under the options,
+rishi medal cropped to a bust, narak gates enlarged, Dwarka stones moved up out of the caption band, Sabarimala pilgrim moved off the
+temple. Final check is the workflow's QA sheet with real fonts. Score 8/10.
 
-**7. Publisher.** Pending OK. meta_queue.json entries at 19:30 +05:30 on each day with FB/IG follow lines, YT description line 2,
-thumbs.json first comment = first_comment_question then the subscribe line. Each video needs Sid's posting OK before it is queued.
+**6. Editor.** Done 16 Dec. yugyogii-puppet rendered all 7 one at a time on free CPU runners, loudnorm -15, QA sheet each, hosted on
+the media branch: dwarka 63.3 s / -15.1 LUFS, gita-akela 69.7 / -15.1, gotra 56.9 / -15.4, kutta-dharma 71.0 / -15.0, narak-dwar
+71.8 / -15.3, manav 56.4 / -15.2, sabarimala 75.0 / -15.0, all 1080x1920 h264+aac. Narak's first run failed on a tally that counted
+below zero before its scene started (String.repeat(-1)); clamped in rnarak.jsx (78ae70e), then every frame of narak, kutta, manav and
+sabarimala was rendered locally at 1/30 s steps with no errors before re-running. QA sheets read line by line: captions match the
+approved scripts, source pills present, CTA pill at the last line. AI label goes on at upload. Score 8.5/10.
+
+**6a. YouTube check** (Sid asked 16 Dec 12:51Z). Last 7 days to 13 Dec: 2,574 views, 26 s average, 49% viewed, about half stay past
+the opening, 88 likes, 4 shares, +5/-1 subs. 14-16 Dec Shorts not in the API yet (2-3 day lag). Nothing here changed the renders.
+
+**7. Publisher.** Packs written (episodes/remake-*/PUBLISH_PACK.md): YT title, description with the subscribe line as line 2, FB caption
+ending "Page फ़ॉलो कीजिए 🙏", IG caption ending "YugYogii को फ़ॉलो कीजिए 🙏", first comment = numbered question (+ subscribe line on
+YT), AI label. Nothing queued: meta_queue.json and thumbs.json entries go in only after Sid's posting OK on each video.
 
 **8. Analyst.** Read Sun 27 Dec against evening reels 12-19 Dec (metrics above).

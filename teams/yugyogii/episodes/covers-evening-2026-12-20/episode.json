@@ -1,0 +1,63 @@
+{
+  "id": "covers-evening-2026-12-20",
+  "note": "Cover art for the evening remakes of 20-26 Dec (Sid: 'Upgrade the 7 cover but make it 10'). Not a video; only the free CPU stills run uses this.",
+  "image_spec": {
+    "style_prefix": "Rich painterly Indian devotional illustration, cinematic warm light, highly detailed, emotional, accurate Hindu iconography, no text, no letters, no watermark",
+    "characters": {}
+  },
+  "lines": [
+    {
+      "text": "",
+      "shots": [
+        {
+          "image": "gotra-a.png",
+          "prompt": "Vedic wedding by firelight. On the left, an ancient rishi with a long white beard, white hair in a top-knot, rudraksha beads and saffron cloth sits by a sacred havan fire and raises his right palm in blessing. On the right, a young Indian couple sit side by side with folded hands, heads bowed toward the sage: the groom in a cream silk sherwani with a saffron safa turban, the bride in a red silk lehenga with gold jewelry and a red veil. Faint golden spirit-figures of old bearded sages glow in the smoke above the fire like a line of ancestors. Marigold garlands across the top. Figures in the lower 60 percent of the frame"
+        },
+        {
+          "image": "gotra-b.png",
+          "prompt": "Vedic wedding by firelight. On the left, an ancient rishi with a long white beard, white hair in a top-knot, rudraksha beads and saffron cloth sits by a sacred havan fire and raises his right palm in blessing. On the right, a young Indian couple sit side by side with folded hands, heads bowed toward the sage: the groom in a cream silk sherwani with a saffron safa turban, the bride in a red silk lehenga with gold jewelry and a red veil. Faint golden spirit-figures of old bearded sages glow in the smoke above the fire like a line of ancestors. Marigold garlands across the top. Figures in the lower 60 percent of the frame"
+        },
+        {
+          "image": "kutta-a.png",
+          "prompt": "Mahabharata, snowy Himalayan peak. Old King Yudhishthira with grey beard and long grey hair, wearing only a simple brown tree-bark ascetic robe and no crown, kneels on one knee and hugs a thin loyal brown dog close to his chest protectively, looking up with a calm firm face and raising his other palm in gentle refusal. High above him, the god Indra in golden armor and jeweled crown leans out of a shining golden celestial chariot on clouds, holding out his hand to invite the king in. Golden divine light from above, cold blue snow below. Yudhishthira and the dog in the lower half of the frame, Indra small in the upper part"
+        },
+        {
+          "image": "kutta-b.png",
+          "prompt": "Mahabharata, snowy Himalayan peak. Old King Yudhishthira with grey beard and long grey hair, wearing only a simple brown tree-bark ascetic robe and no crown, kneels on one knee and hugs a thin loyal brown dog close to his chest protectively, looking up with a calm firm face and raising his other palm in gentle refusal. High above him, the god Indra in golden armor and jeweled crown leans out of a shining golden celestial chariot on clouds, holding out his hand to invite the king in. Golden divine light from above, cold blue snow below. Yudhishthira and the dog in the lower half of the frame, Indra small in the upper part"
+        },
+        {
+          "image": "manav-a.png",
+          "prompt": "Dawn of creation. Front view, faces clearly visible: Swayambhuva Manu, the first man, a radiant bearded sage-king in saffron robes and a simple gold crown, and Shatarupa, the first woman, graceful in a rose-colored sari with flowers in her hair, stand side by side facing the viewer, smiling warmly, on a green riverbank. Behind them a misty dawn landscape where faint glowing silhouettes of many future families of people stretch to the horizon. A giant glowing pink lotus in the dawn sky. Figures in the lower 60 percent of the frame"
+        },
+        {
+          "image": "manav-b.png",
+          "prompt": "Dawn of creation. Front view, faces clearly visible: Swayambhuva Manu, the first man, a radiant bearded sage-king in saffron robes and a simple gold crown, and Shatarupa, the first woman, graceful in a rose-colored sari with flowers in her hair, stand side by side facing the viewer, smiling warmly, on a green riverbank. Behind them a misty dawn landscape where faint glowing silhouettes of many future families of people stretch to the horizon. A giant glowing pink lotus in the dawn sky. Figures in the lower 60 percent of the frame"
+        },
+        {
+          "image": "sabari-a.png",
+          "prompt": "Sabarimala Ayyappa temple, Kerala, at night. A short sacred flight of eighteen wide golden steps, clearly countable, rises to the temple sanctum with a sloping copper roof and a tall golden flagstaff, glowing with oil lamps. One barefoot male pilgrim in a black dhoti and black shawl, with a cloth bundle irumudi on his head and folded hands, stands at the foot of the steps looking up in devotion, seen from behind. Burning camphor, misty dark forest hills, deep blue starry sky, warm golden lamp light. Steps and pilgrim in the lower 60 percent of the frame"
+        },
+        {
+          "image": "sabari-b.png",
+          "prompt": "Sabarimala Ayyappa temple, Kerala, at night. A short sacred flight of eighteen wide golden steps, clearly countable, rises to the temple sanctum with a sloping copper roof and a tall golden flagstaff, glowing with oil lamps. One barefoot male pilgrim in a black dhoti and black shawl, with a cloth bundle irumudi on his head and folded hands, stands at the foot of the steps looking up in devotion, seen from behind. Burning camphor, misty dark forest hills, deep blue starry sky, warm golden lamp light. Steps and pilgrim in the lower 60 percent of the frame"
+        },
+        {
+          "image": "gotra-c.png",
+          "prompt": "Vedic wedding by firelight, seen from the front. At the bottom, a young Indian groom in a cream sherwani and red safa turban and his bride in a red bridal saree with gold jewellery sit side by side at a small havan fire, hands folded, both looking up in wonder. Rising from the havan smoke above them, a huge glowing golden ghostly figure of an ancient rishi with long white beard and matted white hair, rudraksha beads, eyes closed, right palm raised in blessing, and behind him a long line of fading golden ancestor figures receding into the sky, marigold garlands, warm saffron light"
+        },
+        {
+          "image": "gotra-d.png",
+          "prompt": "Vedic wedding by firelight, seen from the front. At the bottom, a young Indian groom in a cream sherwani and red safa turban and his bride in a red bridal saree with gold jewellery sit side by side at a small havan fire, hands folded, both looking up in wonder. Rising from the havan smoke above them, a huge glowing golden ghostly figure of an ancient rishi with long white beard and matted white hair, rudraksha beads, eyes closed, right palm raised in blessing, and behind him a long line of fading golden ancestor figures receding into the sky, marigold garlands, warm saffron light"
+        },
+        {
+          "image": "kutta-c.png",
+          "prompt": "Snowy Himalayan peak at sunrise. A gaunt old ascetic with a grey beard and long matted grey hair tied in a simple topknot, bareheaded with no crown, no jewellery, no armlets, wearing only a rough brown bark-cloth wrap, kneels in the snow and hugs a thin loyal brown street dog tightly to his chest, his face calm and firm, looking up. High above in the sky, the god Indra with a golden crown sits on a shining golden chariot in glowing clouds, reaching out a hand to invite him in, beams of divine light"
+        },
+        {
+          "image": "kutta-d.png",
+          "prompt": "Snowy Himalayan peak at sunrise. A gaunt old ascetic with a grey beard and long matted grey hair tied in a simple topknot, bareheaded with no crown, no jewellery, no armlets, wearing only a rough brown bark-cloth wrap, kneels in the snow and hugs a thin loyal brown street dog tightly to his chest, his face calm and firm, looking up. High above in the sky, the god Indra with a golden crown sits on a shining golden chariot in glowing clouds, reaching out a hand to invite him in, beams of divine light"
+        }
+      ]
+    }
+  ]
+}

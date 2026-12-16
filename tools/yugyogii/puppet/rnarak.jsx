@@ -113,7 +113,7 @@ const scenes = [
     <g>
       <g transform="translate(540 760)"><Cal top="आज" num="?" /></g>
       <Three y={1300} s={0.5} labels />
-      {[0, 1, 2].map((i) => <text key={i} x={240 + i * 300} y={1010} textAnchor="middle" fontFamily="Poppins" fontWeight="800" fontSize="64" fill="#f5c542" stroke="#1d1124" strokeWidth="9" paintOrder="stroke" opacity={k(0.6 + i * 0.6, 1 + i * 0.6)}>{'|'.repeat(Math.min(5, Math.floor((t - 44) * 1.2) + i))}</text>)}
+      {[0, 1, 2].map((i) => <text key={i} x={240 + i * 300} y={1010} textAnchor="middle" fontFamily="Poppins" fontWeight="800" fontSize="64" fill="#f5c542" stroke="#1d1124" strokeWidth="9" paintOrder="stroke" opacity={k(0.6 + i * 0.6, 1 + i * 0.6)}>{'|'.repeat(Math.max(0, Math.min(5, Math.floor((t - 44) * 1.2) + i)))}</text>)}
     </g>
   ),
   // 10 the Gita does not frighten: Krishna, the gates closing
