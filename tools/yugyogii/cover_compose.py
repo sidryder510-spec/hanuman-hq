@@ -43,17 +43,18 @@ f, lines = fit(title)
 lh = int(f.size * 1.28)
 pf = ImageFont.truetype(F + 'NotoSansDevanagari-Bold.ttf', 54)
 pw = d.textlength(pill, font=pf) + 64; ph = 92
-block = len(lines) * lh + 24 + ph
+MG, MH = 16, 44  # mark sits a fixed gap under the pill on every cover
+block = len(lines) * lh + 24 + ph + MG + MH
 y0 = 470 if zone == 'top' else 1470 - block
 for i, l in enumerate(lines):
     d.text((W / 2, y0 + i * lh), l, font=f, fill='#ffffff', anchor='ma', stroke_width=12, stroke_fill='#1a0f24')
 py = y0 + len(lines) * lh + 24
 d.rounded_rectangle(((W - pw) / 2, py, (W + pw) / 2, py + ph), radius=46, fill='#e8731c', outline='#fff3d6', width=4)
 d.text((W / 2, py + ph / 2), pill, font=pf, fill='#ffffff', anchor='mm')
-# small channel mark inside the 1:1 square
+# small channel mark, always just under the pill (inside the 1:1 square)
 mf = ImageFont.truetype(F + 'Poppins-ExtraBold.ttf', 34)
 mark = 'YugYogii'
-mx = (W / 2, 448 if zone == 'bot' else 1478)
+mx = (W / 2, py + ph + MG + MH / 2)
 d.text(mx, mark, font=mf, fill='#ffe7b0', anchor='mm', stroke_width=5, stroke_fill='#1a0f24')
 im.save(out)
 # checks: 3:4 and 1:1 crops side by side with 9:16
