@@ -48,6 +48,19 @@ y 450-760, figures below, all inside the centre 1:1 (y 420-1500). Checked every 
 rishi medal cropped to a bust, narak gates enlarged, Dwarka stones moved up out of the caption band, Sabarimala pilgrim moved off the
 temple. Final check is the workflow's QA sheet with real fonts. Score 8/10.
 
+**5a. Visual Designer, cover upgrade** (Sid 16 Dec 13:02Z: "Upgrade the 7 cover but make it 10"). Bar: each cover must clearly beat
+YouTube's own AI cover for Makardhwaj (rated 7) and our old puppet cover (rated 6). Free tools only: Z-Image Turbo on free CPU runners
+(yugyogii-stills-cpu.yml, 720x1280, 8 steps) plus two free painterly stills; text set by tools/yugyogii/cover_compose.py (Noto
+Devanagari Black title, orange answer pill, YugYogii mark fixed just under the pill on every cover, dark fade only behind the text,
+crop sheet at 9:16, 3:4 and 1:1 for each). Faces, title, pill and mark checked inside the centre 1:1 (y 420-1500) on every cover.
+Redraws and why: Kutta's first art gave Yudhishthira a crown and jewels (wrong: he walks the last stretch as an ascetic), redrawn
+bareheaded in bark cloth hugging the dog with Indra's chariot above; Gotra's first art read as an old man with a young bride,
+redrawn as a young couple at the havan under a giant rishi with ancestors behind; Narak's mark had sat on the walking man's head,
+so the mark moved to one fixed spot under the pill on all 7; Dwarka showed the whole city, not the one house the sea spared
+(Vishnu Purana), so it was redrawn: the new art is one glowing golden palace with the peacock flag, standing alone on its rock while waves break around it; the title sits over the sky and the palace fills the 1:1.
+Scores against the 7 and 6: Gita 9, Narak 9, Manav 9, Sabarimala 9, Gotra 9, Kutta 9, Dwarka 9. Not 10 because the free art
+is drawn at 720x1280 and goes slightly soft at 1080x1920; paid upscalers and models are out under the no-spend rule.
+
 **6. Editor.** Done 16 Dec. yugyogii-puppet rendered all 7 one at a time on free CPU runners, loudnorm -15, QA sheet each, hosted on
 the media branch: dwarka 63.3 s / -15.1 LUFS, gita-akela 69.7 / -15.1, gotra 56.9 / -15.4, kutta-dharma 71.0 / -15.0, narak-dwar
 71.8 / -15.3, manav 56.4 / -15.2, sabarimala 75.0 / -15.0, all 1080x1920 h264+aac. Narak's first run failed on a tally that counted

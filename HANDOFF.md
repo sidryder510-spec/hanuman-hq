@@ -75,7 +75,7 @@ Prompts are private; images are made by Sid.
   19:30 IST slot of Sun 20 - Sat 26 Dec are voiced (Charon), rendered and QA-checked; videos on the media branch as
   `remake-<id>-puppet.mp4` (narak crash fixed in rnarak.jsx, 78ae70e). Sid then asked "Upgrade the 7 cover but make it 10": new covers =
   free Z-Image art (yugyogii-stills-cpu, episode covers-evening-2026-12-20) + question centred via tools/yugyogii/cover_compose.py,
-  saved as teams/yugyogii/episodes/remake-*/cover.jpg (5 of 7 in; gotra and kutta redrawn in stills run 2). Packs in
+  saved as teams/yugyogii/episodes/remake-*/cover.jpg, all 7 done 16 Dec ~22:50 IST (gotra, kutta, dwarka redrawn; YugYogii mark fixed under the pill). Packs in
   episodes/remake-*/PUBLISH_PACK.md; role log ROLE_LOG_evening-remake-2026-12-20.md. Nothing queued. Waiting on Sid: posting OK per
   video. Next after his OK: meta_queue.json + YouTube entries at 19:30+05:30 with cover = raw main URL of cover.jpg, thumbs.json comments.
 - **16 Dec ~17:15 IST (Claude Duet, follow-ask task):** Sid: every video carries a follow/subscribe ask; YugYogii now, AMM and Mira only
