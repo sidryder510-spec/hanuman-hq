@@ -121,3 +121,9 @@ LESSON 2026-12-15 (Hanuman Part 4, 48 h): YT 109 views, IG 177 at 8.5 s avg (abo
 Finding: the four reels of 12-14 Dec (Part 4, Vivah, Part 5, Bhima) got 0 FB Reels plays: they posted as Page videos until PR #9. Today's 07:30 (hanuman-06) is the first on the Reels route; judge FB plays above 0 by about 09:30 and 48 h later.
 Hypothesis: a viewer-life practice question with the date on screen (Ekadashi rice, Sun 20 Dec 07:30) reaches IG 456+ (Part 5) and FB Reels 214+ (pre-Shani baseline); judge 22 Dec at 48 h; under 100 views = direction only. Not scripted yet (made at the 19 Dec huddle; Drik Panchang date check first; rice reason labelled मान्यता).
 Part 2 fix-first: repo cannot show impressions, traffic, restrictions or AI label (Part 2 id not in ai_label_done/thumbs). Sid reads Studio once.
+
+LESSON 2026-12-16 (Hanuman Part 5, 48 h): YT 87, IG 464 (4 shares, 1 save) at 8.0 s watched (~19%), FB 3 plays. Root cause (direction only): "सूर्य को गुरु क्यों बनाया?" names a known figure but gives no side to take; Part 3's contest question pulled YT 1,108. Change: from Part 10, the hook carries a judgment or contest the viewer can answer, and the CTA mirrors it.
+LESSON 2026-12-16 (Bhima length): 94.8 s exceeded FB's 90 s Reel limit, so it dropped off the Reels route and is not a valid E3 long-arm point; keep long-arm parts under 90 s.
+
+## 2026-12-16 — Mahadev
+Hypothesis: FB reach is slot-driven; Makardhwaj (16 Dec 19:30) reaches >=150 FB plays at 48 h and hanuman-07 (17 Dec 07:30) stays under 10. If both hold, 07:30 is dead for FB and the Ekadashi Short (Sun 20 Dec 07:30, event-dated) is the exception test. n=2-3: direction only.
