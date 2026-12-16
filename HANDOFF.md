@@ -52,7 +52,10 @@ what is already scheduled keeps posting.
   posts twice. If you are in charge then and it hasn't happened, check `yt_done.json` and Buffer and finish it (Sid already
   approved the move: "Build direct upload").
 - **Gita Jayanti carousel:** Instagram, **Fri 18 Dec 12:30 IST** (queue entry `gita-jayanti-carousel`). Its caption asks
-  people to comment **GITA** for the guide by DM: once it is live, set up the GITA comment-to-DM on that post.
+  people to follow YugYogii and comment **GITA** for the guide by DM (follow ask added 16 Dec on Sid's "Change it").
+  Sid said "Set it up" (16 Dec) to the GITA comment-to-DM: FavStash, yug.yogii, keywords GITA/गीता, button to the
+  11-shlok PDF in Drive. It can only attach once the post is live; a Claude Duet check asks Sid at 12:35 IST Fri and
+  switches it on from his reply. Full DM text in the IG-links task notes.
 - **Gita Jayanti YouTube Short:** on Sid's pick the same 7 slides also go to YouTube as a 28 s Short, **Fri 18 Dec 12:30 IST**.
   Sid asked for music on 16 Dec: it has an own-made tanpura/bansuri bed with a bell at 0 s.
 - Running tests: Instagram-only caption (from Part 5), 80-120 s vs 42-46 s length (decide 2 Jan), morning vs evening slot.
