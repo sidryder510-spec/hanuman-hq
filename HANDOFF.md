@@ -61,7 +61,8 @@ what is already scheduled keeps posting.
 - Running tests: Instagram-only caption (from Part 5), 80-120 s vs 42-46 s length (decide 2 Jan), morning vs evening slot.
 - **Evening remake test (Sid, 16 Dec: "Start Sun 20 Dec"):** the 19:30 IST slot of **20-26 Dec** carries our own takes on
   the niche's top outlier reels from the daily scout (rules in teams/MAHADEV_YUGYOGII.md; first 4 candidates in
-  teams/yugyogii/research/2026-12-16-evening-remake-test.md). Review Sun 27 Dec. Scripts need Sid's OK by Sat 19 Dec.
+  teams/yugyogii/research/2026-12-16-evening-remake-test.md). Review Sun 27 Dec. All 7 scripts written 16 Dec
+  (episodes/remake-*, ROLE_LOG_evening-remake-2026-12-20.md) and sent to Sid; nothing voiced or queued until his OK (due Sat 19 Dec).
 - Goal: Facebook Stars (500 Page followers held 30 days) — pace bars FB Page 265 by 19 Dec, 390 by 26 Dec, 500 by 29 Dec.
 
 **AMM (Brahma)** — repo `sidryder510-spec/american-money-mechanics` (its own strict `CLAUDE.md`)
@@ -77,6 +78,10 @@ Prompts are private; images are made by Sid.
 
 ## Last sessions
 <!-- Newest first. One entry per session: date/time IST, who (Claude Duet or Claude Code), done, in flight, next, waiting on Sid. -->
+- **16 Dec ~evening IST (Claude Duet, evening remake task):** 7 scripts for the 19:30 IST slot of Sun 20 - Sat 26 Dec written and
+  source-checked (episodes/remake-gita-akela, -gotra, -narak-dwar, -kutta-dharma, -dwarka, -manav, -sabarimala; role log
+  ROLE_LOG_evening-remake-2026-12-20.md). Waiting on Sid: OK on the scripts by Sat 19 Dec. Next after his OK: Charon voice (one request
+  each, after 13:30 IST), new puppet scenes, render, QA, then his posting OK per video before meta_queue/YouTube entries.
 - **16 Dec ~17:15 IST (Claude Duet, follow-ask task):** Sid: every video carries a follow/subscribe ask; YugYogii now, AMM and Mira only
   after the Fri 18 Dec follower check. Done for YugYogii: new FB/IG follow line on the 7 unposted queue entries, YouTube subscribe line in
   the descriptions of 08, Gita-Surya, 09 and on the YouTube first comment of all 7 (scheduled YouTube descriptions not edited). Rule now in

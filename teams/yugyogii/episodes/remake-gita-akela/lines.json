@@ -1,0 +1,79 @@
+{
+ "id": "remake-gita-akela",
+ "title": "जब कोई साथ न दे, तब गीता क्या कहती है?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 88.0,
+ "length_arm": "evening remake test 20-26 Dec (long arm, aim 70-85 s, Facebook Reels cap 90 s; all 7 remakes on the same arm so topic is the only change)",
+ "slot": "2026-12-20T19:30:00+05:30",
+ "remake_of": "Krishna Vani 'When no one supports you in life, remember these 7 things' (4,050x its channel median, 1.35M views; scout 13 Dec)",
+ "lesson_applied": "Evening remake test (Sid 16 Dec: 'Start Sun 20 Dec'): topic taken from a niche outlier from the free scout; own hook about the viewer's life or a hidden fact, own script from sources, own visuals; frame-0 question + second open loop by ~4 s; numbered comment ask; follow pill on screen (not spoken).",
+ "cover_text": [
+  "कोई साथ न दे तो?",
+  "गीता का जवाब"
+ ],
+ "first_comment_question": "गीता जयंती पर बताइए, आप क्या चुनेंगे? 1 मैं ख़ुद उठूँगा 2 कृष्ण पर भरोसा 3 दोनों। नंबर लिखिए 🚩",
+ "sources": "Bhagavad Gita (shlokam.org and holy-bhagavad-gita.org, read 16 Dec 2026): 1.29-30 Arjuna's limbs tremble, Gandiva slips from his hand; 2.9 'na yotsya' (I will not fight); 6.5 'uddhared atmanatmanam natmanam avasadayet, atmaiva hy atmano bandhur atmaiva ripur atmanah' (lift yourself by yourself, do not drag yourself down; the self is its own friend and its own enemy); 9.22 'ananyas cintayanto mam ... yoga-ksemam vahamy aham' (those who think of me alone, I carry what they lack and keep what they have); 18.73 'karisye vacanam tava' (Arjuna: I will do as you say). Gita Jayanti Sun 20 Dec 2026 (prokerala, hindutone, drikpanchang, as in gita-surya). Line 13 is the channel's own lesson. Script NOT yet approved by Sid: sent for his OK 16 Dec; render only after his yes.",
+ "lines": [
+  {
+   "src": "-",
+   "text": "जब कोई साथ न दे, तब क्या करें?"
+  },
+  {
+   "src": "-",
+   "text": "यही सवाल अर्जुन के सामने था, कुरुक्षेत्र के बीचों-बीच।"
+  },
+  {
+   "src": "BG 1.26-28",
+   "text": "सामने उसके अपने खड़े थे: दादा भीष्म, गुरु द्रोण, भाई और मित्र।"
+  },
+  {
+   "src": "BG 1.29-30",
+   "text": "उसका शरीर काँपने लगा, और गांडीव धनुष हाथ से फिसलने लगा।"
+  },
+  {
+   "src": "BG 2.9",
+   "text": "अर्जुन ने साफ़ कह दिया: मैं नहीं लड़ूँगा।"
+  },
+  {
+   "src": "-",
+   "text": "तब श्रीकृष्ण ने उसे दो बातें बताईं, जो आज भी उतनी ही सच हैं।"
+  },
+  {
+   "src": "BG 6.5",
+   "text": "पहली बात, छठा अध्याय, पाँचवाँ श्लोक: उद्धरेदात्मनात्मानं।"
+  },
+  {
+   "src": "BG 6.5",
+   "text": "यानी अपना उद्धार ख़ुद करो, ख़ुद को नीचे मत गिराओ।"
+  },
+  {
+   "src": "BG 6.5",
+   "text": "मनुष्य का सबसे बड़ा मित्र भी वो ख़ुद है, और सबसे बड़ा शत्रु भी वो ख़ुद।"
+  },
+  {
+   "src": "BG 9.22",
+   "text": "दूसरी बात, नौवाँ अध्याय, बाईसवाँ श्लोक: योगक्षेमं वहाम्यहम्।"
+  },
+  {
+   "src": "BG 9.22",
+   "text": "जो पूरे मन से मुझे याद करते हैं, उनकी कमी मैं पूरी करता हूँ, और जो उनके पास है, उसकी रक्षा भी।"
+  },
+  {
+   "src": "BG 18.73",
+   "text": "और वही अर्जुन, जिसका धनुष गिर रहा था, बोला: मैं आपका कहा करूँगा।"
+  },
+  {
+   "src": "-",
+   "text": "हमारी सीख: पहला क़दम आपका, और साथ भगवान का। आप अकेले नहीं हैं।"
+  },
+  {
+   "src": "-",
+   "text": "गीता जयंती पर बताइए: 1 मैं ख़ुद उठूँगा, 2 कृष्ण पर भरोसा, या 3 दोनों?"
+  }
+ ]
+}
