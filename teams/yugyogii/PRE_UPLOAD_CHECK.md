@@ -21,7 +21,8 @@ The whole cover must show on the YouTube channel, the Instagram profile grid (ab
 Every Instagram Reel is also published on the YugYogi Facebook Page, every time. The Instagram API has no share-to-Facebook switch, so tools/yugyogii/meta_post.py posts each meta_queue entry to both Instagram and the Facebook Page in the same run. Never add an entry, flag or edit that skips Facebook. No separate Facebook cover is needed.
 
 ## Step 4: pack for Sid
-Title (Hindi + English keywords), description lead (2 lines), source line, AI line, hashtags (about 3), tags (few, true to the video), Facebook caption, pinned comment, time. Each change says: observed evidence -> change -> source. Nothing is queued until Sid approves.
+Title (Hindi + English keywords), description lead (2 lines), source line, AI line, hashtags (about 3), tags (few, true to the video), Facebook caption, pinned comment, time.
+**Follow / subscribe ask (Sid, 16 Dec 2026):** the pack is not ready until it has the FB follow line, the IG follow line, the YouTube subscribe line (2nd line of the description and on the YouTube first comment) and the on-screen "फ़ॉलो कीजिए" end pill. Wording: teams/MAHADEV_YUGYOGII.md. Each change says: observed evidence -> change -> source. Nothing is queued until Sid approves.
 
 ## Gates for twice daily (deferred; revisit with data)
 10 or more finished and checked episodes in the bank; Ep 1 and Ep 2 at 60%+ viewed; 3+ comments per episode; +2 subs per episode. Run it as a one-week test with two slots and compare per-episode views; stop if they halve.
