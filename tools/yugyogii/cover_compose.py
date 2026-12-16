@@ -1,4 +1,4 @@
-# compose.py <art> <out.png> <zone top|bot> <title> <pill> [shift_px] [zoom]
+# compose.py <art> <out.png> <zone top|bot|mid:Y> <title> <pill> [shift_px] [zoom]
 # shift moves the art down (+) or up (-); zoom enlarges it. The art is clamped to always cover the frame, so no band shows.
 import os, sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -21,6 +21,9 @@ grad = Image.new('L', (1, H))
 for y in range(H):
     if zone == 'top':
         a = 0 if y > 900 else int(200 * min(1, (900 - y) / 420))
+    elif zone.startswith('mid:'):  # text block starting at a given y, for art with faces above and below
+        m0 = int(zone[4:]); m1 = m0 + 360
+        a = int(185 * max(0, min(1, (y - (m0 - 150)) / 130, ((m1 + 150) - y) / 130)))
     else:
         a = 0 if y < 1000 else int(215 * min(1, (y - 1000) / 380))
     grad.putpixel((0, y), a)
@@ -45,7 +48,7 @@ pf = ImageFont.truetype(F + 'NotoSansDevanagari-Bold.ttf', 54)
 pw = d.textlength(pill, font=pf) + 64; ph = 92
 MG, MH = 16, 44  # mark sits a fixed gap under the pill on every cover
 block = len(lines) * lh + 24 + ph + MG + MH
-y0 = 470 if zone == 'top' else 1470 - block
+y0 = 470 if zone == 'top' else int(zone[4:]) if zone.startswith('mid:') else 1470 - block
 for i, l in enumerate(lines):
     d.text((W / 2, y0 + i * lh), l, font=f, fill='#ffffff', anchor='ma', stroke_width=12, stroke_fill='#1a0f24')
 py = y0 + len(lines) * lh + 24
