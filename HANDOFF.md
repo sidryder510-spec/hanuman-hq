@@ -53,6 +53,8 @@ what is already scheduled keeps posting.
   approved the move: "Build direct upload").
 - **Gita Jayanti carousel:** Instagram, **Fri 18 Dec 12:30 IST** (queue entry `gita-jayanti-carousel`). Its caption asks
   people to comment **GITA** for the guide by DM: once it is live, set up the GITA comment-to-DM on that post.
+- **Gita Jayanti YouTube Short:** on Sid's pick the same 7 slides also go to YouTube as a 28 s Short, **Fri 18 Dec 12:30 IST**.
+  Sid asked for music on 16 Dec: it has an own-made tanpura/bansuri bed with a bell at 0 s.
 - Running tests: Instagram-only caption (from Part 5), 80-120 s vs 42-46 s length (decide 2 Jan), morning vs evening slot.
 - Goal: Facebook Stars (500 Page followers held 30 days) — pace bars FB Page 265 by 19 Dec, 390 by 26 Dec, 500 by 29 Dec.
 
@@ -61,12 +63,20 @@ what is already scheduled keeps posting.
   `youtube-upload.yml`; first comments by `youtube-comments.yml`.
 - **Instagram:** 9 Shorts mirrored via Buffer, 06:00 IST **16-24 Dec** (no Facebook for AMM). First comments by
   `instagram-comments.yml` at 06:15 and 08:45 IST; first live run Wed 16 Dec 06:15 IST — check it posted.
+- **AMM cutter (approved, not built):** Sid said "Build it after Friday" to a cutter that makes Shorts from each long
+  video. Start after the Fri 18 Dec follower check; each Short still needs his posting OK.
 
 **Mira Noir (Vishnu)** — paused for new work; reels already scheduled (15, 17, 19 Dec, 2 PM IST) post as set.
 Prompts are private; images are made by Sid.
 
 ## Last sessions
 <!-- Newest first. One entry per session: date/time IST, who (Claude Duet or Claude Code), done, in flight, next, waiting on Sid. -->
+- **16 Dec 2026, ~08:05 IST, Claude Duet:** Sindoor Short went out on time on all three (YouTube 07:30, IG/FB 07:32,
+  AI label 07:42); posting watch routine ended after 4 on-time slots. Gita Jayanti: on Sid's pick the same 7 slides also go
+  to YouTube as a 28 s Short on Fri 18 Dec 12:30 IST, and on 16 Dec Sid asked for music, so it now has an own-made
+  tanpura/bansuri bed with a bell at 0 s. Sid approved ("Build it after Friday") the AMM cutter that makes Shorts from each
+  long video, to start after the Fri 18 Dec follower check; each Short still needs his posting OK. Next: 16 Dec 19:30 slot,
+  Buffer leftovers ~14:00, FB plays check.
 - **15 Dec 2026, ~20:30 IST, Claude Duet:** wrote this file and linked it from `AGENTS.md`. Today: YugYogii direct YouTube
   upload merged and live; FB Reel retry/alert live; Meta app published by Sid. Next: check 16 Dec 07:30 and 19:30 slots
   (YouTube public on time, FB Reel plays above 1-2), AMM IG first comment at 06:15, Buffer leftovers at ~14:00.
