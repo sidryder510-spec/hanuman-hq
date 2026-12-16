@@ -39,7 +39,7 @@
     ],
     [
      "2026-12-16",
-     5
+     6
     ]
    ],
    "page_video_views": [
@@ -69,7 +69,7 @@
     ],
     [
      "2026-12-16",
-     42
+     43
     ]
    ],
    "page_follows": [
@@ -143,19 +143,19 @@
      "blue_reels_play_count": [
       [
        "",
-       0
+       15
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       0
+       15
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       0
+       881
       ]
      ],
      "post_video_followers": [
@@ -195,7 +195,7 @@
      "post_video_avg_time_watched": [
       [
        "",
-       4004
+       4049
       ]
      ],
      "post_video_followers": [
@@ -545,11 +545,11 @@
    "username": "yug.yogii"
   },
   "last_7d": {
-   "reach": 3391,
-   "views": 3982,
-   "accounts_engaged": 208,
-   "total_interactions": 265,
-   "likes": 205,
+   "reach": 3515,
+   "views": 4070,
+   "accounts_engaged": 214,
+   "total_interactions": 272,
+   "likes": 211,
    "comments": 10,
    "shares": 24,
    "saves": 19,
@@ -562,7 +562,7 @@
     "id": "18344026348275768",
     "caption": "अगली बार मंदिर जाएँ, तो ये कथा याद रखिए 🚩 हनुमान जी के सिंदूर के पीछे सीता जी का",
     "comments_count": 1,
-    "like_count": 4,
+    "like_count": 7,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/Dg_e4EsC-Tm/",
@@ -571,13 +571,13 @@
      "views": [
       [
        "",
-       65
+       109
       ]
      ],
      "reach": [
       [
        "",
-       0
+       82
       ]
      ],
      "saved": [
@@ -595,19 +595,19 @@
      "total_interactions": [
       [
        "",
-       5
+       8
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       0
+       5776
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       0
+       467870
       ]
      ]
     }
@@ -631,7 +631,7 @@
      "reach": [
       [
        "",
-       152
+       153
       ]
      ],
      "saved": [
@@ -655,13 +655,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       6932
+       6854
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1053786
+       1055625
       ]
      ]
     }
