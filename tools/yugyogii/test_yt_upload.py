@@ -104,3 +104,16 @@ assert len(sessions(calls)) == 3 and "dup" not in done and "e0" in done
 calls, done, _ = run([entry("old", -1)], done={"old": "VOLD"})
 assert any("/youtube/v3/videos" in c[1] and c[0] == "GET" for c in calls)
 print("yt_upload tests passed")
+
+
+def test_bad_entry_skipped():
+    m = load(False)
+    t = dt.datetime(2026, 12, 16, 8, 0, tzinfo=dt.timezone.utc)
+    ok = {"id": "ok", "at": "2026-12-17T07:30:00+05:30", "video": "v", "title": "T", "yt_description": "d AI"}
+    bad = {"id": "bad", "at": "2026-12-16T19:30:00+05:30", "video": "v", "title": "T2", "yt_description": "no label"}
+    ids = [e["id"] for e, _, _ in m.plan([bad, ok], {}, t)]
+    assert ids == ["ok"], ids
+
+
+test_bad_entry_skipped()
+print("bad-entry test passed")

@@ -75,6 +75,12 @@ def plan(q, done, t):
         at = dt.datetime.fromisoformat(e["at"]).astimezone(dt.timezone.utc)
         if at - t > WINDOW:
             continue
+        try:  # one bad entry must not stop the others (16 Dec: Gita carousel blocked every later Short)
+            body(e, "schedule", at)
+        except AssertionError as err:
+            log(f"skip {e['id']}: {err}; fix the queue entry")
+            print(f"::warning::yt_upload skipped {e['id']}: {err}")
+            continue
         if at - t >= MIN_LEAD:
             out.append((e, "schedule", at))
         elif t - at <= LATE_OK:
