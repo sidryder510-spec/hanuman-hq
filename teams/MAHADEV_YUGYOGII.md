@@ -32,6 +32,21 @@ Found by the stand-out task (log: teams/yugyogii/ROLE_LOG_stand-out-2026-12-14.m
 6. **Source honesty:** a folk story says "लोक कथा" or "मान्यता" on screen; no boon or result is promised to viewers.
 7. Emoji: one 🚩 in a caption's first line and one 🙏 on the follow line, no more.
 
+## Follow / subscribe ask on every video (Sid, 16 Dec 2026: "Do this for all videos across all channel where we must have a CTA for likes share subscribe or follow"; YugYogii now)
+One ask per video, fitted to each platform. It is separate from the numbered comment question (stand-out rule 3), which stays.
+- **Facebook caption, last line:** `रोज़ सुबह और शाम एक नई अनसुनी कथा। एक भी न छूटे, Page फ़ॉलो कीजिए 🙏` (non-Hanuman videos: `एक नई कथा`).
+- **Instagram caption (`ig_caption`), last line:** the same line ending `YugYogii को फ़ॉलो कीजिए 🙏` ("Page" is a Facebook word).
+- **YouTube description:** the same line ending `चैनल सब्सक्राइब कीजिए 🔔` as the **second line** (right after the story lead, above Source/AI lines).
+- **YouTube first comment (`thumbs.json`):** the numbered question, then the subscribe line on a new line. This also covers Shorts
+  already scheduled on YouTube, because a first comment is a new post, not an edit.
+- **On screen:** every video ends with the `फ़ॉलो कीजिए` pill at the mantra/closing beat + 0.8 s, held to the end, inside the centre 1:1
+  (in the scene jsx: `pills: [[<mantra>, L[k]], ['फ़ॉलो कीजिए', L[k] + 0.8]]`). Visual only: no spoken words, so the 42-46 s length and the
+  Charon voice take stay as they are (Sid, 12 Dec).
+- Change the wording only if the timing claim stops being true (2 videos a day): then drop "रोज़ सुबह और शाम".
+- **Publisher gate:** no pack goes to Sid without all four (FB line, IG line, YT description line, YT first-comment line) and the end pill.
+- **Analyst:** judge on FB follows per 1,000 plays (`post_video_followers`), IG follows, YT `subscribersGained` per video, against the
+  reels before 16 Dec. AMM and Mira Noir get the same rule after the Fri 18 Dec follower check (Sid, 16 Dec), not before.
+
 ## Sid's rules (change only with Sid's yes)
 - Structure: hook question(s) → build → curiosity cut → final punch.
 - Topics tied to Hindu calendar days and festivals, or current trends that fit the channel. Facts must be accurate and respectful; cite the scripture or source; never invent shlokas or stories.
