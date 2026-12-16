@@ -47,6 +47,19 @@ One ask per video, fitted to each platform. It is separate from the numbered com
 - **Analyst:** judge on FB follows per 1,000 plays (`post_video_followers`), IG follows, YT `subscribersGained` per video, against the
   reels before 16 Dec. AMM and Mira Noir get the same rule after the Fri 18 Dec follower check (Sid, 16 Dec), not before.
 
+## Evening slot test: our own takes on the niche's best reels (Sid, 16 Dec 2026: "Start Sun 20 Dec")
+Why: evening reels 15-16 Dec got 120-177 IG views vs 405-1,285 in the morning; Shani Margi (a proven topic) is our best reel.
+Runs **Sun 20 Dec to Sat 26 Dec, 19:30 IST** (7 reels), after the approved Hanuman parts 8 and 9 (18-19 Dec). Review **Sun 27 Dec**.
+1. **Pick by outlier, not size:** a Hindi devotional reel or Short that beat its own channel's median many times over, from the daily free
+   scout (`data/scout/YYYY-MM-DD.md`, yugyogii section). Prefer the winning kinds: a practice question about the viewer's own life, a hidden
+   fact, a temple mystery or rule. Skip greetings, darshan clips and personality/baba clips.
+2. **Same topic, completely our own:** new hook about the viewer's life, own script from sources, own visuals, Gemini Charon voice. Never
+   their footage, audio, text or thumbnail. Same topic packaged the same way does not transfer by itself (Animo 664K vs our 1.3K).
+3. **Source honesty holds:** a legend or folk belief says "मान्यता" / "लोक कथा"; no archaeology or scientific claim we can't source.
+4. **Judge** on IG saves + shares and follows per 1,000 views, FB follows per 1,000 plays, YT subs gained, against the evening reels of
+   12-19 Dec. Hanuman stays in the morning slot where it fits; numbered "भाग N" story questions are not used.
+5. Every reel still gets Sid's OK before it is queued. First candidates (scout 16 Dec): teams/yugyogii/research/2026-12-16-evening-remake-test.md.
+
 ## Sid's rules (change only with Sid's yes)
 - Structure: hook question(s) → build → curiosity cut → final punch.
 - Topics tied to Hindu calendar days and festivals, or current trends that fit the channel. Facts must be accurate and respectful; cite the scripture or source; never invent shlokas or stories.
