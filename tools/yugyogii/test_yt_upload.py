@@ -117,3 +117,20 @@ def test_bad_entry_skipped():
 
 test_bad_entry_skipped()
 print("bad-entry test passed")
+
+
+def test_not_ai_entry():
+    m = load(False)
+    at = dt.datetime(2026, 12, 18, 7, 0, tzinfo=dt.timezone.utc)
+    e = {"id": "g", "at": "2026-12-18T12:30:00+05:30", "video": "v", "title": "T", "yt_description": "plain", "ai": False}
+    b = m.body(e, "schedule", at)
+    assert b["status"]["containsSyntheticMedia"] is False, b
+    e2 = dict(e); e2.pop("ai")
+    try:
+        m.body(e2, "schedule", at); raise SystemExit("AI line check missing")
+    except AssertionError:
+        pass
+
+
+test_not_ai_entry()
+print("not-ai test passed")

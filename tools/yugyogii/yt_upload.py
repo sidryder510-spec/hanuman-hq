@@ -95,8 +95,10 @@ def body(e, mode, at):
     desc = e["yt_description"].strip()
     assert 0 < len(title) <= 100 and "<" not in title and ">" not in title, f"bad title for {e['id']}"
     assert len(desc.encode()) <= 5000 and "<" not in desc and ">" not in desc, f"bad description for {e['id']}"
-    assert "AI" in desc, f"{e['id']}: description must carry the AI line"
-    st = {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True,
+    ai = e.get("ai", True) is not False  # "ai": false only for a video with no AI visuals or voice (Sid decides)
+    if ai:
+        assert "AI" in desc, f"{e['id']}: description must carry the AI line"
+    st = {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": ai,
           "embeddable": True, "license": "youtube", "publicStatsViewable": True}
     if mode == "schedule":
         st.update(privacyStatus="private", publishAt=at.strftime("%Y-%m-%dT%H:%M:%S.000Z"))
@@ -224,7 +226,7 @@ def main():
             continue
         n += 1
         done[e["id"]] = vid
-        if st.get("containsSyntheticMedia") is True and vid not in ai_done:
+        if vid not in ai_done:  # labelled here (or "ai": false), so ai_label.py leaves it alone
             ai_done.append(vid)
         save(DONE, done)
         save(AI_DONE, ai_done)
