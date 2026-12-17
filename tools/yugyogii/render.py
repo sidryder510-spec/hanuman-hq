@@ -367,11 +367,50 @@ def main():
     work = a.work or tempfile.mkdtemp(prefix="yy_")
     os.makedirs(work, exist_ok=True); os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
     voice, rate = ep.get("voice", "hi-IN-MadhurNeural"), ep.get("rate", "+0%")
+    max_dur = min(float(ep.get("max_s", MAX_DUR)), 180.0)
 
-    # 1. voice, line by line, at one rate
+    # 1. voice: a finished Gemini Charon recording (voice_audio + voice_timing), or edge-tts line by line at one rate
+    if ep.get("voice_audio"):
+        lines, med, total, tts = charon_lines(ep, a.episode_dir)
+        voice, rate = "gemini-charon", "recorded"
+    else:
+        lines, med, total = tts_lines(ep, work, voice, rate, a.fake_tts, max_dur)
+        tts = "fake" if a.fake_tts else "edge-tts"
+    if total > max_dur:
+        sys.exit(f"too long: {total:.1f} s > {max_dur} s")
+
+    _render(ep, a, work, lines, med, total, tts, voice, rate)
+
+
+def charon_lines(ep, ep_dir):
+    """Lines from a recorded Charon take: audio sliced at timing.json's line bounds (pace already evened by the voice
+    step's even_pace.py, TOL 12 % on lines of 8+ words), word times spread over each line's voiced span by letters."""
+    full = decode(os.path.normpath(os.path.join(ep_dir, ep["voice_audio"])))
+    tm = json.load(open(os.path.normpath(os.path.join(ep_dir, ep["voice_timing"])), encoding="utf-8"))
+    if len(tm["lines"]) != len(ep["lines"]):
+        sys.exit(f"timing has {len(tm['lines'])} lines, episode has {len(ep['lines'])}")
+    med, lines = tm.get("median_wps") or statistics.median(l["wps"] for l in tm["lines"]), []
+    for ln, tl in zip(ep["lines"], tm["lines"]):
+        st, en = float(tl["start"]), float(tl["end"])
+        audio = full[int(st * SR):int(en * SR)]
+        env = np.flatnonzero(np.abs(audio) > 0.02)
+        a0, b0 = (env[0] / SR, env[-1] / SR) if len(env) else (0.0, en - st)
+        toks = ln["text"].split(); tot = sum(max(letters(x), 1) for x in toks); t, words = st + a0, []
+        for x in toks:
+            d = (b0 - a0) * max(letters(x), 1) / tot
+            words.append({"text": x, "start": t, "end": t + d}); t += d
+        wps = float(tl["wps"])
+        lines.append({"id": ln["id"], "text": ln["text"], "start": round(st, 3), "end": round(en, 3), "audio": audio,
+                      "words": words, "wps": wps, "cps": 0.0, "speed_dev": round(wps / med - 1, 4),
+                      "short": int(tl.get("words", len(toks))) < 8})
+    total = round(max(len(full) / SR, lines[-1]["end"]) + 0.3, 3)
+    return lines, med, total, "gemini-charon"
+
+
+def tts_lines(ep, work, voice, rate, fake, max_dur):
     lines, t = [], 0.0
     for ln in ep["lines"]:
-        audio, words = tts_line(ln["text"], voice, rate, ln.get("pitch", ep.get("pitch", "+0Hz")), work, a.fake_tts)
+        audio, words = tts_line(ln["text"], voice, rate, ln.get("pitch", ep.get("pitch", "+0Hz")), work, fake)
         start = t
         t = start + words[-1]["end"] + ln.get("pause", 0.25)
         lines.append({"id": ln["id"], "text": ln["text"], "start": round(start, 3), "end": round(t, 3), "audio": audio,
@@ -382,9 +421,12 @@ def main():
     if bad:
         sys.exit(f"STEADY-RATE FAIL: lines {bad} are more than {SPEED_TOL:.0%} faster than the median {med:.2f} words/s")
     total = round(t + 0.6, 3)
-    if total > MAX_DUR:
-        sys.exit(f"too long: {total:.1f} s > {MAX_DUR} s (trim the script, or raise the episode-wide 'rate': one rate for every line)")
+    if total > max_dur:
+        sys.exit(f"too long: {total:.1f} s > {max_dur} s (trim the script, or raise the episode-wide 'rate': one rate for every line)")
+    return lines, med, total
 
+
+def _render(ep, a, work, lines, med, total, tts, voice, rate):
     # 2. shots: split each line on word starts, as evenly as possible
     shots, depth = [], Depth(a.depth_model)
     for ln, src in zip(lines, ep["lines"]):
@@ -483,8 +525,8 @@ def main():
     if enc.wait():
         sys.exit("ffmpeg encode failed")
 
-    report = {"episode": ep.get("id"), "out": a.out, "duration_s": total, "tts": "fake" if a.fake_tts else "edge-tts",
-              "voice": voice, "rate": rate, "speed_median_wps": med, "speed_tol": SPEED_TOL, "depth": "onnx" if a.depth_model else "fallback",
+    report = {"episode": ep.get("id"), "out": a.out, "duration_s": total, "tts": tts,
+              "voice": voice, "rate": rate, "speed_median_wps": med, "speed_tol": 0.12 if tts == "gemini-charon" else SPEED_TOL, "depth": "onnx" if a.depth_model else "fallback",
               "lines": [{k: v for k, v in ln.items() if k != "audio"} for ln in lines],
               "shots": [{"image": s["sd"].get("image"), "fx_text": s["sd"].get("fx_text"), "line": s["line"],
                          "t0": round(s["t0"], 3), "t1": round(s["t1"], 3)} for s in shots],
