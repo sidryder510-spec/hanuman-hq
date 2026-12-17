@@ -134,3 +134,59 @@ def test_not_ai_entry():
 
 test_not_ai_entry()
 print("not-ai test passed")
+
+
+def test_hold():
+    """yt_hold (Sid, 17 Dec): a held entry is never uploaded, a held scheduled upload is made private without publishAt,
+    a held public video is left alone, nothing is deleted, and no lock alarm is raised for a held video."""
+    states = {"VSCH": {"privacyStatus": "private", "publishAt": "2026-12-18T14:00:00Z", "embeddable": True,
+                       "license": "youtube", "publicStatsViewable": True, "selfDeclaredMadeForKids": False,
+                       "containsSyntheticMedia": True},
+              "VPUB": {"privacyStatus": "public", "containsSyntheticMedia": True}}
+    calls, puts = [], []
+    base = fake_api(calls)
+
+    def urlopen(req, timeout=0):
+        url = req if isinstance(req, str) else req.full_url
+        if "/youtube/v3/videos?part=status" in url and not isinstance(req, str) and req.get_method() == "PUT":
+            b = json.loads(req.data)
+            puts.append(b)
+            states[b["id"]] = b["status"]
+            return R(json.dumps({"id": b["id"], "status": b["status"]}).encode())
+        if "/youtube/v3/videos?part=status&id=" in url:
+            calls.append(("GET", url.split("?")[0], None))
+            return R(json.dumps({"items": [{"id": i, "status": states.get(i, {"privacyStatus": "private"})}
+                                           for i in url.split("id=")[1].split(",")]}).encode())
+        return base(req, timeout)
+
+    def go(entries, done, write=True):
+        d = tempfile.mkdtemp()
+        os.makedirs(f"{d}/teams/yugyogii")
+        json.dump(entries[:-1], open(f"{d}/teams/yugyogii/meta_queue.json", "w"))
+        json.dump(entries[-1:], open(f"{d}/teams/yugyogii/yt_queue.json", "w"))
+        json.dump(done, open(f"{d}/teams/yugyogii/yt_done.json", "w"))
+        json.dump([], open(f"{d}/teams/yugyogii/ai_label_done.json", "w"))
+        cwd = os.getcwd()
+        os.chdir(d)
+        urllib.request.urlopen = urlopen
+        try:
+            load(write).main()
+        finally:
+            os.chdir(cwd)
+        return json.load(open(f"{d}/teams/yugyogii/yt_done.json"))
+
+    es = [entry("sch", 20, yt_hold="fails fix 2"), entry("pub", -2, yt_hold="x"), entry("new", 10, yt_hold="x"),
+          entry("past", -3), entry("remake", 12)]
+    done = go(es, {"sch": "VSCH", "pub": "VPUB", "past": "VPUB"})
+    assert puts == [{"id": "VSCH", "status": {"embeddable": True, "license": "youtube", "publicStatsViewable": True,
+                                              "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True,
+                                              "privacyStatus": "private"}}], puts
+    assert "new" not in done and "remake" in done, done  # held never uploads; yt_queue.json entries do
+    assert len(sessions(calls)) == 1 and not any(c[0] == "DELETE" for c in calls)
+    puts.clear()
+    go(es, {"sch": "VSCH", "pub": "VPUB", "past": "VPUB", "remake": "VR"})
+    assert puts == [], puts  # second run: already unscheduled, nothing changes
+
+
+test_hold()
+print("hold test passed")

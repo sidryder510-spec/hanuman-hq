@@ -13,7 +13,7 @@ on:
         default: false
   push:
     branches: [main, "claude/**"]
-    paths: ["teams/yugyogii/meta_queue.json", "tools/yugyogii/yt_upload.py", ".github/workflows/yugyogii-youtube.yml"]
+    paths: ["teams/yugyogii/meta_queue.json", "teams/yugyogii/yt_queue.json", "tools/yugyogii/yt_upload.py", ".github/workflows/yugyogii-youtube.yml"]
   schedule:
     - cron: "41 */4 * * *"  # backup; the slot keeper also starts it at every slot
 
