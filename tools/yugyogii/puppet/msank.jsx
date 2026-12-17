@@ -299,7 +299,7 @@ const scenes = [
   ({t, k}) => (
     <g>
       {[-1, 0, 1].map((i) => <g key={i} transform={`translate(${540 + i * 170} 1060) scale(1.2)`} opacity={k(0.2 + 0.3 * (i + 1), 0.6 + 0.3 * (i + 1))}><Modak /></g>)}
-      <g transform="translate(540 1300)" opacity={k(1.4, 2)}><rect x="-110" y="-50" width="220" height="100" rx="20" fill="#f4f1e8" /><Lbl x={0} y={14} text="नमक" s={0.9} c="#2b1a10" /><g transform="translate(110 -50)"><Cross /></g></g>
+      <g transform="translate(540 1230)" opacity={k(1.4, 2)}><rect x="-110" y="-50" width="220" height="100" rx="20" fill="#f4f1e8" /><text x={0} y={16} textAnchor="middle" fontFamily="Poppins" fontWeight="800" fontSize={50} fill="#2b1a10">नमक</text><g transform="translate(110 -50)"><Cross /></g></g>
     </g>
   ),
   // 10 check your city's moonrise
