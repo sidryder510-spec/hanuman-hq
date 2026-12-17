@@ -1,1 +1,1 @@
-realistic dog story first full render
+realistic dog story full render (retry after the job timeout was raised)
