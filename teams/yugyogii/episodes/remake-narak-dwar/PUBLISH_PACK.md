@@ -1,4 +1,4 @@
-# नरक के तीन दरवाज़े कौन-से हैं? — posting pack (evening remake). NOT QUEUED: waits for Sid's posting OK on the video.
+# नरक के तीन दरवाज़े कौन-से हैं? — posting pack (evening remake). QUEUED 17 Dec 08:05 IST on Sid's "Queue all 7"; cover = episode cover.jpg on main.
 Slot: Tue 22 Dec 2026, 19:30 IST (2026-12-22T19:30:00+05:30). YouTube Short + IG Reel (cross-posted to FB).
 Comp: tools/yugyogii/puppet/rnarak.jsx. Voice: Gemini Charon. Topic from: 'नरक जाने वाले मनुष्य के 7 लक्षण' (1,021x its channel median, 1.87M views; scout 16 Dec)
 Video: https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/remake-narak-dwar-puppet.mp4

@@ -1,4 +1,4 @@
-# शादी से पहले गोत्र क्यों पूछा जाता है? — posting pack (evening remake). NOT QUEUED: waits for Sid's posting OK on the video.
+# शादी से पहले गोत्र क्यों पूछा जाता है? — posting pack (evening remake). QUEUED 17 Dec 08:05 IST on Sid's "Queue all 7"; cover = episode cover.jpg on main.
 Slot: Mon 21 Dec 2026, 19:30 IST (2026-12-21T19:30:00+05:30). YouTube Short + IG Reel (cross-posted to FB).
 Comp: tools/yugyogii/puppet/rgotra.jsx. Voice: Gemini Charon. Topic from: Devkinandan Thakur ji 'विवाह से पहले गोत्र जानना क्यों आवश्यक है?' (2,073x its channel median, 1.38M views; scouts 12-16 Dec)
 Video: https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/remake-gotra-puppet.mp4

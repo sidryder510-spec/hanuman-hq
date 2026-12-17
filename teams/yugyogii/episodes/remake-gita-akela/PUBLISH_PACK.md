@@ -1,4 +1,4 @@
-# जब कोई साथ न दे, तब गीता क्या कहती है? — posting pack (evening remake). NOT QUEUED: waits for Sid's posting OK on the video.
+# जब कोई साथ न दे, तब गीता क्या कहती है? — posting pack (evening remake). QUEUED 17 Dec 08:05 IST on Sid's "Queue all 7"; cover = episode cover.jpg on main.
 Slot: Sun 20 Dec 2026, 19:30 IST (2026-12-20T19:30:00+05:30). YouTube Short + IG Reel (cross-posted to FB).
 Comp: tools/yugyogii/puppet/rgita.jsx. Voice: Gemini Charon. Topic from: Krishna Vani 'When no one supports you in life, remember these 7 things' (4,050x its channel median, 1.35M views; scout 13 Dec)
 Video: https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/remake-gita-akela-puppet.mp4

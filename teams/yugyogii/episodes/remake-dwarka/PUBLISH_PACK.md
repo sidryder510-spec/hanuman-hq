@@ -1,4 +1,4 @@
-# समुद्र ने द्वारका का कौन-सा घर नहीं डुबोया? — posting pack (evening remake). NOT QUEUED: waits for Sid's posting OK on the video.
+# समुद्र ने द्वारका का कौन-सा घर नहीं डुबोया? — posting pack (evening remake). QUEUED 17 Dec 08:05 IST on Sid's "Queue all 7"; cover = episode cover.jpg on main.
 Slot: Thu 24 Dec 2026, 19:30 IST (2026-12-24T19:30:00+05:30). YouTube Short + IG Reel (cross-posted to FB).
 Comp: tools/yugyogii/puppet/rdwarka.jsx. Voice: Gemini Charon. Topic from: 'समुद्र में डूबी द्वारका का रहस्यमयी दरवाजा' (2,978x its channel median, 2.8M views; scouts 14 and 16 Dec)
 Video: https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/remake-dwarka-puppet.mp4

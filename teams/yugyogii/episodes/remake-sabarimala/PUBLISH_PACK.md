@@ -1,4 +1,4 @@
-# सबरीमाला की 18 सीढ़ियाँ, हर कोई क्यों नहीं चढ़ सकता? — posting pack (evening remake). NOT QUEUED: waits for Sid's posting OK on the video.
+# सबरीमाला की 18 सीढ़ियाँ, हर कोई क्यों नहीं चढ़ सकता? — posting pack (evening remake). QUEUED 17 Dec 08:05 IST on Sid's "Queue all 7"; cover = episode cover.jpg on main.
 Slot: Sat 26 Dec 2026, 19:30 IST (2026-12-26T19:30:00+05:30). YouTube Short + IG Reel (cross-posted to FB).
 Comp: tools/yugyogii/puppet/rsabari.jsx. Voice: Gemini Charon. Topic from: 'सबरीमाला मंदिर की 18 सीढ़ियाँ हर भक्त क्यों नहीं चढ़ सकता?' (1,556x its channel median, 2.3M views; scouts 12-16 Dec)
 Video: https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/remake-sabarimala-puppet.mp4
