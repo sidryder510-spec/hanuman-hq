@@ -26,7 +26,8 @@ YouTube-only pull and redo (Sid, 17 Dec 2026: "if the already scheduled videos o
 cancel the scheduled upload ... redo the yt videos with the new rules"):
 - "yt_hold": "<reason>" on a queue entry keeps it off YouTube. Not uploaded yet: never uploaded. Already uploaded and still
   private with a publishAt: the schedule is cancelled (videos.update: stays private, publishAt removed), so it never goes
-  public. An already public video is left alone. Nothing is ever deleted here; deleting waits for Sid's yes.
+  public (publishAt sent null; if YouTube keeps it, moved a year ahead and left private). An already public video is
+  left alone. Nothing is ever deleted here; deleting waits for Sid's yes.
   Instagram/Facebook ignore yt_hold (meta_post.py), so those posts go out as queued.
 - teams/yugyogii/yt_queue.json: YouTube-only entries (same fields as meta_queue.json; remakes under growth fixes 1-4),
   added only after Sid's posting OK. meta_post.py never reads it."""
@@ -201,29 +202,52 @@ def lock_check(H, q, done, t):
                   "API project needs YouTube's audit; until then post it from YouTube Studio.")
 
 
-def unschedule(H, q, done):
-    """Cancel the YouTube schedule of uploaded entries marked yt_hold: private, no publishAt. Never deletes."""
+PARKED_AFTER = dt.timedelta(days=300)  # a publishAt this far out is our own "parked" mark, not a real slot
+
+
+def unschedule(H, q, done, t=None):
+    """Cancel the YouTube schedule of uploaded entries marked yt_hold, so they never go public. Never deletes.
+    First try: privacyStatus private with publishAt null. YouTube keeps publishAt when the field is left out (seen live
+    17 Dec 2026), and if it keeps it even when sent null, the video is parked instead: still private, publishAt moved a
+    year ahead, so nobody sees it and deleting it (Sid's yes) or re-dating it stays open."""
+    t = t or now()
     held = {done[e["id"]]: e for e in q if e.get("yt_hold") and e["id"] in done}
     if not held:
         return
     for v in call(f"{API}/videos?part=status&id={','.join(list(held)[:50])}", headers=H).get("items", []):
         e, st = held[v["id"]], v["status"]
+        pa = st.get("publishAt")
         if st.get("privacyStatus") == "public":
             log(f"hold {e['id']}: {v['id']} is already public; left alone (needs Sid)")
             continue
-        if st.get("privacyStatus") != "private" or not st.get("publishAt"):
-            log(f"hold {e['id']}: {v['id']} already unscheduled ({st.get('privacyStatus')})")
+        if st.get("privacyStatus") != "private" or not pa or \
+                dt.datetime.fromisoformat(pa.replace("Z", "+00:00")) - t > PARKED_AFTER:
+            log(f"hold {e['id']}: {v['id']} already off the schedule ({st.get('privacyStatus')}, publishAt {pa})")
             continue
         keep = {k: st[k] for k in ("embeddable", "license", "publicStatsViewable", "selfDeclaredMadeForKids",
                                    "containsSyntheticMedia") if k in st}
         keep["privacyStatus"] = "private"
         if not WRITE:
-            log(f"would unschedule {e['id']}: {v['id']} (was publishAt {st['publishAt']})")
+            log(f"would unschedule {e['id']}: {v['id']} (was publishAt {pa})")
             continue
-        out = call(f"{API}/videos?part=status", data=json.dumps({"id": v["id"], "status": keep}).encode(),
-                   method="PUT", headers={**H, "Content-Type": "application/json"})["status"]
-        assert out.get("privacyStatus") == "private" and not out.get("publishAt"), out
-        log(f"UNSCHEDULED {e['id']}: {v['id']} stays private (was publishAt {st['publishAt']}); reason: {e['yt_hold']}")
+        try:
+            out = call(f"{API}/videos?part=status", data=json.dumps({"id": v["id"], "status": {**keep, "publishAt": None}}).encode(),
+                       method="PUT", headers={**H, "Content-Type": "application/json"})["status"]
+            if out.get("publishAt"):
+                park = (t + dt.timedelta(days=365)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+                out = call(f"{API}/videos?part=status", data=json.dumps({"id": v["id"], "status": {**keep, "publishAt": park}}).encode(),
+                           method="PUT", headers={**H, "Content-Type": "application/json"})["status"]
+        except RuntimeError as err:
+            log(f"UNSCHEDULE FAILED {e['id']}: {v['id']}: {err}")
+            print(f"::error::could not unschedule {e['id']} ({v['id']}); it may still publish at {pa}")
+            continue
+        if out.get("privacyStatus") == "private" and (not out.get("publishAt") or out["publishAt"] != pa and
+                                                       dt.datetime.fromisoformat(out["publishAt"].replace("Z", "+00:00")) - t > PARKED_AFTER):
+            log(f"UNSCHEDULED {e['id']}: {v['id']} private, publishAt {out.get('publishAt') or 'removed'} (was {pa}); "
+                f"reason: {e['yt_hold']}")
+        else:
+            log(f"UNSCHEDULE FAILED {e['id']}: {v['id']} came back {out}")
+            print(f"::error::could not unschedule {e['id']} ({v['id']}); it may still publish at {pa}")
 
 
 def main():
