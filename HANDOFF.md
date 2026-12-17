@@ -71,6 +71,9 @@ Prompts are private; images are made by Sid.
 
 ## Last sessions
 <!-- Newest first. One entry per session: date/time IST, who (Claude Duet or Claude Code), done, in flight, next, waiting on Sid. -->
+- **17 Dec ~12:55 IST (Claude Duet, morning reels task):** Sid said "Yes" (17 Dec 12:50 IST) to queue all 7 morning reels.
+  Added to teams/yugyogii/meta_queue.json (morning-<ep>, 07:30 IST Sun 20 - Sat 26 Dec, IG + FB with first comments) and
+  thumbs.json (YouTube direct upload, AI label, first comment; pin in Studio). Slot-keeper handles posting. Nothing waits on Sid.
 - **17 Dec ~11:50 IST (Claude Duet, morning reels task):** Sid: "Voice all 7" (17 Dec 10:41 IST) = voice, render and covers. All 7
   morning reels voiced (Charon), rendered and QA-checked: media/yugyogi/morning-<ep>-puppet.mp4 (sankashti re-rendered for a salt label fix).
   Packs in episodes/morning-*/PUBLISH_PACK.md. Covers: free Z-Image art run (episode covers-morning-2026-12-20) then cover_compose.py ->

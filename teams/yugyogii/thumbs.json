@@ -184,5 +184,54 @@
   "first_comment": "आपने कभी 41 दिन का कोई व्रत रखा है? 1 हाँ 2 नहीं 3 रखना चाहता हूँ। नंबर लिखिए 🚩 स्वामिये शरणम् अय्यप्पा\nरोज़ सुबह और शाम एक नई कथा। एक भी न छूटे, चैनल सब्सक्राइब कीजिए 🔔",
   "done": false,
   "note": "remake-sabarimala: evening remake; Sid approved 17 Dec 08:05 IST (\"Queue all 7\"); YouTube direct upload"
+ },
+ {
+  "match": "चक्र ऋषि के पीछे",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/main/teams/yugyogii/episodes/morning-ambarisha/cover.jpg",
+  "first_comment": "आज आपका एकादशी का व्रत है? 1 हाँ 2 नहीं। नंबर लिखिए 🚩\nरोज़ सुबह और शाम एक नई कथा। एक भी न छूटे, चैनल सब्सक्राइब कीजिए 🔔",
+  "done": false,
+  "note": "morning-ambarisha: morning reel; approved by Sid 17 Dec 12:50 IST (\"Yes\" to queue all 7); YouTube direct upload"
+ },
+ {
+  "match": "गले का नीला निशान",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/main/teams/yugyogii/episodes/morning-neelkanth/cover.jpg",
+  "first_comment": "आज शिव जी की पूजा करेंगे? 1 हाँ 2 नहीं। नंबर लिखिए 🚩\nरोज़ सुबह और शाम एक नई कथा। एक भी न छूटे, चैनल सब्सक्राइब कीजिए 🔔",
+  "done": false,
+  "note": "morning-neelkanth: morning reel; approved by Sid 17 Dec 12:50 IST (\"Yes\" to queue all 7); YouTube direct upload"
+ },
+ {
+  "match": "तीन क्यों आए",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/main/teams/yugyogii/episodes/morning-atri-tridev/cover.jpg",
+  "first_comment": "आपके घर दत्त जयंती मनाई जाती है? 1 हाँ 2 नहीं। नंबर लिखिए 🚩\nरोज़ सुबह और शाम एक नई कथा। एक भी न छूटे, चैनल सब्सक्राइब कीजिए 🔔",
+  "done": false,
+  "note": "morning-atri-tridev: morning reel; approved by Sid 17 Dec 12:50 IST (\"Yes\" to queue all 7); YouTube direct upload"
+ },
+ {
+  "match": "दत्तात्रेय के 24 गुरु",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/main/teams/yugyogii/episodes/morning-24-guru/cover.jpg",
+  "first_comment": "आपका सबसे बड़ा गुरु कौन? 1 माता-पिता 2 जीवन का अनुभव। नंबर लिखिए 🚩\nरोज़ सुबह और शाम एक नई कथा। एक भी न छूटे, चैनल सब्सक्राइब कीजिए 🔔",
+  "done": false,
+  "note": "morning-24-guru: morning reel; approved by Sid 17 Dec 12:50 IST (\"Yes\" to queue all 7); YouTube direct upload"
+ },
+ {
+  "match": "नुक्स निकालना",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/main/teams/yugyogii/episodes/morning-anna/cover.jpg",
+  "first_comment": "आप खाने में नुक्स निकालते हैं? 1 कभी नहीं 2 कभी-कभी। नंबर लिखिए 🚩\nरोज़ सुबह और शाम एक नई कथा। एक भी न छूटे, चैनल सब्सक्राइब कीजिए 🔔",
+  "done": false,
+  "note": "morning-anna: morning reel; approved by Sid 17 Dec 12:50 IST (\"Yes\" to queue all 7); YouTube direct upload"
+ },
+ {
+  "match": "किस घर में नहीं",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/main/teams/yugyogii/episodes/morning-lakshmi/cover.jpg",
+  "first_comment": "इनमें सबसे ज़रूरी कौन? 1 मेहनत 2 मीठी वाणी। नंबर लिखिए 🚩\nरोज़ सुबह और शाम एक नई कथा। एक भी न छूटे, चैनल सब्सक्राइब कीजिए 🔔",
+  "done": false,
+  "note": "morning-lakshmi: morning reel; approved by Sid 17 Dec 12:50 IST (\"Yes\" to queue all 7); YouTube direct upload"
+ },
+ {
+  "match": "चाँद पर ही क्यों",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/main/teams/yugyogii/episodes/morning-sankashti/cover.jpg",
+  "first_comment": "आज आपका संकष्टी व्रत है? 1 हाँ 2 नहीं। नंबर लिखिए 🚩\nरोज़ सुबह और शाम एक नई कथा। एक भी न छूटे, चैनल सब्सक्राइब कीजिए 🔔",
+  "done": false,
+  "note": "morning-sankashti: morning reel; approved by Sid 17 Dec 12:50 IST (\"Yes\" to queue all 7); YouTube direct upload"
  }
 ]

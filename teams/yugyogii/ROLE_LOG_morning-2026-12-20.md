@@ -70,7 +70,9 @@ of gurus), anna 52.8 s, lakshmi 59.8 s, sankashti 50.2 s. All: question at frame
 the frame, comment options + follow ask at the end. One fix: sankashti salt label rendered as a dark blob (dark fill on a
 dark stroke), redrawn without the stroke and re-rendered (msank.jsx). Media: media/yugyogi/morning-<ep>-puppet.mp4.
 
-## 8. Publisher — packs ready, NOT queued
+## 8. Publisher — 9/10 (all 7 queued, 17 Dec ~12:55 IST)
 PUBLISH_PACK.md in each morning-* folder: YT title/description (subscribe line on line 2), first comment (question +
 subscribe line, pin in Studio), FB caption ending with the Page follow line, IG caption with one 🚩 in line 1 and the
 YugYogii follow line, AI label on. Nothing enters meta_queue.json or thumbs.json until Sid's posting OK.
+Sid said "Yes" to queuing all 7 (17 Dec 12:50 IST, main chat). Added to meta_queue.json (IG + FB, first comments) at
+07:30 IST Sun 20 - Sat 26 Dec, and to thumbs.json (YouTube direct upload, AI label, first comment for Sid to pin).
