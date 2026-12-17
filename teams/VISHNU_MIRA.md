@@ -28,6 +28,16 @@ Sid makes the images and clips himself. Vishnu's team therefore delivers **by 09
 3. Caption, hashtags, music suggestion, Story pair (9:00 am teaser + 8:15 pm "out now"), posting time.
 When Sid sends the images, the team rates each one (bar **9.5/10**), asks for specific regenerations if needed, then builds the Reel, carousel or post.
 
+## Hit and idea rules (Sid, 17 Dec 2026: "Add the rules", from the Shorts data study he shared)
+Source: "Why Your Shorts Get Stuck at 1K Views (I Tested 3,098 Shorts)", Tested for Creators, 7 Dec 2026, read with the link reader.
+Its finding: the idea and the first second decide most of the result; posting time, day, length and volume barely moved views.
+1. **Know our normal.** Normal = the median of our last 20 posts on that platform, read from the platform's own analytics at 7 days (Instagram views or reach per post).
+   A **hit** = a post at 3x normal or more, even if the number is small. The Data Miner recomputes normal in every pre-upload check.
+2. **Repeat a hit.** After a hit, the next 5 unscheduled posts reuse its recipe (same format, same kind of idea, same kind of first second) with a new
+   twist each time. A recipe, not a copy: new script, visuals and hook words. When posts flop in a row, change the idea, not the posting time.
+3. **Don't judge an idea on its first 10 posts.** Their numbers run below normal anyway.
+Posts already queued or approved by Sid stay as they are, and every post still needs Sid's OK.
+
 ## Sid's rules (change only with Sid's yes)
 - Identity lock: master face is the anchor and is never regenerated; edits only from the master. Warm olive-brown skin, glossy black bob, thick bold dark brows, dark brown eyes (no amber ring), deep burgundy lips, beauty mark above the left lip. Clothing, hair styling, makeup, earrings (change per outfit), location and lighting vary. Reject any facial drift.
 - Mood: playful, sensuous and attractive, appealing to women for beauty and style and to men for her sexiness. Within Instagram's community guidelines; no nudity.

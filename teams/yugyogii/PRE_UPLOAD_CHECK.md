@@ -8,6 +8,7 @@ Before every episode is approved for its slot (the daily huddle, 08:13 IST, cove
 Per episode: views, % viewed / average view duration, swipe-away or stayed-to-watch if available, likes per 1,000 views, comments, shares, subs gained, Facebook reach and video views, Instagram reach/skips when connected. Sources in order: data/analytics/latest.md (official API), Windsor YouTube (account 121962) per video, Buffer post metrics, Facebook via Windsor (page 1500039859851414). Missing data is written "missing", never guessed. Under 100 views per episode = direction only; compare an episode against the previous 3, not against Ravana's spike.
 
 ## Step 2: diagnose (root cause, then one change)
+First apply the team file's hit and idea rules (17 Dec 2026): recompute normal (median of the last 20 posts), flag any 3x hit, and say whether the upcoming post repeats a hit's recipe.
 Hook (first 3 s held?), payoff timing, title/cover promise vs what was shown, description lead and source line, tags/hashtags, posting time, comments (did the pinned numbered comment work?). Pick ONE or TWO changes per episode so the effect can be read. Write it as a ledger hypothesis with the judging rule before the upload.
 
 ## Step 3: check the platform's own guidance before changing metadata

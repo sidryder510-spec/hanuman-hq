@@ -71,6 +71,11 @@ Prompts are private; images are made by Sid.
 
 ## Last sessions
 <!-- Newest first. One entry per session: date/time IST, who (Claude Duet or Claude Code), done, in flight, next, waiting on Sid. -->
+- **17 Dec 2026, ~14:55 IST (Claude Duet thread, video-advice check):** Sid shared a Shorts data study (3,098 Shorts) and said
+  "Add the rules". New "Hit and idea rules" section in teams/BRAHMA_AMM.md, VISHNU_MIRA.md and MAHADEV_YUGYOGII.md: normal = median of the
+  last 20 posts at 7 days, hit = 3x normal, next 5 unscheduled posts reuse a hit's recipe, don't judge an idea on its first 10; AMM switches
+  idea after 20-30 Shorts with no hit; YugYogii keeps one format (no plain famous retellings; Dec 20-27 evening test keeps one look). Each
+  pre-upload/pre-post check now applies them first. Queued and approved posts unchanged. Nothing in flight.
 - **17 Dec ~12:55 IST (Claude Duet, morning reels task):** Sid said "Yes" (17 Dec 12:50 IST) to queue all 7 morning reels.
   Added to teams/yugyogii/meta_queue.json (morning-<ep>, 07:30 IST Sun 20 - Sat 26 Dec, IG + FB with first comments) and
   thumbs.json (YouTube direct upload, AI label, first comment; pin in Studio). Slot-keeper handles posting. Nothing waits on Sid.

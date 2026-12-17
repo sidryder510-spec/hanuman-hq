@@ -26,6 +26,18 @@ Source: Claude Doc "Traction plan: YugYogii, AMM and Mira Noir" (13 Dec). Where 
 5. **Keep production lean:** no new process layers; spend Actions minutes on Shorts.
 Every new Short still gets Sid's OK before it is scheduled. Published and scheduled videos are never touched.
 
+## Hit and idea rules (Sid, 17 Dec 2026: "Add the rules", from the Shorts data study he shared)
+Source: "Why Your Shorts Get Stuck at 1K Views (I Tested 3,098 Shorts)", Tested for Creators, 7 Dec 2026, read with the link reader.
+Its finding: the idea and the first second decide most of the result; posting time, day, length and volume barely moved views.
+1. **Know our normal.** Normal = the median of our last 20 posts on that platform, read from the platform's own analytics at 7 days (YouTube views per Short or long video; Instagram views for reels).
+   A **hit** = a post at 3x normal or more, even if the number is small. The Data Miner recomputes normal in every pre-upload check.
+2. **Repeat a hit.** After a hit, the next 5 unscheduled posts reuse its recipe (same format, same kind of idea, same kind of first second) with a new
+   twist each time. A recipe, not a copy: new script, visuals and hook words. When posts flop in a row, change the idea, not the posting time.
+3. **Don't judge an idea on its first 10 posts.** Their numbers run below normal anyway.
+4. **Switch the idea, not the volume (AMM).** If 20-30 Shorts of one format bring no hit, Brahma changes the idea or format at the next plan,
+   instead of posting more. AMM's Short median was about 25 views on 3 Dec 2026. The Jan 10 sprint checkpoint stays as it is.
+Posts already queued or approved by Sid stay as they are, and every post still needs Sid's OK.
+
 ## Sid's rules (change only with Sid's yes)
 - US-first audience. Topics: evergreen money mechanics, US-primary but relevant elsewhere, not tied to a pending announcement, US-first score ≥ 8.0/10, explained in plain words for a mass audience.
 - Style: clean paper look, Open Peeps ink characters **Maya and Jordan** chatting, Chatterbox voices, designer-grade graphics.

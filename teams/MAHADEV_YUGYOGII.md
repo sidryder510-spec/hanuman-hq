@@ -47,6 +47,19 @@ One ask per video, fitted to each platform. It is separate from the numbered com
 - **Analyst:** judge on FB follows per 1,000 plays (`post_video_followers`), IG follows, YT `subscribersGained` per video, against the
   reels before 16 Dec. AMM and Mira Noir get the same rule after the Fri 18 Dec follower check (Sid, 16 Dec), not before.
 
+## Hit and idea rules (Sid, 17 Dec 2026: "Add the rules", from the Shorts data study he shared)
+Source: "Why Your Shorts Get Stuck at 1K Views (I Tested 3,098 Shorts)", Tested for Creators, 7 Dec 2026, read with the link reader.
+Its finding: the idea and the first second decide most of the result; posting time, day, length and volume barely moved views.
+1. **Know our normal.** Normal = the median of our last 20 posts on that platform, read from the platform's own analytics at 7 days (Facebook Reels plays first; Instagram and YouTube views alongside).
+   A **hit** = a post at 3x normal or more, even if the number is small. The Data Miner recomputes normal in every pre-upload check.
+2. **Repeat a hit.** After a hit, the next 5 unscheduled posts reuse its recipe (same format, same kind of idea, same kind of first second) with a new
+   twist each time. A recipe, not a copy: new script, visuals and hook words. When posts flop in a row, change the idea, not the posting time.
+3. **Don't judge an idea on its first 10 posts.** Their numbers run below normal anyway.
+4. **One format people get in 1 second (YugYogii).** A plain retelling of a story everyone has heard is not a format; every reel opens on a
+   stand-out hook (Stand-out hook rule 1). The Dec 20-27 evening remake test keeps one look (same stage, layout, voice and length) so the topic is the
+   only thing that changes. A new style every week is not used.
+Posts already queued or approved by Sid stay as they are, and every post still needs Sid's OK.
+
 ## Sid's rules (change only with Sid's yes)
 - Structure: hook question(s) → build → curiosity cut → final punch.
 - Topics tied to Hindu calendar days and festivals, or current trends that fit the channel. Facts must be accurate and respectful; cite the scripture or source; never invent shlokas or stories.
