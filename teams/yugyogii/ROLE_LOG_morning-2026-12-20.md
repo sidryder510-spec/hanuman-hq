@@ -57,10 +57,13 @@ the render; fixes made: king off the river, bigger pot and neck close-up, real h
 scale, calm (not sad) face for "शांत", lota in the hand. Covers: free Z-Image CPU run (covers-morning-2026-12-20,
 2 takes per reel), composed with cover_compose.py, title and faces inside the centre 1:1.
 
-## 7. Editor — in progress
-Renders go one at a time (the puppet workflow keeps only one waiting run). Each output is checked from frames at
-0.2 s, 1.6 s and every ~8 s plus the thumb. Ambarisha checked: question visible at frame 0, teaser pill by 1.6 s,
-captions inside the frame, CTA options on the last two lines, 57.4 s.
+## 7. Editor — 9/10 (all 7 rendered and checked, 17 Dec ~11:50 IST)
+Renders go one at a time (the puppet workflow keeps only one waiting run). Each output checked from frames at
+0.05 s, 1.6 s and every 1/8 of the length plus the thumb; any faint pill re-checked a second later (all were mid-fade).
+Lengths: ambarisha 57.4 s, neelkanth 49.8 s, atri-tridev 54.1 s, 24-guru 67.5 s (over the 62 s target, kept for the list
+of gurus), anna 52.8 s, lakshmi 59.8 s, sankashti 50.2 s. All: question at frame 0, teaser pill by 1.6 s, captions inside
+the frame, comment options + follow ask at the end. One fix: sankashti salt label rendered as a dark blob (dark fill on a
+dark stroke), redrawn without the stroke and re-rendered (msank.jsx). Media: media/yugyogi/morning-<ep>-puppet.mp4.
 
 ## 8. Publisher — packs ready, NOT queued
 PUBLISH_PACK.md in each morning-* folder: YT title/description (subscribe line on line 2), first comment (question +
