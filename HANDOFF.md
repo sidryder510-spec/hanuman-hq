@@ -74,8 +74,9 @@ Prompts are private; images are made by Sid.
 - **17 Dec ~11:50 IST (Claude Duet, morning reels task):** Sid: "Voice all 7" (17 Dec 10:41 IST) = voice, render and covers. All 7
   morning reels voiced (Charon), rendered and QA-checked: media/yugyogi/morning-<ep>-puppet.mp4 (sankashti re-rendered for a salt label fix).
   Packs in episodes/morning-*/PUBLISH_PACK.md. Covers: free Z-Image art run (episode covers-morning-2026-12-20) then cover_compose.py ->
-  episodes/morning-*/cover.jpg. Next: send videos + covers to Sid for his posting OK; only then meta_queue.json 07:30 IST Sun 20 - Sat 26
-  + thumbs.json. **Nothing queued yet.**
+  episodes/morning-*/cover.jpg, all 7 done 17 Dec ~12:35 IST (stills-cpu workflow fixed: mkdir images/ + from_run input).
+  Videos + covers sent to Sid for his posting OK; only then meta_queue.json 07:30 IST Sun 20 - Sat 26 + thumbs.json
+  (drafted entries ready). **Nothing queued yet.**
 - **17 Dec ~09:30 IST (Claude Duet, morning reels task):** Sid: "What about morning schrit" / "Schedule" (17 Dec 08:13 IST). 7 morning scripts for the 07:30 IST slot of Sun 20 - Sat 26 Dec written and source-checked: episodes/morning-ambarisha (Ekadashi), morning-neelkanth (Soma Pradosh), morning-atri-tridev (eve of Datta Jayanti), morning-24-guru (Datta Jayanti), morning-anna (Purnima), morning-lakshmi (Friday), morning-sankashti (Sankashti). Role log ROLE_LOG_morning-2026-12-20.md. **Waiting on Sid's script OK** (due Sat 19 Dec); then voice, render, covers, his posting OK, then meta_queue 07:30 slots + thumbs.json. Nothing queued yet.
 - **16 Dec ~20:20 IST (Claude Duet, evening remake task):** Sid said "Render all 7" (16 Dec 17:44 IST). All 7 evening remakes for the
   19:30 IST slot of Sun 20 - Sat 26 Dec are voiced (Charon), rendered and QA-checked; videos on the media branch as
