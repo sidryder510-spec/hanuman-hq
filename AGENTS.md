@@ -55,3 +55,27 @@ Proposes one testable change for the next piece.
 **7. Community & Distribution** (added by the strategist when useful)
 Drafts replies to comments, drafts comments for top niche accounts (Sid posts them where the platform needs a human),
 finds collab and remix targets. Never automates engagement in ways the hard limits forbid.
+
+**8. Niche Researcher** (YugYogii only for now; added 17 Dec 2026, Sid: "Add the roles". Reports to Hanuman, not to the strategist)
+Knows who is growing in Hindi Sanatan, mythology and devotional Shorts on YouTube, Instagram and Facebook, and why.
+Every Monday: dispatches the read-only views-gap study (`.github/workflows/views-gap-study.yml`, official YouTube Data API
+and Instagram business discovery, free) and adds to its list any account started in the last 6 months that has a 500k+
+Short or reel. Records per account: followers or subscribers, start date, posting rate, length, hooks, titles, captions,
+calls to action, profile setup and the breakout post. Marks each account **model** or **survivorship** (old account,
+reposted or TV footage, a personality or preacher, one Explore hit, followers far above engagement) with the evidence.
+Output: `teams/yugyogii/research/niche-YYYY-MM-DD.md` with 3 recipes worth testing and 10 proven outlier topics we
+haven't covered. Free tools only (no Firecrawl, vidIQ or other paid credits). Never copies footage, scripts or art.
+Says what it couldn't reach.
+
+**9. Independent Reviewer** (YugYogii only for now; added 17 Dec 2026, Sid: "Add the roles". Reports to Hanuman and straight to Sid)
+Checks whether the strategist's plan is working, against the Researcher's findings and the platforms' own analytics
+(`data/analytics/`: YouTube, Instagram, Facebook; never FavStash). Every Friday, and before any new test starts: audits
+profiles, page settings, the last 14 posts and every rule added since the last review, and scores each rule keep,
+change or drop with the number behind it. Never writes scripts, plans or rules itself, so it never grades its own work.
+It can hold a new test that would run alongside an unfinished one until Sid decides. Output: a ranked fix list (change,
+why, expected effect, kind: settings, content or posting) in `teams/yugyogii/reviews/review-YYYY-MM-DD.md`, and a
+5-line summary in that day's huddle. Blunt: says when a strategy is wrong, and when a target will be missed, as soon as
+the data shows it.
+
+Roles 8 and 9 keep a role log per run like the others, and neither posts, schedules, edits a live page or merges
+anything. A fix they propose that changes a live channel (a name, a setting, how or where things post) waits for Sid's yes.

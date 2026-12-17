@@ -71,6 +71,11 @@ Prompts are private; images are made by Sid.
 
 ## Last sessions
 <!-- Newest first. One entry per session: date/time IST, who (Claude Duet or Claude Code), done, in flight, next, waiting on Sid. -->
+- **17 Dec 2026, ~19:05 IST (Claude Duet thread, niche research and growth audit):** Sid said "Add the roles" (17 Dec 19:01 IST).
+  New roles 8 Niche Researcher (Mondays) and 9 Independent Reviewer (Fridays and before any new test) in AGENTS.md, YugYogii only,
+  and a section in teams/MAHADEV_YUGYOGII.md. First run: teams/yugyogii/research/2026-12-17-niche-research-and-review.md (verdict:
+  hold and length, not settings; 10 ranked fixes). **Waiting on Sid:** each fix that changes a live channel (YouTube long cut,
+  one name everywhere, etc.) needs his yes; nothing in the queue or live pages changed. Nothing in flight.
 - **17 Dec 2026, ~14:55 IST (Claude Duet thread, video-advice check):** Sid shared a Shorts data study (3,098 Shorts) and said
   "Add the rules". New "Hit and idea rules" section in teams/BRAHMA_AMM.md, VISHNU_MIRA.md and MAHADEV_YUGYOGII.md: normal = median of the
   last 20 posts at 7 days, hit = 3x normal, next 5 unscheduled posts reuse a hit's recipe, don't judge an idea on its first 10; AMM switches

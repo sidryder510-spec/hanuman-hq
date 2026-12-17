@@ -60,6 +60,15 @@ Its finding: the idea and the first second decide most of the result; posting ti
    only thing that changes. A new style every week is not used.
 Posts already queued or approved by Sid stay as they are, and every post still needs Sid's OK.
 
+## Niche Researcher and Independent Reviewer (Sid, 17 Dec 2026: "Add the roles")
+Roles 8 and 9 in `AGENTS.md`, added after Sid asked for a researcher and an independent reviewer who study the whole
+niche and check this team's strategy.
+- **Niche Researcher:** every Monday, `teams/yugyogii/research/niche-YYYY-MM-DD.md`. Reports to Hanuman.
+- **Independent Reviewer:** every Friday and before any new test, `teams/yugyogii/reviews/review-YYYY-MM-DD.md`.
+  Reports to Hanuman and Sid, not to Mahadev. Mahadev answers each item on its fix list (do, test or reject, with the reason).
+- **First run (17 Dec 2026):** `teams/yugyogii/research/2026-12-17-niche-research-and-review.md`. Its fix list is a proposal:
+  nothing in it changes a live channel, the queue or the rules above until Sid says yes to that item.
+
 ## Sid's rules (change only with Sid's yes)
 - Structure: hook question(s) → build → curiosity cut → final punch.
 - Topics tied to Hindu calendar days and festivals, or current trends that fit the channel. Facts must be accurate and respectful; cite the scripture or source; never invent shlokas or stories.
