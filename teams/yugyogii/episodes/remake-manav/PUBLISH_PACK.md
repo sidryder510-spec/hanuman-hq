@@ -1,4 +1,4 @@
-# हम इंसानों को 'मानव' क्यों कहते हैं? — posting pack (evening remake). NOT QUEUED: waits for Sid's posting OK on the video.
+# हम इंसानों को 'मानव' क्यों कहते हैं? — posting pack (evening remake). QUEUED 17 Dec 08:05 IST on Sid's "Queue all 7"; cover = episode cover.jpg on main.
 Slot: Fri 25 Dec 2026, 19:30 IST (2026-12-25T19:30:00+05:30). YouTube Short + IG Reel (cross-posted to FB).
 Comp: tools/yugyogii/puppet/rmanav.jsx. Voice: Gemini Charon. Topic from: 'Aakhir Bhagwan Ne Insaan Ko Kaise Banaya?' (3,106x its channel median, 26.5M views; scouts 12-13 Dec)
 Video: https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/remake-manav-puppet.mp4

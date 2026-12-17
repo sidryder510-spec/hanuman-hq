@@ -73,6 +73,7 @@ the opening, 88 likes, 4 shares, +5/-1 subs. 14-16 Dec Shorts not in the API yet
 
 **7. Publisher.** Packs written (episodes/remake-*/PUBLISH_PACK.md): YT title, description with the subscribe line as line 2, FB caption
 ending "Page फ़ॉलो कीजिए 🙏", IG caption ending "YugYogii को फ़ॉलो कीजिए 🙏", first comment = numbered question (+ subscribe line on
-YT), AI label. Nothing queued: meta_queue.json and thumbs.json entries go in only after Sid's posting OK on each video.
+YT), AI label. Sid's posting OK 17 Dec 08:05 IST ("Queue all 7"): all 7 added to meta_queue.json (IG + FB cross-post,
+YouTube direct upload via yt_description) and thumbs.json (YouTube first comment + subscribe line), checked against each pack.
 
 **8. Analyst.** Read Sun 27 Dec against evening reels 12-19 Dec (metrics above).

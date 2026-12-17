@@ -1,4 +1,4 @@
-# कुत्ता पालना पाप है या पुण्य? — posting pack (evening remake). NOT QUEUED: waits for Sid's posting OK on the video.
+# कुत्ता पालना पाप है या पुण्य? — posting pack (evening remake). QUEUED 17 Dec 08:05 IST on Sid's "Queue all 7"; cover = episode cover.jpg on main.
 Slot: Wed 23 Dec 2026, 19:30 IST (2026-12-23T19:30:00+05:30). YouTube Short + IG Reel (cross-posted to FB).
 Comp: tools/yugyogii/puppet/rkutta.jsx. Voice: Gemini Charon. Topic from: 'कुत्ता पालना पाप है या पुण्य?' (655x its channel median, 2.59M views; scout 13 Dec)
 Video: https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/remake-kutta-dharma-puppet.mp4
