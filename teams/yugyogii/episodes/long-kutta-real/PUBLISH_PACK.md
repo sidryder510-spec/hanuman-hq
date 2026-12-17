@@ -1,9 +1,9 @@
 # युधिष्ठिर ने कुत्ते के लिए स्वर्ग क्यों ठुकराया? — posting pack, REALISTIC version (YouTube long cut). NOT QUEUED: waits for Sid's posting OK and his pick between this and the puppet cut (long-kutta-dharma). Only one of the two goes to the 19 Dec slot.
 Why: Sid, 17 Dec 2026: "Why don't we make the video visual more realistic" and "also from different camera angles". Role log: ROLE_LOG.md in this folder.
 Slot: Sat 19 Dec 2026, 19:30 IST (2026-12-19T19:30:00+05:30), YouTube only. FB and IG stay as queued.
-Length: 152.6 s. Voice: the same Gemini Charon take as the puppet cut (../long-kutta-dharma/audio), no new TTS request.
+Length: 152.6 s, 99 MB delivery copy (CRF 23). QA 16/16 in render run 50142566855. Voice: the same Gemini Charon take as the puppet cut (../long-kutta-dharma/audio), no new TTS request.
 Visuals: 41 photoreal stills (free CPU Z-Image Turbo), 26 lines, 1-2 shots per line, varied angles (wide, low angle, close-up, over-the-shoulder, top-down), depth parallax and camera moves. Rendered by tools/yugyogii/render.py --depth-model.
-Video: https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/long-kutta-real.mp4
+Video: https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogii/long-kutta-real.mp4
 Cover: https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/long-kutta-real-thumb.png (dog close-up from shot 21a; कुत्ते के लिए स्वर्ग ठुकराया? / युधिष्ठिर की कथा; inside the centre 1:1)
 
 Title (YouTube): युधिष्ठिर ने कुत्ते के लिए स्वर्ग क्यों ठुकराया? 🚩 Yudhishthira and the Dog, Mahabharata #shorts
