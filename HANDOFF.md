@@ -71,6 +71,7 @@ Prompts are private; images are made by Sid.
 
 ## Last sessions
 <!-- Newest first. One entry per session: date/time IST, who (Claude Duet or Claude Code), done, in flight, next, waiting on Sid. -->
+- **17 Dec ~09:30 IST (Claude Duet, morning reels task):** Sid: "What about morning schrit" / "Schedule" (17 Dec 08:13 IST). 7 morning scripts for the 07:30 IST slot of Sun 20 - Sat 26 Dec written and source-checked: episodes/morning-ambarisha (Ekadashi), morning-neelkanth (Soma Pradosh), morning-atri-tridev (eve of Datta Jayanti), morning-24-guru (Datta Jayanti), morning-anna (Purnima), morning-lakshmi (Friday), morning-sankashti (Sankashti). Role log ROLE_LOG_morning-2026-12-20.md. **Waiting on Sid's script OK** (due Sat 19 Dec); then voice, render, covers, his posting OK, then meta_queue 07:30 slots + thumbs.json. Nothing queued yet.
 - **16 Dec ~20:20 IST (Claude Duet, evening remake task):** Sid said "Render all 7" (16 Dec 17:44 IST). All 7 evening remakes for the
   19:30 IST slot of Sun 20 - Sat 26 Dec are voiced (Charon), rendered and QA-checked; videos on the media branch as
   `remake-<id>-puppet.mp4` (narak crash fixed in rnarak.jsx, 78ae70e). Sid then asked "Upgrade the 7 cover but make it 10": new covers =

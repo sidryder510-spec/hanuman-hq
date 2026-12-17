@@ -1,0 +1,74 @@
+{
+  "id": "morning-24-guru",
+  "title": "दत्तात्रेय के गुरुओं में, कबूतर, अजगर और मकड़ी भी थे?",
+  "voice": "Charon",
+  "rate": "",
+  "pitch": "",
+  "engine": "gemini",
+  "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+  "gap_s": 0.45,
+  "max_total_s": 62.0,
+  "length_arm": "morning dated-event / weekday test 20-26 Dec (aim 50-60 s, cap 62 s; same arm for all 7 so topic is the only change)",
+  "slot": "2026-12-23T07:30:00+05:30",
+  "lesson_applied": "Morning rule (Sid 16 Dec): dated event on the day or a day early, otherwise a weekday practice. Analyst 16 Dec: the dated-event morning reel (Shani Margi, 10 Dec) was the breakout (FB 16.7k plays, 127 follows). Frame-0 question, second open loop by ~1.5-3 s, numbered comment ask, follow pill on screen (visual only), no boon promised.",
+  "cover_text": [
+    "24 गुरु, कौन-कौन?",
+    "आज दत्त जयंती"
+  ],
+  "first_comment_question": "आपका सबसे बड़ा गुरु कौन? 1 माता-पिता 2 जीवन का अनुभव। नंबर लिखिए 🚩",
+  "sources": "Bhagavata Purana 11.7-11.9 (vedabase.io, read 17 Dec 2026): 11.7.32-35 an avadhuta tells King Yadu of his 24 gurus: earth, air, sky, water, fire, moon, sun, pigeon, python, sea, moth, honeybee, elephant, honey thief, deer, fish, Pingala, kurara bird, child, young girl, arrow maker, serpent, spider, wasp; 11.9.32 and Shridhara's reading via 2.7.4: tradition identifies him as Dattatreya (said as 'परंपरा'); 11.8.10 like the honeybee take the essence from all scriptures; 11.8.25-26 Pingala waits in her doorway till midnight hoping a customer will come; 11.8.44 desire is the greatest unhappiness, freedom from it the greatest happiness, and she slept happily. Script leaves out Pingala's trade on purpose (morning family audience). Datta Jayanti Wed 23 Dec 2026. Script NOT yet approved by Sid.",
+  "lines": [
+    {
+      "src": "-",
+      "text": "दत्तात्रेय के गुरुओं में, कबूतर, अजगर और मकड़ी भी थे?"
+    },
+    {
+      "src": "-",
+      "text": "और एक गुरु ने, उन्हें चैन की नींद का राज़ बताया।"
+    },
+    {
+      "src": "-",
+      "text": "आज दत्तात्रेय जयंती है। भागवत पुराण, ग्यारहवाँ स्कंध।"
+    },
+    {
+      "src": "BhP 11.7.32; 11.9.32",
+      "text": "एक अवधूत ने राजा यदु से कहा, मैंने चौबीस गुरुओं से सीखा। परंपरा उन्हें दत्तात्रेय मानती है।"
+    },
+    {
+      "src": "BhP 11.7.33",
+      "text": "उनके गुरु थे पृथ्वी, हवा, आकाश, जल, अग्नि, चंद्रमा और सूर्य।"
+    },
+    {
+      "src": "BhP 11.7.33-34",
+      "text": "फिर कबूतर, अजगर, समुद्र, पतंगा, मधुमक्खी, हाथी, हिरण और मछली।"
+    },
+    {
+      "src": "BhP 11.7.34-35",
+      "text": "यहाँ तक कि एक छोटा बच्चा, और एक मकड़ी भी।"
+    },
+    {
+      "src": "BhP 11.8.10",
+      "text": "मधुमक्खी से सीखा: जैसे वो हर फूल से रस लेती है, वैसे हर शास्त्र से सार लो।"
+    },
+    {
+      "src": "BhP 11.8.25-26",
+      "text": "और पिंगला नाम की एक स्त्री, आधी रात तक, किसी के आने की आस में जागती रही।"
+    },
+    {
+      "src": "BhP 11.8.44",
+      "text": "फिर उसे समझ आया: इच्छा ही सबसे बड़ा दुख है। आस छोड़ी, और वो चैन से सो गई।"
+    },
+    {
+      "src": "-",
+      "text": "हमारी सीख: गुरु हर जगह है, बस सीखने वाली नज़र चाहिए।"
+    },
+    {
+      "src": "-",
+      "text": "आपका सबसे बड़ा गुरु कौन? 1 माता-पिता, या 2 जीवन का अनुभव?"
+    },
+    {
+      "src": "-",
+      "text": "श्री गुरुदेव दत्त।"
+    }
+  ]
+}

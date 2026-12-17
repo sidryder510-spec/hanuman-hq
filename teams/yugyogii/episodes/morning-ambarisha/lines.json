@@ -1,0 +1,78 @@
+{
+  "id": "morning-ambarisha",
+  "title": "एकादशी के व्रत से, भगवान का चक्र एक ऋषि के पीछे क्यों पड़ा?",
+  "voice": "Charon",
+  "rate": "",
+  "pitch": "",
+  "engine": "gemini",
+  "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+  "gap_s": 0.45,
+  "max_total_s": 62.0,
+  "length_arm": "morning dated-event / weekday test 20-26 Dec (aim 50-60 s, cap 62 s; same arm for all 7 so topic is the only change)",
+  "slot": "2026-12-20T07:30:00+05:30",
+  "lesson_applied": "Morning rule (Sid 16 Dec): dated event on the day or a day early, otherwise a weekday practice. Analyst 16 Dec: the dated-event morning reel (Shani Margi, 10 Dec) was the breakout (FB 16.7k plays, 127 follows). Frame-0 question, second open loop by ~1.5-3 s, numbered comment ask, follow pill on screen (visual only), no boon promised.",
+  "cover_text": [
+    "एकादशी पर चक्र क्यों चला?",
+    "जवाब: भागवत"
+  ],
+  "first_comment_question": "आज आपका एकादशी का व्रत है? 1 हाँ 2 नहीं। नंबर लिखिए 🚩",
+  "sources": "Bhagavata Purana 9.4 (vedabase.io, read 17 Dec 2026): 9.4.29 Ambarisha keeps the Ekadashi/Dvadashi vow for a year; 9.4.35 Durvasa arrives as a guest; 9.4.37 goes to bathe in the Yamuna; 9.4.38 only one muhurta of Dvadashi left; 9.4.39-41 on the brahmanas' advice the king sips water ('may be accepted as eating and also as not eating'); 9.4.46 Durvasa makes a krtya from his hair; 9.4.48 Sudarshana burns it; 9.4.50 the disc chases Durvasa; 9.4.52 Brahma refuses; 9.4.55-59 Shiva sends him to the Lord; 9.4.63 'I am completely under the control of My devotees'; 9.4.71 go to Ambarisha. Mokshada Ekadashi Sun 20 Dec 2026 (prokerala, hindutone, hindu-blog). Lesson line is the channel's own. Script NOT yet approved by Sid.",
+  "lines": [
+    {
+      "src": "-",
+      "text": "एकादशी के व्रत से, भगवान का चक्र एक ऋषि के पीछे क्यों पड़ा?"
+    },
+    {
+      "src": "-",
+      "text": "और उस ऋषि को आखिर, एक राजा ने बचाया।"
+    },
+    {
+      "src": "-",
+      "text": "आज मोक्षदा एकादशी है। भागवत पुराण, नौवाँ स्कंध।"
+    },
+    {
+      "src": "BhP 9.4.29",
+      "text": "राजा अंबरीष ने, पूरे एक साल एकादशी का व्रत रखा।"
+    },
+    {
+      "src": "BhP 9.4.35",
+      "text": "द्वादशी को व्रत खोलने वाले थे, तभी दुर्वासा ऋषि आ गए।"
+    },
+    {
+      "src": "BhP 9.4.37",
+      "text": "राजा ने भोजन का न्योता दिया, पर ऋषि यमुना स्नान को गए, और देर तक नहीं लौटे।"
+    },
+    {
+      "src": "BhP 9.4.38-41",
+      "text": "द्वादशी का बस एक मुहूर्त बचा था। ब्राह्मणों की सलाह पर, राजा ने सिर्फ जल पिया।"
+    },
+    {
+      "src": "BhP 9.4.46",
+      "text": "लौटकर दुर्वासा भड़के, और जटा से एक भयानक कृत्या पैदा कर दी।"
+    },
+    {
+      "src": "BhP 9.4.48-50",
+      "text": "तभी सुदर्शन चक्र आया। कृत्या को जलाया, और दुर्वासा के पीछे लग गया।"
+    },
+    {
+      "src": "BhP 9.4.52-59",
+      "text": "दुर्वासा ब्रह्मा जी, फिर शिव जी के पास भागे। दोनों ने मना कर दिया।"
+    },
+    {
+      "src": "BhP 9.4.63, 9.4.71",
+      "text": "विष्णु जी बोले: मैं भक्तों के अधीन हूँ। जाइए, अंबरीष से क्षमा माँगिए।"
+    },
+    {
+      "src": "-",
+      "text": "हमारी सीख: एकादशी, धैर्य और विनम्रता का व्रत है।"
+    },
+    {
+      "src": "-",
+      "text": "आज आपका एकादशी का व्रत है? 1 हाँ, या 2 नहीं?"
+    },
+    {
+      "src": "-",
+      "text": "ॐ नमो भगवते वासुदेवाय।"
+    }
+  ]
+}
