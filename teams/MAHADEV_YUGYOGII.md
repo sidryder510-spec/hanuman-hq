@@ -66,7 +66,7 @@ They apply to **new reels made from now on**. The 20-26 Dec queue (morning reels
 Where an older line in this file differs for a new reel, this section wins. Every reel still needs Sid's posting OK.
 1. **Length: a separate YouTube cut of 120-170 s.** Each new story is scripted to its full length for YouTube (one Gemini Charon request for the
    long take), and a cut under 90 s is made from the same take for Facebook and Instagram (the 90 s Facebook Reels limit, stand-out rule 5,
-   binds only that cut). `meta_queue.json` entries carry the long file for YouTube (`yt_description` route) and the short file for IG/FB.
+   binds only that cut). In `meta_queue.json` the long file goes in `yt_video` (read by tools/yugyogii/yt_upload.py; without it YouTube gets `video` as before) and the short file in `video` for IG/FB.
    E3 (80-120 s vs 42-46 s, decide 2 Jan) keeps running on Facebook and Instagram only; it no longer sets the YouTube length.
 2. **Hook: the story starts in second 1.** The first spoken line and the frame-0 text name a known figure and the surprising fact
    ("क्या आप जानते हैं कि हनुमान जी का एक पुत्र भी था?"), with no greeting, channel intro or context first. Stand-out hook kinds (a)-(c) stay.

@@ -140,7 +140,8 @@ def channel_titles(H, uploads, pages=10):
 
 
 def upload(H, e, b):
-    video = urllib.request.urlopen(e["video"], timeout=300).read()
+    # Growth fix 1 (Sid, 17 Dec): a 120-170 s YouTube cut in "yt_video"; IG/FB keep the <90 s "video".
+    video = urllib.request.urlopen(e.get("yt_video") or e["video"], timeout=300).read()
     s = call(f"{UP}/videos?uploadType=resumable&part=snippet,status&notifySubscribers=false",
              data=json.dumps(b).encode(), method="POST", raw=True,
              headers={**H, "Content-Type": "application/json; charset=UTF-8", "X-Upload-Content-Type": "video/mp4",
