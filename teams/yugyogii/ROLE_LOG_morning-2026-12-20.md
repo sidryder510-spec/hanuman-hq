@@ -43,7 +43,26 @@ yugyogii-meta-latest.json (16 Dec): the dated-event morning reel (Shani Margi, 1
 plays, 127 follows; IG 1,285 views, 15 saves, 18 shares. Other morning reels on IG 409-464 views vs evenings 120-177. So
 5 of 7 are dated-event hooks; Fri and the Purnima day lean on a daily practice. Review with the evening test on Dec 27.
 
-## 5-8. Voice, Visual Designer, Editor, Publisher
-Not started: they wait for Sid's script OK. Then: Charon voice, puppet .jsx, render, covers (Z-Image + cover_compose,
-text in centre 1:1), QA, PUBLISH_PACKs, then Sid's posting OK before anything enters meta_queue.json (07:30 IST slots)
-and thumbs.json.
+## 5. Voice — 8/10
+17 Dec, on Sid's "Voice all 7": Gemini Charon, one request per part (run 49981765423, commit 0bd45b5), even_pace applied.
+Lengths: ambarisha 56.2 s, neelkanth 48.6, atri-tridev 52.8, 24-guru 66.2, anna 51.6, lakshmi 58.6, sankashti 48.9.
+24-guru runs past the 62 s target (the list lines slow to ~1.7 words/s); kept rather than spend another Gemini request.
+Watch its retention at 48 h; if it drops off in the list lines, cut that line for future list scripts.
+
+## 6. Visual Designer — 8/10
+Puppet comps m{amba,neel,atri,guru,anna,laksh,sank}.jsx: one scene per line, question on frame 0, CTA options and
+follow pill on the last two lines. Shared morning props (Shiva, Vishnu, Lakshmi, Ganesha, Diya, Thali, Durva, Bust...)
+live in each comp file because the render stages only kit.jsx. Every scene was drawn to SVG and checked by eye before
+the render; fixes made: king off the river, bigger pot and neck close-up, real head-and-shoulder busts, temple/cow
+scale, calm (not sad) face for "शांत", lota in the hand. Covers: free Z-Image CPU run (covers-morning-2026-12-20,
+2 takes per reel), composed with cover_compose.py, title and faces inside the centre 1:1.
+
+## 7. Editor — in progress
+Renders go one at a time (the puppet workflow keeps only one waiting run). Each output is checked from frames at
+0.2 s, 1.6 s and every ~8 s plus the thumb. Ambarisha checked: question visible at frame 0, teaser pill by 1.6 s,
+captions inside the frame, CTA options on the last two lines, 57.4 s.
+
+## 8. Publisher — packs ready, NOT queued
+PUBLISH_PACK.md in each morning-* folder: YT title/description (subscribe line on line 2), first comment (question +
+subscribe line, pin in Studio), FB caption ending with the Page follow line, IG caption with one 🚩 in line 1 and the
+YugYogii follow line, AI label on. Nothing enters meta_queue.json or thumbs.json until Sid's posting OK.
