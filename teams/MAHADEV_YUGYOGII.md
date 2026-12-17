@@ -23,7 +23,7 @@ Every new reel still gets Sid's OK before it posts. Published and scheduled post
 
 ## Stand-out hook rules (test from 14 Dec 2026, Sid: "Make all the content stand out make it break through")
 Found by the stand-out task (log: teams/yugyogii/ROLE_LOG_stand-out-2026-12-14.md). These are a test, judged at the Fri 18 Dec follower check and 48 h after each post.
-1. **Hook = one of three kinds, on screen and moving at frame 0:** (a) a question about something viewers do themselves ("शनि देव पर तेल क्यों चढ़ता है?"),
+1. **Hook = one of three kinds (a fourth, (d) who was right, added 17 Dec: see Debate hook), on screen and moving at frame 0:** (a) a question about something viewers do themselves ("शनि देव पर तेल क्यों चढ़ता है?"),
    (b) a hidden fact or paradox about a figure they know ("ब्रह्मचारी हनुमान जी का पुत्र कैसे हुआ?"), (c) a temple mystery or rule. A plain "the story of X" opening is not used.
 2. **Answer tease by ~3-5 s** that opens a second question ("इसकी असली वजह हनुमान जी से जुड़ी है", "वो पिता से युद्ध करने क्यों खड़ा हुआ?").
 3. **Comment CTA = numbered choice or opinion** ("1 हाँ 2 नहीं", "सही किया या नहीं?"), in the last line and the first comment. Never "like and share".
@@ -79,6 +79,23 @@ Where an older line in this file differs for a new reel, this section wins. Ever
    - Hit rule 2 still applies inside the recipe (a hit's kind of idea is reused for the next 5 topics); hit rule 3 is why nothing is judged before ~12 Jan.
 4. **Topics: proven stories only.** Each topic has already reached 1M+ views on another channel in the niche (the Researcher's list), told with our own
    script, art and Charon voice, never their footage. Sources and "लोक कथा"/"मान्यता" labels as before.
+
+## Debate hook: who was right (Sid, 17 Dec 2026: "Add it")
+From the Kathayan Abhimanyu reel Sid shared (Instagram, 29 Nov 2026: 1,449,959 plays, 38,439 likes, 204 comments). Log: teams/yugyogii/ROLE_LOG_debate-hook-2026-12-17.md.
+1. **Hook kind (d), added to stand-out rule 1:** frame 0 and the first spoken line ask who was right, or who is to blame, between two figures
+   viewers know ("अभिमन्यु की मौत का दोषी कौन: जयद्रथ या द्रोण?", "राम सही थे या ग़लत?"). It also meets growth fix 2: the story starts in second 1.
+2. **The same choice closes the reel and is the first comment**, numbered (stand-out rule 3): "1 जयद्रथ 2 द्रोण 3 दोनों".
+3. **Story:** a moment of conflict in the Ramayana or Mahabharata, told through 3-4 little-known facts that each say who did what, with a
+   consequence at the end that leads to the next story. Both sides get a fair line before the question. Sources as before; a folk story says
+   "लोक कथा" on screen and in the caption (stand-out rule 6).
+4. **Instagram caption tells the whole story:** line 1 = the question and the numbered choice; then 3 short paragraphs; then "📖 स्रोत: ..."
+   with the AI line; then 5 hashtags (Hindi and English); then the follow line. Facebook and YouTube keep their current formats.
+5. **When:** a test, not a channel-wide change. Growth fix 3 holds the 20-upload recipe (27 Dec to ~5 Jan) free of new tests, so the test
+   runs in the first slots after the ~12 Jan read: 2 reels (drafts in episodes/debate-abhimanyu and episodes/debate-panch-baan), long YouTube
+   cut plus a short FB/IG cut from the same take. Judge at 7 days against our normal: real viewer comments per 1,000 views, IG saves and
+   shares, follows. Only Sid can move it earlier by making it the recipe's opening for all 20. Every reel still needs Sid's posting OK.
+6. **Reality check:** the source reel got about 1 comment per 7,000 plays, so its reach came from the story, not the question.
+   Topic choice (growth fix 4) still matters most.
 
 ## Niche Researcher and Independent Reviewer (Sid, 17 Dec 2026: "Add the roles")
 Roles 8 and 9 in `AGENTS.md`, added after Sid asked for a researcher and an independent reviewer who study the whole
