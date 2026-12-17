@@ -60,6 +60,26 @@ Its finding: the idea and the first second decide most of the result; posting ti
    only thing that changes. A new style every week is not used.
 Posts already queued or approved by Sid stay as they are, and every post still needs Sid's OK.
 
+## Growth fixes 1-4 (Sid, 17 Dec 2026: "Start fixes 1-4")
+From the first Researcher/Reviewer run (`teams/yugyogii/research/2026-12-17-niche-research-and-review.md`; there they are fixes 1, 3, 4 and 5).
+They apply to **new reels made from now on**. The 20-26 Dec queue (morning reels and evening remakes) stays exactly as approved.
+Where an older line in this file differs for a new reel, this section wins. Every reel still needs Sid's posting OK.
+1. **Length: a separate YouTube cut of 120-170 s.** Each new story is scripted to its full length for YouTube (one Gemini Charon request for the
+   long take), and a cut under 90 s is made from the same take for Facebook and Instagram (the 90 s Facebook Reels limit, stand-out rule 5,
+   binds only that cut). `meta_queue.json` entries carry the long file for YouTube (`yt_description` route) and the short file for IG/FB.
+   E3 (80-120 s vs 42-46 s, decide 2 Jan) keeps running on Facebook and Instagram only; it no longer sets the YouTube length.
+2. **Hook: the story starts in second 1.** The first spoken line and the frame-0 text name a known figure and the surprising fact
+   ("क्या आप जानते हैं कि हनुमान जी का एक पुत्र भी था?"), with no greeting, channel intro or context first. Stand-out hook kinds (a)-(c) stay.
+3. **One recipe for 20 YouTube uploads.** The recipe = fix 1 + fix 2 + fix 4, one look (the look the 27 Dec evening remake review keeps), one
+   title pattern (Hindi question or claim + English keyword tail + #shorts) and an 800-1,500 character description that retells the story.
+   - It starts with the first new reels after the queue ends: **slots from Sun 27 Dec**, so the 27 Dec remake review picks the look first
+     and that test is read on clean data. 20 uploads at 2 a day run to about 5 Jan; the Reviewer reads them 7 days after the 20th (about 12 Jan).
+   - While the 20 run, **no new test changes the YouTube reels**: not the debate-hook test proposed for 28-29 Dec (it waits until after the 20,
+     unless Sid makes it the recipe's opening for all 20), and not a new hook, cover or slot rule. The Reviewer holds any that would.
+   - Hit rule 2 still applies inside the recipe (a hit's kind of idea is reused for the next 5 topics); hit rule 3 is why nothing is judged before ~12 Jan.
+4. **Topics: proven stories only.** Each topic has already reached 1M+ views on another channel in the niche (the Researcher's list), told with our own
+   script, art and Charon voice, never their footage. Sources and "लोक कथा"/"मान्यता" labels as before.
+
 ## Niche Researcher and Independent Reviewer (Sid, 17 Dec 2026: "Add the roles")
 Roles 8 and 9 in `AGENTS.md`, added after Sid asked for a researcher and an independent reviewer who study the whole
 niche and check this team's strategy.

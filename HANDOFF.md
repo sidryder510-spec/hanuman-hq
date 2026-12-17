@@ -71,6 +71,11 @@ Prompts are private; images are made by Sid.
 
 ## Last sessions
 <!-- Newest first. One entry per session: date/time IST, who (Claude Duet or Claude Code), done, in flight, next, waiting on Sid. -->
+- **17 Dec 2026, ~19:15 IST (Claude Duet thread, niche research and growth audit):** Sid said "Start fixes 1-4" (17 Dec 19:10 IST).
+  New section "Growth fixes 1-4" in teams/MAHADEV_YUGYOGII.md for new reels: 120-170 s YouTube cut (FB/IG cut under 90 s from the same take),
+  story in second 1, one recipe for 20 YouTube uploads from Sun 27 Dec slots (look from the 27 Dec remake review; no new YouTube test
+  until the 20 are read ~12 Jan; the 28-29 Dec debate-hook test waits), proven 1M+ topics only. 20-26 Dec queue unchanged.
+  **Next:** Mahadev scripts the first 27 Dec+ reels to this recipe; each still needs Sid's script and posting OK. Nothing in flight.
 - **17 Dec 2026, ~19:05 IST (Claude Duet thread, niche research and growth audit):** Sid said "Add the roles" (17 Dec 19:01 IST).
   New roles 8 Niche Researcher (Mondays) and 9 Independent Reviewer (Fridays and before any new test) in AGENTS.md, YugYogii only,
   and a section in teams/MAHADEV_YUGYOGII.md. First run: teams/yugyogii/research/2026-12-17-niche-research-and-review.md (verdict:
