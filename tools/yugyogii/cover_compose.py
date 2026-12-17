@@ -7,6 +7,7 @@ shift = int(sys.argv[6]) if len(sys.argv) > 6 else 0
 zoom = float(sys.argv[7]) if len(sys.argv) > 7 else 1.0
 W, H = 1080, 1920
 F = os.environ.get('COVER_FONTS', 'fonts/')  # NotoSansDevanagari-Black/Bold + Poppins-ExtraBold
+ML = int(os.environ.get('COVER_LINES', '2'))  # most title lines; 1 keeps a short title low and clear of faces
 src = Image.open(art).convert('RGB')
 s = max(W / src.width, H / src.height) * zoom
 src = src.resize((round(src.width * s), round(src.height * s)), Image.LANCZOS)
@@ -30,7 +31,7 @@ for y in range(H):
 shade = Image.new('RGB', (W, H), (14, 8, 22))
 im = Image.composite(shade, im, grad.resize((W, H)))
 d = ImageDraw.Draw(im)
-# wrap title to fit 960 px, at most 2 lines
+# wrap title to fit 960 px, at most ML lines
 def fit(text):
     for size in range(124, 70, -4):
         f = ImageFont.truetype(F + 'NotoSansDevanagari-Black.ttf', size)
@@ -40,7 +41,7 @@ def fit(text):
             if d.textlength(t, font=f) <= 960: cur = t
             else: lines.append(cur); cur = w
         lines.append(cur)
-        if len(lines) <= 2 and all(d.textlength(l, font=f) <= 960 for l in lines): return f, lines
+        if len(lines) <= ML and all(d.textlength(l, font=f) <= 960 for l in lines): return f, lines
     return f, lines
 f, lines = fit(title)
 lh = int(f.size * 1.28)

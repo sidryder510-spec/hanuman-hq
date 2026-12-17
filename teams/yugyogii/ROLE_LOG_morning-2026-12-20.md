@@ -57,6 +57,11 @@ the render; fixes made: king off the river, bigger pot and neck close-up, real h
 scale, calm (not sad) face for "शांत", lota in the hand. Covers: free Z-Image CPU run (covers-morning-2026-12-20,
 2 takes per reel), composed with cover_compose.py, title and faces inside the centre 1:1.
 
+Cover picks (17 Dec): ambarisha-a, neelkanth-a, atri-b, guru-a, anna-b, lakshmi-a, sankashti-a. Each checked at 9:16, 3:4 and
+1:1: title, pill and the main face inside the centre square. Short titles set on one line (COVER_LINES=1) where two lines
+would cover a face (Atri, Shiva's throat). The stills run first committed nothing (no images/ folder); fixed in
+yugyogii-stills-cpu.yml (mkdir + from_run input) and the same images committed from the run's artifacts, no remake.
+
 ## 7. Editor — 9/10 (all 7 rendered and checked, 17 Dec ~11:50 IST)
 Renders go one at a time (the puppet workflow keeps only one waiting run). Each output checked from frames at
 0.05 s, 1.6 s and every 1/8 of the length plus the thumb; any faint pill re-checked a second later (all were mid-fade).
