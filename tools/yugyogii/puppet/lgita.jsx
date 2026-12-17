@@ -215,8 +215,8 @@ const scenes = [
   // 16 the mind won is a friend
   ({t, k}) => (
     <g>
+      <Aura cx={540} cy={FLOOR - 420} r={260 + 80 * k(0.2, 1.4)} o={0.3 + 0.6 * k(0.2, 1.4)} />
       <g transform={`translate(540 ${FLOOR}) scale(-0.92 0.92)`}><Shadow><Arjuna t={t} arm={0.5 * k(0.2, 1.4)} /></Shadow></g>
-      <circle cx={540} cy={560} r={120} fill="#fff6d0" opacity={0.2 + 0.4 * k(0.2, 1.4)} stroke="#f5c542" strokeWidth="8" />
       <g transform="translate(300 600)"><Tick o={k(0.6, 1.2)} /></g>
       <g transform="translate(780 600)"><Cross o={k(2.4, 3.0)} /></g>
     </g>
