@@ -97,6 +97,11 @@ From the Kathayan Abhimanyu reel Sid shared (Instagram, 29 Nov 2026: 1,449,959 p
 6. **Reality check:** the source reel got about 1 comment per 7,000 plays, so its reach came from the story, not the question.
    Topic choice (growth fix 4) still matters most.
 
+## YouTube redo from 18 Dec (Sid, 17 Dec 2026: "redo the yt videos with the new rules ... start working from today")
+- The Reviewer pulled 10 weak YouTube items from 18 Dec (`reviews/review-2026-12-17-yt-schedule.md`); they carry `yt_hold` (YouTube only, FB/IG unchanged). Deletion waits for Sid's yes.
+- Long cuts (fix 1) of the 7 evening remake topics are made in slot order and each takes the earliest open YouTube evening slot; approved ones go in `yt_queue.json`, and that topic's YouTube short gets `yt_hold`.
+- So **fix 3's 20-upload recipe starts with the first approved long cut** (not 27 Dec); kept shorts don't count; the read is 7 days after the 20th recipe upload. The 27 Dec review reads the evening remake test on FB/IG.
+
 ## Niche Researcher and Independent Reviewer (Sid, 17 Dec 2026: "Add the roles")
 Roles 8 and 9 in `AGENTS.md`, added after Sid asked for a researcher and an independent reviewer who study the whole
 niche and check this team's strategy.

@@ -71,6 +71,11 @@ Prompts are private; images are made by Sid.
 
 ## Last sessions
 <!-- Newest first. One entry per session: date/time IST, who (Claude Duet or Claude Code), done, in flight, next, waiting on Sid. -->
+- **17 Dec 2026, ~20:10 IST (Claude Duet thread, niche research and growth audit): YouTube pull and redo.** Sid (17 Dec 19:14 IST): "if the already scheduled videos on yt are not likely to bring more views we cancel the scheduled upload and delete those videos starting from tomorrow schedule ... redo the yt videos with the new rules ... start working from today".
+  - Reviewer verdict: `teams/yugyogii/reviews/review-2026-12-17-yt-schedule.md` (pull 10, keep 9). Pulled entries carry `"yt_hold"` in meta_queue.json: YouTube never uploads them; FB/IG still post them.
+  - yt_upload.py now unschedules held entries already uploaded (private, publishAt null; parked a year out if YouTube keeps it; never deletes). Done live: OhiLvFfVOhE (Gita Jayanti carousel) and j6-W5QGXRPA (hanuman-08) are private.
+  - **Deleting those two waits for Sid's yes.** HANDOFF "never edit or delete a scheduled item" still holds for everything else.
+  - YouTube-only remakes go in `teams/yugyogii/yt_queue.json` (read by yt_upload.py) only after Sid's posting OK. First: `episodes/long-gita-akela` (150 s, LGITA) for 18 Dec 19:30, pack ready, not queued. When approved, put `yt_hold` on remake-gita-akela (its 20 Dec YT short) so the next long cut takes that slot.
 - **17 Dec 2026, ~19:15 IST (Claude Duet thread, niche research and growth audit):** Sid said "Start fixes 1-4" (17 Dec 19:10 IST).
   New section "Growth fixes 1-4" in teams/MAHADEV_YUGYOGII.md for new reels: 120-170 s YouTube cut (FB/IG cut under 90 s from the same take),
   story in second 1, one recipe for 20 YouTube uploads from Sun 27 Dec slots (look from the 27 Dec remake review; no new YouTube test
