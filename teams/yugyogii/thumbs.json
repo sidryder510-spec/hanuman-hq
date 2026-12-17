@@ -89,8 +89,10 @@
   "match": "हनुमान जी की कौन सी बात पकड़ ली",
   "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/hanuman-07-puppet-thumb.png",
   "first_comment": "पहली मुलाकात में आप किसी की कौन सी बात सबसे पहले देखते हैं? 1 बोलचाल 2 आँखें 3 व्यवहार। नंबर लिखिए 🚩\nरोज़ सुबह और शाम एक नई अनसुनी कथा। एक भी न छूटे, चैनल सब्सक्राइब कीजिए 🔔",
-  "done": false,
-  "note": "hanuman-07: Sid approved 15 Dec 08:10 IST (\"Queue all six\"); Buffer YouTube scheduled 17 Dec 07:30 IST (post 6b20a8d8de170f7913c4f375)"
+  "done": true,
+  "note": "hanuman-07: Sid approved 15 Dec 08:10 IST (\"Queue all six\"); Buffer YouTube scheduled 17 Dec 07:30 IST (post 6b20a8d8de170f7913c4f375)",
+  "videoId": "DSMByt9GUVk",
+  "commented": true
  },
  {
   "match": "हनुमान जी के पाँच मुख क्यों",
