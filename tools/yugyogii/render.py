@@ -117,14 +117,30 @@ def drone(n):
     return out / np.abs(out).max() * 0.12
 
 
-def loudnorm(src, dst):
-    target = "I=-14:TP=-1.5:LRA=11"
+def _measure(src, target):
     err = subprocess.run(["ffmpeg", "-hide_banner", "-i", src, "-af", f"loudnorm={target}:print_format=json",
                           "-f", "null", "-"], capture_output=True, text=True).stderr
-    m = json.loads(err[err.rindex("{"):err.rindex("}") + 1])
-    af = (f"loudnorm={target}:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}"
-          f":measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-af", af, "-ar", str(SR), "-ac", "2", dst], check=True)
+    return json.loads(err[err.rindex("{"):err.rindex("}") + 1])
+
+
+def loudnorm(src, dst):
+    target = "I=-14:TP=-1.5:LRA=11"
+    for attempt in (0, 1):
+        m = _measure(src, target)
+        af = (f"loudnorm={target}:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}"
+              f":measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-af", af, "-ar", str(SR), "-ac", "2", dst], check=True)
+        got = float(_measure(dst, target)["input_i"])
+        if abs(got + 14) <= 0.5 or attempt:
+            return
+        # A recorded voice can be too peaky to reach -14 under the -1.5 dBTP ceiling (loudnorm then undershoots):
+        # tame the peaks with a gentle compressor and normalise again.
+        pre = dst[:-4] + "_comp.wav"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-af",
+                        "acompressor=threshold=0.063:ratio=6:attack=3:release=100:makeup=6", "-ar", str(SR), pre],
+                       check=True)
+        print(f"loudness {got:.1f} LUFS after one pass; compressing peaks and normalising again")
+        src = pre
 
 
 # ---------------------------------------------------------------- image helpers
@@ -526,7 +542,8 @@ def _render(ep, a, work, lines, med, total, tts, voice, rate):
         sys.exit("ffmpeg encode failed")
 
     report = {"episode": ep.get("id"), "out": a.out, "duration_s": total, "tts": tts,
-              "voice": voice, "rate": rate, "speed_median_wps": med, "speed_tol": 0.12 if tts == "gemini-charon" else SPEED_TOL, "depth": "onnx" if a.depth_model else "fallback",
+              # Charon: even_pace.py stretches outliers to its 12% edge and allows 1% for rounding (TOL + 0.01).
+              "voice": voice, "rate": rate, "speed_median_wps": med, "speed_tol": 0.13 if tts == "gemini-charon" else SPEED_TOL, "depth": "onnx" if a.depth_model else "fallback",
               "lines": [{k: v for k, v in ln.items() if k != "audio"} for ln in lines],
               "shots": [{"image": s["sd"].get("image"), "fx_text": s["sd"].get("fx_text"), "line": s["line"],
                          "t0": round(s["t0"], 3), "t1": round(s["t1"], 3)} for s in shots],
