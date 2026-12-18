@@ -16,6 +16,8 @@ Neither can see the other's chats, so this file, `STATE.md` and the commit histo
 ## Sid's standing rules (all sessions, all channels)
 - **Every video needs Sid's posting OK** before it is queued or uploaded. Never edit or delete a published or scheduled item.
 - **Free tools only, no spend** without Sid's yes.
+- **YugYogii 9/10 gate (Sid, 18 Dec):** script, video and kit each score at least 9/10 from the Independent Reviewer
+  (not the maker) on the rubric in `teams/MAHADEV_YUGYOGII.md` before anything is finalized or sent to Sid; under 9 goes back for rework.
 - **First comment on every post by default** (YouTube via `thumbs.json` / AMM `youtube-comments.yml`; IG + FB via
   `meta_queue.json`; AMM IG via `instagram-comments.yml`). No API can pin: pinning is a tap for Sid in YouTube Studio.
 - **Facebook cross-post always on** for every Instagram post, **except AMM** (no AMM Facebook).

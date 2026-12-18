@@ -102,6 +102,26 @@ From the Kathayan Abhimanyu reel Sid shared (Instagram, 29 Nov 2026: 1,449,959 p
 - Long cuts (fix 1) of the 7 evening remake topics are made in slot order and each takes the earliest open YouTube evening slot; approved ones go in `yt_queue.json`, and that topic's YouTube short gets `yt_hold`.
 - So **fix 3's 20-upload recipe starts with the first approved long cut** (not 27 Dec); kept shorts don't count; the read is 7 days after the 20th recipe upload. The 27 Dec review reads the evening remake test on FB/IG.
 
+## 9/10 gate for every video and its kit (Sid, 18 Dec 2026: "Always ensure the script and video with it's kit reaches atleast a 9 before we finalize it")
+Nothing is finalized, and nothing goes to Sid for his posting OK, until the script, the rendered video and its kit
+(title, cover, description, first comment, CTA) each score **at least 9 out of 10**.
+- **Who scores:** the Independent Reviewer (role 9 in `AGENTS.md`), never the role that wrote or made the piece.
+  The reviewer scores the rendered video itself (first frame, contact sheet, the audio), not only the script.
+- **Rubric (score each 0-10; the piece's score is its LOWEST item, so every part must reach 9):**
+  1. Hook: the story's strangest fact in the first 3 s, with no intro and no filler line anywhere in the first 15 s (e.g. "पूरी कथा सुनिए").
+  2. Pacing: every line moves the story; no sermon or explanation stretch in the middle.
+  3. Shlokas: one at most, unless the story is the shloka; quoted only with its source.
+  4. Visuals: the first frame grabs on its own, images match the line spoken, characters look the same in every shot, no repeats.
+  5. Voice and sound: Gemini Charon, steady pace, -14 LUFS, clean pronunciation.
+  6. Cover: readable inside the centre 1:1 square at phone size; text, faces and key object inside it.
+  7. Title and description: the hook in plain words, source cited, AI line present.
+  8. First comment and CTA: a question that invites a reply; the CTA spoken in the voice and shown on screen.
+- **Record:** the score for each item and one line of reasons go in the piece's `ROLE_LOG.md` (and the posting pack's top line).
+- **Under 9:** the piece goes back to the role that owns the weak item for rework, then is scored again. It never goes to Sid below 9.
+- **Already scheduled items:** this gate applies from 18 Dec to everything not yet sent to Sid. Items Sid has already approved
+  or that are scheduled are not changed, pulled or re-uploaded unless Sid says so.
+- This tightens the older "Quality bar" self-score below: a self-score no longer counts; only the reviewer's score does.
+
 ## Niche Researcher and Independent Reviewer (Sid, 17 Dec 2026: "Add the roles")
 Roles 8 and 9 in `AGENTS.md`, added after Sid asked for a researcher and an independent reviewer who study the whole
 niche and check this team's strategy.
@@ -138,7 +158,7 @@ niche and check this team's strategy.
 - Next scripts: start from templates 1 to 4 in the Hook library tab of the Claude Doc "Traction plan: YugYogii, AMM and Mira Noir" (13 Dec 2026). Verse-check every claim per teams/yugyogii/HANUMAN_SERIES_RULES.md, no astrology predictions; template 4's part-number A/B is superseded: from 14 Dec no part has "भाग N" up front (Traction plan in force, item 2).
 
 ## Quality bar
-Self-score ≥ 9/10 against: hook in the first 2 s, steady voice speed, no repeated images, accurate facts with source, clean Hindi on-screen text.
+(Superseded 18 Dec by "9/10 gate" above: the Independent Reviewer scores, not the maker.) Self-score ≥ 9/10 against: hook in the first 2 s, steady voice speed, no repeated images, accurate facts with source, clean Hindi on-screen text.
 
 ## Current numbers (25 Nov 2026, last 30 days)
 YouTube: 1,465 views, 647 engaged, 317 min watched, 59 likes, +2 subs (40 total, 18 videos). Facebook: 0 followers, 306 impressions, 80 video views.
