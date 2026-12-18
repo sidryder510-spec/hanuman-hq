@@ -15,8 +15,8 @@ const BEATS = (L, DUR) => {
     {t: L[3], e: nx(3), pills: [['महाप्रस्थानिक पर्व', L[3]], ['संसार छोड़ा', L[3] + 2.4]], cap: ['Hearing of the Yadus\' end, Yudhishthira ', {k: 'resolved to leave the world'}, '.']},
     {t: L[4], e: nx(4), pills: [['महाभारत 17.1', L[4]], ['वल्कल वस्त्र', L[4] + 2.6]], cap: ['Kingdom to Parikshit, ornaments cast off: ', {k: 'five brothers and Draupadi'}, ' set out in bark clothes.']},
     {t: L[5], e: nx(5), pills: [['एक कुत्ता साथ', L[5] + 0.4], ['सात यात्री', L[5] + 2.2]], cap: ['A dog followed them. ', {k: 'Seven travellers'}, '.']},
-    {t: L[6], e: nx(6), pills: [['अग्नि देव', L[6]], ['गांडीव समुद्र में', L[6] + 3.2]], cap: ['Agni asked Arjuna to give up the Gandiva; ', {k: 'he threw bow and quivers into the sea'}, '.']},
-    {t: L[7], e: nx(7), pills: [['डूबी द्वारका', L[7] + 2.4], ['उत्तर: हिमालय', L[7] + 4.0]], cap: ['East, south, west, past ', {k: 'Dwaraka under the sea'}, ', then north.']},
+    {t: L[6], e: nx(6), pills: [['अग्नि देव', L[6]], ['गांडीव समुद्र में', L[6] + 3.2]], cap: ['At Agni\'s word, ', {k: 'Arjuna threw the Gandiva into the sea'}, '.']},
+    {t: L[7], e: nx(7), pills: [['डूबी द्वारका', L[7] + 2.4], ['उत्तर: हिमालय', L[7] + 4.0]], cap: ['Past ', {k: 'Dwaraka under the sea'}, ', they turned north to the Himalaya.']},
     {t: L[8], e: nx(8), pills: [['महाभारत 17.2', L[8]], ['पहले द्रौपदी', L[8] + 0.8]], cap: ['In the mountains ', {k: 'Draupadi fell first'}, '. Bhima asked: why?']},
     {t: L[9], e: nx(9), pills: [['अर्जुन से पक्षपात', L[9] + 0.6]], cap: ['Yudhishthira said: she was ', {k: 'partial to Arjuna'}, '.']},
     {t: L[10], e: nx(10), pills: [['सहदेव', L[10]], ['बुद्धि का अभिमान', L[10] + 1.2]], cap: ['Then Sahadeva: he thought ', {k: 'no one his equal in wisdom'}, '.']},
@@ -34,7 +34,7 @@ const BEATS = (L, DUR) => {
     {t: L[22], e: nx(22), pills: [['द्वैत वन', L[22] + 0.4], ['रथ छोड़ा', L[22] + 3.6]], cap: ['Dharma: at Dwaita you asked for Nakula\'s life; ', {k: 'today you gave up heaven\'s chariot for a dog'}, '.']},
     {t: L[23], e: nx(23), pills: [['नारद', L[23]], ['ऐसा किसी ने नहीं किया', L[23] + 1.4]], cap: ['Narada: ', {k: 'no one else has done this'}, '. Then Yudhishthira went to heaven.']},
     {t: L[24], e: nx(24), pills: [['हमारी सीख', L[24]], ['बर्ताव में धर्म', L[24] + 1.8]], cap: ['Our lesson: sin and virtue are ', {k: 'in how we treat them'}, '. Standing by those who depend on us is dharma.']},
-    {t: L[25], e: DUR + 1, pills: [['कमेंट कीजिए', L[25]], ['सब्सक्राइब कीजिए', L[25] + 0.8]], cap: ['Is there a pet at home? Comment ', {k: '1, 2, 3 or 4'}, '.']},
+    {t: L[25], e: DUR + 1, pills: [['कमेंट कीजिए', L[25]], ['सब्सक्राइब कीजिए', L[25] + 0.8]], cap: ['Is there a pet at home? Comment ', {k: '1, 2, 3 or 4'}, ', and subscribe for more stories.']},
   ];
 };
 
