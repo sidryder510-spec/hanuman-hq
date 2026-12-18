@@ -2,7 +2,7 @@
 
   python tools/yugyogii/test_yt_upload.py
 """
-import datetime as dt, importlib.util, io, json, os, sys, tempfile, urllib.request
+import datetime as dt, importlib.util, io, json, os, sys, tempfile, urllib.error, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -208,3 +208,73 @@ def test_hold():
 
 test_hold()
 print("hold test passed")
+
+
+def test_delete():
+    """yt_delete (Sid, 18 Dec "Yes delete"): only held, private, off-schedule uploads marked yt_delete are deleted, once."""
+    states = {"VDEL": {"privacyStatus": "private"},                                    # held, marked, off schedule
+              "VPARK": {"privacyStatus": "private", "publishAt": "2027-12-18T03:47:37Z"},  # parked a year ahead
+              "VSOON": {"privacyStatus": "private", "publishAt": "2026-12-19T13:30:00Z"},  # still really scheduled
+              "VPUB": {"privacyStatus": "public"},
+              "VKEEP": {"privacyStatus": "private"},                                    # held but no yt_delete
+              "VNEW": {"privacyStatus": "private", "publishAt": "2026-12-20T14:00:00Z"}}  # the remake, not held
+    calls = []
+    base = fake_api(calls)
+
+    def urlopen(req, timeout=0):
+        url = req if isinstance(req, str) else req.full_url
+        method = "GET" if isinstance(req, str) else req.get_method()
+        if method == "DELETE":
+            calls.append(("DELETE", url, None))
+            vid = url.split("id=")[1]
+            if vid not in states:
+                raise urllib.error.HTTPError(url, 404, "nf", {}, io.BytesIO(b"videoNotFound"))
+            del states[vid]
+            return R(b"")
+        if method == "PUT":  # unschedule that YouTube ignores: delete must still refuse a really scheduled video
+            b = json.loads(req.data)
+            return R(json.dumps({"id": b["id"], "status": states[b["id"]]}).encode())
+        if "/youtube/v3/videos?part=status&id=" in url:
+            return R(json.dumps({"items": [{"id": i, "status": states[i]} for i in url.split("id=")[1].split(",")
+                                           if i in states]}).encode())
+        return base(req, timeout)
+
+    def go(write=True):
+        d = tempfile.mkdtemp()
+        os.makedirs(f"{d}/teams/yugyogii")
+        y = "Sid 18 Dec: Yes delete"
+        es = [entry("del", -40, yt_hold="x", yt_delete=y), entry("park", -40, yt_hold="x", yt_delete=y),
+              entry("soon", 30, yt_hold="x", yt_delete=y), entry("pub", -40, yt_hold="x", yt_delete=y),
+              entry("keep", -40, yt_hold="x"), entry("gone", -40, yt_hold="x", yt_delete=y),
+              entry("shared", -40, yt_hold="x", yt_delete=y), entry("shared2", -40), entry("new", 60)]
+        done = {"del": "VDEL", "park": "VPARK", "soon": "VSOON", "pub": "VPUB", "keep": "VKEEP", "gone": "VGONE",
+                "shared": "VNEW", "shared2": "VNEW", "new": "VNEW"}
+        json.dump(es, open(f"{d}/teams/yugyogii/meta_queue.json", "w"))
+        json.dump(done, open(f"{d}/teams/yugyogii/yt_done.json", "w"))
+        json.dump([], open(f"{d}/teams/yugyogii/ai_label_done.json", "w"))
+        json.dump(go.gone, open(f"{d}/teams/yugyogii/yt_deleted.json", "w"))
+        cwd = os.getcwd()
+        os.chdir(d)
+        urllib.request.urlopen = urlopen
+        try:
+            m = load(write)
+            m.main()
+        finally:
+            os.chdir(cwd)
+        go.gone = json.load(open(f"{d}/teams/yugyogii/yt_deleted.json"))
+    go.gone = {}
+
+    go(write=False)
+    assert not any(c[0] == "DELETE" for c in calls) and go.gone == {}, calls  # dry run deletes nothing
+    go()
+    dels = sorted(c[1].split("id=")[1] for c in calls if c[0] == "DELETE")
+    assert dels == ["VDEL", "VPARK"], dels  # not the scheduled, public, unmarked, missing or shared one
+    assert sorted(go.gone) == ["VDEL", "VGONE", "VPARK"], go.gone  # a video YouTube lost counts as deleted
+    assert "VSOON" in states and "VPUB" in states and "VKEEP" in states and "VNEW" in states
+    calls.clear()
+    go()
+    assert not any(c[0] == "DELETE" for c in calls), calls  # never tried twice
+
+
+test_delete()
+print("delete test passed")

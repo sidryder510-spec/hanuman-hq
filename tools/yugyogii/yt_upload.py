@@ -15,8 +15,8 @@ What it does, per run:
   ai_label_done.json (label already set, so ai_label.py leaves it). The first comment stays with set_thumbs.py, which
   posts it once the video is public.
 - Guards: YugYogii channel only, no upload when the same title is already on the channel, at most MAX_PER_RUN uploads
-  per run (API quota: 1,600 units an upload of 10,000 a day), only POST/PUT to the upload endpoints (no delete, no edit
-  of existing videos).
+  per run (API quota: 1,600 units an upload of 10,000 a day), only POST/PUT to the upload endpoints (no edit of existing
+  videos; the one delete is the guarded yt_delete pass below).
 - Lock check: uploads from an unaudited Google API project can be locked private. Any uploaded video still not public
   10+ min after its slot opens a GitHub issue once ("YouTube upload locked private").
 Dry run (prints the plan, uploads nothing) unless WRITE=1; the workflow sets WRITE=1 only on main.
@@ -27,7 +27,11 @@ cancel the scheduled upload ... redo the yt videos with the new rules"):
 - "yt_hold": "<reason>" on a queue entry keeps it off YouTube. Not uploaded yet: never uploaded. Already uploaded and still
   private with a publishAt: the schedule is cancelled (videos.update: stays private, publishAt removed), so it never goes
   public (publishAt sent null; if YouTube keeps it, moved a year ahead and left private). An already public video is
-  left alone. Nothing is ever deleted here; deleting waits for Sid's yes.
+  left alone. Nothing is deleted on yt_hold alone; deleting waits for Sid's yes.
+- "yt_delete": "<Sid's words and time>" next to yt_hold: Sid said yes to deleting that held upload for good (18 Dec 2026,
+  "Yes delete"). It is deleted (videos.delete) only while it is private and off the schedule (no publishAt, or parked a
+  year ahead), never if it is public, never if its video id also belongs to an entry without yt_hold. Deleted ids go to
+  teams/yugyogii/yt_deleted.json and are never tried again; a video YouTube no longer has counts as deleted.
   Instagram/Facebook ignore yt_hold (meta_post.py), so those posts go out as queued.
 - teams/yugyogii/yt_queue.json: YouTube-only entries (same fields as meta_queue.json; remakes under growth fixes 1-4),
   added only after Sid's posting OK. meta_post.py never reads it."""
@@ -37,6 +41,7 @@ Q = "teams/yugyogii/meta_queue.json"
 YQ = "teams/yugyogii/yt_queue.json"  # YouTube-only remakes (Sid's OK first); Instagram/Facebook never read it
 DONE = "teams/yugyogii/yt_done.json"
 AI_DONE = "teams/yugyogii/ai_label_done.json"
+DELETED = "teams/yugyogii/yt_deleted.json"
 API = "https://www.googleapis.com/youtube/v3"
 UP = "https://www.googleapis.com/upload/youtube/v3"
 CHANNEL_ID = os.environ.get("YUGYOGII_CHANNEL_ID", "")  # set in the workflow; the token must belong to this channel
@@ -250,6 +255,45 @@ def unschedule(H, q, done, t=None):
             print(f"::error::could not unschedule {e['id']} ({v['id']}); it may still publish at {pa}")
 
 
+def delete_held(H, q, done, t=None):
+    """Delete, for good, held uploads that Sid said yes to deleting (yt_delete). Only private, off-schedule videos."""
+    t = t or now()
+    gone = load(DELETED, {})
+    keep_ids = {done[e["id"]] for e in q if not e.get("yt_hold") and e["id"] in done}
+    marked = {done[e["id"]]: e for e in q if e.get("yt_hold") and e.get("yt_delete") and e["id"] in done
+              and done[e["id"]] not in gone}
+    for vid in [v for v in marked if v in keep_ids]:
+        log(f"delete {marked.pop(vid)['id']}: {vid} also belongs to an entry without yt_hold; not deleted")
+    if not marked:
+        return
+    seen = {v["id"]: v["status"] for v in call(f"{API}/videos?part=status&id={','.join(list(marked)[:50])}",
+                                               headers=H).get("items", [])}
+    for vid, e in marked.items():
+        st = seen.get(vid)
+        if st is None:
+            log(f"delete {e['id']}: {vid} is no longer on YouTube; recorded as deleted")
+        else:
+            pa = st.get("publishAt")
+            if st.get("privacyStatus") != "private" or (pa and dt.datetime.fromisoformat(pa.replace("Z", "+00:00")) - t
+                                                         <= PARKED_AFTER):
+                log(f"delete {e['id']}: {vid} is {st.get('privacyStatus')} with publishAt {pa}; not deleted (needs Sid)")
+                continue
+            if not WRITE:
+                log(f"would delete {e['id']}: {vid} (private, publishAt {pa or 'none'}); Sid: {e['yt_delete']}")
+                continue
+            try:
+                call(f"{API}/videos?id={vid}", method="DELETE", headers=H, raw=True)
+            except RuntimeError as err:
+                if " -> 404 " not in str(err):
+                    log(f"DELETE FAILED {e['id']}: {vid}: {err}")
+                    print(f"::error::could not delete {e['id']} ({vid})")
+                    continue
+            log(f"DELETED {e['id']}: {vid} (was private, publishAt {pa or 'none'}); Sid: {e['yt_delete']}")
+        if WRITE:
+            gone[vid] = {"id": e["id"], "at": t.strftime("%Y-%m-%dT%H:%M:%SZ"), "sid": e["yt_delete"]}
+            save(DELETED, gone)
+
+
 def main():
     if not os.environ.get("YT_WRITE_TOKEN_YUGYOGII"):
         sys.exit(print("YT_WRITE_TOKEN_YUGYOGII not set; nothing to do") or 0)
@@ -263,6 +307,7 @@ def main():
     H = {"Authorization": f"Bearer {token()}"}
     uploads = channel(H)
     unschedule(H, q, done)
+    delete_held(H, q, done)
     lock_check(H, q, done, t)
     if not todo:
         return
