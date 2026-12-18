@@ -1,0 +1,74 @@
+{
+  "id": "morning-lakshmi",
+  "title": "लक्ष्मी जी किस घर में नहीं रहतीं? खुद उन्होंने बताया था।",
+  "voice": "Charon",
+  "rate": "",
+  "pitch": "",
+  "engine": "gemini",
+  "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+  "gap_s": 0.45,
+  "max_total_s": 62.0,
+  "length_arm": "morning dated-event / weekday test 20-26 Dec (aim 50-60 s, cap 62 s; same arm for all 7 so topic is the only change)",
+  "slot": "2026-12-25T07:30:00+05:30",
+  "lesson_applied": "Morning rule (Sid 16 Dec): dated event on the day or a day early, otherwise a weekday practice. Analyst 16 Dec: the dated-event morning reel (Shani Margi, 10 Dec) was the breakout (FB 16.7k plays, 127 follows). Frame-0 question, second open loop by ~1.5-3 s, numbered comment ask, follow pill on screen (visual only), no boon promised.",
+  "cover_text": [
+    "लक्ष्मी कहाँ नहीं रहतीं?",
+    "खुद बताया"
+  ],
+  "first_comment_question": "इनमें सबसे ज़रूरी कौन? 1 मेहनत 2 मीठी वाणी। नंबर लिखिए 🚩",
+  "sources": "Mahabharata, Anushasana Parva section XI (Ganguli, sacred-texts m13a011, read 17 Dec 2026): Yudhishthira asks Bhishma; Bhishma recites how Rukmini, in Krishna's presence, asked Sri where she lives. Sri: I live in those who are eloquent, active, attentive to work, free from wrath, grateful, self-controlled; in homes where the fire is tended and cows and deities are honoured. I do not live in those who are inattentive to work, ungrateful, harsh in speech, malicious to elders, always wrathful; nor in homes that are quarrelsome, unclean, or given to much sleep. The text does NOT mention sleeping at dawn or eating unwashed: not claimed. Friday as Lakshmi's day is weekday practice. Lesson line is the channel's own. Script NOT yet approved by Sid.",
+  "lines": [
+    {
+      "src": "-",
+      "text": "लक्ष्मी जी किस घर में नहीं रहतीं? खुद उन्होंने बताया था।"
+    },
+    {
+      "src": "-",
+      "text": "और ये सवाल, श्रीकृष्ण के सामने पूछा गया था।"
+    },
+    {
+      "src": "-",
+      "text": "आज शुक्रवार है, माँ लक्ष्मी का दिन। महाभारत, अनुशासन पर्व।"
+    },
+    {
+      "src": "MBh 13.11",
+      "text": "भीष्म पितामह, युधिष्ठिर को एक संवाद सुनाते हैं।"
+    },
+    {
+      "src": "MBh 13.11",
+      "text": "श्रीकृष्ण के सामने, रुक्मिणी जी ने लक्ष्मी जी से पूछा: आप किसके पास रहती हैं?"
+    },
+    {
+      "src": "MBh 13.11",
+      "text": "लक्ष्मी जी बोलीं: जो मेहनती हों, अच्छा बोलें, क्रोध न करें,"
+    },
+    {
+      "src": "MBh 13.11",
+      "text": "जो कृतज्ञ और संयमी हों। जिस घर में दीपक जले, गाय और देवताओं का आदर हो।"
+    },
+    {
+      "src": "MBh 13.11",
+      "text": "और मैं वहाँ नहीं रहती, जहाँ लोग काम से जी चुराएँ, एहसान भूलें, कड़वा बोलें,"
+    },
+    {
+      "src": "MBh 13.11",
+      "text": "बड़ों का अपमान करें, या हर समय क्रोध में रहें।"
+    },
+    {
+      "src": "MBh 13.11",
+      "text": "और उस घर में भी नहीं, जहाँ झगड़ा हो, गंदगी हो, और लोग बहुत ज़्यादा सोएँ।"
+    },
+    {
+      "src": "-",
+      "text": "हमारी सीख: लक्ष्मी पूजा से आती हैं, पर टिकती हैं आदतों से।"
+    },
+    {
+      "src": "-",
+      "text": "इनमें सबसे ज़रूरी कौन? 1 मेहनत, या 2 मीठी वाणी?"
+    },
+    {
+      "src": "-",
+      "text": "ॐ महालक्ष्म्यै नमः।"
+    }
+  ]
+}

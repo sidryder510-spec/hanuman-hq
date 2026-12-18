@@ -1,0 +1,128 @@
+{
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "id": "long-kutta-dharma",
+ "title": "युधिष्ठिर ने कुत्ते के लिए स्वर्ग क्यों ठुकराया?",
+ "max_total_s": 172.0,
+ "length_arm": "YouTube long cut, growth fix 1 (Sid 17 Dec: 'Start fixes 1-4'; 'redo the yt videos with the new rules'): aim 135-165 s, YouTube only",
+ "slot": "2026-12-19T19:30:00+05:30",
+ "remake_of": "'कुत्ता पालना पाप है या पुण्य?' (655x its channel median, 2.59M views; scout 13 Dec) Long YouTube cut of remake-kutta-dharma.",
+ "lesson_applied": "Growth fixes 1, 2, 4 (17 Dec): 120-170 s YouTube cut; story in second 1 (a known king turns down heaven for a dog), no intro; proven 2.59M topic; own script from sources, own puppet art, Charon in one request; numbered comment ask; subscribe pill on screen.",
+ "cover_text": [
+  "कुत्ते के लिए स्वर्ग ठुकराया?",
+  "युधिष्ठिर की कथा"
+ ],
+ "first_comment_question": "आपके घर में कोई पालतू है? 1 कुत्ता 2 बिल्ली 3 गाय 4 कोई नहीं। नंबर लिखिए 🚩",
+ "sources": "Mahabharata, Mahaprasthanika Parva (K.M. Ganguli translation; mahabharata-online.github.io 17/1-17/3 and sacred-texts.com m17003, read 17 Dec 2026). 17.1: news of the Vrishnis' end, Yudhishthira resolves to leave the world; kingdom to Parikshit (and Yuyutsu); ornaments cast off, bark garments; 'a dog forming the seventh'; Agni asks Arjuna to cast off Gandiva, bow and the two quivers thrown into the sea; east, south, west (Dwaraka under the ocean), then north. 17.2: falls in order Draupadi (partiality for Dhananjaya), Sahadeva (thought none his equal in wisdom), Nakula (pride in beauty), Arjuna (boasted he would consume the foes in one day, did not), Bhima (ate much, boasted of strength); Bhima asks each time; Yudhishthira goes on 'without looking back', the dog follows. 17.3: Indra with his car, 'ascend in this body'; not without brothers and Draupadi, Indra: they reached it before thee; 'There is no place in Heaven for persons with dogs ... cast off this dog. In this there will be no cruelty'; abandoning one devoted 'equal to the sin ... by slaying a Brahmana'; never gives up one terrified, one devoted, one seeking protection; dog revealed as Dharma, recalls the Dwaita woods test (asked for Nakula's revival); Narada: none else than the son of Pandu has achieved this; ascends on the car. Line 3 is the channel's question; line 25 the channel's own lesson; no pap/punya ruling is claimed for viewers. Needs Sid's posting OK before it enters yt_queue.json.",
+ "lines": [
+  {
+   "src": "MB 17.3",
+   "text": "महाभारत के अंत में, युधिष्ठिर ने एक कुत्ते के लिए, स्वर्ग का रथ ठुकरा दिया।"
+  },
+  {
+   "src": "MB 17.3",
+   "text": "और ये रथ, ख़ुद देवराज इंद्र लेकर आए थे।"
+  },
+  {
+   "src": "-",
+   "text": "आख़िर वो कुत्ता कौन था? और कुत्ता पालना पाप है या पुण्य?"
+  },
+  {
+   "src": "MB 17.1",
+   "text": "यदुवंश के नाश की ख़बर सुनकर, युधिष्ठिर ने संसार छोड़ने का मन बना लिया।"
+  },
+  {
+   "src": "MB 17.1",
+   "text": "राज्य परीक्षित को सौंपा, गहने उतारे, और वल्कल पहनकर, पाँचों भाई द्रौपदी के साथ निकल पड़े।"
+  },
+  {
+   "src": "MB 17.1",
+   "text": "उनके पीछे-पीछे, एक कुत्ता भी चल पड़ा। यात्री हो गए सात।"
+  },
+  {
+   "src": "MB 17.1",
+   "text": "अग्नि देव के कहने पर, अर्जुन ने अपना गांडीव समुद्र में डाल दिया।"
+  },
+  {
+   "src": "MB 17.1",
+   "text": "समुद्र में डूबी द्वारका देखकर, वो उत्तर में हिमालय की ओर चले।"
+  },
+  {
+   "src": "MB 17.2",
+   "text": "पहाड़ों में सबसे पहले, द्रौपदी गिर पड़ीं। भीम ने पूछा, भैया, ऐसा क्यों?"
+  },
+  {
+   "src": "MB 17.2",
+   "text": "युधिष्ठिर बोले, उनका अर्जुन से विशेष पक्षपात था।"
+  },
+  {
+   "src": "MB 17.2",
+   "text": "फिर सहदेव गिरे। उन्हें लगता था, बुद्धि में उनके बराबर कोई नहीं।"
+  },
+  {
+   "src": "MB 17.2",
+   "text": "फिर नकुल गिरे। उन्हें अपने रूप का अभिमान था।"
+  },
+  {
+   "src": "MB 17.2",
+   "text": "फिर अर्जुन। उन्होंने कहा था, एक दिन में सब शत्रुओं को जीत लूँगा, पर कर नहीं पाए।"
+  },
+  {
+   "src": "MB 17.2",
+   "text": "फिर भीम ख़ुद गिरे। वो बहुत खाते थे, और अपने बल का बखान करते थे।"
+  },
+  {
+   "src": "MB 17.2",
+   "text": "युधिष्ठिर पीछे मुड़े बिना चलते रहे। अब साथ था, बस वो कुत्ता।"
+  },
+  {
+   "src": "MB 17.3",
+   "text": "तभी इंद्र रथ लेकर आए: राजन, इसी शरीर से स्वर्ग चलो।"
+  },
+  {
+   "src": "MB 17.3",
+   "text": "युधिष्ठिर बोले, भाइयों और द्रौपदी के बिना नहीं। इंद्र ने कहा, वो पहले ही स्वर्ग पहुँच चुके हैं।"
+  },
+  {
+   "src": "MB 17.3",
+   "text": "तब युधिष्ठिर बोले, ये कुत्ता मेरा भक्त है, ये भी मेरे साथ चलेगा।"
+  },
+  {
+   "src": "MB 17.3",
+   "text": "इंद्र ने कहा, स्वर्ग में कुत्ते वालों की जगह नहीं। इसे छोड़ दो, इसमें कोई क्रूरता नहीं।"
+  },
+  {
+   "src": "MB 17.3",
+   "text": "युधिष्ठिर बोले, जो भक्त है, उसे छोड़ना, ब्रह्महत्या जितना बड़ा पाप है।"
+  },
+  {
+   "src": "MB 17.3",
+   "text": "डरे हुए को, भक्त को, और शरण में आए को, मैं जीते जी नहीं छोड़ूँगा। चाहे स्वर्ग न मिले।"
+  },
+  {
+   "src": "MB 17.3",
+   "text": "उसी पल वो कुत्ता बदल गया। वो स्वयं धर्मराज थे, जो परीक्षा ले रहे थे।"
+  },
+  {
+   "src": "MB 17.3",
+   "text": "धर्म बोले, द्वैत वन में भी तुमने भाई नकुल का जीवन माँगा था। आज एक कुत्ते के लिए, स्वर्ग का रथ छोड़ दिया।"
+  },
+  {
+   "src": "MB 17.3",
+   "text": "नारद ने कहा, पांडु के इस पुत्र जैसा, किसी और ने नहीं किया। फिर युधिष्ठिर, रथ पर स्वर्ग गए।"
+  },
+  {
+   "src": "-",
+   "text": "हमारी सीख: पाप या पुण्य जानवर में नहीं, हमारे बर्ताव में है। जो आश्रित है, उसे निभाना ही धर्म है।"
+  },
+  {
+   "src": "-",
+   "text": "आपके घर में कोई पालतू है? 1 कुत्ता, 2 बिल्ली, 3 गाय, या 4 कोई नहीं? कमेंट कीजिए, और ऐसी कथाओं के लिए चैनल सब्सक्राइब कीजिए।"
+  }
+ ],
+ "rework": "18 Dec, Sid 'Fix both' + 9/10 gate: filler 'पूरी कथा सुनिए' dropped from line 3; lines 7-8 tightened; spoken subscribe CTA added to the last line."
+}

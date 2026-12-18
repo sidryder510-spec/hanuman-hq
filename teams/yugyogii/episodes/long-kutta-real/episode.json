@@ -1,0 +1,383 @@
+{
+ "id": "long-kutta-real",
+ "note": "Realistic-stills version of long-kutta-dharma (Sid 17 Dec: 'make the video visual more realistic' and 'from different camera angles'). Same Charon voice, same script; to compare with the puppet version for the 19 Dec 19:30 YouTube slot. Not queued; needs Sid's posting OK.",
+ "voice_audio": "../long-kutta-dharma/audio/voice.wav",
+ "voice_timing": "../long-kutta-dharma/audio/timing.json",
+ "max_s": 175,
+ "music": "drone",
+ "image_spec": {
+  "style_prefix": "Photorealistic cinematic film still from an epic Indian Mahabharata movie, 35mm anamorphic lens, dramatic volumetric light, ultra detailed skin, hair, cloth and fur texture, rich warm colour grade with deep blue shadows, accurate Hindu iconography, main subject in the middle of the frame, no text, no letters, no watermark",
+  "characters": {}
+ },
+ "lines": [
+  {
+   "id": "00",
+   "text": "महाभारत के अंत में, युधिष्ठिर ने एक कुत्ते के लिए, स्वर्ग का रथ ठुकरा दिया।",
+   "shots": [
+    {
+     "image": "00a.png",
+     "prompt": "extreme wide aerial shot: a snowy Himalayan summit at golden hour, a shining golden celestial chariot drawn by four white horses glowing in the clouds high above, far below a lone old man in bark cloth stands beside a small brown dog, epic scale",
+     "motion": "rise",
+     "sfx": "bell"
+    },
+    {
+     "image": "00b.png",
+     "prompt": "close-up, low angle: Yudhishthira, a tall dignified Indian man in his sixties with a neat silver-grey beard, silver-grey hair tied in a high topknot, calm wise eyes and a thin vertical sandal-paste tilak on his forehead, bare-chested, wearing a plain brown bark-cloth wrap over one shoulder kneels in the snow with one arm around a thin loyal brown Indian street dog with a black muzzle, upright ears and amber eyes, raising his other palm in calm refusal toward a golden light above, determined face",
+     "motion": "push"
+    }
+   ]
+  },
+  {
+   "id": "01",
+   "text": "और ये रथ, ख़ुद देवराज इंद्र लेकर आए थे।",
+   "shots": [
+    {
+     "image": "01a.png",
+     "prompt": "low heroic angle looking up: the god Indra, fair-skinned with a dark curled beard, a tall jeweled golden crown and golden armor stands in a shining golden celestial chariot drawn by four white horses on glowing clouds, holding out his hand in invitation, god rays behind him",
+     "motion": "rise"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "text": "आख़िर वो कुत्ता कौन था? और कुत्ता पालना पाप है या पुण्य? पूरी कथा सुनिए।",
+   "shots": [
+    {
+     "image": "02a.png",
+     "prompt": "medium close-up at the dog's eye level: a thin loyal brown Indian street dog with a black muzzle, upright ears and amber eyes sits in the snow looking straight into the camera, soft golden rim light, snow falling",
+     "motion": "push"
+    },
+    {
+     "image": "02b.png",
+     "prompt": "over-the-shoulder shot from behind Yudhishthira: looking down past the shoulder of Yudhishthira, a tall dignified Indian man in his sixties with a neat silver-grey beard, silver-grey hair tied in a high topknot, calm wise eyes and a thin vertical sandal-paste tilak on his forehead, bare-chested, wearing a plain brown bark-cloth wrap over one shoulder at a thin loyal brown Indian street dog with a black muzzle, upright ears and amber eyes who looks up at him, mountains softly blurred behind",
+     "motion": "drift"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "text": "यदुवंश के नाश की ख़बर सुनकर, युधिष्ठिर ने संसार छोड़ने का मन बना लिया।",
+   "shots": [
+    {
+     "image": "03a.png",
+     "prompt": "medium shot: Yudhishthira, a tall dignified Indian man in his sixties with a neat silver-grey beard, silver-grey hair tied in a high topknot, calm wise eyes and a thin vertical sandal-paste tilak on his forehead, in royal white silk with no crown, sits on a carved throne in a dim palace hall lit by oil lamps while a messenger kneels before him bringing news, his face heavy with grief",
+     "motion": "push"
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "text": "राज्य परीक्षित को सौंपा, गहने उतारे, और वल्कल पहनकर, पाँचों भाई द्रौपदी के साथ निकल पड़े।",
+   "shots": [
+    {
+     "image": "04a.png",
+     "prompt": "medium shot: Yudhishthira, a tall dignified Indian man in his sixties with a neat silver-grey beard, silver-grey hair tied in a high topknot, calm wise eyes and a thin vertical sandal-paste tilak on his forehead, in royal white silk, places his golden crown into the hands of young King Parikshit, a teenage prince who bows his head, gold ornaments lie on a tray beside them, palace courtyard",
+     "motion": "orbit"
+    },
+    {
+     "image": "04b.png",
+     "prompt": "wide shot from behind: five brothers and a queen, all barefoot in plain brown bark cloth, walk out of a grand palace gate toward distant hills at dawn",
+     "motion": "push"
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "text": "उनके पीछे-पीछे, एक कुत्ता भी चल पड़ा। यात्री हो गए सात।",
+   "shots": [
+    {
+     "image": "05a.png",
+     "prompt": "wide shot at ground level: a thin loyal brown Indian street dog with a black muzzle, upright ears and amber eyes trots in sharp focus in the foreground behind six barefoot walkers in bark cloth on a dusty road, the walkers soft in the background",
+     "motion": "drift"
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "text": "रास्ते में अग्नि देव ने अर्जुन से कहा, गांडीव त्याग दो। अर्जुन ने धनुष और तरकश, समुद्र में डाल दिए।",
+   "shots": [
+    {
+     "image": "06a.png",
+     "prompt": "wide shot: on a sea shore at dusk a towering majestic god with flaming hair rises out of a great sacred fire before Arjuna, a lean athletic Indian warrior in his fifties with a short dark beard and long dark hair, in a plain brown bark-cloth wrap, who holds a huge divine bow",
+     "motion": "pull"
+    },
+    {
+     "image": "06b.png",
+     "prompt": "close-up from the side: the hands of Arjuna, a lean athletic Indian warrior in his fifties with a short dark beard and long dark hair, in a plain brown bark-cloth wrap letting a great golden bow and a quiver of arrows fall into crashing ocean waves, spray in the air",
+     "motion": "impact",
+     "transition": "flash"
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "text": "वो पूर्व, दक्षिण और पश्चिम घूमे, समुद्र में डूबी द्वारका देखी, फिर उत्तर की ओर हिमालय चले।",
+   "shots": [
+    {
+     "image": "07a.png",
+     "prompt": "aerial shot: the golden towers and domes of the ancient city of Dwarka half sunk beneath a stormy sea, waves crashing over them",
+     "motion": "orbit_left"
+    },
+    {
+     "image": "07b.png",
+     "prompt": "extreme wide shot: six tiny barefoot figures in bark cloth and a small dog walk in a line along a high snowy Himalayan ridge, vast mountains, cold blue light",
+     "motion": "drift"
+    }
+   ]
+  },
+  {
+   "id": "08",
+   "text": "पहाड़ों में सबसे पहले, द्रौपदी गिर पड़ीं। भीम ने पूछा, भैया, ऐसा क्यों?",
+   "shots": [
+    {
+     "image": "08a.png",
+     "prompt": "top-down overhead shot: Draupadi, a graceful dusky-skinned Indian queen in her fifties with long loose black hair, in a plain ochre bark-cloth sari lies collapsed in the snow, her loose black hair spread around her, eyes peacefully closed, snowflakes settling",
+     "motion": "still"
+    },
+    {
+     "image": "08b.png",
+     "prompt": "medium shot: Bhima, a huge broad-shouldered muscular Indian man with a thick black beard streaked with grey, in a plain brown bark-cloth wrap turns back with an anguished face, calling out toward Yudhishthira, a tall dignified Indian man in his sixties with a neat silver-grey beard, silver-grey hair tied in a high topknot, calm wise eyes and a thin vertical sandal-paste tilak on his forehead, bare-chested, wearing a plain brown bark-cloth wrap over one shoulder who walks ahead up the snowy ridge without turning",
+     "motion": "push"
+    }
+   ]
+  },
+  {
+   "id": "09",
+   "text": "युधिष्ठिर बोले, उनका अर्जुन से विशेष पक्षपात था।",
+   "shots": [
+    {
+     "image": "09a.png",
+     "prompt": "close-up in profile: Yudhishthira, a tall dignified Indian man in his sixties with a neat silver-grey beard, silver-grey hair tied in a high topknot, calm wise eyes and a thin vertical sandal-paste tilak on his forehead, bare-chested, wearing a plain brown bark-cloth wrap over one shoulder, eyes fixed ahead on the path, wind blowing his grey beard, falling snow behind him",
+     "motion": "push"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "text": "फिर सहदेव गिरे। उन्हें लगता था, बुद्धि में उनके बराबर कोई नहीं।",
+   "shots": [
+    {
+     "image": "10a.png",
+     "prompt": "low angle: Sahadeva, a slim thoughtful Indian man with a short dark beard, in a plain brown bark-cloth wrap falls to his knees in the snow, reaching out, the others blurred ahead on the ridge",
+     "motion": "impact",
+     "transition": "flash"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "text": "फिर नकुल गिरे। उन्हें अपने रूप का अभिमान था।",
+   "shots": [
+    {
+     "image": "11a.png",
+     "prompt": "top-down overhead shot: Nakula, a strikingly handsome Indian man with a short dark beard, in a plain brown bark-cloth wrap lies still in the snow, face calm and beautiful, a thin layer of frost on his skin",
+     "motion": "still"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "text": "फिर अर्जुन। उन्होंने कहा था, एक दिन में सब शत्रुओं को जीत लूँगा, पर कर नहीं पाए।",
+   "shots": [
+    {
+     "image": "12a.png",
+     "prompt": "medium shot: Arjuna, a lean athletic Indian warrior in his fifties with a short dark beard and long dark hair, in a plain brown bark-cloth wrap stumbles in a blizzard, reaching toward the empty sky, face full of regret",
+     "motion": "push"
+    },
+    {
+     "image": "12b.png",
+     "prompt": "top-down overhead shot: Arjuna, a lean athletic Indian warrior in his fifties with a short dark beard and long dark hair, in a plain brown bark-cloth wrap lies in the snow with empty open hands, wind blowing snow across him",
+     "motion": "still"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "text": "फिर भीम ख़ुद गिरे। वो बहुत खाते थे, और अपने बल का बखान करते थे।",
+   "shots": [
+    {
+     "image": "13a.png",
+     "prompt": "wide shot: Bhima, a huge broad-shouldered muscular Indian man with a thick black beard streaked with grey, in a plain brown bark-cloth wrap collapses to his knees on a snowy ridge, massive shoulders bowed, far ahead a tiny old man and a dog walk on",
+     "motion": "pull"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "text": "युधिष्ठिर पीछे मुड़े बिना चलते रहे। अब साथ था, बस वो कुत्ता।",
+   "shots": [
+    {
+     "image": "14a.png",
+     "prompt": "wide shot from behind: Yudhishthira, a tall dignified Indian man in his sixties with a neat silver-grey beard, silver-grey hair tied in a high topknot, calm wise eyes and a thin vertical sandal-paste tilak on his forehead, bare-chested, wearing a plain brown bark-cloth wrap over one shoulder walks alone up a snowy slope with a thin loyal brown Indian street dog with a black muzzle, upright ears and amber eyes at his side, their footprints trailing behind, vast white emptiness",
+     "motion": "rise"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "text": "तभी इंद्र रथ लेकर आए: राजन, इसी शरीर से स्वर्ग चलो।",
+   "shots": [
+    {
+     "image": "15a.png",
+     "prompt": "low heroic angle: a shining golden celestial chariot drawn by four white horses descends through parting clouds in a blaze of light onto a snowy Himalayan summit, the white horses rearing, the god Indra, fair-skinned with a dark curled beard, a tall jeweled golden crown and golden armor at the reins",
+     "motion": "impact",
+     "transition": "flash"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "text": "युधिष्ठिर बोले, भाइयों और द्रौपदी के बिना नहीं। इंद्र ने कहा, वो पहले ही स्वर्ग पहुँच चुके हैं।",
+   "shots": [
+    {
+     "image": "16a.png",
+     "prompt": "medium two-shot: Yudhishthira, a tall dignified Indian man in his sixties with a neat silver-grey beard, silver-grey hair tied in a high topknot, calm wise eyes and a thin vertical sandal-paste tilak on his forehead, bare-chested, wearing a plain brown bark-cloth wrap over one shoulder faces the god Indra, fair-skinned with a dark curled beard, a tall jeweled golden crown and golden armor who stands in a shining golden celestial chariot drawn by four white horses, Yudhishthira shakes his head with his hand on his heart, snowy Himalayan summit",
+     "motion": "orbit"
+    },
+    {
+     "image": "16b.png",
+     "prompt": "dreamlike wide shot: four brothers in bark cloth and a queen with long black hair smile in a glowing golden heavenly garden among clouds and lotus flowers, soft light",
+     "motion": "drift"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "text": "तब युधिष्ठिर बोले, ये कुत्ता मेरा भक्त है, ये भी मेरे साथ चलेगा।",
+   "shots": [
+    {
+     "image": "17a.png",
+     "prompt": "close-up: Yudhishthira, a tall dignified Indian man in his sixties with a neat silver-grey beard, silver-grey hair tied in a high topknot, calm wise eyes and a thin vertical sandal-paste tilak on his forehead, bare-chested, wearing a plain brown bark-cloth wrap over one shoulder kneels and rests his hand on the head of a thin loyal brown Indian street dog with a black muzzle, upright ears and amber eyes, who leans into him, warm golden light on both faces",
+     "motion": "push"
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "text": "इंद्र ने कहा, स्वर्ग में कुत्ते वालों की जगह नहीं। इसे छोड़ दो, इसमें कोई क्रूरता नहीं।",
+   "shots": [
+    {
+     "image": "18a.png",
+     "prompt": "over-the-shoulder shot from behind Indra: the god Indra, fair-skinned with a dark curled beard, a tall jeweled golden crown and golden armor points sternly down at a thin loyal brown Indian street dog with a black muzzle, upright ears and amber eyes standing beside an old man in bark cloth in the snow",
+     "motion": "push"
+    },
+    {
+     "image": "18b.png",
+     "prompt": "close-up: the face of the god Indra, fair-skinned with a dark curled beard, a tall jeweled golden crown and golden armor, regal and stern, the golden crown gleaming, divine light behind",
+     "motion": "still"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "text": "युधिष्ठिर बोले, जो भक्त है, उसे छोड़ना, ब्रह्महत्या जितना बड़ा पाप है।",
+   "shots": [
+    {
+     "image": "19a.png",
+     "prompt": "low angle close-up: Yudhishthira, a tall dignified Indian man in his sixties with a neat silver-grey beard, silver-grey hair tied in a high topknot, calm wise eyes and a thin vertical sandal-paste tilak on his forehead, bare-chested, wearing a plain brown bark-cloth wrap over one shoulder looks up with unshakable resolve, wind in his grey hair, snow falling, golden light on one side of his face and blue shadow on the other",
+     "motion": "push"
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "text": "डरे हुए को, भक्त को, और शरण में आए को, मैं जीते जी नहीं छोड़ूँगा। चाहे स्वर्ग न मिले।",
+   "shots": [
+    {
+     "image": "20a.png",
+     "prompt": "medium shot: Yudhishthira, a tall dignified Indian man in his sixties with a neat silver-grey beard, silver-grey hair tied in a high topknot, calm wise eyes and a thin vertical sandal-paste tilak on his forehead, bare-chested, wearing a plain brown bark-cloth wrap over one shoulder shields a thin loyal brown Indian street dog with a black muzzle, upright ears and amber eyes with his arm, standing firm between the dog and a blazing golden chariot",
+     "motion": "orbit_left"
+    },
+    {
+     "image": "20b.png",
+     "prompt": "wide shot from behind: an old man in bark cloth and a thin loyal brown Indian street dog with a black muzzle, upright ears and amber eyes stand small and alone before a huge blazing golden celestial chariot, the old man turning his back on it",
+     "motion": "pull"
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "text": "उसी पल वो कुत्ता बदल गया। वो स्वयं धर्मराज थे, जो परीक्षा ले रहे थे।",
+   "shots": [
+    {
+     "image": "21a.png",
+     "prompt": "close-up: a thin loyal brown Indian street dog with a black muzzle, upright ears and amber eyes glows with intense golden light, its body dissolving into rising golden sparks",
+     "motion": "impact",
+     "transition": "flash"
+    },
+    {
+     "image": "21b.png",
+     "prompt": "low angle two-shot of exactly two people in the snow: on the left a radiant god of righteousness with deep dark-brown skin, a golden crown, a calm noble face, white and gold robes and a glowing golden halo behind his head, smiling and blessing with a raised right palm; on the right, seen from the side, one elderly sage-king with a silver-grey beard and a silver-grey topknot, bare-chested in a plain brown bark-cloth wrap, bowing his head with folded hands; snowy Himalayan peaks behind",
+     "motion": "rise"
+    }
+   ]
+  },
+  {
+   "id": "22",
+   "text": "धर्म बोले, द्वैत वन में भी तुमने भाई नकुल का जीवन माँगा था। आज एक कुत्ते के लिए, स्वर्ग का रथ छोड़ दिया।",
+   "shots": [
+    {
+     "image": "22a.png",
+     "prompt": "flashback, soft warm haze, wide shot: a calm forest lake, Yudhishthira, a tall dignified Indian man in his sixties with a neat silver-grey beard, silver-grey hair tied in a high topknot, calm wise eyes and a thin vertical sandal-paste tilak on his forehead, younger and in bark cloth, kneels beside four brothers lying still at the water's edge while a tall shining divine figure stands over the lake",
+     "motion": "drift"
+    },
+    {
+     "image": "22b.png",
+     "prompt": "medium two-shot: Dharma, the god of righteousness, a radiant dark-skinned god with a golden crown, a calm noble face, white and gold robes and a glowing golden aura places a hand on the shoulder of Yudhishthira, a tall dignified Indian man in his sixties with a neat silver-grey beard, silver-grey hair tied in a high topknot, calm wise eyes and a thin vertical sandal-paste tilak on his forehead, bare-chested, wearing a plain brown bark-cloth wrap over one shoulder, both lit by golden light on a snowy Himalayan summit",
+     "motion": "push"
+    }
+   ]
+  },
+  {
+   "id": "23",
+   "text": "नारद ने कहा, पांडु के इस पुत्र जैसा, किसी और ने नहीं किया। फिर युधिष्ठिर, रथ पर स्वर्ग गए।",
+   "shots": [
+    {
+     "image": "23a.png",
+     "prompt": "medium shot: the sage Narada, an old sage with a long white beard and saffron robes, holding a veena stands on clouds raising his hand in blessing, golden light",
+     "motion": "push"
+    },
+    {
+     "image": "23b.png",
+     "prompt": "wide low-angle shot: a shining golden celestial chariot drawn by four white horses rises into the sky carrying Yudhishthira, a tall dignified Indian man in his sixties with a neat silver-grey beard, silver-grey hair tied in a high topknot, calm wise eyes and a thin vertical sandal-paste tilak on his forehead, bare-chested, wearing a plain brown bark-cloth wrap over one shoulder, beams of light, snowy peaks far below",
+     "motion": "rise"
+    }
+   ]
+  },
+  {
+   "id": "24",
+   "text": "हमारी सीख: पाप या पुण्य जानवर में नहीं, हमारे बर्ताव में है। जो आश्रित है, उसे निभाना ही धर्म है।",
+   "shots": [
+    {
+     "image": "24a.png",
+     "prompt": "warm medium shot: an Indian family in a village courtyard at sunset, a little girl hugs a brown street dog, her grandmother smiles beside them",
+     "motion": "drift"
+    },
+    {
+     "image": "24b.png",
+     "prompt": "close-up: an old man's hand gives a roti to a brown street dog on a village lane, warm evening light",
+     "motion": "push"
+    }
+   ]
+  },
+  {
+   "id": "25",
+   "text": "आपके घर में कोई पालतू है? 1 कुत्ता, 2 बिल्ली, 3 गाय, या 4 कोई नहीं?",
+   "shots": [
+    {
+     "image": "25a.png",
+     "prompt": "medium close-up: a thin loyal brown Indian street dog with a black muzzle, upright ears and amber eyes sits on a snowy Himalayan summit in golden light, looking into the camera with its head tilted",
+     "motion": "push",
+     "onscreen": "कमेंट कीजिए"
+    },
+    {
+     "image": "25b.png",
+     "prompt": "wide shot from behind: Yudhishthira, a tall dignified Indian man in his sixties with a neat silver-grey beard, silver-grey hair tied in a high topknot, calm wise eyes and a thin vertical sandal-paste tilak on his forehead, bare-chested, wearing a plain brown bark-cloth wrap over one shoulder and a thin loyal brown Indian street dog with a black muzzle, upright ears and amber eyes sit side by side on a snowy Himalayan summit at sunset, golden sky",
+     "motion": "pull",
+     "onscreen": "सब्सक्राइब कीजिए"
+    }
+   ]
+  }
+ ],
+ "description": "महाभारत के अंत में, युधिष्ठिर ने एक कुत्ते के लिए स्वर्ग का रथ ठुकरा दिया, और वो रथ ख़ुद इंद्र लेकर आए थे। यदुवंश के नाश के बाद पाँचों पांडव और द्रौपदी अंतिम यात्रा पर निकले, और एक कुत्ता उनके पीछे-पीछे चलता रहा। हिमालय के रास्ते में द्रौपदी, सहदेव, नकुल, अर्जुन और भीम एक-एक करके गिर पड़े।\nरोज़ सुबह और शाम एक नई कथा। एक भी न छूटे, चैनल सब्सक्राइब कीजिए 🔔\nजब इंद्र ने कहा कि स्वर्ग में कुत्ते वालों की जगह नहीं, तो युधिष्ठिर बोले: जो भक्त है, उसे छोड़ना ब्रह्महत्या जितना पाप है; डरे हुए को, भक्त को और शरण में आए को मैं जीते जी नहीं छोड़ूँगा। तभी वो कुत्ता धर्मराज बन गया। उन्होंने द्वैत वन की परीक्षा याद दिलाई, और नारद ने कहा कि ऐसा किसी और ने नहीं किया।\nआपके घर में कोई पालतू है? कमेंट में लिखिए: 1 कुत्ता, 2 बिल्ली, 3 गाय, या 4 कोई नहीं।\nSource: महाभारत, महाप्रस्थानिक पर्व, अध्याय 1-3 (K.M. Ganguli अनुवाद)।\n\"हमारी सीख\" वाली पंक्ति चैनल की अपनी राय है, ग्रंथ का कथन नहीं। दृश्य और आवाज़ AI से बने हैं।\nWhy did Yudhishthira refuse heaven for a dog? The Mahabharata's last journey (Mahaprasthanika Parva) in Hindi: the fall of the Pandavas, Indra's chariot, and Dharma's test.\n#महाभारत #Mahabharata #युधिष्ठिर #Yudhishthira #shorts"
+}

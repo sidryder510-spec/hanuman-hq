@@ -4,6 +4,7 @@ name: YugYogii render (free, CPU)
 # artifact and puts it on the `media` branch for Buffer. Never posts or schedules: Sid approves before Buffer.
 # Trigger: Actions tab (episode id), or commit teams/yugyogii/episodes/<id>/render.txt.
 # Estimated time: about 8-10 min per 55 s Short (setup 1-2, TTS + depth under 1, frames about 5-6, QA under 1).
+# A 150 s long cut takes about 17 min to render plus the delivery re-encode, so the job allows 50 min.
 
 on:
   workflow_dispatch:
@@ -31,7 +32,7 @@ env:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 50  # a 150 s long cut renders in about 17 min, then the delivery re-encode
     steps:
       - uses: actions/checkout@v4
         with:

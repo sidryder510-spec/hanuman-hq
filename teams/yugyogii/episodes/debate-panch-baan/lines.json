@@ -1,0 +1,120 @@
+{
+ "id": "debate-panch-baan",
+ "title": "भीष्म के 5 सोने के बाण: पांडवों को किसने बचाया?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 172.0,
+ "length_arm": "Growth fix 1: YouTube long take aim 135-160 s (one Charon request); lines with in_short_cut=true make the Facebook/Instagram cut, under 90 s, from the same take.",
+ "slot": "",
+ "status": "DRAFT, not scheduled. Debate-hook test (Sid 17 Dec 'Add it'): runs after the 20-upload recipe is read (~12 Jan 2027), unless Sid makes the debate hook the recipe's opening. Needs Sid's posting OK.",
+ "remake_of": "Niche outlier 'भीष्म के पांच स्वर्ण बाणों की रहस्यमयी कथा' on YouTube (174 s, 4.6M-5.0M views, 1,618-1,851x its channel median; scouts 16-17 Dec). Topic only; own script, art and voice.",
+ "lesson_applied": "Debate hook (kind d, Sid 17 Dec 'Add it'): frame 0 and line 1 ask who was right between two named figures; growth fix 2 (story in second 1, no intro), fix 4 (proven 1M+ topic), stand-out rule 6 (lok katha said on screen, no boon promised to viewers), follow pill visual only; Instagram caption tells the whole story with its source.",
+ "cover_text": [
+  "भीष्म के 5 बाण",
+  "किसने बचाया?"
+ ],
+ "first_comment_question": "पांडवों को किसने बचाया? 1 दुर्योधन का वचन 2 कृष्ण की चाल। नंबर लिखिए 🚩",
+ "ig_caption_draft": "भीष्म के पाँच सोने के बाण पांडवों को मार देते। उन्हें किसने बचाया: दुर्योधन के वचन ने, या कृष्ण की चाल ने? 🚩 नंबर लिखिए: 1 वचन 2 कृष्ण\n\nवनवास में गंधर्व राज चित्रसेन ने दुर्योधन को बंदी बना लिया था, और अर्जुन ने उसे छुड़ाया। लोक कथा कहती है, दुर्योधन ने तब अर्जुन को एक वर दिया: जो माँगोगे, दूँगा।\n\nकुरुक्षेत्र में दुर्योधन ने भीष्म पर ताना मारा कि आप पांडवों को बचा रहे हैं। भीष्म ने पाँच सोने के बाण सिद्ध किए। दुर्योधन उन्हें रात भर अपने पास ले गया।\n\nकृष्ण ने अर्जुन से कहा: आज वो वर माँगो। अर्जुन ने बाण माँगे, और दुर्योधन ने वचन निभाकर दे दिए।\n\n📖 लोक कथा। गंधर्व वाला प्रसंग: महाभारत, वन पर्व (घोष यात्रा)। दृश्य और आवाज़ AI से बने हैं।\n#भीष्म #महाभारत #कृष्ण #Mahabharat #Bhishma\nरोज़ सुबह और शाम एक नई कथा। एक भी न छूटे, YugYogii को फ़ॉलो कीजिए 🙏",
+ "sources": "Folk story (लोक कथा): the five golden arrows are not in Vyasa's Mahabharata (Ganguli or critical edition); told as lok katha on screen and in the caption. Retellings read 17 Dec 2026: hindu-blog.com 'Story of five golden arrows of Bhishma' (Jan 2026; gives no scripture source). Real-text parts: Vana Parva, Ghosha-yatra parva (Gandharva king Chitrasena captures Duryodhana; Arjuna frees him at Yudhishthira's word) and Bhishma Parva (Duryodhana accuses Bhishma of sparing the Pandavas). Source check to add exact Ganguli section numbers for those two before voice.",
+ "lines": [
+  {
+   "src": "lok katha",
+   "text": "भीष्म के पाँच सोने के बाण पांडवों को मार देते। उन्हें किसने बचाया: दुर्योधन के वचन ने, या कृष्ण की चाल ने?",
+   "in_short_cut": true
+  },
+  {
+   "src": "-",
+   "text": "ये लोक कथा है, व्यास महाभारत में नहीं मिलती, पर पीढ़ियों से सुनाई जाती है। सुनिए, फिर तय कीजिए।",
+   "in_short_cut": false
+  },
+  {
+   "src": "Vana, Ghosha-yatra",
+   "text": "कहानी वनवास से शुरू होती है। दुर्योधन पांडवों को अपना वैभव दिखाने वन में गया।",
+   "in_short_cut": false
+  },
+  {
+   "src": "Vana, Ghosha-yatra",
+   "text": "वहाँ गंधर्व राज चित्रसेन से झगड़ा हुआ, और गंधर्वों ने दुर्योधन को बंदी बना लिया।",
+   "in_short_cut": true
+  },
+  {
+   "src": "Vana, Ghosha-yatra",
+   "text": "युधिष्ठिर ने कहा: वो हमारा भाई है। और अर्जुन ने जाकर उसे छुड़ा लिया।",
+   "in_short_cut": true
+  },
+  {
+   "src": "lok katha",
+   "text": "लोक कथा कहती है, शर्म से भरे दुर्योधन ने अर्जुन से कहा: एक वर माँगो, जो माँगोगे, दूँगा।",
+   "in_short_cut": true
+  },
+  {
+   "src": "lok katha",
+   "text": "अर्जुन बोले: अभी नहीं। समय आने पर माँगूँगा।",
+   "in_short_cut": false
+  },
+  {
+   "src": "-",
+   "text": "सालों बीत गए। फिर आया कुरुक्षेत्र।",
+   "in_short_cut": false
+  },
+  {
+   "src": "Bhishma Parva (recheck section)",
+   "text": "भीष्म कौरवों के सेनापति थे, फिर भी दिन पर दिन बीतते गए, और पांडव ज़िंदा रहे।",
+   "in_short_cut": false
+  },
+  {
+   "src": "Bhishma Parva (recheck section)",
+   "text": "एक रात दुर्योधन भीष्म के शिविर पहुँचा और ताना मारा: आप पांडवों को जानबूझकर बचा रहे हैं।",
+   "in_short_cut": false
+  },
+  {
+   "src": "lok katha",
+   "text": "आहत भीष्म ने पाँच सोने के बाण मंत्रों से सिद्ध किए और कहा: कल इन्हीं पाँच बाणों से पाँचों पांडव मरेंगे।",
+   "in_short_cut": true
+  },
+  {
+   "src": "lok katha",
+   "text": "पर दुर्योधन को भरोसा नहीं हुआ। बोला: ये बाण रात भर मेरे पास रहेंगे, सुबह युद्ध में लौटा दूँगा।",
+   "in_short_cut": false
+  },
+  {
+   "src": "lok katha",
+   "text": "ये खबर कृष्ण तक पहुँची। उन्होंने अर्जुन से कहा: याद है वो वर? आज उसे माँगने का समय है।",
+   "in_short_cut": true
+  },
+  {
+   "src": "lok katha",
+   "text": "आधी रात अर्जुन दुर्योधन के शिविर पहुँचे, और बोले: मुझे वो पाँच सोने के बाण चाहिए।",
+   "in_short_cut": true
+  },
+  {
+   "src": "lok katha",
+   "text": "दुर्योधन सन्न रह गया। पर क्षत्रिय का दिया वचन था। उसने बाण अर्जुन के हाथ में रख दिए।",
+   "in_short_cut": true
+  },
+  {
+   "src": "lok katha",
+   "text": "अगली सुबह भी पाँचों पांडव मैदान में खड़े थे।",
+   "in_short_cut": false
+  },
+  {
+   "src": "-",
+   "text": "अब सोचिए। दुर्योधन वचन तोड़ देता, तो शायद युद्ध वहीं पलट जाता। उसने वचन निभाया, और अपनी हार खुद लिख दी।",
+   "in_short_cut": false
+  },
+  {
+   "src": "-",
+   "text": "और कृष्ण? उन्होंने न हथियार उठाया, न झूठ बोला। बस सही समय पर एक पुराना वचन याद दिलाया।",
+   "in_short_cut": false
+  },
+  {
+   "src": "-",
+   "text": "आप क्या कहते हैं, पांडवों को किसने बचाया: 1 दुर्योधन के वचन ने, या 2 कृष्ण की चाल ने? नंबर लिखिए।",
+   "in_short_cut": true
+  }
+ ]
+}

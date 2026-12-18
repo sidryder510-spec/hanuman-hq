@@ -1,0 +1,79 @@
+{
+ "id": "remake-sabarimala",
+ "title": "सबरीमाला की 18 सीढ़ियाँ, हर कोई क्यों नहीं चढ़ सकता?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 88.0,
+ "length_arm": "evening remake test 20-26 Dec (long arm, aim 70-85 s, Facebook Reels cap 90 s; all 7 remakes on the same arm so topic is the only change)",
+ "slot": "2026-12-26T19:30:00+05:30",
+ "remake_of": "'सबरीमाला मंदिर की 18 सीढ़ियाँ हर भक्त क्यों नहीं चढ़ सकता?' (1,556x its channel median, 2.3M views; scouts 12-16 Dec)",
+ "lesson_applied": "Evening remake test (Sid 16 Dec: 'Start Sun 20 Dec'): topic taken from a niche outlier from the free scout; own hook about the viewer's life or a hidden fact, own script from sources, own visuals; frame-0 question + second open loop by ~4 s; numbered comment ask; follow pill on screen (not spoken).",
+ "cover_text": [
+  "18 सीढ़ियाँ, हर कोई क्यों नहीं?",
+  "शर्त: 41 दिन"
+ ],
+ "first_comment_question": "आपने कभी 41 दिन का कोई व्रत रखा है? 1 हाँ 2 नहीं 3 रखना चाहता हूँ। नंबर लिखिए 🚩 स्वामिये शरणम् अय्यप्पा",
+ "sources": "Kerala Tourism, Sabarimala rituals (keralatourism.org, read 16 Dec 2026): Mandala vratham = simple life, prayer, black dress, no haircut, shave or nail trimming, celibacy, vegetarian food; irumudi kettu = two-part bundle, front for temple offerings, back for the devotee's own things, filled under a Guru Swamy; ghee poured into a drained coconut = worldly pleasures replaced by spiritual thought; 'No devotee without Irumudi kettu is permitted to climb the 18 holy steps.' Mala and calling one another 'Swami': prokerala Mandala Puja page (read 16 Dec). 18-step meaning (5 senses, 8 weaknesses, 3 gunas, vidya-avidya): hindutone, which calls it a commonly told interpretation, not an official teaching, so said as 'एक प्रचलित मान्यता'. Mandala Puja Sun 27 Dec 2026, season from 17 Nov (prokerala; haindavam lists 27 Dec too). The women-entry dispute is left out by design. Line 12 is the channel's own lesson. Script approved by Sid 16 Dec 2026 ('Render all 7'); each video still needs his posting OK.",
+ "lines": [
+  {
+   "src": "-",
+   "text": "सबरीमाला की 18 सीढ़ियाँ, हर कोई क्यों नहीं चढ़ सकता?"
+  },
+  {
+   "src": "-",
+   "text": "क्योंकि इसकी शर्त, मंदिर से 41 दिन पहले, घर से शुरू होती है।"
+  },
+  {
+   "src": "KT",
+   "text": "इन पावन सीढ़ियों को, पतिनेट्टाम पड़ी कहते हैं।"
+  },
+  {
+   "src": "KT",
+   "text": "परंपरा है: इन पर वही चढ़ता है, जिसके सिर पर इरुमुडी हो।"
+  },
+  {
+   "src": "KT",
+   "text": "इरुमुडी यानी दो हिस्सों वाली पोटली: आगे भगवान की पूजा का सामान, पीछे अपना।"
+  },
+  {
+   "src": "KT",
+   "text": "और इरुमुडी उठाने से पहले, 41 दिन का मंडल व्रत।"
+  },
+  {
+   "src": "KT",
+   "text": "काले वस्त्र, गले में माला, सादा शाकाहारी भोजन, और ब्रह्मचर्य।"
+  },
+  {
+   "src": "KT",
+   "text": "न बाल कटवाना, न दाढ़ी। और एक-दूसरे को, स्वामी कहकर बुलाना।"
+  },
+  {
+   "src": "KT",
+   "text": "इरुमुडी में घी से भरा नारियल होता है: सांसारिक इच्छा की जगह, भक्ति भरने का अर्थ।"
+  },
+  {
+   "src": "-",
+   "text": "और 18 सीढ़ियों का अर्थ? एक प्रचलित मान्यता: पाँच इंद्रियाँ, आठ विकार, तीन गुण, और विद्या-अविद्या।"
+  },
+  {
+   "src": "-",
+   "text": "यानी हर सीढ़ी पर, भक्त अपने भीतर का एक बंधन पीछे छोड़ता है।"
+  },
+  {
+   "src": "-",
+   "text": "कल, 27 दिसंबर को, मंडल पूजा है, जब ये 41 दिन का मंडल काल पूरा होता है।"
+  },
+  {
+   "src": "-",
+   "text": "हमारी सीख: ऊँची सीढ़ी वही चढ़ता है, जिसने पहले तैयारी की।"
+  },
+  {
+   "src": "-",
+   "text": "स्वामिये शरणम् अय्यप्पा। आपने कभी 41 दिन का व्रत रखा? 1 हाँ, 2 नहीं, या 3 रखना है?"
+  }
+ ]
+}

@@ -39,7 +39,8 @@ def main():
     v = next(s for s in pr["streams"] if s["codec_type"] == "video")
     dur = float(pr["format"]["duration"])
     num, den = map(int, v["r_frame_rate"].split("/"))
-    check("duration < 60 s", dur < 60.0, f"{dur:.2f} s")
+    lim = min(float(ep.get("max_s", 60)), 180.0)  # Shorts default 60 s; a long YouTube cut sets max_s (fix 1: 120-170 s)
+    check(f"duration < {lim:g} s", dur < lim, f"{dur:.2f} s")
     check("resolution 1080x1920", (v["width"], v["height"]) == (W, H), f"{v['width']}x{v['height']}")
     check("fps 30", abs(num / den - FPS) < 0.01, f"{num}/{den}")
     check("H.264 yuv420p", v["codec_name"] == "h264" and v["pix_fmt"] == "yuv420p", f"{v['codec_name']} {v['pix_fmt']}")
@@ -67,12 +68,13 @@ def main():
     check("no image reused from earlier episodes", not reused, str(reused[:5]) if reused else f"{len(archive)} archived images checked")
 
     # 4. steady speed: one rate for the episode, no line much faster than the median (words/s)
-    med = statistics.median(ln["wps"] for ln in rep["lines"])
-    worst = max(rep["lines"], key=lambda ln: ln["wps"] / med - 1)
+    paced = [ln for ln in rep["lines"] if not ln.get("short")] or rep["lines"]  # Charon: even_pace gates lines of 8+ words
+    med = statistics.median(ln["wps"] for ln in paced)
+    worst = max(paced, key=lambda ln: ln["wps"] / med - 1)
     check("one TTS rate for every line", not any("rate" in ln for ln in ep["lines"]), rep["rate"])
     check(f"no line over {rep['speed_tol']:.0%} faster than median", worst["wps"] / med - 1 <= rep["speed_tol"],
           f"median {med:.2f} words/s, fastest line {worst['id']} {worst['wps'] / med - 1:+.1%}")
-    check("real TTS (edge-tts)", rep["tts"] == "edge-tts" or a.selftest, rep["tts"])
+    check("real voice (Gemini Charon or edge-tts)", rep["tts"] in ("gemini-charon", "edge-tts") or a.selftest, rep["tts"])
 
     # 5. first frame is not static
     diff = np.abs(frame_at(a.mp4, 0.0) - frame_at(a.mp4, 0.5)).mean()

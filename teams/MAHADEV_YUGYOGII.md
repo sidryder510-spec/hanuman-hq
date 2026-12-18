@@ -23,7 +23,7 @@ Every new reel still gets Sid's OK before it posts. Published and scheduled post
 
 ## Stand-out hook rules (test from 14 Dec 2026, Sid: "Make all the content stand out make it break through")
 Found by the stand-out task (log: teams/yugyogii/ROLE_LOG_stand-out-2026-12-14.md). These are a test, judged at the Fri 18 Dec follower check and 48 h after each post.
-1. **Hook = one of three kinds, on screen and moving at frame 0:** (a) a question about something viewers do themselves ("शनि देव पर तेल क्यों चढ़ता है?"),
+1. **Hook = one of three kinds (a fourth, (d) who was right, added 17 Dec: see Debate hook), on screen and moving at frame 0:** (a) a question about something viewers do themselves ("शनि देव पर तेल क्यों चढ़ता है?"),
    (b) a hidden fact or paradox about a figure they know ("ब्रह्मचारी हनुमान जी का पुत्र कैसे हुआ?"), (c) a temple mystery or rule. A plain "the story of X" opening is not used.
 2. **Answer tease by ~3-5 s** that opens a second question ("इसकी असली वजह हनुमान जी से जुड़ी है", "वो पिता से युद्ध करने क्यों खड़ा हुआ?").
 3. **Comment CTA = numbered choice or opinion** ("1 हाँ 2 नहीं", "सही किया या नहीं?"), in the last line and the first comment. Never "like and share".
@@ -60,6 +60,90 @@ Runs **Sun 20 Dec to Sat 26 Dec, 19:30 IST** (7 reels), after the approved Hanum
    12-19 Dec. Hanuman stays in the morning slot where it fits; numbered "भाग N" story questions are not used.
 5. Every reel still gets Sid's OK before it is queued. First candidates (scout 16 Dec): teams/yugyogii/research/2026-12-16-evening-remake-test.md.
 
+## Hit and idea rules (Sid, 17 Dec 2026: "Add the rules", from the Shorts data study he shared)
+Source: "Why Your Shorts Get Stuck at 1K Views (I Tested 3,098 Shorts)", Tested for Creators, 7 Dec 2026, read with the link reader.
+Its finding: the idea and the first second decide most of the result; posting time, day, length and volume barely moved views.
+1. **Know our normal.** Normal = the median of our last 20 posts on that platform, read from the platform's own analytics at 7 days (Facebook Reels plays first; Instagram and YouTube views alongside).
+   A **hit** = a post at 3x normal or more, even if the number is small. The Data Miner recomputes normal in every pre-upload check.
+2. **Repeat a hit.** After a hit, the next 5 unscheduled posts reuse its recipe (same format, same kind of idea, same kind of first second) with a new
+   twist each time. A recipe, not a copy: new script, visuals and hook words. When posts flop in a row, change the idea, not the posting time.
+3. **Don't judge an idea on its first 10 posts.** Their numbers run below normal anyway.
+4. **One format people get in 1 second (YugYogii).** A plain retelling of a story everyone has heard is not a format; every reel opens on a
+   stand-out hook (Stand-out hook rule 1). The Dec 20-27 evening remake test keeps one look (same stage, layout, voice and length) so the topic is the
+   only thing that changes. A new style every week is not used.
+Posts already queued or approved by Sid stay as they are, and every post still needs Sid's OK.
+
+## Growth fixes 1-4 (Sid, 17 Dec 2026: "Start fixes 1-4")
+From the first Researcher/Reviewer run (`teams/yugyogii/research/2026-12-17-niche-research-and-review.md`; there they are fixes 1, 3, 4 and 5).
+They apply to **new reels made from now on**. The 20-26 Dec queue (morning reels and evening remakes) stays exactly as approved.
+Where an older line in this file differs for a new reel, this section wins. Every reel still needs Sid's posting OK.
+1. **Length: a separate YouTube cut of 120-170 s.** Each new story is scripted to its full length for YouTube (one Gemini Charon request for the
+   long take), and a cut under 90 s is made from the same take for Facebook and Instagram (the 90 s Facebook Reels limit, stand-out rule 5,
+   binds only that cut). In `meta_queue.json` the long file goes in `yt_video` (read by tools/yugyogii/yt_upload.py; without it YouTube gets `video` as before) and the short file in `video` for IG/FB.
+   E3 (80-120 s vs 42-46 s, decide 2 Jan) keeps running on Facebook and Instagram only; it no longer sets the YouTube length.
+2. **Hook: the story starts in second 1.** The first spoken line and the frame-0 text name a known figure and the surprising fact
+   ("क्या आप जानते हैं कि हनुमान जी का एक पुत्र भी था?"), with no greeting, channel intro or context first. Stand-out hook kinds (a)-(c) stay.
+3. **One recipe for 20 YouTube uploads.** The recipe = fix 1 + fix 2 + fix 4, one look (the look the 27 Dec evening remake review keeps), one
+   title pattern (Hindi question or claim + English keyword tail + #shorts) and an 800-1,500 character description that retells the story.
+   - It starts with the first new reels after the queue ends: **slots from Sun 27 Dec**, so the 27 Dec remake review picks the look first
+     and that test is read on clean data. 20 uploads at 2 a day run to about 5 Jan; the Reviewer reads them 7 days after the 20th (about 12 Jan).
+   - While the 20 run, **no new test changes the YouTube reels**: not the debate-hook test proposed for 28-29 Dec (it waits until after the 20,
+     unless Sid makes it the recipe's opening for all 20), and not a new hook, cover or slot rule. The Reviewer holds any that would.
+   - Hit rule 2 still applies inside the recipe (a hit's kind of idea is reused for the next 5 topics); hit rule 3 is why nothing is judged before ~12 Jan.
+4. **Topics: proven stories only.** Each topic has already reached 1M+ views on another channel in the niche (the Researcher's list), told with our own
+   script, art and Charon voice, never their footage. Sources and "लोक कथा"/"मान्यता" labels as before.
+
+## Debate hook: who was right (Sid, 17 Dec 2026: "Add it")
+From the Kathayan Abhimanyu reel Sid shared (Instagram, 29 Nov 2026: 1,449,959 plays, 38,439 likes, 204 comments). Log: teams/yugyogii/ROLE_LOG_debate-hook-2026-12-17.md.
+1. **Hook kind (d), added to stand-out rule 1:** frame 0 and the first spoken line ask who was right, or who is to blame, between two figures
+   viewers know ("अभिमन्यु की मौत का दोषी कौन: जयद्रथ या द्रोण?", "राम सही थे या ग़लत?"). It also meets growth fix 2: the story starts in second 1.
+2. **The same choice closes the reel and is the first comment**, numbered (stand-out rule 3): "1 जयद्रथ 2 द्रोण 3 दोनों".
+3. **Story:** a moment of conflict in the Ramayana or Mahabharata, told through 3-4 little-known facts that each say who did what, with a
+   consequence at the end that leads to the next story. Both sides get a fair line before the question. Sources as before; a folk story says
+   "लोक कथा" on screen and in the caption (stand-out rule 6).
+4. **Instagram caption tells the whole story:** line 1 = the question and the numbered choice; then 3 short paragraphs; then "📖 स्रोत: ..."
+   with the AI line; then 5 hashtags (Hindi and English); then the follow line. Facebook and YouTube keep their current formats.
+5. **When:** a test, not a channel-wide change. Growth fix 3 holds the 20-upload recipe (27 Dec to ~5 Jan) free of new tests, so the test
+   runs in the first slots after the ~12 Jan read: 2 reels (drafts in episodes/debate-abhimanyu and episodes/debate-panch-baan), long YouTube
+   cut plus a short FB/IG cut from the same take. Judge at 7 days against our normal: real viewer comments per 1,000 views, IG saves and
+   shares, follows. Only Sid can move it earlier by making it the recipe's opening for all 20. Every reel still needs Sid's posting OK.
+6. **Reality check:** the source reel got about 1 comment per 7,000 plays, so its reach came from the story, not the question.
+   Topic choice (growth fix 4) still matters most.
+
+## YouTube redo from 18 Dec (Sid, 17 Dec 2026: "redo the yt videos with the new rules ... start working from today")
+- The Reviewer pulled 10 weak YouTube items from 18 Dec (`reviews/review-2026-12-17-yt-schedule.md`); they carry `yt_hold` (YouTube only, FB/IG unchanged). Deletion waits for Sid's yes.
+- Long cuts (fix 1) of the 7 evening remake topics are made in slot order and each takes the earliest open YouTube evening slot; approved ones go in `yt_queue.json`, and that topic's YouTube short gets `yt_hold`.
+- So **fix 3's 20-upload recipe starts with the first approved long cut** (not 27 Dec); kept shorts don't count; the read is 7 days after the 20th recipe upload. The 27 Dec review reads the evening remake test on FB/IG.
+
+## 9/10 gate for every video and its kit (Sid, 18 Dec 2026: "Always ensure the script and video with it's kit reaches atleast a 9 before we finalize it")
+Nothing is finalized, and nothing goes to Sid for his posting OK, until the script, the rendered video and its kit
+(title, cover, description, first comment, CTA) each score **at least 9 out of 10**.
+- **Who scores:** the Independent Reviewer (role 9 in `AGENTS.md`), never the role that wrote or made the piece.
+  The reviewer scores the rendered video itself (first frame, contact sheet, the audio), not only the script.
+- **Rubric (score each 0-10; the piece's score is its LOWEST item, so every part must reach 9):**
+  1. Hook: the story's strangest fact in the first 3 s, with no intro and no filler line anywhere in the first 15 s (e.g. "पूरी कथा सुनिए").
+  2. Pacing: every line moves the story; no sermon or explanation stretch in the middle.
+  3. Shlokas: one at most, unless the story is the shloka; quoted only with its source.
+  4. Visuals: the first frame grabs on its own, images match the line spoken, characters look the same in every shot, no repeats.
+  5. Voice and sound: Gemini Charon, steady pace, -14 LUFS, clean pronunciation.
+  6. Cover: readable inside the centre 1:1 square at phone size; text, faces and key object inside it.
+  7. Title and description: the hook in plain words, source cited, AI line present.
+  8. First comment and CTA: a question that invites a reply; the CTA spoken in the voice and shown on screen.
+- **Record:** the score for each item and one line of reasons go in the piece's `ROLE_LOG.md` (and the posting pack's top line).
+- **Under 9:** the piece goes back to the role that owns the weak item for rework, then is scored again. It never goes to Sid below 9.
+- **Already scheduled items:** this gate applies from 18 Dec to everything not yet sent to Sid. Items Sid has already approved
+  or that are scheduled are not changed, pulled or re-uploaded unless Sid says so.
+- This tightens the older "Quality bar" self-score below: a self-score no longer counts; only the reviewer's score does.
+
+## Niche Researcher and Independent Reviewer (Sid, 17 Dec 2026: "Add the roles")
+Roles 8 and 9 in `AGENTS.md`, added after Sid asked for a researcher and an independent reviewer who study the whole
+niche and check this team's strategy.
+- **Niche Researcher:** every Monday, `teams/yugyogii/research/niche-YYYY-MM-DD.md`. Reports to Hanuman.
+- **Independent Reviewer:** every Friday and before any new test, `teams/yugyogii/reviews/review-YYYY-MM-DD.md`.
+  Reports to Hanuman and Sid, not to Mahadev. Mahadev answers each item on its fix list (do, test or reject, with the reason).
+- **First run (17 Dec 2026):** `teams/yugyogii/research/2026-12-17-niche-research-and-review.md`. Its fix list is a proposal:
+  nothing in it changes a live channel, the queue or the rules above until Sid says yes to that item.
+
 ## Sid's rules (change only with Sid's yes)
 - Structure: hook question(s) → build → curiosity cut → final punch.
 - Topics tied to Hindu calendar days and festivals, or current trends that fit the channel. Facts must be accurate and respectful; cite the scripture or source; never invent shlokas or stories.
@@ -87,7 +171,7 @@ Runs **Sun 20 Dec to Sat 26 Dec, 19:30 IST** (7 reels), after the approved Hanum
 - Next scripts: start from templates 1 to 4 in the Hook library tab of the Claude Doc "Traction plan: YugYogii, AMM and Mira Noir" (13 Dec 2026). Verse-check every claim per teams/yugyogii/HANUMAN_SERIES_RULES.md, no astrology predictions; template 4's part-number A/B is superseded: from 14 Dec no part has "भाग N" up front (Traction plan in force, item 2).
 
 ## Quality bar
-Self-score ≥ 9/10 against: hook in the first 2 s, steady voice speed, no repeated images, accurate facts with source, clean Hindi on-screen text.
+(Superseded 18 Dec by "9/10 gate" above: the Independent Reviewer scores, not the maker.) Self-score ≥ 9/10 against: hook in the first 2 s, steady voice speed, no repeated images, accurate facts with source, clean Hindi on-screen text.
 
 ## Current numbers (25 Nov 2026, last 30 days)
 YouTube: 1,465 views, 647 engaged, 317 min watched, 59 likes, +2 subs (40 total, 18 videos). Facebook: 0 followers, 306 impressions, 80 video views.

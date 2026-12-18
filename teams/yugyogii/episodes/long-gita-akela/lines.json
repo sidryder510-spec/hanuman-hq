@@ -1,0 +1,120 @@
+{
+ "id": "long-gita-akela",
+ "title": "कुरुक्षेत्र में अर्जुन ने धनुष क्यों रख दिया? गीता का जवाब",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.3,
+ "max_total_s": 172.0,
+ "length_arm": "YouTube long cut, growth fix 1 (Sid 17 Dec: 'Start fixes 1-4'; 'redo the yt videos with the new rules'): aim 135-160 s, YouTube only",
+ "slot": "2026-12-18T19:30:00+05:30",
+ "remake_of": "Krishna Vani 'When no one supports you in life, remember these 7 things' (4,050x its channel median, 1.35M views; scout 13 Dec). Long YouTube cut of remake-gita-akela.",
+ "lesson_applied": "Growth fixes 1, 2, 4 (17 Dec): 120-170 s YouTube cut; story starts in second 1 with a known figure and the surprising fact (Arjuna puts his bow down), no intro; proven 1M+ topic; own script from sources, own puppet art, Charon voice in one request; numbered comment ask; subscribe pill on screen.",
+ "cover_text": [
+  "अर्जुन ने धनुष क्यों रखा?",
+  "गीता का जवाब"
+ ],
+ "first_comment_question": "गीता जयंती पर बताइए, आप क्या चुनेंगे? 1 मैं ख़ुद उठूँगा 2 कृष्ण पर भरोसा 3 दोनों। नंबर लिखिए 🚩",
+ "sources": "Bhagavad Gita (holy-bhagavad-gita.org and shlokam.org text and word meanings): 1.21-23 (Arjuna asks Krishna to place the chariot between the armies), 1.24-25 (Krishna halts it before Bhishma and Drona: 'Partha, behold these Kurus'), 1.26 (fathers, grandfathers, teachers, uncles, brothers, sons, grandsons, friends), 1.28-30 (mouth dries, body trembles, Gandiva slips), 1.32 ('na kankshe vijayam ... na ca rajyam sukhani ca'), 1.47 (casts aside bow and arrows, sits in the chariot, mind overwhelmed by grief), 2.3 ('klaibyam ma sma gamah ... uttistha parantapa'), 2.7 ('shishyas te 'ham shadhi mam tvam prapannam'), 2.9 ('na yotsya'), 2.10 ('prahasann iva', as if smiling, between the two armies), 6.5, 6.6 (mind conquered is a friend, unconquered an enemy), 9.22 ('yoga-ksemam vahamy aham'), 18.66 ('ma shucah'), 18.73 ('nashto mohah ... karishye vacanam tava'). Line 22 (Arjuna takes up the Gandiva again) is the outcome told in the Bhishma Parva after the Gita; said as the story's outcome. Line 23 is the channel's own lesson. Lines 1-2 are the hook, line 3 the channel's question. Needs Sid's posting OK before it enters yt_queue.json. | 18 Dec rework adds BG 2.11, 2.47, 3.1, 3.8, 11.4 (Arjuna asks to see the form), 11.12 (light of a thousand suns), 11.45-46 (asks for the gentle form), 18.66 (refuge, freed from all sins, do not grieve); drops 6.6 and 9.22.",
+ "lines": [
+  {
+   "src": "BG 1.47",
+   "text": "कुरुक्षेत्र में, युद्ध शुरू होने से ठीक पहले, अर्जुन ने अपना धनुष नीचे रख दिया।"
+  },
+  {
+   "src": "BG 2.9",
+   "text": "पांडवों का सबसे बड़ा धनुर्धर, और उसने साफ़ कह दिया: मैं नहीं लड़ूँगा।"
+  },
+  {
+   "src": "-",
+   "text": "क्यों? और श्रीकृष्ण ने ऐसा क्या कहा कि वही अर्जुन फिर उठ खड़ा हुआ?"
+  },
+  {
+   "src": "BG 1.21-23",
+   "text": "अर्जुन ने कहा था: केशव, रथ को दोनों सेनाओं के बीच ले चलो, मैं देखूँ मुझे किससे लड़ना है।"
+  },
+  {
+   "src": "BG 1.24-25",
+   "text": "कृष्ण ने रथ ठीक भीष्म और द्रोण के सामने रोका, और कहा: पार्थ, इन कुरुओं को देखो।"
+  },
+  {
+   "src": "BG 1.26",
+   "text": "सामने उसके अपने खड़े थे: दादा, गुरु, चाचा, भाई, बेटे, पोते और मित्र।"
+  },
+  {
+   "src": "BG 1.28-30",
+   "text": "उसका मुँह सूखने लगा, शरीर काँपने लगा, और गांडीव धनुष हाथ से फिसलने लगा।"
+  },
+  {
+   "src": "BG 1.32",
+   "text": "उसने कहा: केशव, मुझे न जीत चाहिए, न राज्य, न सुख।"
+  },
+  {
+   "src": "BG 1.47",
+   "text": "और वो धनुष-बाण छोड़कर रथ में पीछे बैठ गया, मन शोक से भरा हुआ।"
+  },
+  {
+   "src": "BG 2.7",
+   "text": "फिर उसने वो कहा जो हम सब कभी न कभी कहते हैं: मुझे समझ नहीं आ रहा, क्या सही है। मैं आपकी शरण में हूँ, मुझे रास्ता दिखाइए।"
+  },
+  {
+   "src": "BG 2.3",
+   "text": "श्रीकृष्ण ने पहले उसे झकझोरा: ये कमज़ोरी तुम्हें शोभा नहीं देती, उठो, परंतप।"
+  },
+  {
+   "src": "BG 2.10",
+   "text": "और फिर दोनों सेनाओं के बीच, जैसे मुस्कुराते हुए, उन्होंने वो बातें कहीं जिन्हें आज हम गीता कहते हैं।"
+  },
+  {
+   "src": "BG 2.11",
+   "text": "कृष्ण बोले: अर्जुन, तुम उनके लिए शोक कर रहे हो, जिनके लिए शोक करना ही नहीं चाहिए।"
+  },
+  {
+   "src": "BG 2.47",
+   "text": "तुम्हारा हक़ सिर्फ़ कर्म पर है, उसके फल पर कभी नहीं।"
+  },
+  {
+   "src": "BG 3.1",
+   "text": "अर्जुन ने पूछा: केशव, अगर ज्ञान कर्म से बड़ा है, तो मुझे इस भयानक युद्ध में क्यों लगा रहे हैं?"
+  },
+  {
+   "src": "BG 3.8",
+   "text": "कृष्ण बोले: कर्म न करने से, कर्म करना श्रेष्ठ है। बिना कर्म के तो शरीर भी नहीं चलता।"
+  },
+  {
+   "src": "BG 6.5",
+   "text": "और कहा: उद्धरेदात्मनात्मानं। यानी अपना उद्धार ख़ुद करो, तुम ही अपने मित्र हो, और तुम ही अपने शत्रु।"
+  },
+  {
+   "src": "BG 11.4, 11.12",
+   "text": "फिर अर्जुन के कहने पर, कृष्ण ने अपना विश्वरूप दिखाया, जैसे आकाश में हज़ारों सूरज एक साथ चमक उठे हों।"
+  },
+  {
+   "src": "BG 11.45-46",
+   "text": "अर्जुन काँप उठा, हाथ जोड़कर बोला: प्रभु, अपना वही सौम्य रूप फिर दिखाइए।"
+  },
+  {
+   "src": "BG 18.66",
+   "text": "आख़िर में कृष्ण बोले: सब छोड़कर मेरी शरण में आ जाओ, मैं तुम्हें हर पाप से मुक्त कर दूँगा, शोक मत करो।"
+  },
+  {
+   "src": "BG 18.73",
+   "text": "अठारह अध्याय सुनकर अर्जुन बोला: मेरा मोह नष्ट हो गया, मैं आपका कहा करूँगा।"
+  },
+  {
+   "src": "BG 18.73",
+   "text": "और वही अर्जुन, जिसके हाथ से धनुष फिसल रहा था, फिर से गांडीव उठाकर खड़ा हुआ।"
+  },
+  {
+   "src": "-",
+   "text": "हमारी सीख: जब कोई साथ न दे, तो पहला क़दम आपका, और साथ भगवान का। आप अकेले नहीं हैं।"
+  },
+  {
+   "src": "-",
+   "text": "गीता जयंती पर बताइए: 1 मैं ख़ुद उठूँगा, 2 कृष्ण पर भरोसा, या 3 दोनों? कमेंट कीजिए, और रोज़ की कथा के लिए चैनल सब्सक्राइब कीजिए।"
+  }
+ ],
+ "rework": "18 Dec, Sid 'Fix both' + 9/10 gate: middle (lines 13-20) rewritten as the Krishna-Arjuna exchange in story order (2.11, 2.47, Arjuna's question 3.1, 3.8, 6.5, the Vishvarupa 11.4/11.12, 11.45-46, 18.66); one Sanskrit line only (6.5); narrator 'first/second thing' explainer and 9.22 dropped; spoken subscribe CTA in the last line."
+}

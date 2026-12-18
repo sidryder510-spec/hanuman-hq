@@ -1,0 +1,71 @@
+{
+ "id": "remake-dwarka",
+ "title": "समुद्र ने द्वारका का कौन-सा घर नहीं डुबोया?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 88.0,
+ "length_arm": "evening remake test 20-26 Dec (long arm, aim 70-85 s, Facebook Reels cap 90 s; all 7 remakes on the same arm so topic is the only change)",
+ "slot": "2026-12-24T19:30:00+05:30",
+ "remake_of": "'समुद्र में डूबी द्वारका का रहस्यमयी दरवाजा' (2,978x its channel median, 2.8M views; scouts 14 and 16 Dec)",
+ "lesson_applied": "Evening remake test (Sid 16 Dec: 'Start Sun 20 Dec'): topic taken from a niche outlier from the free scout; own hook about the viewer's life or a hidden fact, own script from sources, own visuals; frame-0 question + second open loop by ~4 s; numbered comment ask; follow pill on screen (not spoken).",
+ "cover_text": [
+  "द्वारका का एक घर क्यों बचा?",
+  "विष्णु पुराण"
+ ],
+ "first_comment_question": "आप द्वारका गए हैं? 1 हाँ 2 नहीं, पर जाना है। नंबर लिखिए 🚩",
+ "sources": "Mahabharata, Mausala Parva 1 ('When the thirty-sixth year (after the battle) was reached', ibiblio Ganguli, read 16 Dec 2026) and 7 ('After all the people had set out, the ocean ... flooded Dvaraka', mahabharataonline Ganguli, read 16 Dec). Vishnu Purana 5.38 (Wilson, sacred-texts vp155, read 16 Dec): 'The ocean rose, and submerged the whole of Dwaraka, except alone the dwelling of the deity of the race of Yadu ... there Kesava constantly abides, even in the present day.' Marine finds: Wikipedia 'Dvaraka' (read 16 Dec): NIO marine archaeology unit excavated off Dwarka and Bet Dwarka 1983-1990; S.R. Rao linked it to the Mahabharata city; said on screen as some scholars' view, not proof. No claim that today's temple stands on the house (not found in a source read). Line 11 is the channel's own lesson. Script approved by Sid 16 Dec 2026 ('Render all 7'); each video still needs his posting OK.",
+ "lines": [
+  {
+   "src": "-",
+   "text": "समुद्र ने पूरी द्वारका डुबो दी, पर एक घर छोड़ दिया। किसका?"
+  },
+  {
+   "src": "-",
+   "text": "ये विष्णु पुराण में लिखा है। पर पहले जानिए, द्वारका डूबी क्यों।"
+  },
+  {
+   "src": "MB 16.1",
+   "text": "महाभारत युद्ध के छत्तीस साल बाद, यदुवंशी आपस में ही लड़कर नष्ट हो गए।"
+  },
+  {
+   "src": "MB 16.4",
+   "text": "फिर श्रीकृष्ण ने भी, अपनी लीला समेट ली।"
+  },
+  {
+   "src": "MB 16.7",
+   "text": "अर्जुन द्वारका आए, और बचे हुए लोगों को लेकर निकल पड़े।"
+  },
+  {
+   "src": "MB 16.7",
+   "text": "मौसल पर्व कहता है: उनके निकलते ही, समुद्र ने द्वारका को डुबो दिया।"
+  },
+  {
+   "src": "VP 5.38",
+   "text": "अब विष्णु पुराण, पाँचवाँ अंश, अड़तीसवाँ अध्याय:"
+  },
+  {
+   "src": "VP 5.38",
+   "text": "समुद्र ने पूरी द्वारका डुबो दी, बस यदुवंश के स्वामी, श्रीकृष्ण का भवन छोड़ दिया।"
+  },
+  {
+   "src": "VP 5.38",
+   "text": "और पुराण कहता है, वहाँ केशव आज भी सदा विराजते हैं।"
+  },
+  {
+   "src": "-",
+   "text": "1983 से 1990 तक, द्वारका के पास समुद्र के नीचे खोज हुई। कुछ विद्वान इसे महाभारत की द्वारका मानते हैं, पर ये अभी पक्का प्रमाण नहीं।"
+  },
+  {
+   "src": "-",
+   "text": "हमारी सीख: महल और नगर डूब सकते हैं, पर जहाँ भगवान का वास है, वो नहीं डूबता।"
+  },
+  {
+   "src": "-",
+   "text": "आप द्वारका गए हैं? 1 हाँ, या 2 नहीं, पर जाना है?"
+  }
+ ]
+}

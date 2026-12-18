@@ -20,10 +20,21 @@ What it does, per run:
 - Lock check: uploads from an unaudited Google API project can be locked private. Any uploaded video still not public
   10+ min after its slot opens a GitHub issue once ("YouTube upload locked private").
 Dry run (prints the plan, uploads nothing) unless WRITE=1; the workflow sets WRITE=1 only on main.
-Secrets: GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, YT_WRITE_TOKEN_YUGYOGII (youtube.force-ssl covers videos.insert)."""
+Secrets: GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, YT_WRITE_TOKEN_YUGYOGII (youtube.force-ssl covers videos.insert).
+
+YouTube-only pull and redo (Sid, 17 Dec 2026: "if the already scheduled videos on yt are not likely to bring more views we
+cancel the scheduled upload ... redo the yt videos with the new rules"):
+- "yt_hold": "<reason>" on a queue entry keeps it off YouTube. Not uploaded yet: never uploaded. Already uploaded and still
+  private with a publishAt: the schedule is cancelled (videos.update: stays private, publishAt removed), so it never goes
+  public (publishAt sent null; if YouTube keeps it, moved a year ahead and left private). An already public video is
+  left alone. Nothing is ever deleted here; deleting waits for Sid's yes.
+  Instagram/Facebook ignore yt_hold (meta_post.py), so those posts go out as queued.
+- teams/yugyogii/yt_queue.json: YouTube-only entries (same fields as meta_queue.json; remakes under growth fixes 1-4),
+  added only after Sid's posting OK. meta_post.py never reads it."""
 import datetime as dt, json, os, sys, urllib.error, urllib.parse, urllib.request
 
 Q = "teams/yugyogii/meta_queue.json"
+YQ = "teams/yugyogii/yt_queue.json"  # YouTube-only remakes (Sid's OK first); Instagram/Facebook never read it
 DONE = "teams/yugyogii/yt_done.json"
 AI_DONE = "teams/yugyogii/ai_label_done.json"
 API = "https://www.googleapis.com/youtube/v3"
@@ -70,7 +81,7 @@ def plan(q, done, t):
     """[(entry, mode, slot)] to upload now; mode "schedule" (private + publishAt) or "public"."""
     out = []
     for e in q:
-        if not e.get("video") or not e.get("yt_description") or e["id"] in done:
+        if not e.get("video") or not e.get("yt_description") or e["id"] in done or e.get("yt_hold"):
             continue
         at = dt.datetime.fromisoformat(e["at"]).astimezone(dt.timezone.utc)
         if at - t > WINDOW:
@@ -95,8 +106,10 @@ def body(e, mode, at):
     desc = e["yt_description"].strip()
     assert 0 < len(title) <= 100 and "<" not in title and ">" not in title, f"bad title for {e['id']}"
     assert len(desc.encode()) <= 5000 and "<" not in desc and ">" not in desc, f"bad description for {e['id']}"
-    assert "AI" in desc, f"{e['id']}: description must carry the AI line"
-    st = {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True,
+    ai = e.get("ai", True) is not False  # "ai": false only for a video with no AI visuals or voice (Sid decides)
+    if ai:
+        assert "AI" in desc, f"{e['id']}: description must carry the AI line"
+    st = {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": ai,
           "embeddable": True, "license": "youtube", "publicStatsViewable": True}
     if mode == "schedule":
         st.update(privacyStatus="private", publishAt=at.strftime("%Y-%m-%dT%H:%M:%S.000Z"))
@@ -138,7 +151,8 @@ def channel_titles(H, uploads, pages=10):
 
 
 def upload(H, e, b):
-    video = urllib.request.urlopen(e["video"], timeout=300).read()
+    # Growth fix 1 (Sid, 17 Dec): a 120-170 s YouTube cut in "yt_video"; IG/FB keep the <90 s "video".
+    video = urllib.request.urlopen(e.get("yt_video") or e["video"], timeout=300).read()
     s = call(f"{UP}/videos?uploadType=resumable&part=snippet,status&notifySubscribers=false",
              data=json.dumps(b).encode(), method="POST", raw=True,
              headers={**H, "Content-Type": "application/json; charset=UTF-8", "X-Upload-Content-Type": "video/mp4",
@@ -172,7 +186,7 @@ def issue(title, text):
 
 
 def lock_check(H, q, done, t):
-    due = {done[e["id"]]: e for e in q if e["id"] in done and
+    due = {done[e["id"]]: e for e in q if e["id"] in done and not e.get("yt_hold") and
            t - dt.datetime.fromisoformat(e["at"]).astimezone(dt.timezone.utc) > LOCK_AFTER}
     ids = list(due)[-50:]
     if not ids:
@@ -188,16 +202,67 @@ def lock_check(H, q, done, t):
                   "API project needs YouTube's audit; until then post it from YouTube Studio.")
 
 
+PARKED_AFTER = dt.timedelta(days=300)  # a publishAt this far out is our own "parked" mark, not a real slot
+
+
+def unschedule(H, q, done, t=None):
+    """Cancel the YouTube schedule of uploaded entries marked yt_hold, so they never go public. Never deletes.
+    First try: privacyStatus private with publishAt null. YouTube keeps publishAt when the field is left out (seen live
+    17 Dec 2026), and if it keeps it even when sent null, the video is parked instead: still private, publishAt moved a
+    year ahead, so nobody sees it and deleting it (Sid's yes) or re-dating it stays open."""
+    t = t or now()
+    held = {done[e["id"]]: e for e in q if e.get("yt_hold") and e["id"] in done}
+    if not held:
+        return
+    for v in call(f"{API}/videos?part=status&id={','.join(list(held)[:50])}", headers=H).get("items", []):
+        e, st = held[v["id"]], v["status"]
+        pa = st.get("publishAt")
+        if st.get("privacyStatus") == "public":
+            log(f"hold {e['id']}: {v['id']} is already public; left alone (needs Sid)")
+            continue
+        if st.get("privacyStatus") != "private" or not pa or \
+                dt.datetime.fromisoformat(pa.replace("Z", "+00:00")) - t > PARKED_AFTER:
+            log(f"hold {e['id']}: {v['id']} already off the schedule ({st.get('privacyStatus')}, publishAt {pa})")
+            continue
+        keep = {k: st[k] for k in ("embeddable", "license", "publicStatsViewable", "selfDeclaredMadeForKids",
+                                   "containsSyntheticMedia") if k in st}
+        keep["privacyStatus"] = "private"
+        if not WRITE:
+            log(f"would unschedule {e['id']}: {v['id']} (was publishAt {pa})")
+            continue
+        try:
+            out = call(f"{API}/videos?part=status", data=json.dumps({"id": v["id"], "status": {**keep, "publishAt": None}}).encode(),
+                       method="PUT", headers={**H, "Content-Type": "application/json"})["status"]
+            if out.get("publishAt"):
+                park = (t + dt.timedelta(days=365)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+                out = call(f"{API}/videos?part=status", data=json.dumps({"id": v["id"], "status": {**keep, "publishAt": park}}).encode(),
+                           method="PUT", headers={**H, "Content-Type": "application/json"})["status"]
+        except RuntimeError as err:
+            log(f"UNSCHEDULE FAILED {e['id']}: {v['id']}: {err}")
+            print(f"::error::could not unschedule {e['id']} ({v['id']}); it may still publish at {pa}")
+            continue
+        if out.get("privacyStatus") == "private" and (not out.get("publishAt") or out["publishAt"] != pa and
+                                                       dt.datetime.fromisoformat(out["publishAt"].replace("Z", "+00:00")) - t > PARKED_AFTER):
+            log(f"UNSCHEDULED {e['id']}: {v['id']} private, publishAt {out.get('publishAt') or 'removed'} (was {pa}); "
+                f"reason: {e['yt_hold']}")
+        else:
+            log(f"UNSCHEDULE FAILED {e['id']}: {v['id']} came back {out}")
+            print(f"::error::could not unschedule {e['id']} ({v['id']}); it may still publish at {pa}")
+
+
 def main():
     if not os.environ.get("YT_WRITE_TOKEN_YUGYOGII"):
         sys.exit(print("YT_WRITE_TOKEN_YUGYOGII not set; nothing to do") or 0)
     t = now()
-    q, done, ai_done = load(Q, []), load(DONE, {}), load(AI_DONE, [])
+    q, done, ai_done = load(Q, []) + load(YQ, []), load(DONE, {}), load(AI_DONE, [])
+    ids = [e["id"] for e in q]
+    assert len(ids) == len(set(ids)), "an id is in both meta_queue.json and yt_queue.json"
     todo = plan(q, done, t)
     log(f"{'WRITE' if WRITE else 'DRY RUN'}: {len(todo)} to upload:",
         ", ".join(f"{e['id']} ({m} {a:%d %b %H:%MZ})" for e, m, a in todo) or "none")
     H = {"Authorization": f"Bearer {token()}"}
     uploads = channel(H)
+    unschedule(H, q, done)
     lock_check(H, q, done, t)
     if not todo:
         return
@@ -224,7 +289,7 @@ def main():
             continue
         n += 1
         done[e["id"]] = vid
-        if st.get("containsSyntheticMedia") is True and vid not in ai_done:
+        if vid not in ai_done:  # labelled here (or "ai": false), so ai_label.py leaves it alone
             ai_done.append(vid)
         save(DONE, done)
         save(AI_DONE, ai_done)

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "window": "last 7 days to today 00:00",
  "facebook": {
   "page": {
@@ -13,10 +13,6 @@
   },
   "last_7d": {
    "page_post_engagements": [
-    [
-     "2026-12-10",
-     42
-    ],
     [
      "2026-12-11",
      505
@@ -40,16 +36,16 @@
     [
      "2026-12-16",
      6
+    ],
+    [
+     "2026-12-17",
+     8
     ]
    ],
    "page_video_views": [
     [
-     "2026-12-10",
-     524
-    ],
-    [
      "2026-12-11",
-     6618
+     6619
     ],
     [
      "2026-12-12",
@@ -69,14 +65,14 @@
     ],
     [
      "2026-12-16",
-     43
+     55
+    ],
+    [
+     "2026-12-17",
+     60
     ]
    ],
    "page_follows": [
-    [
-     "2026-12-10",
-     10
-    ],
     [
      "2026-12-11",
      134
@@ -100,13 +96,13 @@
     [
      "2026-12-16",
      139
+    ],
+    [
+     "2026-12-17",
+     139
     ]
    ],
    "page_daily_follows_unique": [
-    [
-     "2026-12-10",
-     8
-    ],
     [
      "2026-12-11",
      125
@@ -130,10 +126,94 @@
     [
      "2026-12-16",
      0
+    ],
+    [
+     "2026-12-17",
+     0
     ]
    ]
   },
   "recent_videos": [
+   {
+    "id": "1527682072570604",
+    "created_time": "2026-12-17T02:02:24+0000",
+    "length": 76.8,
+    "permalink_url": "/reel/1527682072570604/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       105
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       111
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       3097
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
+   {
+    "id": "1146524684924044",
+    "created_time": "2026-12-16T14:01:39+0000",
+    "length": 83.6,
+    "permalink_url": "/reel/1146524684924044/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       203
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       207
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       3165
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
    {
     "id": "1994410141518208",
     "created_time": "2026-12-16T02:02:01+0000",
@@ -143,19 +223,19 @@
      "blue_reels_play_count": [
       [
        "",
-       15
+       79
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       15
+       81
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       881
+       3579
       ]
      ],
      "post_video_followers": [
@@ -183,19 +263,19 @@
      "blue_reels_play_count": [
       [
        "",
-       197
+       202
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       207
+       212
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       4049
+       3995
       ]
      ],
      "post_video_followers": [
@@ -455,85 +535,6 @@
       ]
      ]
     }
-   },
-   {
-    "id": "1183130950817807",
-    "created_time": "2026-12-10T14:00:12+0000",
-    "length": 50.41,
-    "permalink_url": "/reel/1183130950817807/",
-    "insights": {
-     "blue_reels_play_count": [
-      [
-       "",
-       207
-      ]
-     ],
-     "fb_reels_total_plays": [
-      [
-       "",
-       223
-      ]
-     ],
-     "post_video_avg_time_watched": [
-      [
-       "",
-       4672
-      ]
-     ],
-     "post_video_followers": [
-      [
-       "",
-       1
-      ]
-     ],
-     "post_video_social_actions": [
-      [
-       "",
-       {}
-      ]
-     ]
-    }
-   },
-   {
-    "id": "1174386721732032",
-    "created_time": "2026-12-10T02:10:10+0000",
-    "length": 58.51,
-    "permalink_url": "/reel/1174386721732032/",
-    "insights": {
-     "blue_reels_play_count": [
-      [
-       "",
-       14494
-      ]
-     ],
-     "fb_reels_total_plays": [
-      [
-       "",
-       16693
-      ]
-     ],
-     "post_video_avg_time_watched": [
-      [
-       "",
-       14728
-      ]
-     ],
-     "post_video_followers": [
-      [
-       "",
-       127
-      ]
-     ],
-     "post_video_social_actions": [
-      [
-       "",
-       {
-        "COMMENT": 6,
-        "SHARE": 15
-       }
-      ]
-     ]
-    }
    }
   ]
  },
@@ -541,28 +542,136 @@
   "account": {
    "id": "17841465964250799",
    "followers_count": 6,
-   "media_count": 26,
+   "media_count": 28,
    "username": "yug.yogii"
   },
   "last_7d": {
-   "reach": 3515,
-   "views": 4070,
-   "accounts_engaged": 214,
-   "total_interactions": 272,
-   "likes": 211,
-   "comments": 10,
-   "shares": 24,
-   "saves": 19,
+   "reach": 2761,
+   "views": 3219,
+   "accounts_engaged": 159,
+   "total_interactions": 209,
+   "likes": 179,
+   "comments": 11,
+   "shares": 9,
+   "saves": 5,
    "follows_and_unfollows": null,
-   "profile_views": 7,
+   "profile_views": 5,
    "follower_count_daily": null
   },
   "recent_media": [
    {
+    "id": "18122971025077369",
+    "caption": "इंटरव्यू या पहली मुलाकात से पहले ये कथा सेव कर लीजिए 🚩 श्रीराम ने हनुमान जी को प",
+    "comments_count": 1,
+    "like_count": 5,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhCDr_RTXu-/",
+    "timestamp": "2026-12-17T02:02:09+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       134
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       118
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       1
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       7
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       15825
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       1899061
+      ]
+     ]
+    }
+   },
+   {
+    "id": "17891634300624969",
+    "caption": "हनुमान जी ब्रह्मचारी थे, फिर पुत्र कैसे? 🚩 पसीने की एक बूँद, एक मकर, और पाताल के",
+    "comments_count": 1,
+    "like_count": 6,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhAxNBFilS8/",
+    "timestamp": "2026-12-16T14:01:27+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       129
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       120
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       7
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       10060
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       1207200
+      ]
+     ]
+    }
+   },
+   {
     "id": "18344026348275768",
     "caption": "अगली बार मंदिर जाएँ, तो ये कथा याद रखिए 🚩 हनुमान जी के सिंदूर के पीछे सीता जी का",
     "comments_count": 1,
-    "like_count": 7,
+    "like_count": 9,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/Dg_e4EsC-Tm/",
@@ -571,13 +680,13 @@
      "views": [
       [
        "",
-       109
+       131
       ]
      ],
      "reach": [
       [
        "",
-       82
+       122
       ]
      ],
      "saved": [
@@ -595,19 +704,19 @@
      "total_interactions": [
       [
        "",
-       8
+       10
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       5776
+       7430
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       467870
+       906555
       ]
      ]
     }
@@ -616,7 +725,7 @@
     "id": "18514216144101125",
     "caption": "अगले शनिवार से पहले ये सेव कर लीजिए 🚩 शनि देव पर तेल चढ़ने की वजह हनुमान जी से ज",
     "comments_count": 1,
-    "like_count": 15,
+    "like_count": 17,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/Dg-McE6A6Jl/",
@@ -625,13 +734,13 @@
      "views": [
       [
        "",
-       166
+       174
       ]
      ],
      "reach": [
       [
        "",
-       153
+       161
       ]
      ],
      "saved": [
@@ -649,19 +758,19 @@
      "total_interactions": [
       [
        "",
-       16
+       18
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       6854
+       6891
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1055625
+       1116348
       ]
      ]
     }
@@ -679,13 +788,13 @@
      "views": [
       [
        "",
-       405
+       410
       ]
      ],
      "reach": [
       [
        "",
-       360
+       363
       ]
      ],
      "saved": [
@@ -709,13 +818,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       11212
+       11156
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       4137409
+       4161209
       ]
      ]
     }
@@ -1256,114 +1365,6 @@
       [
        "",
        2680174
-      ]
-     ]
-    }
-   },
-   {
-    "id": "17932945413179945",
-    "caption": "जंगल में रावण को मिली अपनी रानी, और साथ में एक शक्तिशाली भाला। 🔥\nमेघनाद का नाम क",
-    "comments_count": 0,
-    "like_count": 3,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/DgfS028R6iv/",
-    "timestamp": "2026-12-03T14:00:04+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       144
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       131
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       0
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       0
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       3
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       9844
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       1299531
-      ]
-     ]
-    }
-   },
-   {
-    "id": "18131715703930969",
-    "caption": "रावण ने अपने ही भाई की लंका ले ली, और फिर उनका पुष्पक विमान भी। 🔥\nआपको क्या लगता",
-    "comments_count": 0,
-    "like_count": 14,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/DgU_uCRxwCk/",
-    "timestamp": "2026-11-29T14:00:09+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       1480
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       1295
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       0
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       0
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       14
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       17025
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       22609438
       ]
      ]
     }

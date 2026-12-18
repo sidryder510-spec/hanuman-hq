@@ -16,6 +16,8 @@ Neither can see the other's chats, so this file, `STATE.md` and the commit histo
 ## Sid's standing rules (all sessions, all channels)
 - **Every video needs Sid's posting OK** before it is queued or uploaded. Never edit or delete a published or scheduled item.
 - **Free tools only, no spend** without Sid's yes.
+- **YugYogii 9/10 gate (Sid, 18 Dec):** script, video and kit each score at least 9/10 from the Independent Reviewer
+  (not the maker) on the rubric in `teams/MAHADEV_YUGYOGII.md` before anything is finalized or sent to Sid; under 9 goes back for rework.
 - **First comment on every post by default** (YouTube via `thumbs.json` / AMM `youtube-comments.yml`; IG + FB via
   `meta_queue.json`; AMM IG via `instagram-comments.yml`). No API can pin: pinning is a tap for Sid in YouTube Studio.
 - **Facebook cross-post always on** for every Instagram post, **except AMM** (no AMM Facebook).
@@ -77,6 +79,43 @@ Prompts are private; images are made by Sid.
 
 ## Last sessions
 <!-- Newest first. One entry per session: date/time IST, who (Claude Duet or Claude Code), done, in flight, next, waiting on Sid. -->
+- **17 Dec 2026, ~20:10 IST (Claude Duet thread, niche research and growth audit): YouTube pull and redo.** Sid (17 Dec 19:14 IST): "if the already scheduled videos on yt are not likely to bring more views we cancel the scheduled upload and delete those videos starting from tomorrow schedule ... redo the yt videos with the new rules ... start working from today".
+  - Reviewer verdict: `teams/yugyogii/reviews/review-2026-12-17-yt-schedule.md` (pull 10, keep 9). Pulled entries carry `"yt_hold"` in meta_queue.json: YouTube never uploads them; FB/IG still post them.
+  - yt_upload.py now unschedules held entries already uploaded (private, publishAt null; parked a year out if YouTube keeps it; never deletes). Done live: OhiLvFfVOhE (Gita Jayanti carousel) and j6-W5QGXRPA (hanuman-08) are private.
+  - **Deleting those two waits for Sid's yes.** HANDOFF "never edit or delete a scheduled item" still holds for everything else.
+  - YouTube-only remakes go in `teams/yugyogii/yt_queue.json` (read by yt_upload.py) only after Sid's posting OK. First: `episodes/long-gita-akela` (150 s, LGITA) for 18 Dec 19:30, pack ready, not queued. When approved, put `yt_hold` on remake-gita-akela (its 20 Dec YT short) so the next long cut takes that slot.
+- **17 Dec 2026, ~19:15 IST (Claude Duet thread, niche research and growth audit):** Sid said "Start fixes 1-4" (17 Dec 19:10 IST).
+  New section "Growth fixes 1-4" in teams/MAHADEV_YUGYOGII.md for new reels: 120-170 s YouTube cut (FB/IG cut under 90 s from the same take),
+  story in second 1, one recipe for 20 YouTube uploads from Sun 27 Dec slots (look from the 27 Dec remake review; no new YouTube test
+  until the 20 are read ~12 Jan; the 28-29 Dec debate-hook test waits), proven 1M+ topics only. 20-26 Dec queue unchanged.
+  **Next:** Mahadev scripts the first 27 Dec+ reels to this recipe; each still needs Sid's script and posting OK. Nothing in flight.
+- **17 Dec 2026, ~19:05 IST (Claude Duet thread, niche research and growth audit):** Sid said "Add the roles" (17 Dec 19:01 IST).
+  New roles 8 Niche Researcher (Mondays) and 9 Independent Reviewer (Fridays and before any new test) in AGENTS.md, YugYogii only,
+  and a section in teams/MAHADEV_YUGYOGII.md. First run: teams/yugyogii/research/2026-12-17-niche-research-and-review.md (verdict:
+  hold and length, not settings; 10 ranked fixes). **Waiting on Sid:** each fix that changes a live channel (YouTube long cut,
+  one name everywhere, etc.) needs his yes; nothing in the queue or live pages changed. Nothing in flight.
+- **17 Dec 2026, ~14:55 IST (Claude Duet thread, video-advice check):** Sid shared a Shorts data study (3,098 Shorts) and said
+  "Add the rules". New "Hit and idea rules" section in teams/BRAHMA_AMM.md, VISHNU_MIRA.md and MAHADEV_YUGYOGII.md: normal = median of the
+  last 20 posts at 7 days, hit = 3x normal, next 5 unscheduled posts reuse a hit's recipe, don't judge an idea on its first 10; AMM switches
+  idea after 20-30 Shorts with no hit; YugYogii keeps one format (no plain famous retellings; Dec 20-27 evening test keeps one look). Each
+  pre-upload/pre-post check now applies them first. Queued and approved posts unchanged. Nothing in flight.
+- **17 Dec ~12:55 IST (Claude Duet, morning reels task):** Sid said "Yes" (17 Dec 12:50 IST) to queue all 7 morning reels.
+  Added to teams/yugyogii/meta_queue.json (morning-<ep>, 07:30 IST Sun 20 - Sat 26 Dec, IG + FB with first comments) and
+  thumbs.json (YouTube direct upload, AI label, first comment; pin in Studio). Slot-keeper handles posting. Nothing waits on Sid.
+- **17 Dec ~11:50 IST (Claude Duet, morning reels task):** Sid: "Voice all 7" (17 Dec 10:41 IST) = voice, render and covers. All 7
+  morning reels voiced (Charon), rendered and QA-checked: media/yugyogi/morning-<ep>-puppet.mp4 (sankashti re-rendered for a salt label fix).
+  Packs in episodes/morning-*/PUBLISH_PACK.md. Covers: free Z-Image art run (episode covers-morning-2026-12-20) then cover_compose.py ->
+  episodes/morning-*/cover.jpg, all 7 done 17 Dec ~12:35 IST (stills-cpu workflow fixed: mkdir images/ + from_run input).
+  Videos + covers sent to Sid for his posting OK; only then meta_queue.json 07:30 IST Sun 20 - Sat 26 + thumbs.json
+  (drafted entries ready). **Nothing queued yet.**
+- **17 Dec ~09:30 IST (Claude Duet, morning reels task):** Sid: "What about morning schrit" / "Schedule" (17 Dec 08:13 IST). 7 morning scripts for the 07:30 IST slot of Sun 20 - Sat 26 Dec written and source-checked: episodes/morning-ambarisha (Ekadashi), morning-neelkanth (Soma Pradosh), morning-atri-tridev (eve of Datta Jayanti), morning-24-guru (Datta Jayanti), morning-anna (Purnima), morning-lakshmi (Friday), morning-sankashti (Sankashti). Role log ROLE_LOG_morning-2026-12-20.md. **Waiting on Sid's script OK** (due Sat 19 Dec); then voice, render, covers, his posting OK, then meta_queue 07:30 slots + thumbs.json. Nothing queued yet.
+- **16 Dec ~20:20 IST (Claude Duet, evening remake task):** Sid said "Render all 7" (16 Dec 17:44 IST). All 7 evening remakes for the
+  19:30 IST slot of Sun 20 - Sat 26 Dec are voiced (Charon), rendered and QA-checked; videos on the media branch as
+  `remake-<id>-puppet.mp4` (narak crash fixed in rnarak.jsx, 78ae70e). Sid then asked "Upgrade the 7 cover but make it 10": new covers =
+  free Z-Image art (yugyogii-stills-cpu, episode covers-evening-2026-12-20) + question centred via tools/yugyogii/cover_compose.py,
+  saved as teams/yugyogii/episodes/remake-*/cover.jpg, all 7 done 16 Dec ~22:50 IST (gotra, kutta, dwarka redrawn; YugYogii mark fixed under the pill). Packs in
+  episodes/remake-*/PUBLISH_PACK.md; role log ROLE_LOG_evening-remake-2026-12-20.md. 17 Dec 08:05 IST Sid: "Queue all 7" = all 7 in meta_queue.json
+  (19:30 IST Sun 20 - Sat 26, cover = raw main cover.jpg, yt_description so the direct upload takes them) and thumbs.json first comments.
 - **16 Dec ~17:15 IST (Claude Duet, follow-ask task):** Sid: every video carries a follow/subscribe ask; YugYogii now, AMM and Mira only
   after the Fri 18 Dec follower check. Done for YugYogii: new FB/IG follow line on the 7 unposted queue entries, YouTube subscribe line in
   the descriptions of 08, Gita-Surya, 09 and on the YouTube first comment of all 7 (scheduled YouTube descriptions not edited). Rule now in

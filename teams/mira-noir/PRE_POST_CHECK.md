@@ -5,6 +5,7 @@ Public repo: no prompts, images or private Mira details here; those go to Sid pr
 ## Step 1: evidence (all earlier posts, newest first)
 Per post at 48 h and 7 d: reach, views, skip rate (Reels), saves, shares, comments, profile visits and follows. Sources: Windsor Instagram (17841472492533312) and Facebook (page 1506703782517673), Metricool brand 8052495. First metric while the account is dormant: was a post confirmed (media_count rose from 13). Missing = "missing". Under 100 reach = direction only; with this little data compare against the account's own previous posts, never against other accounts.
 ## Step 2: diagnose
+First apply the team file's hit and idea rules (17 Dec 2026): recompute normal (median of the last 20 posts), flag any 3x hit, and say whether the upcoming post repeats a hit's recipe.
 Did the cover question earn the swipe/stay? Did slide 3 or the payoff land? Did a Story poll lift reach? What stopped the sitting (images, caption, time)? One or two changes per post, written as a ledger hypothesis with the judging rule BEFORE posting.
 ## Step 3: platform guidance
 Official sources read in the run and linked in the ledger: Meta Business Help Center and Instagram's creator/professional guidance (Reels and carousel recommendations, original-content and AI-label rules, hashtag and caption guidance, music licensing for business accounts). Papers only if located and read in the run. Unsourced = hypothesis.

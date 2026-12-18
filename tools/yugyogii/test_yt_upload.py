@@ -117,3 +117,94 @@ def test_bad_entry_skipped():
 
 test_bad_entry_skipped()
 print("bad-entry test passed")
+
+
+def test_not_ai_entry():
+    m = load(False)
+    at = dt.datetime(2026, 12, 18, 7, 0, tzinfo=dt.timezone.utc)
+    e = {"id": "g", "at": "2026-12-18T12:30:00+05:30", "video": "v", "title": "T", "yt_description": "plain", "ai": False}
+    b = m.body(e, "schedule", at)
+    assert b["status"]["containsSyntheticMedia"] is False, b
+    e2 = dict(e); e2.pop("ai")
+    try:
+        m.body(e2, "schedule", at); raise SystemExit("AI line check missing")
+    except AssertionError:
+        pass
+
+
+test_not_ai_entry()
+print("not-ai test passed")
+
+
+def test_hold():
+    """yt_hold (Sid, 17 Dec): a held entry is never uploaded, a held scheduled upload is made private without publishAt,
+    a held public video is left alone, nothing is deleted, and no lock alarm is raised for a held video."""
+    states = {"VSCH": {"privacyStatus": "private", "publishAt": "2026-12-18T14:00:00Z", "embeddable": True,
+                       "license": "youtube", "publicStatsViewable": True, "selfDeclaredMadeForKids": False,
+                       "containsSyntheticMedia": True},
+              "VPUB": {"privacyStatus": "public", "containsSyntheticMedia": True}}
+    calls, puts = [], []
+    keeps_publish_at = False
+    base = fake_api(calls)
+
+    def urlopen(req, timeout=0):
+        url = req if isinstance(req, str) else req.full_url
+        if "/youtube/v3/videos?part=status" in url and not isinstance(req, str) and req.get_method() == "PUT":
+            b = json.loads(req.data)
+            puts.append(b)
+            st = dict(b["status"])
+            if st.get("publishAt") is None:  # live YouTube kept publishAt when it was left out (17 Dec)
+                st.pop("publishAt", None)
+                if keeps_publish_at:
+                    st["publishAt"] = states[b["id"]]["publishAt"]
+            states[b["id"]] = st
+            return R(json.dumps({"id": b["id"], "status": st}).encode())
+        if "/youtube/v3/videos?part=status&id=" in url:
+            calls.append(("GET", url.split("?")[0], None))
+            return R(json.dumps({"items": [{"id": i, "status": states.get(i, {"privacyStatus": "private"})}
+                                           for i in url.split("id=")[1].split(",")]}).encode())
+        return base(req, timeout)
+
+    def go(entries, done, write=True):
+        d = tempfile.mkdtemp()
+        os.makedirs(f"{d}/teams/yugyogii")
+        json.dump(entries[:-1], open(f"{d}/teams/yugyogii/meta_queue.json", "w"))
+        json.dump(entries[-1:], open(f"{d}/teams/yugyogii/yt_queue.json", "w"))
+        json.dump(done, open(f"{d}/teams/yugyogii/yt_done.json", "w"))
+        json.dump([], open(f"{d}/teams/yugyogii/ai_label_done.json", "w"))
+        cwd = os.getcwd()
+        os.chdir(d)
+        urllib.request.urlopen = urlopen
+        try:
+            load(write).main()
+        finally:
+            os.chdir(cwd)
+        return json.load(open(f"{d}/teams/yugyogii/yt_done.json"))
+
+    es = [entry("sch", 20, yt_hold="fails fix 2"), entry("pub", -2, yt_hold="x"), entry("new", 10, yt_hold="x"),
+          entry("past", -3), entry("remake", 12)]
+    done = go(es, {"sch": "VSCH", "pub": "VPUB", "past": "VPUB"})
+    assert puts == [{"id": "VSCH", "status": {"embeddable": True, "license": "youtube", "publicStatsViewable": True,
+                                              "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True,
+                                              "privacyStatus": "private", "publishAt": None}}], puts
+    assert "publishAt" not in states["VSCH"] and states["VSCH"]["privacyStatus"] == "private"
+    assert "new" not in done and "remake" in done, done  # held never uploads; yt_queue.json entries do
+    assert len(sessions(calls)) == 1 and not any(c[0] == "DELETE" for c in calls)
+    puts.clear()
+    go(es, {"sch": "VSCH", "pub": "VPUB", "past": "VPUB", "remake": "VR"})
+    assert puts == [], puts  # second run: already unscheduled, nothing changes
+
+    # YouTube keeps publishAt even when sent null -> parked a year ahead, still private; a re-run leaves it parked
+    states["VSCH"] = {"privacyStatus": "private", "publishAt": "2026-12-18T14:00:00Z", "containsSyntheticMedia": True}
+    keeps_publish_at = True
+    puts.clear()
+    go(es, {"sch": "VSCH", "pub": "VPUB", "past": "VPUB", "remake": "VR"})
+    assert len(puts) == 2 and puts[0]["status"]["publishAt"] is None and puts[1]["status"]["publishAt"] > "2027-12"
+    assert states["VSCH"]["privacyStatus"] == "private" and states["VSCH"]["publishAt"] > "2027-12", states
+    puts.clear()
+    go(es, {"sch": "VSCH", "pub": "VPUB", "past": "VPUB", "remake": "VR"})
+    assert puts == [], puts
+
+
+test_hold()
+print("hold test passed")

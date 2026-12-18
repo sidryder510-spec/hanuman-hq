@@ -12,12 +12,17 @@ on:
       episode:
         description: "Episode id"
         required: true
+      from_run:
+        description: "Optional: id of an earlier run of this workflow whose still artifacts should be committed (no new images made)"
+        required: false
+        default: ""
   push:
     branches: [main]
     paths: ["teams/yugyogii/episodes/*/stills-cpu.txt"]
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: yugyogii-stills-cpu
@@ -57,7 +62,7 @@ jobs:
 
   still:
     needs: plan
-    if: needs.plan.outputs.jobs != '[]'
+    if: needs.plan.outputs.jobs != '[]' && (github.event.inputs.from_run || '') == ''
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:
@@ -105,12 +110,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
-        with: { pattern: still-*, path: dl, merge-multiple: true }
+        with:
+          pattern: still-*
+          path: dl
+          merge-multiple: true
+          run-id: ${{ github.event.inputs.from_run || github.run_id }}
+          github-token: ${{ github.token }}
       - name: Commit images
         env:
           EP: ${{ needs.plan.outputs.ep }}
         run: |
           d="teams/yugyogii/episodes/$EP"
+          mkdir -p "$d/images"
           cp dl/*.png "$d/images/" 2>/dev/null || true
           missing=$(python3 - "$d" <<'EOF'
           import json, pathlib, sys

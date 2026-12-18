@@ -127,3 +127,7 @@ LESSON 2026-12-16 (Bhima length): 94.8 s exceeded FB's 90 s Reel limit, so it dr
 
 ## 2026-12-16 — Mahadev
 Hypothesis: FB reach is slot-driven; Makardhwaj (16 Dec 19:30) reaches >=150 FB plays at 48 h and hanuman-07 (17 Dec 07:30) stays under 10. If both hold, 07:30 is dead for FB and the Ekadashi Short (Sun 20 Dec 07:30, event-dated) is the exception test. n=2-3: direction only.
+
+## 2026-12-17 — Mahadev
+LESSON 2026-12-17 (Hanuman Part 5, 48 h): IG 464 and hanuman-06 (same Sun-teacher topic, different hook) IG 409 are the week's two best IG reels (others 120-191) and both carry a study-life caption; FB 3 plays was the pre-fix Page-video route, YT 87. Root cause (direction only, n=2 vs 6): the viewer-life stake in the IG caption, not the on-screen hook form, drove IG reach, while hold stayed about 8 s because the spoken hook names no stake. Change: the next unscripted part puts the viewer-life stake in the first spoken line and the caption's first line (no promised result); judge IG avg watch 10 s or more and 300+ views.
+HYPOTHESIS 2026-12-17: the Ekadashi Short (Sun 20 Dec 07:30), a viewer-practice question with the date on screen and the stake in spoken line 1 and caption line 1, reaches IG 300+ and FB 150+ at 48 h and gets at least 1 save; judge 22 Dec, under 100 views = direction only. Also read hanuman-07 (17 Dec 07:30) FB plays at 48 h against Makardhwaj (16 Dec 19:30). FB follower bars (265/390/500) are expected to be missed: pace about 0.25 a day vs 42 needed.

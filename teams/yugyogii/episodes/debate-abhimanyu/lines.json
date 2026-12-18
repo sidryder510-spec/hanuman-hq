@@ -1,0 +1,125 @@
+{
+ "id": "debate-abhimanyu",
+ "title": "अभिमन्यु की मौत का दोषी कौन: जयद्रथ या द्रोण?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 172.0,
+ "length_arm": "Growth fix 1: YouTube long take aim 135-160 s (one Charon request); lines with in_short_cut=true make the Facebook/Instagram cut, under 90 s, from the same take.",
+ "slot": "",
+ "status": "DRAFT, not scheduled. Debate-hook test (Sid 17 Dec 'Add it'): runs after the 20-upload recipe is read (~12 Jan 2027), unless Sid makes the debate hook the recipe's opening. Needs Sid's posting OK.",
+ "remake_of": "Kathayan (@kathayan.tales) Instagram reel on Abhimanyu, 29 Nov 2026: 1,449,959 plays, 38,439 likes, 204 comments (read 17 Dec). Topic only; own script, art and voice.",
+ "lesson_applied": "Debate hook (kind d, Sid 17 Dec 'Add it'): frame 0 and line 1 ask who was right between two named figures; growth fix 2 (story in second 1, no intro), fix 4 (proven 1M+ topic), stand-out rule 6 (lok katha said on screen, no boon promised to viewers), follow pill visual only; Instagram caption tells the whole story with its source.",
+ "cover_text": [
+  "अभिमन्यु का दोषी कौन?",
+  "जयद्रथ या द्रोण"
+ ],
+ "first_comment_question": "अभिमन्यु की मौत का दोषी कौन? 1 जयद्रथ 2 द्रोण 3 दोनों। नंबर लिखिए 🚩",
+ "ig_caption_draft": "अभिमन्यु की मौत का दोषी कौन: रास्ता रोकने वाला जयद्रथ, या तरीका बताने वाले द्रोण? 🚩 नंबर लिखिए: 1 जयद्रथ 2 द्रोण 3 दोनों\n\nचक्रव्यूह तोड़ना सिर्फ़ चार लोग जानते थे: अर्जुन, कृष्ण, प्रद्युम्न और अभिमन्यु। अर्जुन-कृष्ण दूर थे। अभिमन्यु ने कहा था: अंदर जाना आता है, संकट आया तो बाहर नहीं आ पाऊँगा।\n\nउसने व्यूह तोड़ा, पर पीछे आते पांडवों को जयद्रथ ने अकेले रोक दिया। ये ताक़त उसे शिव जी के वर से मिली थी: अर्जुन को छोड़, बाकी पांडवों को एक बार युद्ध में रोक सकेगा।\n\nअंदर द्रोण ने कहा: पहले धनुष काटो, घोड़े मारो, फिर वार करो। कर्ण ने धनुष काटा, कृतवर्मा ने घोड़े मारे, छह महारथी एक साथ टूट पड़े। शाम को अर्जुन ने प्रण लिया: कल सूरज ढलने से पहले जयद्रथ मरेगा।\n\n📖 स्रोत: महाभारत, द्रोण पर्व (33, 41, 46, 47, 73) और वन पर्व (270)। दृश्य और आवाज़ AI से बने हैं।\n#अभिमन्यु #चक्रव्यूह #महाभारत #Mahabharat #Abhimanyu\nरोज़ सुबह और शाम एक नई कथा। एक भी न छूटे, YugYogii को फ़ॉलो कीजिए 🙏",
+ "sources": "Mahabharata, KM Ganguli translation (mahabharata-online.github.io, read 17 Dec 2026): Drona Parva 33 (only Abhimanyu, Arjuna, Krishna or Pradyumna can pierce the array; Abhimanyu: taught to enter, cannot come out if danger overtakes him; Yudhishthira: we will follow), 35 (Abhimanyu wounds Karna and Salya), 41 (Sindhu king checks the Pandavas by Mahadeva's boon), 46 (Drona's advice to cut bow, steeds, Parshni charioteers; Karna cuts bow, Kritavarman kills steeds, Kripa kills Parshni charioteers; six car-warriors; Drona cuts the sword hilt), 47 (wheel, mace, Duhsasana's son strikes his head as he rises), 73 (Arjuna's vow: slay Jayadratha tomorrow or enter fire). Vana Parva 270 (Jayadratha's penance; Maheswara: save Arjuna, you shall check them once in battle). To recheck before voice: the Samsaptakas drawing Arjuna away on day 13 (Drona Parva, start of Abhimanyu-vadha parva).",
+ "lines": [
+  {
+   "src": "Drona 46-47",
+   "text": "अभिमन्यु की मौत का दोषी कौन: रास्ता रोकने वाला जयद्रथ, या चक्रव्यूह में वार का तरीका बताने वाले द्रोण?",
+   "in_short_cut": true
+  },
+  {
+   "src": "-",
+   "text": "जवाब देने से पहले, सुनिए उस दिन असल में क्या हुआ।",
+   "in_short_cut": false
+  },
+  {
+   "src": "Drona 33",
+   "text": "युद्ध के तेरहवें दिन द्रोण ने चक्रव्यूह रचा। उसे तोड़ना सिर्फ़ चार लोग जानते थे: अर्जुन, कृष्ण, प्रद्युम्न, और अभिमन्यु।",
+   "in_short_cut": true
+  },
+  {
+   "src": "Drona (Abhimanyu-vadha parva opening, recheck)",
+   "text": "उस दिन संशप्तक योद्धा अर्जुन को युद्ध के लिए दूर ले गए थे, और कृष्ण उनके सारथी थे। बचा सिर्फ़ अभिमन्यु।",
+   "in_short_cut": false
+  },
+  {
+   "src": "Drona 33",
+   "text": "अभिमन्यु ने खुद कहा था: अंदर जाना पिताजी ने सिखाया है, पर कोई संकट आया, तो बाहर नहीं आ पाऊँगा।",
+   "in_short_cut": true
+  },
+  {
+   "src": "Drona 33",
+   "text": "युधिष्ठिर ने भरोसा दिलाया: तुम दरार बनाओ, हम सब तुम्हारे ठीक पीछे आएँगे।",
+   "in_short_cut": false
+  },
+  {
+   "src": "Drona 34-35",
+   "text": "अभिमन्यु ने व्यूह तोड़ दिया, और अकेला अंदर घुसता चला गया।",
+   "in_short_cut": false
+  },
+  {
+   "src": "Drona 41",
+   "text": "पर जैसे ही पांडव पीछे आए, सिंधु राज जयद्रथ ने अकेले ही सबको रोक दिया। भीम को भी, युधिष्ठिर को भी।",
+   "in_short_cut": true
+  },
+  {
+   "src": "Vana 270",
+   "text": "ये ताक़त उसे शिव जी से मिली थी। द्रौपदी हरण में हारकर उसने तप किया, और महादेव ने वर दिया: अर्जुन को छोड़कर, बाकी पांडवों को तुम एक बार युद्ध में रोक सकोगे।",
+   "in_short_cut": false
+  },
+  {
+   "src": "-",
+   "text": "यानी दरवाज़ा बंद हो चुका था, और अंदर अभिमन्यु अकेला था।",
+   "in_short_cut": false
+  },
+  {
+   "src": "Drona 35",
+   "text": "फिर भी उस किशोर ने बड़े-बड़े योद्धाओं को पीछे धकेल दिया। कर्ण घायल हुए, शल्य भी घायल हुए।",
+   "in_short_cut": false
+  },
+  {
+   "src": "Drona 46",
+   "text": "तब द्रोण ने कर्ण को तरीका बताया: सामने से ये नहीं हारेगा। पहले इसका धनुष काटो, घोड़े मारो, सारथी गिराओ, फिर वार करो।",
+   "in_short_cut": true
+  },
+  {
+   "src": "Drona 46",
+   "text": "कर्ण ने धनुष काटा, कृतवर्मा ने घोड़े मारे, कृपाचार्य ने सारथी गिराए। और फिर छह महारथी एक साथ उस पर टूट पड़े।",
+   "in_short_cut": false
+  },
+  {
+   "src": "Drona 46",
+   "text": "उसने तलवार उठाई, तो द्रोण ने उसकी मूठ तक काट दी।",
+   "in_short_cut": false
+  },
+  {
+   "src": "Drona 47",
+   "text": "निहत्थे अभिमन्यु ने रथ का पहिया उठा लिया। पहिया टूटा, तो गदा उठा ली।",
+   "in_short_cut": false
+  },
+  {
+   "src": "Drona 47",
+   "text": "और जब वो उठने की कोशिश कर रहा था, दुःशासन के बेटे ने उसके सिर पर गदा मार दी।",
+   "in_short_cut": true
+  },
+  {
+   "src": "Drona 73",
+   "text": "शाम को अर्जुन लौटे। सब सुनकर उन्होंने प्रण लिया: कल सूरज ढलने से पहले जयद्रथ मरेगा, वरना मैं आग में प्रवेश करूँगा।",
+   "in_short_cut": true
+  },
+  {
+   "src": "-",
+   "text": "अब सोचिए। जयद्रथ ने वार नहीं किया, सिर्फ़ रास्ता रोका। पर उसी रोक ने अभिमन्यु को अकेला छोड़ा।",
+   "in_short_cut": false
+  },
+  {
+   "src": "-",
+   "text": "द्रोण ने रास्ता नहीं रोका, पर एक किशोर को निहत्था करने का तरीका उन्होंने ही बताया, वो भी गुरु होकर।",
+   "in_short_cut": false
+  },
+  {
+   "src": "-",
+   "text": "आप क्या कहते हैं, दोषी कौन: 1 जयद्रथ, 2 द्रोण, या 3 दोनों? नंबर लिखिए।",
+   "in_short_cut": true
+  }
+ ]
+}

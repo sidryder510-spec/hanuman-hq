@@ -1,0 +1,74 @@
+{
+  "id": "morning-neelkanth",
+  "title": "शिव जी के गले का नीला निशान, गहना क्यों कहलाता है?",
+  "voice": "Charon",
+  "rate": "",
+  "pitch": "",
+  "engine": "gemini",
+  "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+  "gap_s": 0.45,
+  "max_total_s": 62.0,
+  "length_arm": "morning dated-event / weekday test 20-26 Dec (aim 50-60 s, cap 62 s; same arm for all 7 so topic is the only change)",
+  "slot": "2026-12-21T07:30:00+05:30",
+  "lesson_applied": "Morning rule (Sid 16 Dec): dated event on the day or a day early, otherwise a weekday practice. Analyst 16 Dec: the dated-event morning reel (Shani Margi, 10 Dec) was the breakout (FB 16.7k plays, 127 follows). Frame-0 question, second open loop by ~1.5-3 s, numbered comment ask, follow pill on screen (visual only), no boon promised.",
+  "cover_text": [
+    "नीला निशान, गहना क्यों?",
+    "जवाब: भागवत"
+  ],
+  "first_comment_question": "आज शिव जी की पूजा करेंगे? 1 हाँ 2 नहीं। नंबर लिखिए 🚩",
+  "sources": "Bhagavata Purana 8.7 (vedabase.io, read 17 Dec 2026): 8.7.18 halahala comes first from the churning; 8.7.19 the frightened devas go to Shiva; 8.7.37-38 Shiva to Bhavani: protecting living beings is my duty; 8.7.40 'let me drink this poison'; 8.7.41 Bhavani permits; 8.7.42 he takes it in his palm and drinks; 8.7.43 it leaves a bluish line on his neck, 'now accepted as an ornament'; 8.7.44 bearing suffering for others is the highest worship; 8.7.46 drops taken by scorpions and cobras. Soma Pradosh Mon 21 Dec 2026 (hindutone, hindu-blog). Script NOT yet approved by Sid.",
+  "lines": [
+    {
+      "src": "-",
+      "text": "शिव जी के गले का नीला निशान, गहना क्यों कहलाता है?"
+    },
+    {
+      "src": "-",
+      "text": "भागवत में इसका जवाब, बस एक पंक्ति में है।"
+    },
+    {
+      "src": "-",
+      "text": "आज सोम प्रदोष है, सोमवार और प्रदोष एक साथ। भागवत पुराण, आठवाँ स्कंध।"
+    },
+    {
+      "src": "BhP 8.7.18",
+      "text": "समुद्र मंथन में, अमृत से पहले, हलाहल विष निकला।"
+    },
+    {
+      "src": "BhP 8.7.19",
+      "text": "विष हर दिशा में फैलने लगा। डरे हुए देवता, शिव जी के पास गए।"
+    },
+    {
+      "src": "BhP 8.7.37-38",
+      "text": "शिव जी ने पार्वती जी से कहा: सबकी रक्षा करना, मेरा धर्म है।"
+    },
+    {
+      "src": "BhP 8.7.40-41",
+      "text": "मैं ये विष पी लूँगा। और पार्वती जी ने अनुमति दे दी।"
+    },
+    {
+      "src": "BhP 8.7.42",
+      "text": "शिव जी ने विष हथेली में लिया, और पी गए।"
+    },
+    {
+      "src": "BhP 8.7.43",
+      "text": "विष ने उनके गले पर, एक नीली रेखा छोड़ दी। भागवत कहता है, वही अब उनका गहना है।"
+    },
+    {
+      "src": "BhP 8.7.44",
+      "text": "क्योंकि दूसरों के लिए दुख सहना, सबसे बड़ी पूजा है।"
+    },
+    {
+      "src": "BhP 8.7.46",
+      "text": "और जो बूँदें गिरीं, उन्हें बिच्छुओं और साँपों ने ले लिया।"
+    },
+    {
+      "src": "-",
+      "text": "आज शिव जी की पूजा करेंगे? 1 हाँ, या 2 नहीं?"
+    },
+    {
+      "src": "-",
+      "text": "ॐ नमः शिवाय।"
+    }
+  ]
+}
