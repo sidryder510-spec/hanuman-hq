@@ -353,7 +353,7 @@ const Thumb = () => (
     <Aura cx={540} cy={1150} r={420} o={0.9} />
     <Flag x={170} c="#2a5aa8" t={0} /><Flag x={910} c="#a8282a" t={0} flip />
     <g transform={`translate(540 ${FLOOR - 20})`}><Cauldron t={0.4} s={1.1} /></g>
-    <g transform="translate(540 760)"><Q t={0} s={0.6} /></g>
+    <g transform="translate(800 980)"><Q t={0} s={0.7} /></g>
   </Cover>
 );
 
