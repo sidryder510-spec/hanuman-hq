@@ -1,5 +1,7 @@
 """Even out narration pace (Sid's rule: one steady speed, never a speed-up mid-video).
 Lines of 8+ words more than TOL off the median words/s are time-stretched (pitch kept) to the edge of the band.
+A line marked "pace_exempt": true in lines.json (a list of names read with a pause after each) keeps its own rhythm:
+its words/s is low only because of the pauses, so stretching it would rush the names.
 Rewrites <ep>/audio/voice.wav and timing.json in place. Usage: python even_pace.py teams/yugyogii/episodes/hanuman-02"""
 import json, os, statistics, subprocess, sys, tempfile
 
@@ -7,14 +9,17 @@ TOL = 0.12
 ep_dir = sys.argv[1]
 a = os.path.join(ep_dir, "audio")
 tm = json.load(open(f"{a}/timing.json", encoding="utf-8"))
-gap = json.load(open(os.path.join(ep_dir, "lines.json"), encoding="utf-8"))["gap_s"]
-med = statistics.median(l["wps"] for l in tm["lines"] if l["words"] >= 8)
+ep = json.load(open(os.path.join(ep_dir, "lines.json"), encoding="utf-8"))
+gap = ep["gap_s"]
+exempt = {i for i, ln in enumerate(ep["lines"]) if ln.get("pace_exempt")}
+paced = lambda l: l["words"] >= 8 and l["i"] not in exempt  # noqa: E731
+med = statistics.median(l["wps"] for l in tm["lines"] if paced(l))
 w = tempfile.mkdtemp()
 parts, t = [], 0.0
 for l in tm["lines"]:
     seg = f"{w}/{l['i']:02d}.wav"
     tempo = 1.0
-    if l["words"] >= 8 and abs(l["wps"] - med) / med > TOL:
+    if paced(l) and abs(l["wps"] - med) / med > TOL:
         goal = med * (1 - TOL) if l["wps"] < med else med * (1 + TOL)
         tempo = goal / l["wps"]
     af = f"atempo={tempo:.4f}" if tempo != 1.0 else "anull"
@@ -25,9 +30,9 @@ for l in tm["lines"]:
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", f"anullsrc=r=24000:cl=mono", "-t", str(gap), f"{w}/gap.wav"], check=True)
 open(f"{w}/list.txt", "w").write("".join(f"file '{p}'\nfile '{w}/gap.wav'\n" for p in parts))
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{w}/list.txt", "-c:a", "pcm_s16le", f"{a}/voice.wav"], check=True)
-long = [l["wps"] for l in tm["lines"] if l["words"] >= 8]
+long = [l["wps"] for l in tm["lines"] if paced(l)]
 tm.update(total_s=round(t, 2), median_wps=med, even_paced=True,
-          speed_outliers=[l for l in tm["lines"] if l["words"] >= 8 and abs(l["wps"] - med) / med > TOL + 0.01])
+          speed_outliers=[l for l in tm["lines"] if paced(l) and abs(l["wps"] - med) / med > TOL + 0.01])
 json.dump(tm, open(f"{a}/timing.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("total", tm["total_s"], "median", med, "range", min(long), max(long), "outliers", len(tm["speed_outliers"]))
 assert not tm["speed_outliers"]

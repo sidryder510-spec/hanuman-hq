@@ -10,6 +10,8 @@ Two modes (lines.json "voice_mode"; env VOICE_MODE overrides lines.json):
   take, delete audio/take.wav. If the split is refused, set "split": {"cuts_s": [...]} in lines.json from
   take.json's pause list (or tune split.min_silence_s etc.) and re-run.
 - "per_line": the old path, one request per line (about 11 requests a part; the free tier allows about 10 a day).
+Optional "tempo" in lines.json (default 1.0, 0.9 to 1.12): one steady speed for the whole part, applied to every line
+the same way (pitch kept), for a take that is natural but a little slow. Never a speed change mid-video.
 Usage: python voice.py teams/yugyogii/episodes/hanuman-04"""
 import asyncio, base64, hashlib, json, os, statistics, subprocess, sys, time, urllib.request
 
@@ -129,12 +131,15 @@ def main(ep_dir, request=gemini_pcm):
     print(f"voice mode: {mode}", flush=True)
     srcs = whole_take(ep, out, request) if mode == "whole" else per_line(ep, out, gemini, request)
 
+    tempo = float(ep.get("tempo", 1.0))
+    assert 0.9 <= tempo <= 1.12, f"tempo {tempo} outside 0.9 to 1.12"
+    speed = f",atempo={tempo:.4f}" if tempo != 1.0 else ""
     parts, timing, t = [], [], 0.0
     for i, (ln, src) in enumerate(zip(ep["lines"], srcs)):
         wav = f"{out}/l{i:02d}.wav"
         # trim edge silence so the gap is the only pause between lines
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-af",
-                        "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse",
+                        "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse" + speed,
                         "-ar", str(SR), "-ac", "1", wav], check=True)
         d = dur(wav)
         words = len(ln["text"].replace("।", " ").replace(",", " ").replace("?", " ").split())
@@ -154,7 +159,7 @@ def main(ep_dir, request=gemini_pcm):
     med = statistics.median(x["wps"] for x in timing)
     total = round(t, 2)
     bad = [x for x in timing if x["words"] >= 4 and abs(x["wps"] - med) / med > 0.12]
-    json.dump({"total_s": total, "median_wps": med, "voice": ep["voice"], "rate": ep["rate"], "mode": mode, "lines": timing, "speed_outliers": bad},
+    json.dump({"total_s": total, "median_wps": med, "voice": ep["voice"], "rate": ep["rate"], "tempo": tempo, "mode": mode, "lines": timing, "speed_outliers": bad},
               open(f"{out}/timing.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"total {total}s, median {med} w/s, outliers {len(bad)}")
     assert total <= ep["max_total_s"], f"too long: {total}s"
