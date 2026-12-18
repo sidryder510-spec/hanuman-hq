@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "window": "last 7 days to today 00:00",
  "facebook": {
   "page": {
@@ -13,10 +13,6 @@
   },
   "last_7d": {
    "page_post_engagements": [
-    [
-     "2026-12-11",
-     505
-    ],
     [
      "2026-12-12",
      22
@@ -40,13 +36,13 @@
     [
      "2026-12-17",
      8
+    ],
+    [
+     "2026-12-18",
+     15
     ]
    ],
    "page_video_views": [
-    [
-     "2026-12-11",
-     6619
-    ],
     [
      "2026-12-12",
      243
@@ -70,13 +66,13 @@
     [
      "2026-12-17",
      60
+    ],
+    [
+     "2026-12-18",
+     98
     ]
    ],
    "page_follows": [
-    [
-     "2026-12-11",
-     134
-    ],
     [
      "2026-12-12",
      138
@@ -100,13 +96,13 @@
     [
      "2026-12-17",
      139
+    ],
+    [
+     "2026-12-18",
+     139
     ]
    ],
    "page_daily_follows_unique": [
-    [
-     "2026-12-11",
-     125
-    ],
     [
      "2026-12-12",
      4
@@ -130,10 +126,95 @@
     [
      "2026-12-17",
      0
+    ],
+    [
+     "2026-12-18",
+     0
     ]
    ]
   },
   "recent_videos": [
+   {
+    "id": "1829178275014781",
+    "created_time": "2026-12-18T02:01:48+0000",
+    "length": 48.3,
+    "permalink_url": "/reel/1829178275014781/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       145
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       157
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       4991
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 2
+       }
+      ]
+     ]
+    }
+   },
+   {
+    "id": "1153879367532216",
+    "created_time": "2026-12-17T14:02:49+0000",
+    "length": 44.5,
+    "permalink_url": "/reel/1153879367532216/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       228
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       254
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       5826
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1,
+        "SHARE": 1
+       }
+      ]
+     ]
+    }
+   },
    {
     "id": "1527682072570604",
     "created_time": "2026-12-17T02:02:24+0000",
@@ -143,19 +224,19 @@
      "blue_reels_play_count": [
       [
        "",
-       105
+       113
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       111
+       120
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       3097
+       3900
       ]
      ],
      "post_video_followers": [
@@ -183,19 +264,19 @@
      "blue_reels_play_count": [
       [
        "",
-       203
+       204
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       207
+       208
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       3165
+       3153
       ]
      ],
      "post_video_followers": [
@@ -223,19 +304,19 @@
      "blue_reels_play_count": [
       [
        "",
-       79
+       80
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       81
+       82
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       3579
+       3594
       ]
      ],
      "post_video_followers": [
@@ -456,85 +537,6 @@
       ]
      ]
     }
-   },
-   {
-    "id": "2637536886660414",
-    "title": "सुरसा के मुँह में हनुमान जी क्यों गए? 🚩 हनुमान · भाग 4 | Hanuman Surasa",
-    "created_time": "2026-12-12T14:24:24+0000",
-    "length": 40.4,
-    "permalink_url": "/reel/2637536886660414/",
-    "insights": {
-     "blue_reels_play_count": [
-      [
-       "",
-       1
-      ]
-     ],
-     "fb_reels_total_plays": [
-      [
-       "",
-       1
-      ]
-     ],
-     "post_video_avg_time_watched": [
-      [
-       "",
-       1355
-      ]
-     ],
-     "post_video_followers": [
-      [
-       "",
-       0
-      ]
-     ],
-     "post_video_social_actions": [
-      [
-       "",
-       {
-        "COMMENT": 1
-       }
-      ]
-     ]
-    }
-   },
-   {
-    "id": "1184083297391493",
-    "created_time": "2026-12-11T14:00:12+0000",
-    "length": 52.821,
-    "permalink_url": "/reel/1184083297391493/",
-    "insights": {
-     "blue_reels_play_count": [
-      [
-       "",
-       227
-      ]
-     ],
-     "fb_reels_total_plays": [
-      [
-       "",
-       242
-      ]
-     ],
-     "post_video_avg_time_watched": [
-      [
-       "",
-       4039
-      ]
-     ],
-     "post_video_followers": [
-      [
-       "",
-       0
-      ]
-     ],
-     "post_video_social_actions": [
-      [
-       "",
-       {}
-      ]
-     ]
-    }
    }
   ]
  },
@@ -542,28 +544,180 @@
   "account": {
    "id": "17841465964250799",
    "followers_count": 6,
-   "media_count": 28,
+   "media_count": 32,
    "username": "yug.yogii"
   },
   "last_7d": {
-   "reach": 2761,
-   "views": 3219,
-   "accounts_engaged": 159,
-   "total_interactions": 209,
-   "likes": 179,
-   "comments": 11,
-   "shares": 9,
-   "saves": 5,
+   "reach": 2027,
+   "views": 2335,
+   "accounts_engaged": 101,
+   "total_interactions": 154,
+   "likes": 130,
+   "comments": 12,
+   "shares": 6,
+   "saves": 2,
    "follows_and_unfollows": null,
-   "profile_views": 5,
+   "profile_views": 4,
    "follower_count_daily": null
   },
   "recent_media": [
    {
+    "id": "18141246238645515",
+    "caption": "परीक्षा का डर, गुस्सा, बेचैन मन... गीता में हर दिन के लिए एक श्लोक है। 20 दिसंबर",
+    "comments_count": 1,
+    "like_count": 0,
+    "media_product_type": "FEED",
+    "media_type": "CAROUSEL_ALBUM",
+    "permalink": "https://www.instagram.com/p/DhFK3CIJPAT/",
+    "timestamp": "2026-12-18T07:01:53+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       0
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       0
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       1
+      ]
+     ],
+     "ig_reels_avg_watch_time": null,
+     "ig_reels_video_view_total_time": null
+    }
+   },
+   {
+    "id": "17918680488490589",
+    "caption": "अगली बार हनुमान चालीसा पढ़ें, तो ये कथा याद रखिए 🚩 हनुमान जी ने अमरता नहीं, राम ",
+    "comments_count": 1,
+    "like_count": 11,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhEocseiNts/",
+    "timestamp": "2026-12-18T02:01:36+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       102
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       132
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       12
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       17086
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       1452382
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18083522519404859",
+    "caption": "पंचमुखी हनुमान जी के पाँचों मुख कौन से हैं? 🚩 पूर्व हनुमान, दक्षिण नरसिंह, पश्चि",
+    "comments_count": 1,
+    "like_count": 7,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhDWIWphOV1/",
+    "timestamp": "2026-12-17T14:02:35+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       117
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       108
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       1
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       9
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       7173
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       789095
+      ]
+     ]
+    }
+   },
+   {
     "id": "18122971025077369",
     "caption": "इंटरव्यू या पहली मुलाकात से पहले ये कथा सेव कर लीजिए 🚩 श्रीराम ने हनुमान जी को प",
     "comments_count": 1,
-    "like_count": 5,
+    "like_count": 6,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/DhCDr_RTXu-/",
@@ -572,13 +726,13 @@
      "views": [
       [
        "",
-       134
+       140
       ]
      ],
      "reach": [
       [
        "",
-       118
+       124
       ]
      ],
      "saved": [
@@ -596,19 +750,19 @@
      "total_interactions": [
       [
        "",
-       7
+       8
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       15825
+       15625
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1899061
+       1984485
       ]
      ]
     }
@@ -626,13 +780,13 @@
      "views": [
       [
        "",
-       129
+       131
       ]
      ],
      "reach": [
       [
        "",
-       120
+       122
       ]
      ],
      "saved": [
@@ -656,13 +810,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       10060
+       9888
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1207200
+       1216287
       ]
      ]
     }
@@ -710,13 +864,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       7430
+       7385
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       906555
+       908357
       ]
      ]
     }
@@ -740,7 +894,7 @@
      "reach": [
       [
        "",
-       161
+       162
       ]
      ],
      "saved": [
@@ -764,13 +918,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       6891
+       6857
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1116348
+       1117802
       ]
      ]
     }
@@ -980,13 +1134,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       8784
+       8756
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1572469
+       1576196
       ]
      ]
     }
@@ -1196,180 +1350,21 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       11597
+       11589
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       13267555
-      ]
-     ]
-    }
-   },
-   {
-    "id": "18082009055756644",
-    "caption": "बाल हनुमान ने उगते सूरज को पका फल समझकर छलांग लगाई। राहु डरकर भागा, इंद्र ऐरावत ",
-    "comments_count": 0,
-    "like_count": 8,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/DguvqAmRVtp/",
-    "timestamp": "2026-12-09T14:00:04+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       130
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       113
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       0
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       0
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       8
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       8934
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       1072104
-      ]
-     ]
-    }
-   },
-   {
-    "id": "18119281376112562",
-    "caption": "एक स्त्री के बाल छुए, और रावण की मौत लिख गई। 🔥\nवही वेदवती आगे चलकर सीता बनीं। रा",
-    "comments_count": 0,
-    "like_count": 10,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/DgnBR6eRgyR/",
-    "timestamp": "2026-12-06T14:00:06+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       335
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       309
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       1
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       0
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       11
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       10128
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       3129783
-      ]
-     ]
-    }
-   },
-   {
-    "id": "17980288184934253",
-    "caption": "रावण ने कैलाश उठाया, और खुद फँस गया। 🔥\nनंदी का श्राप, शिव का अँगूठा, और एक नया न",
-    "comments_count": 0,
-    "like_count": 7,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/Dgh2Z4CKGy1/",
-    "timestamp": "2026-12-04T14:08:00+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       207
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       184
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       1
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       0
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       8
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       14332
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       2680174
+       13269553
       ]
      ]
     }
    }
   ]
  },
- "errors": []
+ "errors": [
+  "18141246238645515/insights ig_reels_avg_watch_time: {\"error\":{\"message\":\"(#100) The Media Insights API does not support the ig_reels_avg_watch_time metric for this media product type.\",\"code\":100,\"type\":\"OAuthExc",
+  "18141246238645515/insights ig_reels_video_view_total_time: {\"error\":{\"message\":\"(#100) The Media Insights API does not support the ig_reels_video_view_total_time metric for this media product type.\",\"code\":100,\"type\":\"O"
+ ]
 }
