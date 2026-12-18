@@ -23,18 +23,18 @@ const BEATS = (L, DUR) => {
     {t: L[9], e: nx(9), pills: [['गीता 2.7', L[9]], ['रास्ता दिखाइए', L[9] + 3.0]], cap: ['I cannot see what is right. ', {k: 'I take refuge in you; show me the way'}, '.']},
     {t: L[10], e: nx(10), pills: [['गीता 2.3', L[10]], ['उठो, परंतप', L[10] + 2.4]], cap: ['Krishna shook him first: this weakness does not suit you. ', {k: 'Arise'}, '.']},
     {t: L[11], e: nx(11), pills: [['गीता 2.10', L[11]], ['गीता का आरंभ', L[11] + 2.4]], cap: ['Between the armies, as if smiling, ', {k: 'he spoke what we call the Gita'}, '.']},
-    {t: L[12], e: nx(12), pills: [['गीता की 2 बातें', L[12] + 0.6]], cap: ['For the hour when no one stands with you, ', {k: 'two things'}, '.']},
-    {t: L[13], e: nx(13), pills: [['पहली बात', L[13]], ['गीता 6.5', L[13] + 0.8]], cap: ['First, chapter 6, verse 5: ', {k: 'uddhared atmanatmanam'}, '.']},
-    {t: L[14], e: nx(14), pills: [['ख़ुद को उठाओ', L[14] + 0.4]], cap: ['Lift yourself up by yourself; ', {k: 'do not drag yourself down'}, '.']},
-    {t: L[15], e: nx(15), pills: [['मित्र भी आप', L[15] + 0.4], ['शत्रु भी आप', L[15] + 2.4]], cap: ['Your greatest friend is ', {k: 'you'}, ', and your greatest enemy is also ', {k: 'you'}, '.']},
-    {t: L[16], e: nx(16), pills: [['गीता 6.6', L[16]], ['मन जीता तो मित्र', L[16] + 1.0]], cap: ['A mind you have won is ', {k: 'a friend'}, '; a mind you have not won is ', {k: 'an enemy'}, '.']},
-    {t: L[17], e: nx(17), pills: [['दूसरी बात', L[17]], ['गीता 9.22', L[17] + 0.8]], cap: ['Second, chapter 9, verse 22: ', {k: 'yoga-kshemam vahamy aham'}, '.']},
-    {t: L[18], e: nx(18), pills: [['कमी मैं पूरी करूँ', L[18] + 0.8], ['रक्षा भी', L[18] + 3.0]], cap: ['Those who remember me with a whole heart: ', {k: 'I supply what they lack and guard what they have'}, '.']},
-    {t: L[19], e: nx(19), pills: [['गीता 18.66', L[19]], ['मा शुचः', L[19] + 1.6]], cap: ['At the end Krishna said: ', {k: 'ma shuchah, do not grieve'}, '.']},
+    {t: L[12], e: nx(12), pills: [['गीता 2.11', L[12]], ['शोक मत करो', L[12] + 2.4]], cap: ['Krishna: Arjuna, you grieve for those ', {k: 'who should not be grieved for'}, '.']},
+    {t: L[13], e: nx(13), pills: [['गीता 2.47', L[13]], ['कर्म पर हक़', L[13] + 0.8]], cap: ['Your right is to the action alone, ', {k: 'never to its fruit'}, '.']},
+    {t: L[14], e: nx(14), pills: [['गीता 3.1', L[14]], ['फिर युद्ध क्यों?', L[14] + 2.4]], cap: ['Arjuna asked: if knowledge is greater than action, ', {k: 'why push me into this terrible war'}, '?']},
+    {t: L[15], e: nx(15), pills: [['गीता 3.8', L[15]], ['कर्म श्रेष्ठ', L[15] + 1.2]], cap: ['Krishna: action is better than inaction; ', {k: 'without action even the body cannot go on'}, '.']},
+    {t: L[16], e: nx(16), pills: [['गीता 6.5', L[16]], ['मित्र भी आप, शत्रु भी आप', L[16] + 3.0]], cap: ['Lift yourself by yourself: ', {k: 'you are your own friend, and your own enemy'}, '.']},
+    {t: L[17], e: nx(17), pills: [['गीता 11.12', L[17]], ['विश्वरूप', L[17] + 1.6]], cap: ['At Arjuna\'s request Krishna showed his cosmic form, ', {k: 'like a thousand suns rising at once'}, '.']},
+    {t: L[18], e: nx(18), pills: [['गीता 11.45', L[18]], ['सौम्य रूप दिखाइए', L[18] + 1.8]], cap: ['Arjuna trembled, hands joined: ', {k: 'Lord, show me your gentle form again'}, '.']},
+    {t: L[19], e: nx(19), pills: [['गीता 18.66', L[19]], ['मेरी शरण में आओ', L[19] + 1.4]], cap: ['At the end: give up all and take refuge in me; ', {k: 'I will free you. Do not grieve'}, '.']},
     {t: L[20], e: nx(20), pills: [['गीता 18.73', L[20]], ['करिष्ये वचनं तव', L[20] + 2.0]], cap: ['After 18 chapters Arjuna said: my delusion is gone. ', {k: 'I will do as you say'}, '.']},
     {t: L[21], e: nx(21), pills: [['गांडीव फिर उठा', L[21] + 1.6]], cap: ['And the same Arjuna ', {k: 'took up the Gandiva again'}, '.']},
     {t: L[22], e: nx(22), pills: [['हमारी सीख', L[22]], ['पहला क़दम आपका', L[22] + 1.6]], cap: ['Our lesson: ', {k: 'the first step is yours'}, ', and God walks with you. You are not alone.']},
-    {t: L[23], e: DUR + 1, pills: [['कमेंट कीजिए', L[23]], ['सब्सक्राइब कीजिए', L[23] + 0.8]], cap: ['On Gita Jayanti, comment: ', {k: '1, 2 or 3'}, '.']},
+    {t: L[23], e: DUR + 1, pills: [['कमेंट कीजिए', L[23]], ['सब्सक्राइब कीजिए', L[23] + 0.8]], cap: ['On Gita Jayanti, comment ', {k: '1, 2 or 3'}, ', and subscribe for a story every day.']},
   ];
 };
 
@@ -174,68 +174,86 @@ const scenes = [
       <g transform={`translate(720 ${FLOOR + 40}) scale(-0.8 0.76)`}><Shadow><Arjuna t={t} folded={1} /></Shadow></g>
     </g>
   ),
-  // 12 two things
+  // 12 Krishna speaks: do not grieve
   ({t, k}) => (
     <g>
       <Aura cx={330} cy={FLOOR - 400} r={340} o={k(0, 1.2)} />
       <g transform={`translate(${200 + 130 * k(0, 1.4)} ${FLOOR}) scale(0.95)`}><Shadow><Krishna t={t} arm={0.5} /></Shadow></g>
-      <g transform={`translate(780 ${FLOOR}) scale(-0.85 0.85)`}><Shadow><Arjuna t={t} folded={1} /></Shadow></g>
-      <text x="780" y="760" textAnchor="middle" fontFamily="Poppins" fontWeight="800" fontSize="180" fill="#f5c542" stroke="#1d1124" strokeWidth="10" paintOrder="stroke" opacity={k(0.8, 1.4)}>2</text>
+      <g transform={`translate(780 ${FLOOR + 90}) scale(-0.85 0.8)`}><Shadow><Arjuna t={t} folded={1} /></Shadow></g>
     </g>
   ),
-  // 13 first: Gita 6.5
+  // 13 action yes, fruit no
   ({t, k}) => (
     <g>
-      <g transform="translate(560 760)"><Book glow={1} /><g transform="translate(130 0)"><Waves2 t={t} /></g></g>
-      <g transform={`translate(280 ${FLOOR}) scale(0.95)`}><Shadow><Krishna t={t} arm={0.9} /></Shadow></g>
-      <g transform={`translate(820 ${FLOOR}) scale(-0.78 0.78)`}><Shadow><Arjuna t={t} folded={1} /></Shadow></g>
+      <g transform={`translate(300 ${FLOOR}) scale(0.92)`}><Shadow><Krishna t={t} arm={0.9 * k(0.2, 1)} /></Shadow></g>
+      {[['कर्म', 760, 700, 0], ['फल', 760, 960, 1]].map(([w, x, y, bad], i) => (
+        <g key={w} opacity={k(0.3 + i * 1.2, 0.8 + i * 1.2)}>
+          <text x={x} y={y} textAnchor="middle" fontFamily="Poppins" fontWeight="800" fontSize="110" fill="#fff7e6" stroke="#1d1124" strokeWidth="8" paintOrder="stroke">{w}</text>
+          <g transform={`translate(${x + 150} ${y - 36})`}>{bad ? <Cross o={k(0.8 + i * 1.2, 1.2 + i * 1.2)} /> : <Tick o={k(0.8, 1.2)} />}</g>
+        </g>
+      ))}
     </g>
   ),
-  // 14 lift yourself
+  // 14 Arjuna asks: then why this war?
+  ({t, k}) => (
+    <g>
+      {[120, 960].map((x, i) => <Flag key={x} x={x} y={1250} t={t} c={i ? '#2a5aa8' : '#c43c3c'} />)}
+      <g transform={`translate(330 ${FLOOR}) scale(0.9)`}><Shadow><Krishna t={t} arm={0.2} /></Shadow></g>
+      <g transform={`translate(${760 - 30 * k(0, 1)} ${FLOOR}) scale(-0.92 0.92)`}><Shadow><Arjuna t={t} arm={0.7 * k(0.2, 1)} /></Shadow></g>
+      <g transform="translate(780 640)" opacity={k(0.4, 1)}><Q t={t} s={0.8} /></g>
+    </g>
+  ),
+  // 15 action is better: Arjuna begins to rise
   ({t, k}) => {
-    const up = k(0.3);
+    const up = k(0.6, 3);
     return (
       <g>
-        <Aura cx={540} cy={FLOOR - 380} r={320} o={up} />
-        <g transform={`translate(540 ${FLOOR + 120 * (1 - up)}) scale(-0.95 ${0.78 + 0.17 * up})`}><Shadow><Arjuna t={t} arm={0.6 * up} /></Shadow></g>
-        <path d={`M540 ${1060 - 120 * up} l -40 60 h 80Z`} fill="#f5c542" opacity={up} />
+        <Aura cx={330} cy={FLOOR - 420} r={300 + 40 * up} o={0.8} />
+        <g transform={`translate(330 ${FLOOR}) scale(0.95)`}><Shadow><Krishna t={t} arm={0.6 + 0.3 * up} /></Shadow></g>
+        <g transform={`translate(770 ${FLOOR + 90 * (1 - up)}) scale(-0.9 ${0.8 + 0.1 * up})`}><Shadow><Arjuna t={t} arm={0.3 * up} /></Shadow></g>
+        <g transform="translate(770 560)"><Tick o={k(1.2, 1.8)} /></g>
       </g>
     );
   },
-  // 15 friend and enemy
+  // 16 Gita 6.5: you are your own friend and enemy
   ({t, k}) => (
     <g>
-      <Aura cx={330} cy={FLOOR - 380} r={300} o={k(0.2, 1.2)} />
-      <g transform={`translate(330 ${FLOOR}) scale(0.9)`} opacity={k(0.2, 1.2)}><Shadow><Arjuna t={t} arm={0.6} /></Shadow></g>
-      <g transform={`translate(760 ${FLOOR}) scale(-0.9 0.9)`} opacity={k(1.8, 2.6)}><g filter="url(#shadow)"><Arjuna t={t} folded={1} /></g></g>
-      <g transform="translate(330 560)"><Tick o={k(0.6, 1.2)} /></g>
-      <g transform="translate(760 560)"><Cross o={k(2.2, 2.8)} /></g>
+      <g transform="translate(540 620)" opacity={1 - k(2.4, 3.2)}><Book glow={1} /></g>
+      <Aura cx={330} cy={FLOOR - 380} r={300} o={k(1.6, 2.6)} />
+      <g transform={`translate(330 ${FLOOR}) scale(0.9)`} opacity={k(1.6, 2.6)}><Shadow><Arjuna t={t} arm={0.6} /></Shadow></g>
+      <g transform={`translate(760 ${FLOOR}) scale(-0.9 0.9)`} opacity={k(3.4, 4.2)}><g filter="url(#shadow)"><Arjuna t={t} folded={1} /></g></g>
+      <g transform="translate(330 560)"><Tick o={k(2.6, 3.2)} /></g>
+      <g transform="translate(760 560)"><Cross o={k(4.2, 4.8)} /></g>
     </g>
   ),
-  // 16 the mind won is a friend
-  ({t, k}) => (
-    <g>
-      <Aura cx={540} cy={FLOOR - 420} r={260 + 80 * k(0.2, 1.4)} o={0.3 + 0.6 * k(0.2, 1.4)} />
-      <g transform={`translate(540 ${FLOOR}) scale(-0.92 0.92)`}><Shadow><Arjuna t={t} arm={0.5 * k(0.2, 1.4)} /></Shadow></g>
-      <g transform="translate(300 600)"><Tick o={k(0.6, 1.2)} /></g>
-      <g transform="translate(780 600)"><Cross o={k(2.4, 3.0)} /></g>
-    </g>
-  ),
-  // 17 second: Gita 9.22
-  ({t, k}) => (
-    <g>
-      <g transform="translate(560 760)"><Book glow={1} /><g transform="translate(-130 0) scale(-1 1)"><Waves2 t={t} /></g></g>
-      <g transform={`translate(820 ${FLOOR}) scale(-0.95 0.95)`}><Shadow><Krishna t={t} arm={0.9} /></Shadow></g>
-    </g>
-  ),
-  // 18 I carry what they lack
-  ({t, k}) => (
-    <g>
-      <circle cx={600} cy={FLOOR - 380} r={360 * k(0.3, 2.5)} fill="#fff6d0" opacity={0.25} stroke="#f5c542" strokeWidth="8" />
-      <g transform={`translate(380 ${FLOOR}) scale(0.95)`}><Shadow><Krishna t={t} arm={0.7} /></Shadow></g>
-      <g transform={`translate(760 ${FLOOR}) scale(-0.9 0.9)`}><Shadow><Arjuna t={t} folded={1} /></Shadow></g>
-    </g>
-  ),
+  // 17 the cosmic form: a thousand suns
+  ({t, k}) => {
+    const g = k(0.4, 3.5);
+    return (
+      <g>
+        {Array.from({length: 14}).map((_, i) => {
+          const a = (i / 14) * Math.PI * 2 + t * 0.15;
+          const r = 170 + 360 * g;
+          return <circle key={i} cx={540 + Math.cos(a) * r} cy={760 + Math.sin(a) * r * 0.8} r={26 + 18 * g} fill="#fff1b8" stroke="#f5c542" strokeWidth="6" opacity={g} />;
+        })}
+        <Aura cx={540} cy={760} r={260 + 420 * g} o={0.5 + 0.5 * g} />
+        <g transform={`translate(540 ${FLOOR + 60 * g}) scale(${0.9 + 0.55 * g})`}><Krishna t={t} arm={0.9} /></g>
+        <g transform={`translate(880 ${FLOOR + 140}) scale(-0.5 0.46)`}><Shadow><Arjuna t={t} folded={1} /></Shadow></g>
+      </g>
+    );
+  },
+  // 18 Arjuna trembles, hands joined; the gentle form returns
+  ({t, k}) => {
+    const back = k(1.2, 3.2);
+    const sh = Math.sin(t * 34) * 5 * (1 - back);
+    return (
+      <g>
+        <Aura cx={360} cy={FLOOR - 420} r={560 - 240 * back} o={0.9} />
+        <g transform={`translate(360 ${FLOOR}) scale(${1.25 - 0.3 * back})`}><Shadow><Krishna t={t} arm={0.4} /></Shadow></g>
+        <g transform={`translate(${780 + sh} ${FLOOR + 120}) scale(-0.86 0.76)`}><Shadow><Arjuna t={t} folded={1} /></Shadow></g>
+      </g>
+    );
+  },
   // 19 ma shuchah
   ({t, k}) => (
     <g>
