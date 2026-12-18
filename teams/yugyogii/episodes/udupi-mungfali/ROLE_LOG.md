@@ -1,0 +1,17 @@
+# महाभारत में दोनों सेनाओं का खाना किसने बनाया? — Mahadev role log
+Run by the task "Review yesterday's strategy changes and send a root-cause report" after Sid's "Script them" (18 Dec 2026). Script stage only: nothing voiced, rendered or queued.
+
+**1. Trend & Topic Scout.** Panchmukhi-kind idea: (b) hidden fact about a known event and figure (Krishna, Kurukshetra); everyday food people know. Not covered by any existing episode or queue entry (checked episodes/, meta_queue.json, yt_queue.json on 18 Dec).
+**8. Niche Researcher.** 1M+ proof (fix 4): 'उडुपी के राजा और श्रीकृष्ण की मूंगफली का रहस्य' 9,735,807 views, 143 s (views-gap 15 Dec): the biggest uncovered niche outlier we hold. Source check: Folk tale, told in many tellings; not presented as Mahabharata text. Version read 18 Dec 2026: Lokmat Times 'Food management and Mahabharata' (Dr. Kailash Atkare): an unnamed king from Udupi comes to Kurukshetra, will not take a side, offers to cook for all the warriors; Krishna agrees; no food wasted each day; Yudhishthira asks how; Krishna ate peanuts each night, the shells were counted and multiplied by 1,000 to estimate the next day's deaths, so the cooking matched. Line 3 says aloud it is a folk tale. The king's name is not fixed in tellings, so the script does not name him. The lesson line is the channel's own. Pass.
+**2. Hook & Script Writer.** Three hooks:
+   1. महाभारत में दोनों सेनाओं का खाना कौन बनाता था? (picked: famous event + a question nobody asks)
+   2. श्रीकृष्ण हर रात मूंगफली क्यों खाते थे?
+   3. कुरुक्षेत्र में एक दाना भी बर्बाद क्यों नहीं हुआ?
+Short: 13 lines, 146 words. Long: 27 lines, 323 words. Story starts in line 1 (fix 2). Line 3 says the source and the label "लोक कथा". One own-life comment question spoken; spoken follow (short) or subscribe (long) line before the closing jaykara. No shloka quoted.
+**3. Visual Designer.** Shot list in PUBLISH_PACK.md; frame 0 carries the hook image. Cover "18 दिन का भोजन?" + pill "उडुपी का रहस्य", centre 1:1. Built at render.
+**4. Editor.** Length check from our own renders (Panchmukhi 123 words = 42.8 s, about 3.4 words/s with 0.6 s gaps; long dog cut 381 words = 147.6 s, about 2.8 words/s with 0.45 s gaps): short about 50 s (aim 46-60), long about 127 s (aim 120-170). Pass. Real timing is checked after the voice.
+**5. Publisher.** PUBLISH_PACK.md written (title, description with Source and AI lines and subscribe line, FB/IG captions with follow lines, first comment, cover, end pill). Not queued.
+**6. Data Miner.** Read at 48 h against Panchmukhi: YouTube views and average % viewed (Panchmukhi 978 views in under a day; usual about 50), FB/IG average watch seconds (recent 3-6 s), and saves, shares and follows per 1,000 views (the 27 Dec review measure).
+**7. Community.** First comment posted right after publishing (12 Dec rule); YouTube needs a pin in Studio. Reply to the first ten comments that answer the question.
+**9. Independent Reviewer (script and kit).** First pass: hook 7. Line 1 was 13 words, about 4 s, too slow for 'famous figure + question in 2 s'. Rework: 9 words, '18 दिन' moved to line 2. Long cut was about 124 s; one line added; now about 127 s.
+Scores after rework: 1 hook 9, 2 pacing 9, 3 shlokas 10 (none quoted; closing jaykara only), 6 cover text 9, 7 title and description 9, 8 first comment and CTA 9. Script and kit: 9/10 (lowest item). 4 visuals and 5 voice: not scored yet, they wait for the render. Risk noted: Folk tale: it is labelled in line 3 and in the description, and the king is left unnamed because tellings differ.

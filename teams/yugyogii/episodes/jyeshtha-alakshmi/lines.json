@@ -1,0 +1,80 @@
+{
+ "id": "jyeshtha-alakshmi",
+ "title": "माँ लक्ष्मी की बड़ी बहन कौन हैं?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.6,
+ "max_total_s": 60.0,
+ "length_arm": "FB/IG cut, Panchmukhi recipe (hit rule: repeat the recipe of the 3x hit), aim 46-60 s",
+ "slot_proposed": "2026-12-31T19:30:00+05:30",
+ "proof_1m": "'सूप पीटकर दरिद्रता भगाने का असली रहस्य क्या है?' 2,852,898 views, 129 s, 933x its channel (research/2026-12-05-visual-10x.md); the answer to that question is Jyeshtha (Alakshmi)",
+ "idea_kind": "(b) hidden fact about a known goddess + (a) practice question (driving out daridrata)",
+ "sources": "Linga Purana and Padma Purana as summarized in Wikipedia 'Jyestha (goddess)' (read 18 Dec 2026): both Lakshmi and Jyestha are born from the churning of the ocean (Padma: after the poison, Jyestha rises in red garments); Jyestha marries the sage Dussaha; she cannot bear auspicious sounds or sights; Vishnu tells Dussaha to take her only to inauspicious places; she dwells where family members quarrel and elders eat while ignoring their children's hunger (Linga), where people use harsh words (Padma); she is called Alakshmi; Linga: women's offerings sustain her, which keeps her from homes. Her name Jyeshtha means elder. The winnowing-basket (soop) ritual on the morning after Diwali is a folk practice, said aloud as लोक परंपरा; no scripture is claimed for it. The lesson line is the channel's own.",
+ "label": "लोक परंपरा",
+ "cover_text": [
+  "लक्ष्मी की बड़ी बहन?",
+  "दरिद्रता का रहस्य"
+ ],
+ "first_comment_question": "आपके घर में दरिद्रता भगाने की कौन सी परंपरा है? 1 सूप बजाना 2 दीपावली पर सफ़ाई 3 नींबू-मिर्च 4 कोई नहीं। नंबर लिखिए 🚩 चैनल सब्सक्राइब कीजिए 🔔",
+ "lesson_applied": "Panchmukhi recipe (17 Dec hit, 978 YT views in under a day vs ~50 usual): a why-question about a well-known form, figure or practice in line 1, second open loop in line 2, source/label line 3, story beats, channel lesson, own-life comment question, spoken follow/subscribe CTA, closing jaykara. Fix 2 story in second 1; fix 4 proven 1M+ topic.",
+ "status": "SCRIPT ONLY. Not voiced, not rendered, not queued. Needs render, 9/10 on video and voice, then Sid's posting OK.",
+ "est_words": 158,
+ "est_seconds": 53.7,
+ "lines": [
+  {
+   "src": "-",
+   "text": "माँ लक्ष्मी की बड़ी बहन कौन हैं?"
+  },
+  {
+   "src": "-",
+   "text": "और उन्हें घर से बाहर क्यों भेजा जाता है?"
+  },
+  {
+   "src": "-",
+   "text": "ये कथा लिंग पुराण और पद्म पुराण में मिलती है।"
+  },
+  {
+   "src": "F",
+   "text": "समुद्र मंथन से, लक्ष्मी जी के साथ एक और देवी प्रकट हुईं, लाल वस्त्रों में।"
+  },
+  {
+   "src": "F",
+   "text": "नाम था ज्येष्ठा, यानी बड़ी। उन्हें अलक्ष्मी भी कहा गया।"
+  },
+  {
+   "src": "F",
+   "text": "उनका विवाह दुःसह ऋषि से हुआ। पर उनसे पूजा और मंगल ध्वनि सहन नहीं होती थी।"
+  },
+  {
+   "src": "F",
+   "text": "तब विष्णु जी ने बताया, वे कहाँ रहेंगी।"
+  },
+  {
+   "src": "F",
+   "text": "जिस घर में रोज़ झगड़ा हो, कठोर बोल हों, और बड़े, बच्चों को भूखा छोड़कर खाएँ।"
+  },
+  {
+   "src": "F",
+   "text": "वहीं अलक्ष्मी का वास होता है, यानी दरिद्रता का।"
+  },
+  {
+   "src": "-",
+   "text": "इसीलिए कई घरों में, दीपावली की सुबह सूप बजाकर दरिद्रता को बाहर किया जाता है। ये लोक परंपरा है।"
+  },
+  {
+   "src": "-",
+   "text": "हमारी सीख: दरिद्रता झगड़े से घर में आती है, और शांति से जाती है।"
+  },
+  {
+   "src": "-",
+   "text": "आपके घर में सूप बजाने की परंपरा है? कमेंट में लिखिए।"
+  },
+  {
+   "src": "-",
+   "text": "ऐसी अनसुनी कथाएँ रोज़ सुनने के लिए, YugYogii को फ़ॉलो कीजिए। जय माँ लक्ष्मी।"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+# श्रीराम का बाण राम नाम से क्यों हारा? — Mahadev role log
+Run by the task "Review yesterday's strategy changes and send a root-cause report" after Sid's "Script them" (18 Dec 2026). Script stage only: nothing voiced, rendered or queued.
+
+**1. Trend & Topic Scout.** Panchmukhi-kind idea: (b) hidden fact about Hanuman and Ram + (d) debate (who is greater, Ram or Ram's name); Hanuman series audience. Not covered by any existing episode or queue entry (checked episodes/, meta_queue.json, yt_queue.json on 18 Dec).
+**8. Niche Researcher.** 1M+ proof (fix 4): 'हनुमान जी पर चला श्रीराम का दिव्य बाण! आखिर क्यों नहीं हुआ असर?' 2,038,299 views, 180 s (views-gap 15 Dec). Source check: Folk tale linked to the Ramayana, not in Valmiki. Wikipedia 'Ramanama' (read 18 Dec 2026), citing Philip Lutgendorf, Hanuman's Tale, pp. 62-64: the king of Kashi (Pratardana in that telling) insulted Vishvamitra; Rama's arrows came for the king; Hanuman told the king to chant Rama's name and saved him from the arrows. Tellings differ on details (some add Narada setting it up); the script keeps only the parts that source gives and does not name the king or Narada. Long cut quotes the idea of Tulsidas, Ramcharitmanas Balakand (नाम की महिमा, 'ब्रह्म राम तें नामु बड़'), spoken as a paraphrase, not a verse. The lesson line is the channel's own. Pass.
+**2. Hook & Script Writer.** Three hooks:
+   1. श्रीराम का बाण, राम नाम से क्यों हारा? (picked: famous figure + a paradox question, Hanuman audience)
+   2. हनुमान जी एक दिन श्रीराम के सामने क्यों खड़े हुए?
+   3. राम बड़े या राम का नाम?
+Short: 13 lines, 154 words. Long: 26 lines, 329 words. Story starts in line 1 (fix 2). Line 3 says the source and the label "लोक कथा". One own-life comment question spoken; spoken follow (short) or subscribe (long) line before the closing jaykara. No shloka quoted.
+**3. Visual Designer.** Shot list in PUBLISH_PACK.md; frame 0 carries the hook image. Cover "राम से बड़ा कौन?" + pill "राम नाम की कथा", centre 1:1. Built at render.
+**4. Editor.** Length check from our own renders (Panchmukhi 123 words = 42.8 s, about 3.4 words/s with 0.6 s gaps; long dog cut 381 words = 147.6 s, about 2.8 words/s with 0.45 s gaps): short about 52 s (aim 46-60), long about 129 s (aim 120-170). Pass. Real timing is checked after the voice.
+**5. Publisher.** PUBLISH_PACK.md written (title, description with Source and AI lines and subscribe line, FB/IG captions with follow lines, first comment, cover, end pill). Not queued.
+**6. Data Miner.** Read at 48 h against Panchmukhi: YouTube views and average % viewed (Panchmukhi 978 views in under a day; usual about 50), FB/IG average watch seconds (recent 3-6 s), and saves, shares and follows per 1,000 views (the 27 Dec review measure).
+**7. Community.** First comment posted right after publishing (12 Dec rule); YouTube needs a pin in Studio. Reply to the first ten comments that answer the question.
+**9. Independent Reviewer (script and kit).** First pass: hook 8 (10 words) and line 6 of the short did not say what Ram vowed. Rework: 8-word hook; line 6 now says the vow was to punish the king. Long cut was about 119 s; two lines added; now about 129 s.
+Scores after rework: 1 hook 9, 2 pacing 9, 3 shlokas 10 (none quoted; closing jaykara only), 6 cover text 9, 7 title and description 9, 8 first comment and CTA 9. Script and kit: 9/10 (lowest item). 4 visuals and 5 voice: not scored yet, they wait for the render. Risk noted: Tellings differ (some add Narada, some name the king Pratardana). The script keeps only what the cited source gives.

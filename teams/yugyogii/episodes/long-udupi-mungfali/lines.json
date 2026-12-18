@@ -1,0 +1,136 @@
+{
+ "id": "long-udupi-mungfali",
+ "title": "महाभारत में दोनों सेनाओं का खाना किसने बनाया?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 172.0,
+ "length_arm": "YouTube long cut, growth fix 1 and fix 3 recipe: aim 120-170 s, YouTube only",
+ "slot_proposed": "2026-12-29T19:30:00+05:30",
+ "proof_1m": "'उडुपी के राजा और श्रीकृष्ण की मूंगफली का रहस्य' 9,735,807 views, 143 s (views-gap 15 Dec): the biggest uncovered niche outlier we hold",
+ "idea_kind": "(b) hidden fact about a known event and figure (Krishna, Kurukshetra); everyday food people know",
+ "sources": "Folk tale, told in many tellings; not presented as Mahabharata text. Version read 18 Dec 2026: Lokmat Times 'Food management and Mahabharata' (Dr. Kailash Atkare): an unnamed king from Udupi comes to Kurukshetra, will not take a side, offers to cook for all the warriors; Krishna agrees; no food wasted each day; Yudhishthira asks how; Krishna ate peanuts each night, the shells were counted and multiplied by 1,000 to estimate the next day's deaths, so the cooking matched. Line 3 says aloud it is a folk tale. The king's name is not fixed in tellings, so the script does not name him. The lesson line is the channel's own.",
+ "label": "लोक कथा",
+ "cover_text": [
+  "18 दिन का भोजन?",
+  "उडुपी का रहस्य"
+ ],
+ "first_comment_question": "आपने उडुपी का खाना खाया है? 1 हाँ, उडुपी जाकर 2 हाँ, उडुपी होटल में 3 अभी नहीं। नंबर लिखिए 🚩 चैनल सब्सक्राइब कीजिए 🔔",
+ "lesson_applied": "Panchmukhi recipe (17 Dec hit, 978 YT views in under a day vs ~50 usual): a why-question about a well-known form, figure or practice in line 1, second open loop in line 2, source/label line 3, story beats, channel lesson, own-life comment question, spoken follow/subscribe CTA, closing jaykara. Fix 2 story in second 1; fix 4 proven 1M+ topic.",
+ "status": "SCRIPT ONLY. Not voiced, not rendered, not queued. Needs render, 9/10 on video and voice, then Sid's posting OK.",
+ "est_words": 323,
+ "est_seconds": 127.1,
+ "lines": [
+  {
+   "src": "-",
+   "text": "महाभारत में दोनों सेनाओं का खाना कौन बनाता था?"
+  },
+  {
+   "src": "-",
+   "text": "18 दिन, लाखों योद्धा, और एक दाना भी बर्बाद क्यों नहीं हुआ?"
+  },
+  {
+   "src": "-",
+   "text": "ये एक लोक कथा है, जो पीढ़ियों से सुनाई जाती है। इसमें राजा का नाम हर कहानी में एक नहीं मिलता।"
+  },
+  {
+   "src": "F",
+   "text": "कुरुक्षेत्र में युद्ध की तैयारी चल रही थी।"
+  },
+  {
+   "src": "F",
+   "text": "देश देश के राजा, कोई पांडवों के साथ, कोई कौरवों के साथ।"
+  },
+  {
+   "src": "F",
+   "text": "तभी दक्षिण से, उडुपी के एक राजा अपनी सेना लेकर पहुँचे।"
+  },
+  {
+   "src": "F",
+   "text": "पर उन्होंने श्रीकृष्ण से कहा, मैं भाई को भाई से लड़ते नहीं देख सकता। मैं किसी पक्ष से नहीं लड़ूँगा।"
+  },
+  {
+   "src": "F",
+   "text": "श्रीकृष्ण ने पूछा, तो आप यहाँ क्या करेंगे?"
+  },
+  {
+   "src": "F",
+   "text": "राजा बोले, इतनी बड़ी सेनाएँ हैं, इन्हें भोजन कौन देगा? मैं दोनों सेनाओं के लिए भोजन बनाऊँगा।"
+  },
+  {
+   "src": "F",
+   "text": "श्रीकृष्ण मुस्कुराए, और बोले, यही सबसे बड़ी सेवा है।"
+  },
+  {
+   "src": "F",
+   "text": "युद्ध शुरू हुआ। हर दिन हज़ारों योद्धा वीरगति पाते।"
+  },
+  {
+   "src": "F",
+   "text": "पर शाम को, खाना न कम पड़ता, न एक दाना बचता।"
+  },
+  {
+   "src": "F",
+   "text": "न कौरवों का कोई सैनिक भूखा सोया, न पांडवों का।"
+  },
+  {
+   "src": "F",
+   "text": "दिन बीतते गए, और सब हैरान थे। आखिर ये राजा कैसे जानते हैं, कि कल कितने लोग बचेंगे?"
+  },
+  {
+   "src": "F",
+   "text": "युद्ध के बाद, युधिष्ठिर ने राजा से यही पूछा।"
+  },
+  {
+   "src": "F",
+   "text": "राजा ने कहा, इसका श्रेय मुझे नहीं, श्रीकृष्ण को जाता है।"
+  },
+  {
+   "src": "F",
+   "text": "हर रात, श्रीकृष्ण के शिविर में उबली मूंगफली रखी जाती थी।"
+  },
+  {
+   "src": "F",
+   "text": "श्रीकृष्ण जितनी मूंगफली खाते, सुबह उनके छिलके गिने जाते।"
+  },
+  {
+   "src": "F",
+   "text": "जितनी मूंगफली, उस दिन उतने हज़ार योद्धा वीरगति पाते।"
+  },
+  {
+   "src": "F",
+   "text": "और राजा, उतने हज़ार लोगों का भोजन कम बना देते।"
+  },
+  {
+   "src": "F",
+   "text": "यानी युद्ध का पूरा हिसाब, श्रीकृष्ण जानते थे, पर बोलते कुछ नहीं थे।"
+  },
+  {
+   "src": "-",
+   "text": "इसीलिए कहते हैं, उडुपी के रसोइयों की परंपरा इसी सेवा से जुड़ी है। ये मान्यता है।"
+  },
+  {
+   "src": "-",
+   "text": "और आज भी उडुपी का नाम, अपने भोजन के लिए पूरे देश में जाना जाता है।"
+  },
+  {
+   "src": "-",
+   "text": "हमारी सीख: जो सब जानता है, वो सबसे कम बोलता है। और सेवा भी, युद्ध जितनी बड़ी हो सकती है।"
+  },
+  {
+   "src": "-",
+   "text": "आपने कभी उडुपी का खाना खाया है? कमेंट में लिखिए।"
+  },
+  {
+   "src": "-",
+   "text": "ऐसी अनसुनी कथाएँ रोज़ सुनने के लिए, YugYogii को सब्सक्राइब कीजिए।"
+  },
+  {
+   "src": "-",
+   "text": "जय श्री कृष्ण।"
+  }
+ ]
+}

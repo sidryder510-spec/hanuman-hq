@@ -1,0 +1,80 @@
+{
+ "id": "ketaki-shiv",
+ "title": "शिव जी पर केतकी क्यों नहीं चढ़ती?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.6,
+ "max_total_s": 60.0,
+ "length_arm": "FB/IG cut, Panchmukhi recipe (hit rule: repeat the recipe of the 3x hit), aim 46-60 s",
+ "slot_proposed": "2026-12-27T19:30:00+05:30",
+ "proof_1m": "'ब्रह्मा जी ने शिवलिंग का अंत खोजने के लिए बोला झूठ! फिर महादेव ने दिया ऐसा श्राप' 1,512,041 views, 180 s (data/scout/views-gap-2026-12-15.json)",
+ "idea_kind": "(a) practice question + (b) hidden fact about a known figure; a flower people use in puja at home",
+ "sources": "Shiva Purana, Vidyeshvara Samhita ch. 6-8 (wisdomlib English translation, ch. 8 'Shiva's forgiveness of Brahma', read 18 Dec 2026): Brahma and Vishnu quarrel over who is greater; a column of fire with no visible end appears; Vishnu goes down as a boar, Brahma up as a swan; Brahma has the Ketaka flower bear false witness; Shiva appears; Brahma 'shall not be honoured, nor shall you have your own temple or festival'; to Ketaka: 'Hereafter I have no desire to include you in my worship' (v.15), but it may be used to decorate the canopy over his idol. Line on Vishnu's equal honour follows ch. 7-8. The lesson line is the channel's own.",
+ "label": "",
+ "cover_text": [
+  "केतकी क्यों नहीं?",
+  "शिव पुराण की कथा"
+ ],
+ "first_comment_question": "आप शिव जी को क्या चढ़ाते हैं? 1 बेलपत्र 2 धतूरा 3 जल और दूध 4 फूल। नंबर लिखिए 🚩 चैनल सब्सक्राइब कीजिए 🔔",
+ "lesson_applied": "Panchmukhi recipe (17 Dec hit, 978 YT views in under a day vs ~50 usual): a why-question about a well-known form, figure or practice in line 1, second open loop in line 2, source/label line 3, story beats, channel lesson, own-life comment question, spoken follow/subscribe CTA, closing jaykara. Fix 2 story in second 1; fix 4 proven 1M+ topic.",
+ "status": "SCRIPT ONLY. Not voiced, not rendered, not queued. Needs render, 9/10 on video and voice, then Sid's posting OK.",
+ "est_words": 158,
+ "est_seconds": 53.7,
+ "lines": [
+  {
+   "src": "-",
+   "text": "शिव जी पर केतकी का फूल क्यों नहीं चढ़ता?"
+  },
+  {
+   "src": "-",
+   "text": "और इसी एक फूल के कारण, ब्रह्मा जी के मंदिर इतने कम क्यों हैं?"
+  },
+  {
+   "src": "-",
+   "text": "ये कथा शिव पुराण की विद्येश्वर संहिता में मिलती है।"
+  },
+  {
+   "src": "F",
+   "text": "ब्रह्मा और विष्णु में बहस छिड़ी, हम दोनों में बड़ा कौन?"
+  },
+  {
+   "src": "F",
+   "text": "तभी दोनों के बीच, आग का एक अनंत स्तंभ प्रकट हुआ।"
+  },
+  {
+   "src": "F",
+   "text": "तय हुआ, जो इसका छोर पहले खोजेगा, वही बड़ा।"
+  },
+  {
+   "src": "F",
+   "text": "युगों तक खोजा, पर किसी को छोर नहीं मिला।"
+  },
+  {
+   "src": "F",
+   "text": "ब्रह्मा जी ने केतकी के फूल से झूठी गवाही दिलवाई, कि उन्होंने ऊपरी छोर देख लिया।"
+  },
+  {
+   "src": "F",
+   "text": "तभी स्तंभ से महादेव प्रकट हुए, और झूठ पकड़ा गया।"
+  },
+  {
+   "src": "F",
+   "text": "ब्रह्मा जी से कहा, अब तुम्हारे न मंदिर होंगे, न उत्सव। और केतकी से, तुम मेरी पूजा में नहीं चढ़ोगी।"
+  },
+  {
+   "src": "-",
+   "text": "हमारी सीख: झूठ की गवाही देने वाला भी उतना ही दोषी है।"
+  },
+  {
+   "src": "-",
+   "text": "आपके घर की पूजा में कौन सा फूल चढ़ता है? कमेंट में लिखिए।"
+  },
+  {
+   "src": "-",
+   "text": "ऐसी अनसुनी कथाएँ रोज़ सुनने के लिए, YugYogii को फ़ॉलो कीजिए। ॐ नमः शिवाय।"
+  }
+ ]
+}
