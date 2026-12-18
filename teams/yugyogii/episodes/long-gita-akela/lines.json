@@ -6,7 +6,7 @@
  "pitch": "",
  "engine": "gemini",
  "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
- "gap_s": 0.45,
+ "gap_s": 0.3,
  "max_total_s": 172.0,
  "length_arm": "YouTube long cut, growth fix 1 (Sid 17 Dec: 'Start fixes 1-4'; 'redo the yt videos with the new rules'): aim 135-160 s, YouTube only",
  "slot": "2026-12-18T19:30:00+05:30",
