@@ -380,7 +380,6 @@ const scenes = [
   ({t, k}) => (
     <g>
       <g transform={`translate(540 ${FLOOR}) scale(1.1)`}><Linga leaves={1} glow={0.9} /></g>
-      <Lbl y={720} text="ॐ नमः शिवाय" c="#f5c542" o={k(1.8, 2.4)} />
     </g>
   ),
 ];
