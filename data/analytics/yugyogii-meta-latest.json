@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "window": "last 7 days to today 00:00",
  "facebook": {
   "page": {
@@ -13,10 +13,6 @@
   },
   "last_7d": {
    "page_post_engagements": [
-    [
-     "2026-12-12",
-     22
-    ],
     [
      "2026-12-13",
      5
@@ -40,13 +36,13 @@
     [
      "2026-12-18",
      15
+    ],
+    [
+     "2026-12-19",
+     4
     ]
    ],
    "page_video_views": [
-    [
-     "2026-12-12",
-     243
-    ],
     [
      "2026-12-13",
      15
@@ -69,14 +65,14 @@
     ],
     [
      "2026-12-18",
-     101
+     103
+    ],
+    [
+     "2026-12-19",
+     40
     ]
    ],
    "page_follows": [
-    [
-     "2026-12-12",
-     138
-    ],
     [
      "2026-12-13",
      138
@@ -100,13 +96,13 @@
     [
      "2026-12-18",
      139
+    ],
+    [
+     "2026-12-19",
+     139
     ]
    ],
    "page_daily_follows_unique": [
-    [
-     "2026-12-12",
-     4
-    ],
     [
      "2026-12-13",
      0
@@ -130,10 +126,134 @@
     [
      "2026-12-18",
      0
+    ],
+    [
+     "2026-12-19",
+     0
     ]
    ]
   },
   "recent_videos": [
+   {
+    "id": "2372925640211344",
+    "created_time": "2026-12-19T02:02:07+0000",
+    "length": 59.9,
+    "permalink_url": "/reel/2372925640211344/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       13
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       15
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       9944
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
+   {
+    "id": "1546347724222901",
+    "created_time": "2026-12-18T14:16:26+0000",
+    "length": 44.3,
+    "permalink_url": "/reel/1546347724222901/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       235
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       247
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       2076
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
+   {
+    "id": "1226573353484883",
+    "created_time": "2026-12-18T14:02:08+0000",
+    "length": 44.3,
+    "permalink_url": "/reel/1226573353484883/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       0
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
    {
     "id": "1829178275014781",
     "created_time": "2026-12-18T02:01:48+0000",
@@ -143,19 +263,19 @@
      "blue_reels_play_count": [
       [
        "",
-       167
+       194
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       183
+       211
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       4991
+       4515
       ]
      ],
      "post_video_followers": [
@@ -183,19 +303,19 @@
      "blue_reels_play_count": [
       [
        "",
-       243
+       254
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       272
+       283
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       5605
+       5590
       ]
      ],
      "post_video_followers": [
@@ -208,8 +328,8 @@
       [
        "",
        {
-        "COMMENT": 1,
-        "SHARE": 1
+        "SHARE": 1,
+        "COMMENT": 1
        }
       ]
      ]
@@ -414,129 +534,6 @@
       ]
      ]
     }
-   },
-   {
-    "id": "1792552772449506",
-    "title": "भीम एक बूढ़े वानर की पूँछ क्यों नहीं हिला पाए? 🚩 Bhima Hanuman Story",
-    "created_time": "2026-12-14T14:02:10+0000",
-    "length": 94.8,
-    "permalink_url": "/reel/1792552772449506/",
-    "insights": {
-     "blue_reels_play_count": [
-      [
-       "",
-       1
-      ]
-     ],
-     "fb_reels_total_plays": [
-      [
-       "",
-       2
-      ]
-     ],
-     "post_video_avg_time_watched": [
-      [
-       "",
-       10318
-      ]
-     ],
-     "post_video_followers": [
-      [
-       "",
-       0
-      ]
-     ],
-     "post_video_social_actions": [
-      [
-       "",
-       {
-        "COMMENT": 1
-       }
-      ]
-     ]
-    }
-   },
-   {
-    "id": "1549358363704903",
-    "title": "हनुमान जी ने सूर्य को ही गुरु क्यों बनाया? 🚩 हनुमान · भाग 5 | Hanuman Surya",
-    "created_time": "2026-12-14T02:05:42+0000",
-    "length": 42.7,
-    "permalink_url": "/reel/1549358363704903/",
-    "insights": {
-     "blue_reels_play_count": [
-      [
-       "",
-       2
-      ]
-     ],
-     "fb_reels_total_plays": [
-      [
-       "",
-       3
-      ]
-     ],
-     "post_video_avg_time_watched": [
-      [
-       "",
-       3075
-      ]
-     ],
-     "post_video_followers": [
-      [
-       "",
-       0
-      ]
-     ],
-     "post_video_social_actions": [
-      [
-       "",
-       {
-        "COMMENT": 1
-       }
-      ]
-     ]
-    }
-   },
-   {
-    "id": "2517633995311710",
-    "title": "14 दिसंबर विवाह पंचमी: राम ने शिव का धनुष कैसे उठाया? 🚩 Vivah Panchami 2026",
-    "created_time": "2026-12-13T02:06:55+0000",
-    "length": 43,
-    "permalink_url": "/reel/2517633995311710/",
-    "insights": {
-     "blue_reels_play_count": [
-      [
-       "",
-       1
-      ]
-     ],
-     "fb_reels_total_plays": [
-      [
-       "",
-       1
-      ]
-     ],
-     "post_video_avg_time_watched": [
-      [
-       "",
-       1946
-      ]
-     ],
-     "post_video_followers": [
-      [
-       "",
-       0
-      ]
-     ],
-     "post_video_social_actions": [
-      [
-       "",
-       {
-        "COMMENT": 1
-       }
-      ]
-     ]
-    }
    }
   ]
  },
@@ -544,43 +541,43 @@
   "account": {
    "id": "17841465964250799",
    "followers_count": 6,
-   "media_count": 32,
+   "media_count": 34,
    "username": "yug.yogii"
   },
   "last_7d": {
-   "reach": 2027,
-   "views": 2335,
-   "accounts_engaged": 101,
-   "total_interactions": 154,
-   "likes": 130,
-   "comments": 12,
+   "reach": 2113,
+   "views": 2430,
+   "accounts_engaged": 106,
+   "total_interactions": 171,
+   "likes": 142,
+   "comments": 15,
    "shares": 6,
    "saves": 2,
    "follows_and_unfollows": null,
-   "profile_views": 4,
+   "profile_views": 5,
    "follower_count_daily": null
   },
   "recent_media": [
    {
-    "id": "18141246238645515",
-    "caption": "परीक्षा का डर, गुस्सा, बेचैन मन... गीता में हर दिन के लिए एक श्लोक है। 20 दिसंबर",
+    "id": "18129783379941935",
+    "caption": "गीता जयंती पर ये उस को भेजिए जो रोज़ गीता पढ़ता है 🙏 गीता सबसे पहले सूर्य देव को",
     "comments_count": 1,
-    "like_count": 0,
-    "media_product_type": "FEED",
-    "media_type": "CAROUSEL_ALBUM",
-    "permalink": "https://www.instagram.com/p/DhFK3CIJPAT/",
-    "timestamp": "2026-12-18T07:01:53+0000",
+    "like_count": 12,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhHNQoYtix-/",
+    "timestamp": "2026-12-19T02:01:56+0000",
     "insights": {
      "views": [
       [
        "",
-       0
+       140
       ]
      ],
      "reach": [
       [
        "",
-       0
+       123
       ]
      ],
      "saved": [
@@ -598,7 +595,115 @@
      "total_interactions": [
       [
        "",
-       1
+       13
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       11146
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       1393336
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18104435435093649",
+    "caption": "उस दोस्त को भेजिए जो दुख में भी साथ रहा 🚩 राम और सुग्रीव की दोस्ती अग्नि के सामन",
+    "comments_count": 2,
+    "like_count": 4,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhF64prB8d4/",
+    "timestamp": "2026-12-18T14:01:58+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       118
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       114
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       6
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       10969
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       1228612
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18141246238645515",
+    "caption": "परीक्षा का डर, गुस्सा, बेचैन मन... गीता में हर दिन के लिए एक श्लोक है। 20 दिसंबर",
+    "comments_count": 1,
+    "like_count": 2,
+    "media_product_type": "FEED",
+    "media_type": "CAROUSEL_ALBUM",
+    "permalink": "https://www.instagram.com/p/DhFK3CIJPAT/",
+    "timestamp": "2026-12-18T07:01:53+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       3
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       2
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       3
       ]
      ],
      "ig_reels_avg_watch_time": null,
@@ -618,13 +723,13 @@
      "views": [
       [
        "",
-       102
+       108
       ]
      ],
      "reach": [
       [
        "",
-       132
+       140
       ]
      ],
      "saved": [
@@ -648,13 +753,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       17086
+       16482
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1452382
+       1516376
       ]
      ]
     }
@@ -663,7 +768,7 @@
     "id": "18083522519404859",
     "caption": "पंचमुखी हनुमान जी के पाँचों मुख कौन से हैं? 🚩 पूर्व हनुमान, दक्षिण नरसिंह, पश्चि",
     "comments_count": 1,
-    "like_count": 7,
+    "like_count": 8,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/DhDWIWphOV1/",
@@ -672,13 +777,13 @@
      "views": [
       [
        "",
-       117
+       123
       ]
      ],
      "reach": [
       [
        "",
-       108
+       114
       ]
      ],
      "saved": [
@@ -696,19 +801,19 @@
      "total_interactions": [
       [
        "",
-       9
+       10
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       7173
+       7413
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       789095
+       859938
       ]
      ]
     }
@@ -726,7 +831,7 @@
      "views": [
       [
        "",
-       140
+       141
       ]
      ],
      "reach": [
@@ -756,13 +861,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       15625
+       15515
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1984485
+       1986026
       ]
      ]
     }
@@ -918,13 +1023,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       6857
+       6821
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1117802
+       1118802
       ]
      ]
     }
@@ -933,7 +1038,7 @@
     "id": "18139568950680416",
     "caption": "पढ़ाई में मन न लगे, तो ये कथा सेव कर लीजिए 🚩 हनुमान जी ने चलते सूर्य के साथ उल्ट",
     "comments_count": 1,
-    "like_count": 22,
+    "like_count": 23,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/Dg86CEwBgbO/",
@@ -942,13 +1047,13 @@
      "views": [
       [
        "",
-       410
+       412
       ]
      ],
      "reach": [
       [
        "",
-       363
+       365
       ]
      ],
      "saved": [
@@ -966,19 +1071,19 @@
      "total_interactions": [
       [
        "",
-       25
+       26
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       11156
+       11241
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       4161209
+       4204361
       ]
      ]
     }
@@ -1249,114 +1354,6 @@
       [
        "",
        1892645
-      ]
-     ]
-    }
-   },
-   {
-    "id": "17972479644215418",
-    "caption": "दुनिया का सबसे बलशाली वानर अपनी ही शक्ति कैसे भूल गया? 🚩\nबाल हनुमान की शरारत, भृ",
-    "comments_count": 1,
-    "like_count": 56,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/DgxUX1jxQUa/",
-    "timestamp": "2026-12-10T14:00:04+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       889
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       809
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       2
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       1
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       60
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       9060
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       7420889
-      ]
-     ]
-    }
-   },
-   {
-    "id": "18229324717337252",
-    "caption": "11 दिसंबर 2026 की सुबह शनि देव मार्गी होंगे (27 जुलाई से वक्री थे)। तीन बातें: व",
-    "comments_count": 2,
-    "like_count": 55,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/DgwC7LBoAVX/",
-    "timestamp": "2026-12-10T02:10:08+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       1285
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       1090
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       15
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       18
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       90
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       11589
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       13269553
       ]
      ]
     }
