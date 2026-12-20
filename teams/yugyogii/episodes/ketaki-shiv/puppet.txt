@@ -1,1 +1,2 @@
 fketaki
+re-render 2026-12-20: end card fix
