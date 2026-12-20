@@ -1,1 +1,2 @@
 framnaam
+re-render 2026-12-20: lesson and label fixes
