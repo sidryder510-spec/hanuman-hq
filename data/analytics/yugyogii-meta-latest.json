@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "window": "last 7 days to today 00:00",
  "facebook": {
   "page": {
@@ -13,10 +13,6 @@
   },
   "last_7d": {
    "page_post_engagements": [
-    [
-     "2026-12-13",
-     5
-    ],
     [
      "2026-12-14",
      1
@@ -40,13 +36,13 @@
     [
      "2026-12-19",
      4
+    ],
+    [
+     "2026-12-20",
+     7
     ]
    ],
    "page_video_views": [
-    [
-     "2026-12-13",
-     15
-    ],
     [
      "2026-12-14",
      7
@@ -69,14 +65,14 @@
     ],
     [
      "2026-12-19",
-     40
+     41
+    ],
+    [
+     "2026-12-20",
+     25
     ]
    ],
    "page_follows": [
-    [
-     "2026-12-13",
-     138
-    ],
     [
      "2026-12-14",
      138
@@ -100,13 +96,13 @@
     [
      "2026-12-19",
      139
+    ],
+    [
+     "2026-12-20",
+     139
     ]
    ],
    "page_daily_follows_unique": [
-    [
-     "2026-12-13",
-     0
-    ],
     [
      "2026-12-14",
      0
@@ -130,10 +126,94 @@
     [
      "2026-12-19",
      0
+    ],
+    [
+     "2026-12-20",
+     0
     ]
    ]
   },
   "recent_videos": [
+   {
+    "id": "1807718740332724",
+    "created_time": "2026-12-20T02:01:47+0000",
+    "length": 57.4,
+    "permalink_url": "/reel/1807718740332724/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       48
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       49
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       6066
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
+   {
+    "id": "1180158047741529",
+    "created_time": "2026-12-19T14:02:02+0000",
+    "length": 82.1,
+    "permalink_url": "/reel/1180158047741529/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       18
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       19
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       4338
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
    {
     "id": "2372925640211344",
     "created_time": "2026-12-19T02:02:07+0000",
@@ -143,19 +223,19 @@
      "blue_reels_play_count": [
       [
        "",
-       13
+       15
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       15
+       17
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       9944
+       10018
       ]
      ],
      "post_video_followers": [
@@ -288,7 +368,7 @@
       [
        "",
        {
-        "COMMENT": 2
+        "COMMENT": 3
        }
       ]
      ]
@@ -454,86 +534,6 @@
       ]
      ]
     }
-   },
-   {
-    "id": "1795879468144400",
-    "created_time": "2026-12-15T14:01:51+0000",
-    "length": 38.6,
-    "permalink_url": "/reel/1795879468144400/",
-    "insights": {
-     "blue_reels_play_count": [
-      [
-       "",
-       202
-      ]
-     ],
-     "fb_reels_total_plays": [
-      [
-       "",
-       212
-      ]
-     ],
-     "post_video_avg_time_watched": [
-      [
-       "",
-       3995
-      ]
-     ],
-     "post_video_followers": [
-      [
-       "",
-       0
-      ]
-     ],
-     "post_video_social_actions": [
-      [
-       "",
-       {
-        "COMMENT": 1
-       }
-      ]
-     ]
-    }
-   },
-   {
-    "id": "1118535457839686",
-    "created_time": "2026-12-15T02:01:33+0000",
-    "length": 43.2,
-    "permalink_url": "/reel/1118535457839686/",
-    "insights": {
-     "blue_reels_play_count": [
-      [
-       "",
-       1
-      ]
-     ],
-     "fb_reels_total_plays": [
-      [
-       "",
-       1
-      ]
-     ],
-     "post_video_avg_time_watched": [
-      [
-       "",
-       4058
-      ]
-     ],
-     "post_video_followers": [
-      [
-       "",
-       0
-      ]
-     ],
-     "post_video_social_actions": [
-      [
-       "",
-       {
-        "COMMENT": 1
-       }
-      ]
-     ]
-    }
    }
   ]
  },
@@ -541,91 +541,37 @@
   "account": {
    "id": "17841465964250799",
    "followers_count": 6,
-   "media_count": 34,
+   "media_count": 36,
    "username": "yug.yogii"
   },
   "last_7d": {
-   "reach": 2113,
-   "views": 2430,
-   "accounts_engaged": 106,
-   "total_interactions": 171,
-   "likes": 142,
+   "reach": 1943,
+   "views": 2277,
+   "accounts_engaged": 104,
+   "total_interactions": 160,
+   "likes": 132,
    "comments": 15,
    "shares": 6,
    "saves": 2,
    "follows_and_unfollows": null,
-   "profile_views": 5,
+   "profile_views": 4,
    "follower_count_daily": null
   },
   "recent_media": [
    {
-    "id": "18129783379941935",
-    "caption": "गीता जयंती पर ये उस को भेजिए जो रोज़ गीता पढ़ता है 🙏 गीता सबसे पहले सूर्य देव को",
+    "id": "18144326500538173",
+    "caption": "एकादशी का व्रत रखने वालों को भेजिए 🚩 राजा अंबरीष ने बस एक घूँट जल पिया, और दुर्व",
     "comments_count": 1,
-    "like_count": 12,
+    "like_count": 3,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/DhHNQoYtix-/",
-    "timestamp": "2026-12-19T02:01:56+0000",
+    "permalink": "https://www.instagram.com/reel/DhJyCnQqJ-A/",
+    "timestamp": "2026-12-20T02:01:37+0000",
     "insights": {
      "views": [
       [
        "",
-       140
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       123
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       0
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       0
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       13
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       11146
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       1393336
-      ]
-     ]
-    }
-   },
-   {
-    "id": "18104435435093649",
-    "caption": "उस दोस्त को भेजिए जो दुख में भी साथ रहा 🚩 राम और सुग्रीव की दोस्ती अग्नि के सामन",
-    "comments_count": 2,
-    "like_count": 4,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/DhF64prB8d4/",
-    "timestamp": "2026-12-18T14:01:58+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       118
+       128
       ]
      ],
      "reach": [
@@ -649,19 +595,181 @@
      "total_interactions": [
       [
        "",
+       4
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       6412
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       737469
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18096491099215883",
+    "caption": "उस भाई या बहन को भेजिए जिससे आज बात करनी है 🚩 एक बंद गुफा और एक गलतफहमी ने बाली ",
+    "comments_count": 1,
+    "like_count": 3,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhIfpP2JAj1/",
+    "timestamp": "2026-12-19T14:01:51+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       11
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       9
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       4
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       27229
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       272290
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18129783379941935",
+    "caption": "गीता जयंती पर ये उस को भेजिए जो रोज़ गीता पढ़ता है 🙏 गीता सबसे पहले सूर्य देव को",
+    "comments_count": 1,
+    "like_count": 16,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhHNQoYtix-/",
+    "timestamp": "2026-12-19T02:01:56+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       182
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       163
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       17
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       11657
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       1935133
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18104435435093649",
+    "caption": "उस दोस्त को भेजिए जो दुख में भी साथ रहा 🚩 राम और सुग्रीव की दोस्ती अग्नि के सामन",
+    "comments_count": 2,
+    "like_count": 4,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhF64prB8d4/",
+    "timestamp": "2026-12-18T14:01:58+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       119
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       116
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
        6
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       10969
+       10872
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1228612
+       1228614
       ]
      ]
     }
@@ -1246,114 +1354,6 @@
       [
        "",
        1576196
-      ]
-     ]
-    }
-   },
-   {
-    "id": "18084005633736884",
-    "caption": "सागर पार करते हनुमान जी की परीक्षा किसने ली? 🚩 वाल्मीकि रामायण, सुंदर काण्ड 1 से",
-    "comments_count": 1,
-    "like_count": 9,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/Dg2gnBTMzpQ/",
-    "timestamp": "2026-12-12T14:24:16+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       177
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       162
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       0
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       0
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       10
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       8449
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       1411132
-      ]
-     ]
-    }
-   },
-   {
-    "id": "18165926737485350",
-    "caption": "सबसे बड़ा वरदान किसका था? 🚩\nबाल हनुमान को देवताओं के वरदान, वाल्मीकि रामायण (उत्",
-    "comments_count": 0,
-    "like_count": 9,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/Dgz5PvGRdhE/",
-    "timestamp": "2026-12-11T14:00:04+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       160
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       144
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       0
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       0
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       9
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       12875
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       1892645
       ]
      ]
     }
