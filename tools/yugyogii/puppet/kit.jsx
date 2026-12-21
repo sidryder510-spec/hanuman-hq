@@ -465,7 +465,7 @@ export const makeRemake = ({TIMING, BEATS, SKY, scenes, options, optionsLine, bu
           {options && optA > 0 && (
             <div style={{position: 'absolute', top: 560, width: W, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 22, opacity: optA}}>
               {options.map((o, i) => {
-                const s = ramp(t, L[last] + 0.6 + i * 0.35, L[last] + 1.0 + i * 0.35);
+                const s = ramp(t, L[oL] + 0.6 + i * 0.35, L[oL] + 1.0 + i * 0.35);
                 return (
                   <div key={i} style={{display: 'flex', alignItems: 'center', gap: 22, width: 760, fontFamily: FONT, fontWeight: 800, fontSize: 58, color: '#2b1a10',
                     background: '#fff7e6', border: '5px solid #c9a24a', borderRadius: 26, padding: '14px 30px', opacity: s, transform: `translateX(${(1 - s) * 80}px)`}}>
