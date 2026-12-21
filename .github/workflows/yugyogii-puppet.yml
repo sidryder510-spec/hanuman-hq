@@ -1,4 +1,5 @@
 name: YugYogii puppet render (free, CPU)
+run-name: "YugYogii puppet render: ${{ inputs.episode || 'puppet.txt push' }} (${{ inputs.comp || github.sha }})"
 
 # Renders a puppet-stage Short (tools/yugyogii/puppet/<comp>.jsx on kit.jsx) with Remotion, using the episode's
 # committed narration (teams/yugyogii/episodes/<id>/audio/voice.wav + timing.json) and the music.py bed at 0.35.
