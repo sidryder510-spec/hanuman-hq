@@ -2,7 +2,7 @@
 Ask: Sid 21 Dec "For YouTube queue once ready and ofcourse with my ok"; recipe (fixes 1-4 + 21 Dec additions): 120-170 s, story in second 1, 1M+ proven topic, fact on screen in the first 2 s, mid-story share ask, one-line lesson under 5 s joined to the share ask, no tail.
 
 **1. Strategist.** Hidden fact about a figure everyone knows (Jatayu's elder brother). Proof: "Jatayu's last flight" reel 17.8M plays (research/2026-12-12-niche-50-accounts.md). Sunday + Surya fit.
-**2. Scriptwriter.** 30 lines. Story in line 1 ("जटायु के बड़े भाई के पंख, सूरज ने जला दिए थे।"); source in line 3; mid share ask at line 13 ("जो आपके लिए हर धूप सह लेता है"); lesson + share in one line (28, ~4.5 s); comment question with 3 options + subscribe (29).
+**2. Scriptwriter.** 30 lines. Story in line 1 ("जटायु के बड़े भाई के पंख, सूरज ने जला दिए थे।"); source in line 3; mid share ask at line 13 ("जो आपके लिए हर धूप सह लेता है"); lesson + share in one line (line 29, ~4.5 s); comment question with 3 options + subscribe (line 30).
 **3. Research.** Valmiki Ramayana, Kishkindha Kanda 56-63 (Gita Press / valmikiramayan.net): the race to the sun, Sampati shielding Jatayu, the fall on the Vindhya, sage Nishakara's promise, Angada's lament, Sita in Lanka 100 yojanas across the sea, new wings. All on screen match the source.
 **4. Voice.** Gemini Charon, one take; brisk pace, steady.
 **5. Editor.** ysampati.jsx (30 scenes on kit.jsx): fact pill whole at 0.3 s; bubble "ये उसे भेजिए" on the mid ask; comment options with the question.
