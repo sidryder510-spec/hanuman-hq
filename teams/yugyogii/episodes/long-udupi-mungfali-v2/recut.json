@@ -70,15 +70,26 @@
    "line": 19
   },
   {
-   "line": 20
+   "line": 20,
+   "text": "यानी युद्ध का पूरा हिसाब, श्रीकृष्ण जानते थे।"
   },
   {
-   "line": 22
+   "line": 21,
+   "text": "पर बोलते कुछ नहीं थे। इसीलिए कहते हैं, उडुपी के रसोइयों की परंपरा इसी सेवा से जुड़ी है।",
+   "scene": 21
+  },
+  {
+   "line": 22,
+   "text": "ये मान्यता है। और आज भी उडुपी का नाम, अपने भोजन के लिए पूरे देश में जाना जाता है।"
   },
   {
    "line": 23,
-   "drop_prefix": true,
-   "lesson_first_sentence": true
+   "keep_s": [
+    1.4,
+    4.35
+   ],
+   "no_label": true,
+   "text": "जो सब जानता है, वो सबसे कम बोलता है।"
   },
   {
    "insert": 25,
@@ -96,8 +107,15 @@
   "new": "ludupi2",
   "beats": {
    "19": "{t: L[19], e: nx(19), pills: [[\"ये उसे भेजिए\", L[19] + 0.2]], cap: [\"Send this to someone who \", {k: \"loves to cook and feed others\"}, \".\"]}",
-   "24": "{t: L[24], e: nx(24), pills: [[\"ये उसे भेजिए\", L[24] + 0.2]], cap: [\"Send this to someone who \", {k: \"quietly serves everyone\"}, \".\"]}"
+   "25": "{t: L[25], e: nx(25), pills: [[\"ये उसे भेजिए\", L[25] + 0.2]], cap: [\"Send this to someone who \", {k: \"quietly serves everyone\"}, \".\"]}"
   },
-  "make": "bubble: {line: 19, text: 'ये उसे भेजिए', y: 400}"
- }
+  "make": "bubble: {line: 19, text: 'ये उसे भेजिए', y: 400}",
+  "replace": [
+   [
+    "[L[22], ...GOLD], [L[27], ...CTA]]",
+    "[L[22], ...GOLD], [L[26], ...CTA]]"
+   ]
+  ]
+ },
+ "split_note": "Base take split one phrase late here (listen check 21 Dec + pause analysis); captions follow the words as spoken. Lesson: first sentence only, cut at its pauses."
 }

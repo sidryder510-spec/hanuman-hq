@@ -272,7 +272,7 @@ const BEATS = (L, DUR) => {
     {t: L[20], e: nx(20), pills: [["सच का सम्मान", L[20] + 0.2]], cap: ["Truthful Vishnu was given ", {k: "honour equal to Shiva"}, "."]},
     {t: L[21], e: nx(21), pills: [["आज भी नियम", L[21] + 0.2]], cap: ["That is why, even today, ", {k: "ketaki is not offered on the Shivling"}, "."]},
     {t: L[22], e: nx(22), pills: [["ब्रह्मा जी के मंदिर", L[22] + 0.2], ["गिने-चुने", L[22] + 1.8]], cap: ["And across India, ", {k: "Brahma temples are very few"}, "."]},
-    {t: L[23], e: nx(23), pills: [["गवाह भी दोषी", L[23] + 1.8]], cap: ["Not only the liar, ", {k: "the false witness is just as guilty"}, "."]},
+    {t: L[23], e: nx(23), pills: [["गवाह भी दोषी", L[23] + 0.2]], cap: ["Not only the liar, ", {k: "the false witness is just as guilty"}, "."]},
     {t: L[24], e: nx(24), pills: [["ये उसे भेजिए", L[24] + 0.2]], cap: ["Send this to someone who ", {k: "offers flowers to Shiva every Monday"}, "."]},
     {t: L[25], e: nx(25), pills: [["कमेंट कीजिए", L[25] + 0.2]], cap: ["Which flower do you offer to Shiva? ", {k: "Comment below"}, "."]},
     {t: L[26], e: nx(26), pills: [["ॐ नमः शिवाय", L[26] + 0.2], ["सब्सक्राइब कीजिए", L[26] + 1.8]], cap: [{k: "Om Namah Shivaya"}, "."]},

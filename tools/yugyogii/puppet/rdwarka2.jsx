@@ -23,7 +23,7 @@ const BEATS = (L, DUR) => {
     b(7, [['बस एक भवन बचा', 2.0], ['श्रीकृष्ण का', 3.6]], ['The sea drowned all of Dwarka, sparing only ', {k: "Shri Krishna's own house"}, '.']),
     b(8, [['कृष्ण भक्त को भेजिए', 0.2]], ['Send this to a Krishna devotee who ', {k: 'wants to visit Dwarka'}, '.']),
     b(9, [['केशव सदा विराजते', 1.0]], ['And the Purana says ', {k: 'Keshava abides there forever'}, '.']),
-    b(10, [['जहाँ भगवान, वो नहीं डूबता', 1.6]], ['Palaces and cities can sink, but ', {k: 'where God dwells does not'}, '.']),
+    b(10, [['जहाँ भगवान, वो नहीं डूबता', 0.2]], ['Palaces and cities can sink, but ', {k: 'where God dwells does not'}, '.']),
     b(11, [['ये उसे भेजिए', 0.2]], ['Send this to someone with ', {k: 'full faith in God'}, '.']),
     b(12, [['कमेंट कीजिए', 0], ['फ़ॉलो कीजिए', 0.8]], ['Have you been to Dwarka? Comment ', {k: '1 or 2'}, '.']),
   ];

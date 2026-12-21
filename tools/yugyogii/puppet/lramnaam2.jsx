@@ -208,7 +208,7 @@ const BEATS = (L, DUR) => {
     {t: L[19], e: nx(19), pills: [["नाम ने बाण रोका", L[19] + 0.2]], cap: ["His own name had ", {k: "stopped his own arrow"}, "."]},
     {t: L[20], e: nx(20), pills: [["राम से बड़ा", L[20] + 0.2], ["राम का नाम", L[20] + 1.8]], cap: ["The king was saved: ", {k: "Ram's name is greater"}, " than Ram."]},
     {t: L[21], e: nx(21), pills: [["नाम पर भरोसा", L[21] + 0.2]], cap: ["Hanuman did not oppose his Lord. He ", {k: "trusted his Lord's name"}, "."]},
-    {t: L[22], e: nx(22), pills: [["नाम = कवच", L[22] + 1.8]], cap: ["A name taken with a true heart is ", {k: "the strongest shield"}, "."]},
+    {t: L[22], e: nx(22), pills: [["नाम = कवच", L[22] + 0.2]], cap: ["A name taken with a true heart is ", {k: "the strongest shield"}, "."]},
     {t: L[23], e: nx(23), pills: [["ये उसे भेजिए", L[23] + 0.2]], cap: ["Send this to someone who ", {k: "trusts Ram's name in hard times"}, "."]},
     {t: L[24], e: nx(24), pills: [["कमेंट कीजिए", L[24] + 0.2], ["कितनी बार?", L[24] + 1.8]], cap: ["How many times a day do you ", {k: "take Ram's name"}, "? Comment."]},
     {t: L[25], e: nx(25), pills: [["जय श्री राम", L[25] + 0.2], ["सब्सक्राइब कीजिए", L[25] + 1.8]], cap: [{k: "Jai Shri Ram"}, "."]},

@@ -40,14 +40,16 @@
    "line": 9
   },
   {
-   "line": 10
+   "line": 10,
+   "text": "आज रात, अपने शहर का चंद्रोदय समय ज़रूर देख लीजिए। आज आपका संकष्टी व्रत है?"
+  },
+  {
+   "line": 11,
+   "text": "1 हाँ, या 2 नहीं?"
   },
   {
    "insert": 13,
-   "scene": 10
-  },
-  {
-   "line": 11
+   "scene": 11
   },
   {
    "line": 12
@@ -58,8 +60,9 @@
   "new": "msank2",
   "beats": {
    "5": "b(5, [['गणेश भक्त को भेजिए', 0.2]], ['Send this story to ', {k: 'every Ganesha devotee'}, '.'])",
-   "12": "b(12, [['ये उसे भेजिए', 0.2]], ['Send this to someone ', {k: 'fasting today'}, '.'])"
+   "13": "b(13, [['ये उसे भेजिए', 0.2]], ['Send this to someone ', {k: 'fasting today'}, '.'])"
   },
   "make": "bubble: {line: 5, text: 'ये उसे भेजिए', y: 400}"
- }
+ },
+ "split_note": "Base take split one phrase late here (listen check 21 Dec + pause analysis); captions follow the words as spoken. The end share ask now sits after the options, so no cut falls inside the question."
 }

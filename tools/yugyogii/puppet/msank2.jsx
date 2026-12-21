@@ -215,13 +215,13 @@ const BEATS = (L, DUR) => {
     b(9, [['फिर अर्घ्य', 0.2], ['परंपरा: चाँद को अर्घ्य', 1.8]], ['Then arghya. By tradition, ', {k: 'the fast ends with arghya to the moon'}, '.']),
     b(10, [['मीठा, बिना नमक', 0.6]], ['And the meal: ', {k: 'sweet, without salt'}, '.']),
     b(11, [['अपने शहर का', 0.2], ['चंद्रोदय देखें', 1.4]], ['Tonight, ', {k: 'check your own city\'s moonrise time'}, '.']),
-    b(12, [['ये उसे भेजिए', 0.2]], ['Send this to someone ', {k: 'fasting today'}, '.']),
-    b(13, [['कमेंट कीजिए', 0], ['1 या 2', 1.4]], ['Are you keeping the fast today? Comment ', {k: '1 or 2'}, '.']),
+    b(12, [['कमेंट कीजिए', 0], ['1 या 2', 1.4]], ['Are you keeping the fast today? Comment ', {k: '1 or 2'}, '.']),
+    b(13, [['ये उसे भेजिए', 0.2]], ['Send this to someone ', {k: 'fasting today'}, '.']),
     b(14, [['ॐ गं गणपतये नमः', 0], ['फ़ॉलो कीजिए', 0.8]], [{k: 'Om Gam Ganapataye Namah'}, '. Follow for more.']),
   ];
 };
 
-const SKY = (L) => [[0, ...NIGHT], [L[2], ...GOLD], [L[3], ...COSMOS], [L[6], ...DAWN], [L[7], ...NOON], [L[8], ...NIGHT], [L[10], ...DAWN], [L[11], ...NIGHT], [L[13], ...GOLD]];
+const SKY = (L) => [[0, ...NIGHT], [L[2], ...GOLD], [L[3], ...COSMOS], [L[6], ...DAWN], [L[7], ...NOON], [L[8], ...NIGHT], [L[10], ...DAWN], [L[11], ...NIGHT], [L[12], ...GOLD]];
 const OPT = ['हाँ', 'नहीं'];
 const sc = (x, s, flip) => `translate(${x} ${FLOOR}) scale(${flip ? -s : s} ${s})`;
 const Parvati = (p) => <Lady robe="#2a8a5a" dhoti="#2a8a5a" {...p} />;
@@ -321,14 +321,8 @@ const scenes = [
       <Peak x={540} y={1440} s={0.6} c="#2a2450" />
     </g>
   ),
-  // 10 check your city's moonrise
-  ({t, k}) => (
-    <g>
-      <g transform={`translate(780 ${960 - 220 * k(0, 2.4)})`}><Moon r={66} /></g>
-      <g transform="translate(300 900)"><Clock h={8.7} /></g>
-      <Peak x={540} y={1440} s={0.6} c="#2a2450" />
-    </g>
-  ),
+  // 11 CTA
+  ({t, k}) => (<g><Opts opts={OPT} k={k(0.5, 1.6)} /><g transform="translate(540 1200) scale(1)"><Ganesha /></g></g>),
   // 11 CTA
   ({t, k}) => (<g><Opts opts={OPT} k={k(0.5, 1.6)} /><g transform="translate(540 1200) scale(1)"><Ganesha /></g></g>),
   // 12 mantra

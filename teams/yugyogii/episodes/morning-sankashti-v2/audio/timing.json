@@ -1,0 +1,162 @@
+{
+ "total_s": 54.79,
+ "median_wps": 3.34,
+ "voice": "Charon",
+ "rate": "",
+ "mode": "recut",
+ "recut_of": "morning-sankashti",
+ "lines": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 3.394,
+   "words": 10,
+   "wps": 2.95,
+   "text": "संकष्टी का व्रत, चाँद निकलने पर ही क्यों खुलता है?",
+   "tempo": 1.0,
+   "from": "morning-sankashti#0"
+  },
+  {
+   "i": 1,
+   "start": 3.844,
+   "end": 6.834,
+   "words": 10,
+   "wps": 3.34,
+   "text": "जवाब, गणेश जी के जन्म के समय में छिपा है।",
+   "tempo": 0.917,
+   "from": "morning-sankashti#1"
+  },
+  {
+   "i": 2,
+   "start": 7.284,
+   "end": 10.339,
+   "words": 8,
+   "wps": 2.62,
+   "text": "आज संकष्टी चतुर्थी है। शिव पुराण, रुद्र संहिता।",
+   "tempo": 1.166,
+   "from": "morning-sankashti#2"
+  },
+  {
+   "i": 3,
+   "start": 10.789,
+   "end": 14.975,
+   "words": 14,
+   "wps": 3.34,
+   "text": "शिव जी बताते हैं, गणेश जी का जन्म, कृष्ण पक्ष की चतुर्थी को हुआ।",
+   "tempo": 0.97,
+   "from": "morning-sankashti#3"
+  },
+  {
+   "i": 4,
+   "start": 15.425,
+   "end": 19.751,
+   "words": 13,
+   "wps": 3.01,
+   "text": "उस समय, जब चंद्रमा उदय हो रहा था। रात के पहले पहर में।",
+   "tempo": 1.0,
+   "from": "morning-sankashti#4"
+  },
+  {
+   "i": 5,
+   "start": 20.201,
+   "end": 22.611,
+   "words": 9,
+   "wps": 3.73,
+   "text": "ये कथा गणेश जी के हर भक्त को भेजिए।",
+   "tempo": 0.9,
+   "from": "inserts-2026-12-21b#12"
+  },
+  {
+   "i": 6,
+   "start": 23.061,
+   "end": 27.238,
+   "words": 14,
+   "wps": 3.35,
+   "text": "इसीलिए शिव जी ने कहा, इस चतुर्थी पर, गणेश जी का व्रत रखा जाए।",
+   "tempo": 0.909,
+   "from": "morning-sankashti#5"
+  },
+  {
+   "i": 7,
+   "start": 27.688,
+   "end": 31.107,
+   "words": 9,
+   "wps": 2.63,
+   "text": "सुबह स्नान, दिन भर उपवास, और पूजा रात को।",
+   "tempo": 1.0,
+   "from": "morning-sankashti#6"
+  },
+  {
+   "i": 8,
+   "start": 31.557,
+   "end": 33.261,
+   "words": 6,
+   "wps": 3.52,
+   "text": "पूजा में, एक सौ एक दूर्वा।",
+   "tempo": 1.0,
+   "from": "morning-sankashti#7"
+  },
+  {
+   "i": 9,
+   "start": 33.711,
+   "end": 38.09,
+   "words": 12,
+   "wps": 2.74,
+   "text": "फिर अर्घ्य। परंपरा में, चाँद को अर्घ्य देकर ही व्रत खुलता है।",
+   "tempo": 1.0,
+   "from": "morning-sankashti#8"
+  },
+  {
+   "i": 10,
+   "start": 38.54,
+   "end": 41.082,
+   "words": 7,
+   "wps": 2.75,
+   "text": "और भोजन, मीठा और बिना नमक का।",
+   "tempo": 1.0,
+   "from": "morning-sankashti#9"
+  },
+  {
+   "i": 11,
+   "start": 41.532,
+   "end": 45.345,
+   "words": 15,
+   "wps": 3.93,
+   "text": "आज रात, अपने शहर का चंद्रोदय समय ज़रूर देख लीजिए। आज आपका संकष्टी व्रत है?",
+   "tempo": 1.279,
+   "from": "morning-sankashti#10"
+  },
+  {
+   "i": 12,
+   "start": 45.795,
+   "end": 48.768,
+   "words": 5,
+   "wps": 1.68,
+   "text": "1 हाँ, या 2 नहीं?",
+   "tempo": 0.694,
+   "from": "morning-sankashti#11"
+  },
+  {
+   "i": 13,
+   "start": 49.218,
+   "end": 51.62,
+   "words": 9,
+   "wps": 3.75,
+   "text": "ये उसे भेजिए, जो आज व्रत रख रहा है।",
+   "tempo": 0.9,
+   "from": "inserts-2026-12-21b#13"
+  },
+  {
+   "i": 14,
+   "start": 52.07,
+   "end": 54.792,
+   "words": 4,
+   "wps": 1.89,
+   "text": "ॐ गं गणपतये नमः।",
+   "tempo": 1.0,
+   "from": "morning-sankashti#12"
+  }
+ ],
+ "speed_outliers": [],
+ "even_paced": true
+}

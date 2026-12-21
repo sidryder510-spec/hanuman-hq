@@ -1,0 +1,83 @@
+{
+ "id": "morning-sankashti-v2",
+ "title": "संकष्टी का व्रत, चाँद निकलने पर ही क्यों खुलता है?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 62.0,
+ "length_arm": "morning dated-event / weekday test 20-26 Dec (aim 50-60 s, cap 62 s; same arm for all 7 so topic is the only change)",
+ "slot": "2026-12-26T07:30:00+05:30",
+ "lesson_applied": "Morning rule (Sid 16 Dec): dated event on the day or a day early, otherwise a weekday practice. Analyst 16 Dec: the dated-event morning reel (Shani Margi, 10 Dec) was the breakout (FB 16.7k plays, 127 follows). Frame-0 question, second open loop by ~1.5-3 s, numbered comment ask, follow pill on screen (visual only), no boon promised.",
+ "cover_text": [
+  "व्रत चाँद पर क्यों?",
+  "आज संकष्टी"
+ ],
+ "first_comment_question": "आज आपका संकष्टी व्रत है? 1 हाँ 2 नहीं। नंबर लिखिए 🚩",
+ "sources": "Shiva Purana, Rudra Samhita, Kumara Khanda ch. 18 (vedapath, read 17 Dec 2026): 18.35 Ganesha was born on Krishna paksha Chaturthi at moonrise; 18.36 Girija saw his form in the first watch of the night; 18.37-39 Shiva: let his vow be kept on Chaturthi; 18.40-41 dawn bath, fast, worship at night; 18.44 offer 101 durva; 18.46 arghya, then worship; 18.47 feed brahmins, then eat sweet food without salt. The text does not itself say 'arghya to the moon', so the script says moon-arghya is परंपरा. Sankashti Chaturthi Sat 26 Dec 2026, moonrise about 8:40 PM (prokerala, hindutone); script asks viewers to check their own city's moonrise. Script NOT yet approved by Sid.",
+ "lines": [
+  {
+   "src": "morning-sankashti#0",
+   "text": "संकष्टी का व्रत, चाँद निकलने पर ही क्यों खुलता है?"
+  },
+  {
+   "src": "morning-sankashti#1",
+   "text": "जवाब, गणेश जी के जन्म के समय में छिपा है।"
+  },
+  {
+   "src": "morning-sankashti#2",
+   "text": "आज संकष्टी चतुर्थी है। शिव पुराण, रुद्र संहिता।"
+  },
+  {
+   "src": "morning-sankashti#3",
+   "text": "शिव जी बताते हैं, गणेश जी का जन्म, कृष्ण पक्ष की चतुर्थी को हुआ।"
+  },
+  {
+   "src": "morning-sankashti#4",
+   "text": "उस समय, जब चंद्रमा उदय हो रहा था। रात के पहले पहर में।"
+  },
+  {
+   "src": "inserts-2026-12-21b#12",
+   "text": "ये कथा गणेश जी के हर भक्त को भेजिए।"
+  },
+  {
+   "src": "morning-sankashti#5",
+   "text": "इसीलिए शिव जी ने कहा, इस चतुर्थी पर, गणेश जी का व्रत रखा जाए।"
+  },
+  {
+   "src": "morning-sankashti#6",
+   "text": "सुबह स्नान, दिन भर उपवास, और पूजा रात को।"
+  },
+  {
+   "src": "morning-sankashti#7",
+   "text": "पूजा में, एक सौ एक दूर्वा।"
+  },
+  {
+   "src": "morning-sankashti#8",
+   "text": "फिर अर्घ्य। परंपरा में, चाँद को अर्घ्य देकर ही व्रत खुलता है।"
+  },
+  {
+   "src": "morning-sankashti#9",
+   "text": "और भोजन, मीठा और बिना नमक का।"
+  },
+  {
+   "src": "morning-sankashti#10",
+   "text": "आज रात, अपने शहर का चंद्रोदय समय ज़रूर देख लीजिए। आज आपका संकष्टी व्रत है?"
+  },
+  {
+   "src": "morning-sankashti#11",
+   "text": "1 हाँ, या 2 नहीं?"
+  },
+  {
+   "src": "inserts-2026-12-21b#13",
+   "text": "ये उसे भेजिए, जो आज व्रत रख रहा है।"
+  },
+  {
+   "src": "morning-sankashti#12",
+   "text": "ॐ गं गणपतये नमः।"
+  }
+ ],
+ "recut_of": "morning-sankashti"
+}

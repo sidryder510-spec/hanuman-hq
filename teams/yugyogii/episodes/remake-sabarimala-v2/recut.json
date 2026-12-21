@@ -44,14 +44,16 @@
   },
   {
    "line": 12,
-   "drop_prefix": true
+   "no_label": true,
+   "text": "ऊँची सीढ़ी वही चढ़ता है, जिसने पहले तैयारी की। स्वामिये शरणम् अय्यप्पा।"
   },
   {
    "insert": 15,
    "scene": 12
   },
   {
-   "line": 13
+   "line": 13,
+   "text": "आपने कभी 41 दिन का व्रत रखा? 1 हाँ, 2 नहीं, या 3 रखना है?"
   }
  ],
  "comp": {
@@ -62,5 +64,6 @@
    "13": "b(13, [['ये उसे भेजिए', 0.2]], ['Send this to someone ', {k: 'going to Sabarimala this year'}, '.'])"
   },
   "make": "bubble: {line: 9, text: 'ये उसे भेजिए', y: 400}"
- }
+ },
+ "split_note": "Base take split one phrase late here (listen check 21 Dec + pause analysis); captions follow the words as spoken."
 }

@@ -25,7 +25,7 @@ const BEATS = (L, DUR) => {
     b(9, [['ये उसे भेजिए', 0.2]], ['Send this to someone who has ', {k: 'carried the irumudi'}, '.']),
     b(10, [['18 का अर्थ? (मान्यता)', 0.6], ['5 + 8 + 3 + 2', 3.6]], ['The 18 steps, a popular belief: ', {k: '5 senses, 8 vices, 3 gunas'}, ', knowledge and ignorance.']),
     b(11, [['हर सीढ़ी: एक बंधन छूटे', 1.0]], ['On every step, the devotee ', {k: 'leaves one inner bond behind'}, '.']),
-    b(12, [['पहले तैयारी', 2.2]], ['Only one who ', {k: 'prepared first'}, ' climbs the high steps.']),
+    b(12, [['पहले तैयारी', 0.2]], ['Only one who ', {k: 'prepared first'}, ' climbs the high steps.']),
     b(13, [['ये उसे भेजिए', 0.2]], ['Send this to someone ', {k: 'going to Sabarimala this year'}, '.']),
     b(14, [['स्वामिये शरणम् अय्यप्पा', 0], ['कमेंट कीजिए', 2.6], ['फ़ॉलो कीजिए', 3.4]], ['Have you ever kept a 41-day vow? Comment ', {k: '1, 2 or 3'}, '.']),
   ];

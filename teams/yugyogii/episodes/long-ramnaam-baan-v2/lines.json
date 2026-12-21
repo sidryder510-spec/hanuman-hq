@@ -1,0 +1,133 @@
+{
+ "id": "long-ramnaam-baan-v2",
+ "title": "श्रीराम का बाण राम नाम से क्यों हारा?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 172.0,
+ "length_arm": "YouTube long cut, growth fix 1 and fix 3 recipe: aim 120-170 s, YouTube only",
+ "slot_proposed": "2026-12-30T19:30:00+05:30",
+ "proof_1m": "'हनुमान जी पर चला श्रीराम का दिव्य बाण! आखिर क्यों नहीं हुआ असर?' 2,038,299 views, 180 s (views-gap 15 Dec)",
+ "idea_kind": "(b) hidden fact about Hanuman and Ram + (d) debate (who is greater, Ram or Ram's name); Hanuman series audience",
+ "sources": "Folk tale linked to the Ramayana, not in Valmiki. Wikipedia 'Ramanama' (read 18 Dec 2026), citing Philip Lutgendorf, Hanuman's Tale, pp. 62-64: the king of Kashi (Pratardana in that telling) insulted Vishvamitra; Rama's arrows came for the king; Hanuman told the king to chant Rama's name and saved him from the arrows. Tellings differ on details (some add Narada setting it up); the script keeps only the parts that source gives and does not name the king or Narada. Long cut quotes the idea of Tulsidas, Ramcharitmanas Balakand (नाम की महिमा, 'ब्रह्म राम तें नामु बड़'), spoken as a paraphrase, not a verse. The lesson line is the channel's own.",
+ "label": "लोक कथा",
+ "cover_text": [
+  "राम से बड़ा कौन?",
+  "राम नाम की कथा"
+ ],
+ "first_comment_question": "आपके हिसाब से बड़ा कौन? 1 श्रीराम 2 राम का नाम 3 दोनों एक ही हैं। नंबर लिखिए 🚩 चैनल सब्सक्राइब कीजिए 🔔",
+ "lesson_applied": "Panchmukhi recipe (17 Dec hit, 978 YT views in under a day vs ~50 usual): a why-question about a well-known form, figure or practice in line 1, second open loop in line 2, source/label line 3, story beats, channel lesson, own-life comment question, spoken follow/subscribe CTA, closing jaykara. Fix 2 story in second 1; fix 4 proven 1M+ topic.",
+ "status": "RENDERED and checked at 9/10 (20 Dec). Proposed: YouTube Thu 24 Dec 7:30 AM IST. Not queued: waits for Sid's posting OK.",
+ "est_words": 329,
+ "est_seconds": 128.8,
+ "lines": [
+  {
+   "src": "long-ramnaam-baan#0",
+   "text": "श्रीराम का बाण, राम नाम से क्यों हारा?"
+  },
+  {
+   "src": "long-ramnaam-baan#1",
+   "text": "और उस दिन हनुमान जी, अपने ही प्रभु के सामने क्यों खड़े हुए?"
+  },
+  {
+   "src": "long-ramnaam-baan#2",
+   "text": "ये रामायण से जुड़ी एक लोक कथा है, वाल्मीकि रामायण में नहीं। अलग अलग जगह, इसके रूप थोड़े बदल जाते हैं।"
+  },
+  {
+   "src": "long-ramnaam-baan#3",
+   "text": "श्रीराम अयोध्या के राजा बन चुके थे।"
+  },
+  {
+   "src": "long-ramnaam-baan#4",
+   "text": "एक दिन काशी के एक राजा, सभा में आए।"
+  },
+  {
+   "src": "long-ramnaam-baan#5",
+   "text": "वहीं ऋषि विश्वामित्र भी बैठे थे, वही गुरु, जिन्होंने श्रीराम को अस्त्र विद्या दी थी।"
+  },
+  {
+   "src": "long-ramnaam-baan#6",
+   "text": "पर काशी के राजा से, विश्वामित्र का अपमान हो गया।"
+  },
+  {
+   "src": "long-ramnaam-baan#7",
+   "text": "विश्वामित्र क्रोधित हुए, और श्रीराम से बोले, इस राजा को दंड दो।"
+  },
+  {
+   "src": "long-ramnaam-baan#8",
+   "text": "गुरु की आज्ञा, श्रीराम कभी टाल नहीं सकते थे। उन्होंने प्रण ले लिया।"
+  },
+  {
+   "src": "long-ramnaam-baan#9",
+   "text": "ये सुनकर काशी के राजा काँप गए। श्रीराम के बाण से कौन बच सकता है?"
+  },
+  {
+   "src": "long-ramnaam-baan#10",
+   "text": "वही बाण, जिसने ताड़का से लेकर रावण तक का अंत किया था।"
+  },
+  {
+   "src": "long-ramnaam-baan#11",
+   "text": "वे भागे, और सीधे हनुमान जी की शरण में पहुँचे।"
+  },
+  {
+   "src": "long-ramnaam-baan#12",
+   "text": "हनुमान जी के सामने बड़ा धर्मसंकट था। एक तरफ प्रभु का प्रण, दूसरी तरफ शरण में आया व्यक्ति।"
+  },
+  {
+   "src": "long-ramnaam-baan#13",
+   "text": "हनुमान जी बोले, डरिए मत। बस एक काम कीजिए, राम नाम जपते रहिए, रुकिएगा नहीं।"
+  },
+  {
+   "src": "long-ramnaam-baan#14",
+   "text": "राजा ने आँखें बंद कीं, और जपने लगे, राम, राम, राम।"
+  },
+  {
+   "src": "long-ramnaam-baan#15",
+   "text": "अब राजा का एक ही सहारा था, जपते रहना। एक पल भी न रुकना।"
+  },
+  {
+   "src": "long-ramnaam-baan#16",
+   "text": "श्रीराम ने बाण चलाया। पर बाण राजा तक पहुँचकर, ठहर गया।"
+  },
+  {
+   "src": "inserts-2026-12-21b#20",
+   "text": "जो रोज़ राम नाम लेता है, ये कथा उसे ज़रूर भेजिए।"
+  },
+  {
+   "src": "long-ramnaam-baan#17",
+   "text": "दूसरा बाण, तीसरा बाण। राम नाम के आगे, एक भी बाण राजा को छू न सका।"
+  },
+  {
+   "src": "long-ramnaam-baan#18",
+   "text": "अपने ही नाम ने, अपने ही बाण को रोक दिया था।"
+  },
+  {
+   "src": "long-ramnaam-baan#19",
+   "text": "अंत में राजा बच गए। और सबने माना, राम से भी बड़ा है राम का नाम।"
+  },
+  {
+   "src": "long-ramnaam-baan#21",
+   "text": "और हनुमान जी ने उस दिन, प्रभु का विरोध नहीं किया। प्रभु के नाम पर भरोसा किया।"
+  },
+  {
+   "src": "long-ramnaam-baan#22",
+   "text": "सच्चे मन से लिया गया नाम, सबसे बड़ा कवच है।"
+  },
+  {
+   "src": "inserts-2026-12-21b#21",
+   "text": "ये उसे भेजिए, जो मुश्किल में राम नाम पर भरोसा रखता है।"
+  },
+  {
+   "src": "long-ramnaam-baan#23",
+   "text": "आप दिन में कितनी बार राम नाम लेते हैं? कमेंट में लिखिए।"
+  },
+  {
+   "src": "long-ramnaam-baan#25",
+   "text": "जय श्री राम।"
+  }
+ ],
+ "recut_of": "long-ramnaam-baan"
+}

@@ -42,13 +42,16 @@
    "line": 11
   },
   {
-   "line": 12
+   "line": 12,
+   "text": "ऊपर, ब्रह्मा जी को एक केतकी का फूल नीचे गिरता दिखा। ब्रह्मा जी ने उससे कहा,"
   },
   {
-   "line": 13
+   "line": 13,
+   "text": "तुम गवाही देना, कि मैंने स्तंभ का ऊपरी छोर देख लिया है। केतकी मान गई।"
   },
   {
-   "line": 14
+   "line": 14,
+   "text": "दोनों लौटे, और ब्रह्मा जी ने कहा, मैंने अंत देख लिया।"
   },
   {
    "line": 15
@@ -98,5 +101,6 @@
    "24": "{t: L[24], e: nx(24), pills: [[\"ये उसे भेजिए\", L[24] + 0.2]], cap: [\"Send this to someone who \", {k: \"offers flowers to Shiva every Monday\"}, \".\"]}"
   },
   "make": "bubble: {line: 17, text: 'ये उसे भेजिए', y: 400}"
- }
+ },
+ "split_note": "Base take split one phrase late here (listen check 21 Dec + pause analysis); captions follow the words as spoken."
 }
