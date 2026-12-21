@@ -79,6 +79,13 @@ Prompts are private; images are made by Sid.
 
 ## Last sessions
 <!-- Newest first. One entry per session: date/time IST, who (Claude Duet or Claude Code), done, in flight, next, waiting on Sid. -->
+- **21 Dec 2026, ~09:45 IST (Claude Duet thread, audit fixes 5-10):** Sid: "Start fixes 5 to 10" (21 Dec 08:56 IST). New section
+  "Growth fixes 5-10" in teams/MAHADEV_YUGYOGII.md. **In force:** YouTube first (posting unchanged), YouTube text for new packs
+  (800-1,500 char description, 9-12 hashtags), Facebook bars dropped as targets. **Live:** read-only profile pull
+  (tools/yugyogii/profile_pull.py in the daily insights job -> data/analytics/yugyogii-profiles-latest.json). **Waiting on Sid's yes:**
+  Facebook Page name YugYogi -> YugYogii and new bios on all three (drafts/2026-12-21-fixes-5-10/PROFILE_COPY.md; YouTube part can go
+  by API, FB/IG are his taps); Instagram-native test, 5 reels 13:00 IST 3-7 Jan (IG_NATIVE_TEST.md). Role log:
+  teams/yugyogii/ROLE_LOG_fixes-5-10-2026-12-21.md. Nothing in flight.
 - **17 Dec 2026, ~20:10 IST (Claude Duet thread, niche research and growth audit): YouTube pull and redo.** Sid (17 Dec 19:14 IST): "if the already scheduled videos on yt are not likely to bring more views we cancel the scheduled upload and delete those videos starting from tomorrow schedule ... redo the yt videos with the new rules ... start working from today".
   - Reviewer verdict: `teams/yugyogii/reviews/review-2026-12-17-yt-schedule.md` (pull 10, keep 9). Pulled entries carry `"yt_hold"` in meta_queue.json: YouTube never uploads them; FB/IG still post them.
   - yt_upload.py now unschedules held entries already uploaded (private, publishAt null; parked a year out if YouTube keeps it; never deletes). Done live: OhiLvFfVOhE (Gita Jayanti carousel) and j6-W5QGXRPA (hanuman-08) are private.

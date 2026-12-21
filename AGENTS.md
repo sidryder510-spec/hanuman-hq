@@ -76,6 +76,7 @@ It can hold a new test that would run alongside an unfinished one until Sid deci
 why, expected effect, kind: settings, content or posting) in `teams/yugyogii/reviews/review-YYYY-MM-DD.md`, and a
 5-line summary in that day's huddle. Blunt: says when a strategy is wrong, and when a target will be missed, as soon as
 the data shows it.
+Profiles (ours and the niche's): `data/analytics/yugyogii-profiles-latest.json`, read daily by `tools/yugyogii/profile_pull.py` (21 Dec).
 Also (Sid, 18 Dec 2026): scores every YugYogii script, rendered video and kit on the 9/10 gate rubric in
 `teams/MAHADEV_YUGYOGII.md` before it is finalized or sent to Sid; anything under 9 goes back for rework, with the
 score and reasons in that piece's role log.

@@ -8,7 +8,7 @@
 
 ## Traction plan in force (Sid, 14 Dec 2026: "Follow all the recommendation")
 Source: Claude Doc "Traction plan: YugYogii, AMM and Mira Noir" (13 Dec). Where an older line below differs, this section wins.
-1. **Facebook first, 2 reels a day (07:30 and 19:30 IST), each a timely or "your own life" hook.** The first line of every FB caption and the first spoken
+1. **(Superseded 21 Dec by growth fix 5, "YouTube first": the 2 a day and the hooks stay, the "Facebook first" priority goes.) Facebook first, 2 reels a day (07:30 and 19:30 IST), each a timely or "your own life" hook.** The first line of every FB caption and the first spoken
    line say what the day or the story means for the viewer. Festivals go out the day before and on the day. Scripts start from hook library templates 1-3.
 2. **Hanuman series: no "भाग N" in titles, YouTube titles, thumbnails, the first spoken line or the first caption line.** Each part opens on its surprising
    hook and works on its own. The number stays only on the end card follow pill and in the last caption line. (Replaces the 10 Dec title format and
@@ -16,7 +16,7 @@ Source: Claude Doc "Traction plan: YugYogii, AMM and Mira Noir" (13 Dec). Where 
 3. **Length test E3:** 4 reels at 80-120 s against 4 at 42-46 s, one Gemini Charon request each. Decide on 2 Jan 2027 on average seconds watched and
    Page follows per 1,000 plays. Until then the 42-46 s cap binds only the control reels.
 4. **Missed-slot alert:** `.github/workflows/slot-alert.yml` opens a GitHub issue when a queued slot is 20+ minutes past with no post.
-5. **Bars:** FB Page 265 by 19 Dec, 390 by 26 Dec, 500 by 29 Dec (Meta needs up to 2 days after day 30). Under 250 on 26 Dec means Stars moves to
+5. **(Dropped as targets 21 Dec, growth fix 10: 265 and 390 were missed and 500 by 29 Dec cannot be reached; kept here as history.) Bars:** FB Page 265 by 19 Dec, 390 by 26 Dec, 500 by 29 Dec (Meta needs up to 2 days after day 30). Under 250 on 26 Dec means Stars moves to
    February: tell Sid. E1: the 14 reels of 14-20 Dec reach a median of 1,000 FB plays. E2: the next 6 Hanuman reels average 330+ IG views by 26 Dec.
 6. **Sid only:** share the YugYogii Page once in his own WhatsApp and Facebook groups.
 Every new reel still gets Sid's OK before it posts. Published and scheduled posts are never touched.
@@ -92,6 +92,38 @@ Where an older line in this file differs for a new reel, this section wins. Ever
    - Hit rule 2 still applies inside the recipe (a hit's kind of idea is reused for the next 5 topics); hit rule 3 is why nothing is judged before ~12 Jan.
 4. **Topics: proven stories only.** Each topic has already reached 1M+ views on another channel in the niche (the Researcher's list), told with our own
    script, art and Charon voice, never their footage. Sources and "लोक कथा"/"मान्यता" labels as before.
+
+## Growth fixes 5-10 (Sid, 21 Dec 2026: "Start fixes 5 to 10")
+The rest of the first Researcher/Reviewer fix list (`teams/yugyogii/research/2026-12-17-niche-research-and-review.md`; there they are
+fixes 2, 6, 7, 8, 9 and 10). Drafts and the role log: `teams/yugyogii/drafts/2026-12-21-fixes-5-10/` and
+`teams/yugyogii/ROLE_LOG_fixes-5-10-2026-12-21.md`. Where an older line in this file differs, this section wins.
+Live channel changes (names, bios, descriptions, a new test) still wait for Sid's own yes to each one.
+5. **YouTube first (in force).** The money goal is the YouTube early tier (500 subscribers plus 3M Shorts views in 90 days
+   or 3,000 watch hours), not Facebook Stars. New Hindi mythology channels break out on YouTube from one or two
+   2-3 minute Shorts; most of our Facebook reels hold viewers 3-4 s. So for every new story the YouTube long cut is made, reviewed and
+   voiced first, and the under-90 s Facebook/Instagram cut is taken from that take. Posting does not change: 2 a day on all
+   three platforms, same routes, same slots. Stars stays a side goal that only a hit or a push to real people can move.
+   The Analyst leads every report with YouTube views, subscribers gained and Shorts views over 90 days.
+6. **Instagram-native test (waits for Sid's yes).** 5 reels, family argument on screen answered from scripture, 850-1,000
+   character caption, 5 hashtags, 13:00 IST Sun 3 to Thu 7 Jan 2027, Instagram plus the usual Facebook cross-post, never
+   YouTube (so the recipe freeze holds). Read Thu 14 Jan on Instagram shares + saves and profile visits per 1,000 views.
+   Plan and first draft: `drafts/2026-12-21-fixes-5-10/IG_NATIVE_TEST.md`.
+7. **One name everywhere (waits for Sid's yes).** The YouTube title already reads `YugYogii`. Facebook Page name `YugYogi`
+   becomes `YugYogii`; Instagram keeps `yug.yogii` and its name field `YugYogii | पौराणिक कथाएँ`. All three bios drop
+   "60 सेकंड में" and the ended series. Exact copy: `drafts/2026-12-21-fixes-5-10/PROFILE_COPY.md`.
+8. **Profile pull (live, read-only).** `tools/yugyogii/profile_pull.py` runs in the daily insights job and writes
+   `data/analytics/yugyogii-profiles-latest.json`: our three profiles and the niche accounts' public fields, plus a
+   name check. The Reviewer audits profiles from it. Highlights, pinned posts and YouTube links are not in any official
+   API, so those stay unchecked unless Sid looks.
+9. **YouTube text (in force for new packs).** Every YouTube pack written from 21 Dec: title = Hindi question or claim + 🚩 +
+   English keyword tail + #shorts; description 800-1,500 characters that retells the story, with the source and AI lines;
+   **9-12 hashtags** (Hindi and English, the story's figures first). This finishes the recipe's own title and description line
+   (growth fix 3), so it is not a new test: only 2 of the 20 recipe uploads are out. Already live or scheduled videos are
+   not edited.
+10. **The Facebook bars are dropped as targets (in force).** 265 (19 Dec) was missed, and the Page was still at 139 on 21 Dec
+    with 0-1 follows a day, so 390 and 500 are out of reach and Stars cannot open in January. At this pace it does not open in
+    February either. The 26 Dec "tell Sid" rule is met: the 18 and 21 Dec huddle reports said so, and the 21 Dec fixes report says it again. Reports keep the Page follower count
+    as a number to watch, not a bar.
 
 ## Debate hook: who was right (Sid, 17 Dec 2026: "Add it")
 From the Kathayan Abhimanyu reel Sid shared (Instagram, 29 Nov 2026: 1,449,959 plays, 38,439 likes, 204 comments). Log: teams/yugyogii/ROLE_LOG_debate-hook-2026-12-17.md.
