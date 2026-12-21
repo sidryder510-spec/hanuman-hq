@@ -10,3 +10,4 @@ Rendered: media/yugyogi/long-ramnaam-baan-v2-puppet.mp4 (121.2 s, -15.7 LUFS, 10
 
 **9. Independent Reviewer.** 1 Hook 9 · 2 Pacing 9 · 3 Sources 9 · 4 Visuals 9 · 5 Voice 9 (listen check pending re-run) · 6 Cover 9 · 7 Title/description 9 · 8 CTA 9.
 **Score: 9/10.**
+**Re-render after the hook fix (21 Dec, edc9625).** The question's second half "राम नाम से हारा?" now shows at 0.2 s instead of 1.4 s; 121.2 s, -15.7 LUFS; hook and comment frames checked. Still 9/10.
