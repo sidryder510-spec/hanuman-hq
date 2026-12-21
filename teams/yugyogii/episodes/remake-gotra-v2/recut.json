@@ -1,0 +1,63 @@
+{
+ "base": "remake-gotra",
+ "inserts": "inserts-2026-12-21a",
+ "gap_s": 0.45,
+ "why": "Sid 21 Dec: 'Till 26 all new rules apply with learning to be a bit shorten'. Recipe 3(a), 3(b), 3(d) on the 21 Dec evening reel.",
+ "seq": [
+  {
+   "line": 0
+  },
+  {
+   "line": 1
+  },
+  {
+   "line": 2
+  },
+  {
+   "line": 3
+  },
+  {
+   "line": 4
+  },
+  {
+   "line": 5
+  },
+  {
+   "insert": 0
+  },
+  {
+   "line": 6
+  },
+  {
+   "line": 7
+  },
+  {
+   "line": 8
+  },
+  {
+   "line": 9
+  },
+  {
+   "line": 10
+  },
+  {
+   "line": 11,
+   "drop_prefix": true,
+   "text": "गोत्र याद दिलाता है कि हमारी जड़ें, एक ऋषि तक जाती हैं।"
+  },
+  {
+   "insert": 1
+  },
+  {
+   "line": 12,
+   "keep_prefix": true,
+   "text": "आपके घर में क्या मिलाते हैं?"
+  }
+ ],
+ "lines_json": {
+  "title": "शादी से पहले गोत्र क्यों पूछा जाता है?",
+  "max_total_s": 88.0,
+  "lesson_applied": "Re-cut of remake-gotra to the 21 Dec recipe additions: strange fact on screen from frame 0 (गोत्र = एक ऋषि का नाम, rishi medal), mid-story share ask after the brother-sister line, lesson cut to one line (हमारी सीख: label dropped) joined to the share ask, spoken options dropped (shown on screen). Same Charon take; only the two share lines are new."
+ },
+ "tail_s": 1.4
+}

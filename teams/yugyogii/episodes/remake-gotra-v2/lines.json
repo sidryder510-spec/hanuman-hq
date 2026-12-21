@@ -1,0 +1,84 @@
+{
+ "id": "remake-gotra-v2",
+ "title": "शादी से पहले गोत्र क्यों पूछा जाता है?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 88.0,
+ "length_arm": "evening remake test 20-26 Dec (long arm, aim 70-85 s, Facebook Reels cap 90 s; all 7 remakes on the same arm so topic is the only change)",
+ "slot": "2026-12-21T19:30:00+05:30",
+ "remake_of": "Devkinandan Thakur ji 'विवाह से पहले गोत्र जानना क्यों आवश्यक है?' (2,073x its channel median, 1.38M views; scouts 12-16 Dec)",
+ "lesson_applied": "Re-cut of remake-gotra to the 21 Dec recipe additions: strange fact on screen from frame 0 (गोत्र = एक ऋषि का नाम, rishi medal), mid-story share ask after the brother-sister line, lesson cut to one line (हमारी सीख: label dropped) joined to the share ask, spoken options dropped (shown on screen). Same Charon take; only the two share lines are new.",
+ "cover_text": [
+  "गोत्र क्यों पूछते हैं?",
+  "जवाब: एक ऋषि"
+ ],
+ "first_comment_question": "आपके घर में शादी से पहले क्या मिलाया जाता है? 1 सिर्फ़ गोत्र 2 गोत्र और कुंडली 3 कुछ नहीं। नंबर लिखिए 🚩",
+ "sources": "Manusmriti 3.5 (Ganganath Jha translation with Medhatithi, wisdomlib, read 16 Dec 2026): 'asapinda ca ya matur asagotra ca ya pituh, sa prasasta dvijatinam darakarmani' = a bride not sapinda on the mother's side and not of the father's gotra is recommended. Gotra named after rishis (Kashyapa, Bharadvaja, Vasishtha, Gautama, Atri) = tradition, said as मान्यता/परंपरा. Law: Hindu Marriage Disabilities Removal Act 1946 s.2 (text read 16 Dec 2026): a marriage between Hindus of the same gotra or pravara is not invalid; Hindu Marriage Act 1955 s.5 bars sapinda and prohibited-degree marriages, not same gotra (Wikipedia summary of s.5, read 16 Dec). No genetics or science claim. Line 12 is the channel's own lesson. Script approved by Sid 16 Dec 2026 ('Render all 7'); each video still needs his posting OK.",
+ "lines": [
+  {
+   "src": "remake-gotra#0",
+   "text": "शादी से पहले गोत्र क्यों पूछा जाता है?"
+  },
+  {
+   "src": "remake-gotra#1",
+   "text": "इसका जवाब, हज़ारों साल पुराने एक ऋषि के नाम में छिपा है।"
+  },
+  {
+   "src": "remake-gotra#2",
+   "text": "गोत्र का मतलब है: पिता की ओर से आपका वंश, किस ऋषि से चला।"
+  },
+  {
+   "src": "remake-gotra#3",
+   "text": "जैसे कश्यप, भारद्वाज, वसिष्ठ, गौतम, अत्रि।"
+  },
+  {
+   "src": "remake-gotra#4",
+   "text": "मान्यता है कि एक गोत्र के सब लोग, एक ही ऋषि की संतान हैं।"
+  },
+  {
+   "src": "remake-gotra#5",
+   "text": "यानी एक गोत्र वाले लड़का-लड़की, रिश्ते में भाई-बहन माने जाते हैं।"
+  },
+  {
+   "src": "inserts-2026-12-21a#0",
+   "text": "जिसके घर शादी की बात चल रही है, ये उसे ज़रूर भेजिए।"
+  },
+  {
+   "src": "remake-gotra#6",
+   "text": "इसीलिए मनुस्मृति के तीसरे अध्याय में लिखा है:"
+  },
+  {
+   "src": "remake-gotra#7",
+   "text": "विवाह के लिए वो कन्या श्रेष्ठ, जो पिता के गोत्र की न हो, और माता की सपिंड न हो।"
+  },
+  {
+   "src": "remake-gotra#8",
+   "text": "सपिंड यानी माँ की ओर से, नज़दीकी ख़ून का रिश्ता।"
+  },
+  {
+   "src": "remake-gotra#9",
+   "text": "आज भी कई परिवार, पिता के साथ, माँ का गोत्र भी देखते हैं।"
+  },
+  {
+   "src": "remake-gotra#10",
+   "text": "एक बात और: क़ानून में एक गोत्र में विवाह मना नहीं है। ये परंपरा का विषय है।"
+  },
+  {
+   "src": "remake-gotra#11",
+   "text": "गोत्र याद दिलाता है कि हमारी जड़ें, एक ऋषि तक जाती हैं।"
+  },
+  {
+   "src": "inserts-2026-12-21a#1",
+   "text": "ये बात उसे भेजिए, जिसे अपना गोत्र नहीं पता।"
+  },
+  {
+   "src": "remake-gotra#12",
+   "text": "आपके घर में क्या मिलाते हैं?"
+  }
+ ],
+ "recut_of": "remake-gotra"
+}
