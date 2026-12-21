@@ -84,7 +84,8 @@
    "line": 24
   },
   {
-   "line": 27
+   "line": 27,
+   "scene": 24
   }
  ],
  "comp": {
@@ -94,6 +95,6 @@
    "12": "{t: L[12], e: nx(12), pills: [[\"शिव भक्त को भेजिए\", L[12] + 0.2]], cap: [\"Send this to every Shiva devotee \", {k: \"who has not heard it\"}, \".\"]}",
    "23": "{t: L[23], e: nx(23), pills: [[\"ये उसे भेजिए\", L[23] + 0.2]], cap: [\"Send this to someone whose \", {k: \"child cries a lot\"}, \".\"]}"
   },
-  "make": "bubble: {line: 12, text: 'ये उसे भेजिए', y: 400}"
+  "make": "bubble: {line: 12, text: 'ये उसे भेजिए', y: 400}, optionsLine: 24"
  }
 }

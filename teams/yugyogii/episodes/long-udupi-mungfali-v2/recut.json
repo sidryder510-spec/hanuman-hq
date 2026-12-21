@@ -99,7 +99,8 @@
    "line": 24
   },
   {
-   "line": 26
+   "line": 26,
+   "scene": 24
   }
  ],
  "comp": {
@@ -109,7 +110,7 @@
    "19": "{t: L[19], e: nx(19), pills: [[\"ये उसे भेजिए\", L[19] + 0.2]], cap: [\"Send this to someone who \", {k: \"loves to cook and feed others\"}, \".\"]}",
    "25": "{t: L[25], e: nx(25), pills: [[\"ये उसे भेजिए\", L[25] + 0.2]], cap: [\"Send this to someone who \", {k: \"quietly serves everyone\"}, \".\"]}"
   },
-  "make": "bubble: {line: 19, text: 'ये उसे भेजिए', y: 400}",
+  "make": "bubble: {line: 19, text: 'ये उसे भेजिए', y: 400}, optionsLine: 26",
   "replace": [
    [
     "[L[22], ...GOLD], [L[27], ...CTA]]",

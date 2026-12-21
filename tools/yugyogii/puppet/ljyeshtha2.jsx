@@ -434,17 +434,16 @@ const scenes = [
       <g transform="translate(540 760)"><Q t={t} s={0.55} /></g>
     </g>
   ),
-  // 26 जय माँ लक्ष्मी।
+  // 24 आपके घर में सूप बजाने की परंपरा है? कमेंट में लिखिए।
   ({t, k}) => (
     <g>
-      <Aura cx={540} cy={1000} r={520} o={0.9} />
-      <At x={540} s={0.66}><Lakshmi t={t} /></At>
-      <g transform="translate(540 590)"><Halo r={110} t={t} o={0.9} /></g>
+      <g transform="translate(540 1150) scale(1.3)"><Soop t={t} beat={k(0.4, 0.8)} /></g>
+      <g transform="translate(540 760)"><Q t={t} s={0.55} /></g>
     </g>
   ),
 ];
 
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ljyeshtha2', bubble: {line: 18, text: 'ये उसे भेजिए', y: 400}, options: ["हाँ, हर दीपावली", "पहले होती थी", "हमारे यहाँ नहीं"]});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ljyeshtha2', bubble: {line: 18, text: 'ये उसे भेजिए', y: 400}, optionsLine: 24, options: ["हाँ, हर दीपावली", "पहले होती थी", "हमारे यहाँ नहीं"]});
 
 const Thumb = () => (
   <Cover sky={GLOOM} title="लक्ष्मी की बड़ी बहन?" pill="दरिद्रता का रहस्य">

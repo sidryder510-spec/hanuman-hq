@@ -458,17 +458,17 @@ const scenes = [
       <g transform="translate(540 700)"><Q t={t} s={0.6} /></g>
     </g>
   ),
-  // 27 हर हर महादेव।
+  // 24 अब आपकी राय: महादेव जन्मे थे, या स्वयंभू हैं? कमेंट में लिखि
   ({t, k}) => (
     <g>
-      <Aura cx={540} cy={1000} r={520} o={0.9} />
-      <At x={540} s={0.66}><Shiva t={t} arm={0.6} /></At>
-      <g transform="translate(540 595)"><Halo r={110} t={t} o={0.9} /></g>
+      <Aura cx={540} cy={1000} r={420} o={0.6} />
+      <At x={540} s={0.6}><Shiva t={t} folded={1} /></At>
+      <g transform="translate(540 700)"><Q t={t} s={0.6} /></g>
     </g>
   ),
 ];
 
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'lrudra2', bubble: {line: 12, text: 'ये उसे भेजिए', y: 400}, options: ["स्वयंभू हैं", "ब्रह्मा जी से प्रकट हुए", "दोनों कथाएँ सही"]});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'lrudra2', bubble: {line: 12, text: 'ये उसे भेजिए', y: 400}, optionsLine: 24, options: ["स्वयंभू हैं", "ब्रह्मा जी से प्रकट हुए", "दोनों कथाएँ सही"]});
 
 const Thumb = () => (
   <Cover sky={COSMIC} title="रुद्र नाम क्यों?" pill="महादेव के 8 नाम">

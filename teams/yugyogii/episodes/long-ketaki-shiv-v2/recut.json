@@ -90,7 +90,8 @@
    "line": 24
   },
   {
-   "line": 26
+   "line": 26,
+   "scene": 24
   }
  ],
  "comp": {
@@ -100,7 +101,7 @@
    "17": "{t: L[17], e: nx(17), pills: [[\"छोटा झूठ?\", L[17] + 0.2]], cap: [\"Think a small lie is fine? \", {k: \"Send this to them\"}, \".\"]}",
    "24": "{t: L[24], e: nx(24), pills: [[\"ये उसे भेजिए\", L[24] + 0.2]], cap: [\"Send this to someone who \", {k: \"offers flowers to Shiva every Monday\"}, \".\"]}"
   },
-  "make": "bubble: {line: 17, text: 'ये उसे भेजिए', y: 400}"
+  "make": "bubble: {line: 17, text: 'ये उसे भेजिए', y: 400}, optionsLine: 25"
  },
  "split_note": "Base take split one phrase late here (listen check 21 Dec + pause analysis); captions follow the words as spoken."
 }

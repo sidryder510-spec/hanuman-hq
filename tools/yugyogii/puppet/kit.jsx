@@ -425,7 +425,7 @@ export const Branch = ({x1, y1, x2, y2, o = 1}) => <path opacity={o} d={`M${x1} 
 // ---------------------------------------------------------------------------------------------------------------
 // Remake: one reel from a list of per-line scenes. scenes[i] = ({t, k}) => svg, shown while line i is spoken.
 // k(a, b) = 0..1 ease from L[i]+a to L[i]+b (b default: end of line). options = numbered answers shown with the last line.
-export const makeRemake = ({TIMING, BEATS, SKY, scenes, options, bubble, voice}) => {
+export const makeRemake = ({TIMING, BEATS, SKY, scenes, options, optionsLine, bubble, voice}) => {
   const L = TIMING.lines.map((l) => l.start);
   const END = TIMING.lines[TIMING.lines.length - 1].end;
   const DUR = Math.round((END + 1.6) * 10) / 10;
@@ -436,7 +436,8 @@ export const makeRemake = ({TIMING, BEATS, SKY, scenes, options, bubble, voice})
     const sky = skyAt(SKY(L), t);
     const A = (i) => (i === 0 ? (t < L[0] + 0.5 ? 1 : vis(t, L[0], L[1] + 0.2)) : vis(t, L[i], nx(i) + (i + 1 < L.length ? 0.2 : 2)));
     const last = L.length - 1;
-    const optA = ramp(t, L[last] + 0.6, L[last] + 1.0);
+    const oL = optionsLine == null ? last : optionsLine;  // options can come in with the comment question and stay to the end
+    const optA = ramp(t, L[oL] + 0.6, L[oL] + 1.0);
     const camZ = 1 + 0.035 * Math.sin(t * 0.45) + (t > L[last] ? ramp(t, L[last], DUR, 0, 0.05) : 0);
     return (
       <AbsoluteFill style={{background: '#000'}}>

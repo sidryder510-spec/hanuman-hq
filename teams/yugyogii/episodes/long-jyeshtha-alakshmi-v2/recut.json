@@ -84,7 +84,8 @@
    "line": 24
   },
   {
-   "line": 26
+   "line": 26,
+   "scene": 24
   }
  ],
  "comp": {
@@ -94,6 +95,6 @@
    "18": "{t: L[18], e: nx(18), pills: [[\"घर के ग्रुप में भेजिए\", L[18] + 0.2]], cap: [\"Send this story to \", {k: \"your family group now\"}, \".\"]}",
    "23": "{t: L[23], e: nx(23), pills: [[\"ये उसे भेजिए\", L[23] + 0.2]], cap: [\"Send this to someone who \", {k: \"wants peace at home\"}, \".\"]}"
   },
-  "make": "bubble: {line: 18, text: 'ये उसे भेजिए', y: 400}"
+  "make": "bubble: {line: 18, text: 'ये उसे भेजिए', y: 400}, optionsLine: 24"
  }
 }

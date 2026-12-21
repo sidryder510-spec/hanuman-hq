@@ -525,15 +525,15 @@ const scenes = [
       <g transform={`translate(540 1250) scale(1.2)`}><Thali t={t} /></g>
     </g>
   ),
-  // 26 ॐ नमः शिवाय।
+  // 24 आप शिव जी को कौन सा फूल चढ़ाते हैं? कमेंट में लिखिए।
   ({t, k}) => (
     <g>
-      <g transform={`translate(540 ${FLOOR}) scale(1.1)`}><Linga leaves={1} glow={0.9} /></g>
+      <g transform={`translate(540 1250) scale(1.2)`}><Thali t={t} /></g>
     </g>
   ),
 ];
 
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'lketaki2', bubble: {line: 17, text: 'ये उसे भेजिए', y: 400}, options: ["बेलपत्र", "धतूरा", "जल और दूध", "फूल"]});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'lketaki2', bubble: {line: 17, text: 'ये उसे भेजिए', y: 400}, optionsLine: 25, options: ["बेलपत्र", "धतूरा", "जल और दूध", "फूल"]});
 
 const Thumb = () => (
   <Cover sky={FIRE} title="केतकी क्यों नहीं?" pill="शिव पुराण की कथा">

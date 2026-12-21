@@ -436,18 +436,17 @@ const scenes = [
       <g transform="translate(540 720)"><Q t={t} s={0.5} /></g>
     </g>
   ),
-  // 25 जय श्री राम।
+  // 23 आप दिन में कितनी बार राम नाम लेते हैं? कमेंट में लिखिए।
   ({t, k}) => (
     <g>
-      <Aura cx={540} cy={1000} r={520} o={0.9} />
-      <At x={380} s={0.6}><Ram arm={0.5} /></At>
-      <g transform="translate(380 1020)"><Halo r={90} t={t} o={0.85} /></g>
-      <At x={740} s={0.6} flip><Hanuman t={t} folded={1} /></At>
+      <g transform="translate(540 1050) scale(0.9)"><Mala count={Math.floor(36 * k(0, 2))} /></g>
+      <Num y={1100} n={Math.floor(108 * k(0, 2))} s={0.55} />
+      <g transform="translate(540 720)"><Q t={t} s={0.5} /></g>
     </g>
   ),
 ];
 
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'lramnaam2', bubble: {line: 17, text: 'ये उसे भेजिए', y: 400}, options: ["रोज़ 108 बार", "दिन में कुछ बार", "अभी नहीं"]});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'lramnaam2', bubble: {line: 17, text: 'ये उसे भेजिए', y: 400}, optionsLine: 24, options: ["रोज़ 108 बार", "दिन में कुछ बार", "अभी नहीं"]});
 
 const Thumb = () => (
   <Cover sky={STORM} title="राम से बड़ा कौन?" pill="राम नाम की कथा">

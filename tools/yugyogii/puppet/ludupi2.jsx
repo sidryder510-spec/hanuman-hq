@@ -480,17 +480,16 @@ const scenes = [
       <g transform="translate(540 880)"><Q t={t} s={0.55} /></g>
     </g>
   ),
-  // 26 जय श्री कृष्ण।
+  // 24 आपने कभी उडुपी का खाना खाया है? कमेंट में लिखिए।
   ({t, k}) => (
     <g>
-      <Aura cx={540} cy={1000} r={520} o={0.9} />
-      <At x={540} s={0.66}><Krishna arm={0.6} /></At>
-      <g transform="translate(540 590)"><Halo r={110} t={t} o={0.9} /></g>
+      <g transform="translate(540 1240)"><Banana t={t} /></g>
+      <g transform="translate(540 880)"><Q t={t} s={0.55} /></g>
     </g>
   ),
 ];
 
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ludupi2', bubble: {line: 19, text: 'ये उसे भेजिए', y: 400}, options: ["हाँ, उडुपी जाकर", "हाँ, उडुपी होटल में", "अभी नहीं"]});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ludupi2', bubble: {line: 19, text: 'ये उसे भेजिए', y: 400}, optionsLine: 26, options: ["हाँ, उडुपी जाकर", "हाँ, उडुपी होटल में", "अभी नहीं"]});
 
 const Thumb = () => (
   <Cover sky={DUSK} title="18 दिन का भोजन?" pill="उडुपी का रहस्य">

@@ -84,7 +84,8 @@
    "line": 23
   },
   {
-   "line": 25
+   "line": 25,
+   "scene": 23
   }
  ],
  "comp": {
@@ -94,6 +95,6 @@
    "17": "{t: L[17], e: nx(17), pills: [[\"राम नाम वाले को भेजिए\", L[17] + 0.2]], cap: [\"Send this to someone who \", {k: \"chants Ram's name daily\"}, \".\"]}",
    "23": "{t: L[23], e: nx(23), pills: [[\"ये उसे भेजिए\", L[23] + 0.2]], cap: [\"Send this to someone who \", {k: \"trusts Ram's name in hard times\"}, \".\"]}"
   },
-  "make": "bubble: {line: 17, text: 'ये उसे भेजिए', y: 400}"
+  "make": "bubble: {line: 17, text: 'ये उसे भेजिए', y: 400}, optionsLine: 24"
  }
 }
