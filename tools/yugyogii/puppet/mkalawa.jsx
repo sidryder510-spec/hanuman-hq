@@ -494,7 +494,7 @@ const scenes = [
   ),
   // 5 बलि की भक्ति देखकर, विष्णु जी पाताल में,
   ({t, k}) => (
-    <g><g transform="translate(540 1440)"><Gate k={0.2} label="" /></g><At x={720} s={0.58} flip><Vishnu t={t} chakra={0.5} /></At><At x={330} s={0.56}><Bali folded={1} /></At><Lbl y={640} text="पाताल लोक" c="#f5c542" o={k(0.2, 0.7)} /></g>
+    <g><g transform="translate(540 1440)"><Gate k={0.2} label="पाताल" /></g><At x={720} s={0.58} flip><Vishnu t={t} chakra={0.5} /></At><At x={330} s={0.56}><Bali folded={1} /></At></g>
   ),
   // 6 वैकुंठ सूना हो गया, और माता लक्ष्मी अकेल
   ({t, k}) => (
