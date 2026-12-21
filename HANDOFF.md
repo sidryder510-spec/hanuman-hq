@@ -79,6 +79,11 @@ Prompts are private; images are made by Sid.
 
 ## Last sessions
 <!-- Newest first. One entry per session: date/time IST, who (Claude Duet or Claude Code), done, in flight, next, waiting on Sid. -->
+- **21 Dec 2026, ~11:30 IST (Claude Duet thread, audit fixes 5-10):** 5 Instagram-native test reels (episodes ig-*) rendered, Reviewer 9/10,
+  posting packs ready; **waiting on Sid's posting OK** (13:00 IST 3-7 Jan, IG + FB, never YouTube; on yes, meta_queue entries per each
+  PUBLISH_PACK). Sid "Re-cut if needed": if E3 on Sat 2 Jan picks 80-120 s, re-cut the 5 to that length before 3 Jan 13:00 IST (draft the
+  longer scripts by Thu 1 Jan; 2 Jan = voice, render, 9/10, Sid's OK again). If E3 keeps the short length, no change. Plan in
+  teams/yugyogii/drafts/2026-12-21-fixes-5-10/IG_NATIVE_TEST.md.
 - **21 Dec 2026, ~10:55 IST (Claude Duet thread, audit fixes 5-10):** Sid: "Add it to the recipe" = one-line ending for YouTube recipe
   uploads from the 27 Dec slots (growth fix 3 (d) and rubric items 1/8): end on the last story picture, one lesson line under 5 s joined
   to the share ask, about 10 s after the last story beat, no explanation tail. Confirmed on the dog video: the lesson starts at 2:09, where

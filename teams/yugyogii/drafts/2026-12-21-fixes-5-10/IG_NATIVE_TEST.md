@@ -23,6 +23,14 @@ with a long caption. Our Instagram gets the same reel as Facebook and YouTube: 6
 - **Cost:** 5 Charon requests (one per reel, inside the free daily quota), free stills, no spend.
 - Every reel still needs the Reviewer's 9/10 and Sid's posting OK.
 
+## Length depends on the 2 Jan decision (Sid, 21 Dec: "Re-cut if needed")
+The 5 reels run 40-55 s; the family-argument winners run about 1.5-3 min. If the Facebook/Instagram length test (E3, 80-120 s vs
+42-46 s) decided on Sat 2 Jan picks the longer length, the 5 reels are re-cut to that length before the first slot (Sun 3 Jan 13:00
+IST): longer scripts (story paid off more slowly, same sources, same one-line ending), one Charon request each, re-render, the
+Reviewer's 9/10, then Sid's posting OK again. To make that fit in one day, the longer scripts are drafted by Thu 1 Jan, so 2 Jan
+holds only voice (after the ~13:30 IST quota reset if needed), render and review. If E3 keeps the short length, the reels stay as
+they are. Sid's posting OK for the current cuts is still open.
+
 ## Five reels (Sid said "Both", 21 Dec 09:11 IST; episodes `ig-mandir`, `ig-krodh`, `ig-pranam`, `ig-vrat`, `ig-muhurt`)
 1. Sun 3 Jan: "भगवान हर जगह हैं, तो मंदिर क्यों?" son vs mother. Gita 18.61 quoted, 9.26 named.
 2. Mon 4 Jan: "गुस्से में बोल दिया, तो क्या हुआ?" father vs daughter. Gita 2.62-63, the eight steps.
