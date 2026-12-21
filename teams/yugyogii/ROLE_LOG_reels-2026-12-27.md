@@ -80,4 +80,6 @@ words in the closing question ("क्या आप भी ये कड़ा �
   "छिलके क्यों खाए?" inside the centre square. 1 hook 9, 2 pacing 9, 3 shlokas 10, 4 visuals 9, 5 voice 9, 6 cover 9, 7 title/captions 9, 8 CTA 9 (4 numbered options). **9/10.**
 - **morning-puri-ekadashi** (60.3 s after the re-voice): story frames pass (Ekadashi hung upside down, the Puri-belief scroll, Brahma
   gathering the grains, "no rule binds my Mahaprasad", Saphala Ekadashi tomorrow). Sent back: the first frame showed rice only as a
-  few tiny grains. Added a full rice pot in front of the three deities; re-render queued.
+  few tiny grains. Added a full rice pot in front of the three deities; re-rendered (61.4 s): first frame = the rice pot over Jagannath, Balabhadra and Subhadra + "एकादशी पर चावल? / पुरी में हाँ!"; cover "एकादशी पर चावल?" inside the centre square. 1 hook 9, 2 pacing 9, 3 shlokas 10 (temple belief said on line 3), 4 visuals 9, 5 voice 9, 6 cover 9, 7 title/captions 9, 8 CTA 9. **9/10.**
+
+**All 14 at 9/10 on script, video and kit (21 Dec, ~17:55 IST). Waiting on Sid's yes to queue.**
