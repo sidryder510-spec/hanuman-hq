@@ -160,8 +160,8 @@
   "match": "नरक के तीन दरवाज़े",
   "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/main/teams/yugyogii/episodes/remake-narak-dwar/cover.jpg",
   "first_comment": "आपके लिए सबसे मुश्किल कौन-सा है? 1 काम (इच्छा) 2 क्रोध 3 लोभ। नंबर लिखिए 🚩\nरोज़ सुबह और शाम एक नई कथा। एक भी न छूटे, चैनल सब्सक्राइब कीजिए 🔔",
-  "done": false,
-  "note": "remake-narak-dwar: evening remake; Sid approved 17 Dec 08:05 IST (\"Queue all 7\"); YouTube direct upload"
+  "done": true,
+  "note": "remake-narak-dwar: evening remake; Sid approved 17 Dec 08:05 IST (\"Queue all 7\"); YouTube direct upload; closed: replaced by remake-narak-dwar-v2 on YouTube"
  },
  {
   "match": "कुत्ता पालना पाप",
@@ -278,5 +278,12 @@
   "first_comment": "आपके घर में शादी से पहले क्या मिलाया जाता है? 1 सिर्फ़ गोत्र 2 गोत्र और कुंडली 3 कुछ नहीं। नंबर लिखिए 🚩\nरोज़ सुबह और शाम एक नई कथा। एक भी न छूटे, चैनल सब्सक्राइब कीजिए 🔔",
   "done": false,
   "note": "remake-gotra-v2: re-cut of remake-gotra, 2026-12-21T19:30:00+05:30; Sid approved (Sid 21 Dec 12:11 IST: \"Swap it\"); reviewer 9/10; YouTube direct upload"
+ },
+ {
+  "match": "गीता के 3 दरवाज़े",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/main/teams/yugyogii/episodes/remake-narak-dwar/cover.jpg",
+  "first_comment": "आपके लिए सबसे मुश्किल कौन-सा है? 1 काम (इच्छा) 2 क्रोध 3 लोभ। नंबर लिखिए 🚩\nरोज़ सुबह और शाम एक नई कथा। एक भी न छूटे, चैनल सब्सक्राइब कीजिए 🔔",
+  "done": false,
+  "note": "remake-narak-dwar-v2: re-cut of remake-narak-dwar, 2026-12-22T19:30:00+05:30; Sid approved (Sid 21 Dec 13:31 IST: \"Ok\" (swap Atri and Narak)); reviewer 9/10; YouTube direct upload"
  }
 ]
