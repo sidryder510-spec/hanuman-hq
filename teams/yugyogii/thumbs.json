@@ -153,8 +153,8 @@
   "match": "शादी से पहले गोत्र",
   "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/main/teams/yugyogii/episodes/remake-gotra/cover.jpg",
   "first_comment": "आपके घर में शादी से पहले क्या मिलाया जाता है? 1 सिर्फ़ गोत्र 2 गोत्र और कुंडली 3 कुछ नहीं। नंबर लिखिए 🚩\nरोज़ सुबह और शाम एक नई कथा। एक भी न छूटे, चैनल सब्सक्राइब कीजिए 🔔",
-  "done": false,
-  "note": "remake-gotra: evening remake; Sid approved 17 Dec 08:05 IST (\"Queue all 7\"); YouTube direct upload"
+  "done": true,
+  "note": "remake-gotra: evening remake; Sid approved 17 Dec 08:05 IST (\"Queue all 7\"); YouTube direct upload; closed: replaced by remake-gotra-v2 on YouTube"
  },
  {
   "match": "नरक के तीन दरवाज़े",
@@ -271,5 +271,12 @@
   "note": "long-gita-akela-v2: YouTube long cut 2026-12-20T19:30:00+05:30; Sid approved 18 Dec 09:16 IST (\"Yes\" to both reworked cuts: dog tonight 7 PM, Gita 20 Dec 7:30 PM); reviewer 9/10; YouTube direct upload",
   "videoId": "UgcrGmPDTUY",
   "commented": true
+ },
+ {
+  "match": "आपका गोत्र किस ऋषि",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/main/teams/yugyogii/episodes/remake-gotra/cover.jpg",
+  "first_comment": "आपके घर में शादी से पहले क्या मिलाया जाता है? 1 सिर्फ़ गोत्र 2 गोत्र और कुंडली 3 कुछ नहीं। नंबर लिखिए 🚩\nरोज़ सुबह और शाम एक नई कथा। एक भी न छूटे, चैनल सब्सक्राइब कीजिए 🔔",
+  "done": false,
+  "note": "remake-gotra-v2: re-cut of remake-gotra, 2026-12-21T19:30:00+05:30; Sid approved (Sid 21 Dec 12:11 IST: \"Swap it\"); reviewer 9/10; YouTube direct upload"
  }
 ]
