@@ -13,6 +13,7 @@ import base64
 import json
 import os
 import pathlib
+import re
 import sys
 
 import requests
@@ -39,8 +40,9 @@ mid-word, write only what is audible. Answer one line per clip, in order: "<inde
 """
 
 
-def check_lines(ep: str, key: str, model: str) -> str:
-    """One request, one short clip per line: a whole-track check can miss a line split one phrase late."""
+def check_lines(ep: str, key: str, model: str, only=None) -> str:
+    """One request, one short clip per line: a whole-track check can miss a line split one phrase late.
+    only=[i]: send just those clips (a model shown all clips at once can move words between neighbours)."""
     import subprocess
     import tempfile
     d = ROOT / "teams/yugyogii/episodes" / ep
@@ -48,6 +50,8 @@ def check_lines(ep: str, key: str, model: str) -> str:
     parts = [{"text": PROMPT_LINES}]
     with tempfile.TemporaryDirectory() as tmp:
         for x in t["lines"]:
+            if only is not None and x["i"] not in only:
+                continue
             f = f"{tmp}/{x['i']}.wav"
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(d / "audio/voice.wav"), "-ss", str(x["start"]),
                             "-to", str(x["end"]), f], check=True)
@@ -116,7 +120,21 @@ def main(eps):
             if not res.startswith("ERROR"):
                 break
         if not res.startswith("ERROR"):
-            res = compare(ep, res) + "\n\nRaw transcript:\n" + res
+            rep = compare(ep, res)
+            bad = [int(i) for i in re.findall(r"\d+", rep.rsplit("VERDICT:", 1)[1].split("(")[0])] if "CHECK lines" in rep else []
+            if bad and len(bad) <= 10:
+                # confirm each flagged line alone, so a word heard in a neighbouring clip can't be borrowed
+                alone = []
+                for i in bad:
+                    a = check_lines(ep, key, model, only=[i])
+                    alone.append(a if not a.startswith("ERROR") else f"{i}: ")
+                rep2 = compare(ep, "\n".join(alone))
+                keep = [l for l in rep2.splitlines() if re.match(r"(\d+):", l) and int(l.split(":")[0]) in bad]
+                still = [int(l.split(":")[0]) for l in keep if "CHECK" in l]
+                res = (rep + "\n\nFlagged lines heard alone (final):\n" + "\n".join(keep) + "\n" +
+                       ("FINAL: PASS" if not still else f"FINAL: CHECK lines {still}") + "\n\nRaw transcript:\n" + res)
+            else:
+                res = rep + "\n" + ("FINAL: PASS" if not bad else f"FINAL: CHECK lines {bad}") + "\n\nRaw transcript:\n" + res
         (out / f"{ep}.md").write_text(f"# Listen check (blind): {ep} ({model})\n\n{res}\n")
         print(f"== {ep}\n{res[-400:]}")
 
