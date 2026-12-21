@@ -78,3 +78,6 @@ words in the closing question ("क्या आप भी ये कड़ा �
 - **morning-vidur** (58.6 s): first frame = Krishna with banana and peel + "केले फेंके / छिलके खाए!"; Udyoga Parva and "peels = folk
   story" on one scroll, the 56-dish feast refused, Vidura's hut, the wife feeding peels, "no palace feast tasted like this"; cover
   "छिलके क्यों खाए?" inside the centre square. 1 hook 9, 2 pacing 9, 3 shlokas 10, 4 visuals 9, 5 voice 9, 6 cover 9, 7 title/captions 9, 8 CTA 9 (4 numbered options). **9/10.**
+- **morning-puri-ekadashi** (60.3 s after the re-voice): story frames pass (Ekadashi hung upside down, the Puri-belief scroll, Brahma
+  gathering the grains, "no rule binds my Mahaprasad", Saphala Ekadashi tomorrow). Sent back: the first frame showed rice only as a
+  few tiny grains. Added a full rice pot in front of the three deities; re-render queued.
