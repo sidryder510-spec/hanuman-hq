@@ -72,3 +72,9 @@ only Valmiki (no line) and Manas (Mandodari's taunt), not where the line first a
 All 14 pass. Lines flagged only for "YugYogii" heard as "युग योगी" or digits vs words (101वीं, 56) count as pass. Bhairav: the
 split puts "और वो छूटी" at the end of line 0's clip (captions change ~1 s late on line 1); accepted. Puri: the first take said extra
 words in the closing question ("क्या आप भी ये कड़ा व्रत...") — re-voiced (60.3 s), recheck PASS.
+- **morning-ganesh-shani** (64.3 s): story frames pass (Shani with eyes down, the curse, Parvati's "look at my son", the glance, the
+  head gone shown only as an empty cot, Vishnu on Garuda with the elephant head, Gajanan). Cover sent back: Ganesha's ear ran off the
+  right edge. Cover moved and sized inside the frame; re-render queued.
+- **morning-vidur** (58.6 s): first frame = Krishna with banana and peel + "केले फेंके / छिलके खाए!"; Udyoga Parva and "peels = folk
+  story" on one scroll, the 56-dish feast refused, Vidura's hut, the wife feeding peels, "no palace feast tasted like this"; cover
+  "छिलके क्यों खाए?" inside the centre square. 1 hook 9, 2 pacing 9, 3 shlokas 10, 4 visuals 9, 5 voice 9, 6 cover 9, 7 title/captions 9, 8 CTA 9 (4 numbered options). **9/10.**
