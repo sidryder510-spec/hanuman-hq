@@ -1,0 +1,39 @@
+{
+ "id": "inserts-2026-12-21a",
+ "title": "Share-ask inserts for the 21-22 Dec re-cuts",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 40.0,
+ "note": "Not a video. One Charon request voices the new spoken lines for the re-cuts of remake-gotra, morning-atri-tridev and remake-narak-dwar (Sid 21 Dec: 'Till 26 all new rules apply with learning to be a bit shorten'). tools/yugyogii/puppet/recut.py splices them into each episode's existing take.",
+ "sources": "Channel's own share asks, no scripture claim.",
+ "lines": [
+  {
+   "src": "remake-gotra mid share ask, after line 5",
+   "text": "जिसके घर शादी की बात चल रही है, ये उसे ज़रूर भेजिए।"
+  },
+  {
+   "src": "remake-gotra end share ask, after the lesson",
+   "text": "ये बात उसे भेजिए, जिसे अपना गोत्र नहीं पता।"
+  },
+  {
+   "src": "morning-atri-tridev mid share ask, after line 7",
+   "text": "कल जयंती से पहले, ये कथा अपने घर के बड़ों को भेजिए।"
+  },
+  {
+   "src": "morning-atri-tridev end share ask, after the lesson",
+   "text": "ये कथा उसे भेजिए, जो दत्त गुरु को मानता है।"
+  },
+  {
+   "src": "remake-narak-dwar mid share ask, after line 5",
+   "text": "ये बात उसे भेजिए, जिसे ग़ुस्सा जल्दी आता है।"
+  },
+  {
+   "src": "remake-narak-dwar end share ask, after the lesson",
+   "text": "ये श्लोक उसे भेजिए, जिसे आप खोना नहीं चाहते।"
+  }
+ ]
+}
