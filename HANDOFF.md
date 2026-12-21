@@ -79,6 +79,18 @@ Prompts are private; images are made by Sid.
 
 ## Last sessions
 <!-- Newest first. One entry per session: date/time IST, who (Claude Duet or Claude Code), done, in flight, next, waiting on Sid. -->
+- **21 Dec 2026, ~12:30 IST (Claude Duet thread, YouTube queue + re-cuts to 26 Dec):** Sid: "Till 26 all new rules apply with learning to be a bit shorten".
+  New tools: `tools/yugyogii/puppet/recut.py` (re-cut an approved take: drop the "हमारी सीख:" label, keep parts of lines, splice in newly voiced
+  share lines matched in pace and level; spec in `<episode>/recut.json`), `recut_comp.py` (builds the re-cut's comp from the base comp),
+  `tools/yugyogii/asr_check.py` + `yugyogii-asr-check.yml` (blind listen check: each line clip transcribed by the free Gemini text model without
+  the script, compared in code; report `teams/yugyogii/reviews/asr/<id>.md`; trigger = commit `<episode>/asr.txt`), `tools/yugyogii/swap_recut.py`
+  (swap a queued reel for its re-cut, only on Sid's yes). Posting/upload workflows now retry their record push (a lost race re-uploads/re-posts).
+  **Done:** Gotra re-cut (remake-gotra-v2, 9/10, listen check PASS) swapped in for 21 Dec 19:30 on IG, FB and YouTube (Sid 12:11 IST "Swap it");
+  YouTube yKbHis2HaN8 scheduled, old copy TWD7-S1zp3Y private (not deleted; delete needs Sid's yes).
+  **Found:** the Narak original's last captions run one phrase late (take mis-split); its re-cut fixes it.
+  **In flight:** Atri (22 Dec 07:30) and Narak (22 Dec 19:30) re-cuts rendered/rendering, need Sid's swap OK. Next: one Charon request after the
+  13:30 IST reset voices 26 share lines (episodes/inserts-2026-12-21b) for the 23-26 Dec reels and the five long YouTube cuts (proposed YouTube
+  mornings 22 ketaki, 23 rudra, 24 ramnaam, 25 jyeshtha, 26 udupi), then the 20-upload recipe from 27 Dec.
 - **21 Dec 2026, ~11:30 IST (Claude Duet thread, audit fixes 5-10):** 5 Instagram-native test reels (episodes ig-*) rendered, Reviewer 9/10,
   posting packs ready; **waiting on Sid's posting OK** (13:00 IST 3-7 Jan, IG + FB, never YouTube; on yes, meta_queue entries per each
   PUBLISH_PACK). Sid "Re-cut if needed": if E3 on Sat 2 Jan picks 80-120 s, re-cut the 5 to that length before 3 Jan 13:00 IST (draft the
