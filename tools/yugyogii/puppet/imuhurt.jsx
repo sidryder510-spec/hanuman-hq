@@ -103,7 +103,7 @@ const scenes = [
   // 7 two clocks: 2 a.m. and 5 a.m.
   ({t, k}) => (<g><Clock x={290} y={800} r={150} h={2} label="रात 2" o={k(0, 0.6)} /><Clock x={790} y={800} r={150} h={5} label="सुबह 5" o={k(1, 1.6)} /><Tx x={540} y={1180} s={60} c="#ffb4a8" o={k(2, 2.6)}>दो अतियाँ</Tx></g>),
   // 8 the son goes to bed early
-  ({t, k}) => (<g><Clock x={780} y={640} r={120} h={10} label="रात 10" o={k(1.6, 2.2)} /><Bed x={420} y={FLOOR - 20} s={1} /><g transform="translate(420 1150)"><Tick o={k(2.6, 3.2)} /></g></g>),
+  ({t, k}) => (<g><Clock x={780} y={640} r={120} h={10} label="रात 10" o={k(1.6, 2.2)} /><Bed x={420} y={FLOOR - 20} s={1} /><circle cx={235} cy={FLOOR - 225} r={44} fill="#d9a77a" /><path d="M215 1215 q 10 6 20 0 M245 1215 q 10 6 20 0" stroke="#2b1a10" strokeWidth={5} fill="none" /><rect x={268} y={FLOOR - 200} width={392} height={60} rx={24} fill="#2a5aa8" /><Tx x={330} y={1100 - 20 * Math.sin(t * 2)} s={54} c="#bfe6ff" o={k(0.4, 1)}>Z z</Tx><g transform="translate(420 1060)"><Tick o={k(2.6, 3.2)} /></g></g>),
   // 9 CTA
   ({t}) => (<g><Pair A={DAD} B={SON} t={t} gap={270} s={0.66} /><g transform="translate(540 820)"><Q t={t} s={0.8} /></g></g>),
 ];
