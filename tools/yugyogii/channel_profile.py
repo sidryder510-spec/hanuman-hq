@@ -47,8 +47,13 @@ def main():
     body = json.dumps({"id": cur["id"], "brandingSettings": new}).encode()
     urllib.request.urlopen(urllib.request.Request(f"{YT}/channels?part=brandingSettings", data=body, headers=H, method="PUT"), timeout=60)
     after = get()["brandingSettings"]["channel"]
-    ok = after.get("description") == new["channel"]["description"]
+    norm = lambda t: "\n".join(l.rstrip() for l in (t or "").replace("\r\n", "\n").strip().splitlines())
+    ok = norm(after.get("description")) == norm(new["channel"]["description"])
     print("verified" if ok else "WARNING: description read back differs")
+    if not ok:
+        a, b = norm(after.get("description")), norm(new["channel"]["description"])
+        i = next((k for k in range(min(len(a), len(b))) if a[k] != b[k]), min(len(a), len(b)))
+        print("read back", len(a), "chars, sent", len(b), "; first difference at", i, ":", repr(a[max(0, i - 30):i + 60]), "vs", repr(b[max(0, i - 30):i + 60]))
     cfg["done"] = ok
     json.dump(cfg, open(CFG, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     sys.exit(0 if ok else 1)
