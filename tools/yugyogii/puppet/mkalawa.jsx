@@ -206,8 +206,8 @@ const Baby = ({head = 'boy', glow = 0, extra = 0}) => (
     {glow > 0 && <circle cy="-120" r="200" fill="url(#aura)" opacity={glow} />}
     <rect x="-170" y="-60" width="340" height="60" rx="14" fill="#8a5a2a" /><rect x="-150" y="0" width="20" height="60" fill="#6a4a2a" /><rect x="130" y="0" width="20" height="60" fill="#6a4a2a" />
     <ellipse cx="0" cy="-92" rx="110" ry="42" fill="#f4d35e" stroke="#b8860b" strokeWidth="4" />
-    {extra > 0 && <g opacity={extra}><Limb x={-60} y={-110} len={70} w={20} rot={140} color="#e6b98f" /><Limb x={60} y={-110} len={70} w={20} rot={-140} color="#e6b98f" /></g>}
-    {head === 'boy' && <g transform="translate(110 -110) scale(0.62)"><Face r={58} skin="#e6b98f" tilak="#c43c3c" />{extra > 0 && <circle cy="-30" r="8" fill="#2b1a10" opacity={extra} />}</g>}
+    {extra > 0 && <g opacity={extra}><Limb x={40} y={-120} len={90} w={26} rot={150} color="#e6b98f" /><Limb x={150} y={-120} len={90} w={26} rot={-150} color="#e6b98f" /></g>}
+    {head === 'boy' && <g transform="translate(110 -110) scale(0.62)"><Face r={58} skin="#e6b98f" tilak="#c43c3c" />{extra > 0 && <ellipse cy="-32" rx="9" ry="14" fill="#2b1a10" opacity={extra} />}</g>}
     {head === 'ganesh' && <g transform="translate(118 -120) scale(0.42)"><GHead /></g>}
   </g>
 );

@@ -206,8 +206,8 @@ const Baby = ({head = 'boy', glow = 0, extra = 0}) => (
     {glow > 0 && <circle cy="-120" r="200" fill="url(#aura)" opacity={glow} />}
     <rect x="-170" y="-60" width="340" height="60" rx="14" fill="#8a5a2a" /><rect x="-150" y="0" width="20" height="60" fill="#6a4a2a" /><rect x="130" y="0" width="20" height="60" fill="#6a4a2a" />
     <ellipse cx="0" cy="-92" rx="110" ry="42" fill="#f4d35e" stroke="#b8860b" strokeWidth="4" />
-    {extra > 0 && <g opacity={extra}><Limb x={-60} y={-110} len={70} w={20} rot={140} color="#e6b98f" /><Limb x={60} y={-110} len={70} w={20} rot={-140} color="#e6b98f" /></g>}
-    {head === 'boy' && <g transform="translate(110 -110) scale(0.62)"><Face r={58} skin="#e6b98f" tilak="#c43c3c" />{extra > 0 && <circle cy="-30" r="8" fill="#2b1a10" opacity={extra} />}</g>}
+    {extra > 0 && <g opacity={extra}><Limb x={40} y={-120} len={90} w={26} rot={150} color="#e6b98f" /><Limb x={150} y={-120} len={90} w={26} rot={-150} color="#e6b98f" /></g>}
+    {head === 'boy' && <g transform="translate(110 -110) scale(0.62)"><Face r={58} skin="#e6b98f" tilak="#c43c3c" />{extra > 0 && <ellipse cy="-32" rx="9" ry="14" fill="#2b1a10" opacity={extra} />}</g>}
     {head === 'ganesh' && <g transform="translate(118 -120) scale(0.42)"><GHead /></g>}
   </g>
 );
@@ -460,7 +460,7 @@ const SKY = (L) => [[0, ...DUSK], [L[2], ...DAWN], [L[3], ...GLOOM], [L[5], ...G
 const scenes = [
   // 0 एक राजा ने, श्रीकृष्ण को सौ गालियाँ दीं,
   ({t, k}) => (
-    <g><At x={300} s={0.58}><Shishupal extra={0} arm={0.8} angry={1} t={t} /></At><At x={780} s={0.6} flip><Krishna folded={1} /></At><Count x={540} y={640} n={Math.min(100, Math.floor(k(0, 2) * 100))} /></g>
+    <g><At x={300} s={0.58}><Shishupal extra={0} arm={0.8} angry={1} t={t} /></At><At x={780} s={0.6} flip><Krishna folded={1} /></At><Count x={540} y={640} n="100" /></g>
   ),
   // 1 फिर एक सौ एकवीं पर, क्या हुआ?
   ({t, k}) => (
@@ -480,7 +480,7 @@ const scenes = [
   ),
   // 5 कृष्ण ने उसे गोद में लिया, और उसी पल, आँ
   ({t, k}) => (
-    <g><Aura cx={540} cy={1100} r={380} o={k(0.3, 1)} /><At x={540} s={0.62}><Krishna folded={1} /></At><g transform="translate(560 1080) scale(0.6)"><Baby extra={1 - k(0.4, 1.2)} /></g></g>
+    <g><Aura cx={540} cy={1100} r={380} o={k(0.3, 1)} /><At x={540} s={0.62}><Krishna folded={1} /></At><g transform="translate(600 1270) scale(0.7)"><Baby extra={1 - k(0.4, 1.2)} /></g></g>
   ),
   // 6 शिशुपाल की माँ, कृष्ण की बुआ, रो पड़ीं। 
   ({t, k}) => (

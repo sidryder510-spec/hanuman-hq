@@ -56,3 +56,6 @@ version differs; Shanta reel says Valmiki calls her Romapada's daughter before t
 only Valmiki (no line) and Manas (Mandodari's taunt), not where the line first appears. Script and kit: 9/10 each.
 
 ## Reviewer: rendered videos
+- **morning-sampati** (59.2 s, -15.3 LUFS): first frame = Sampati and Jatayu near the sun + "जटायु का भाई / पंख जले!"; every line's picture matches; cover "जटायु का भाई?" inside the centre square. 1 hook 9, 2 pacing 9, 3 shlokas 10, 4 visuals 9, 5 voice 9, 6 cover 9, 7 title/captions 9, 8 CTA 9. **9/10.**
+- **morning-bhairav** (54.8 s, -15.1 LUFS): first render sent back (fire missing on "Kaal Bhairav appears", skull too small and off the hand, cover art small). Re-rendered: skull in hand at frame 0, fire behind Bhairav, cover art 1.3x. 1 hook 9, 2 pacing 9, 3 shlokas 10, 4 visuals 9, 5 voice 9, 6 cover 9, 7 title/captions 9, 8 CTA 9. **9/10.**
+- **evening-ravan-seekh** (69.6 s): first render sent back (lying Ravana read as a stack of beads, half under the floor; a fire on "war is over" looked like a pyre). Redrawn (heads fanned round the fallen king, above the floor, no fire); re-render queued.
