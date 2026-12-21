@@ -11,3 +11,5 @@ Rendered: media/yugyogi/morning-anna-v2-puppet.mp4 (58.7 s, -15.8 LUFS); QA shee
 
 **9. Independent Reviewer.** 1 Hook 9 · 2 Pacing 9 · 3 Source 9 (Taittiriya Upanishad, named) · 4 Visuals 9 · 5 Voice 9 · 6 Cover 9 (unchanged) · 7 Caption 9 · 8 CTA 9.
 **Score: 9/10.**
+
+**Date check, 21 Dec (asked by the 21 Dec huddle).** Margashirsha Purnima and Annapurna Jayanti are Wed 23 Dec 2026 (Drik Panchang, New Delhi: tithi 10:47 AM 23 Dec to 06:57 AM 24 Dec; Navbharat: udaya tithi 23 Dec), not 24 Dec when this reel posts. The original said "आज मार्गशीर्ष पूर्णिमा का स्नान-दान है" with a "पूर्णिमा 24" card. **Fix:** line 2 and its scene dropped from the re-cut (now 50.5 s); on swap the FB caption's "आज मार्गशीर्ष पूर्णिमा है 🚩" opener is removed too. Re-render and review again before asking Sid.
