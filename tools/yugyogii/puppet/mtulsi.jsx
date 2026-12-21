@@ -484,7 +484,7 @@ const scenes = [
   ),
   // 6 देखते देखते, रसोई का सारा अन्न खत्म हो ग
   ({t, k}) => (
-    <g><g transform="translate(540 1200)"><Hut s={1.3} /></g><g transform="translate(320 1380)"><Plate full={0} s={0.7} /></g><g transform="translate(760 1380)"><Plate full={0} s={0.7} /></g><Tag y={720} text="रसोई खाली" bg="#3a3448" o={k(0.2, 0.7)} /></g>
+    <g><g transform={`translate(540 ${FLOOR}) scale(1.5)`} opacity={0.55}><House palace w={300} h={240} c="#e8c48a" /></g>{[300, 440, 640, 780].map((x) => <g key={x} transform={`translate(${x} 1390)`}><Plate full={0} s={0.6} /></g>)}<At x={540} s={0.56}><Hanuman t={t} folded={1} /></At></g>
   ),
   // 7 सीता जी घबरा गईं। अब अतिथि भूखा कैसे उठे
   ({t, k}) => (
