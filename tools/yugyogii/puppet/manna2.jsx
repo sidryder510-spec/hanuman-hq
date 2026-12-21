@@ -213,7 +213,7 @@ const BEATS = (L, DUR) => {
     b(7, [['4. किसी को मना नहीं', 0.4]], ['Four: ', {k: 'turn no one away'}, ' who comes to your home.']),
     b(8, [['ये उसे भेजिए', 0.2]], ['Send this to a home where ', {k: 'no guest leaves hungry'}, '.']),
     b(9, [['भोजन तैयार है', 1.6]], ['So gather plenty, to be able to say: ', {k: 'food is ready'}, '.']),
-    b(10, [['नुक्स नहीं, धन्यवाद', 1.8]], ['Whatever is on the plate is prasad. ', {k: 'Not a complaint, a thank you'}, '.']),
+    b(10, [['नुक्स नहीं, धन्यवाद', 0.2]], ['Whatever is on the plate is prasad. ', {k: 'Not a complaint, a thank you'}, '.']),
     b(11, [['ये उसे भेजिए', 0.2]], ['Send this to someone who ', {k: 'finds fault with food'}, '.']),
     b(12, [['कमेंट कीजिए', 0], ['1 या 2', 1.4]], ['Do you find fault with food? Comment ', {k: '1 or 2'}, '.']),
     b(13, [['जय माँ अन्नपूर्णा', 0], ['फ़ॉलो कीजिए', 0.8]], [{k: 'Jai Maa Annapurna'}, '. Follow for more.']),

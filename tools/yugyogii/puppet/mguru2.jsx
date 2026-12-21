@@ -215,7 +215,7 @@ const BEATS = (L, DUR) => {
     b(8, [['मधुमक्खी से', 0.4], ['हर शास्त्र से सार', 2.6]], ['From the bee: like it takes nectar from every flower, ', {k: 'take the essence of every scripture'}, '.']),
     b(9, [['पिंगला', 0.6], ['आधी रात तक आस', 2.2]], ['And a woman named Pingala ', {k: 'waited up till midnight'}, ', hoping someone would come.']),
     b(10, [['इच्छा = सबसे बड़ा दुख', 0.6], ['आस छोड़ी, नींद आई', 3.4]], ['Then she saw: desire is the greatest sorrow. ', {k: 'She let go, and slept in peace'}, '.']),
-    b(11, [['गुरु हर जगह', 1.6]], ['Our lesson: ', {k: 'a guru is everywhere'}, '; you only need eyes that learn.']),
+    b(11, [['गुरु हर जगह', 0.2]], [{k: 'A guru is everywhere'}, '; you only need eyes that learn.']),
     b(12, [['गुरु को भेजिए', 0.2]], ['On Datta Jayanti, ', {k: 'send this to your guru'}, '.']),
     b(13, [['कमेंट कीजिए', 0], ['1 या 2', 1.4]], ['Who is your biggest guru? Comment ', {k: '1 or 2'}, '.']),
     b(14, [['श्री गुरुदेव दत्त', 0], ['फ़ॉलो कीजिए', 0.8]], [{k: 'Shri Gurudev Datta'}, '. Follow for more.']),

@@ -59,7 +59,8 @@
   "new": "mguru2",
   "beats": {
    "7": "b(7, [['ये उसे भेजिए', 0.2]], ['Send this to someone who says ', {k: 'no one ever taught them'}, '.'])",
-   "12": "b(12, [['गुरु को भेजिए', 0.2]], ['On Datta Jayanti, ', {k: 'send this to your guru'}, '.'])"
+   "12": "b(12, [['गुरु को भेजिए', 0.2]], ['On Datta Jayanti, ', {k: 'send this to your guru'}, '.'])",
+   "11": "b(11, [['गुरु हर जगह', 0.2]], [{k: 'A guru is everywhere'}, '; you only need eyes that learn.'])"
   },
   "make": "bubble: {line: 7, text: 'ये उसे भेजिए', y: 400}"
  }

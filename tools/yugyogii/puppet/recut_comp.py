@@ -62,7 +62,12 @@ def main(ep):
     for n, s in enumerate(seq):  # a lesson whose "हमारी सीख:" label was cut loses its label pill and "Our lesson:" too
         if (s.get("drop_prefix") or s.get("no_label")) and n in beats and str(n) not in c.get("beats", {}):
             b = re.sub(r"""\[(['"])हमारी सीख\1, [^\[\]]*(?:\[\d+\][^\[\]]*)?\], ?""", "", beats[n])
-            beats[n] = re.sub(r"Our lesson: (\w)", lambda m: m.group(1).upper(), b)
+            b = re.sub(r"Our lesson: (\w)", lambda m: m.group(1).upper(), b)
+            b = re.sub(r"""(['"])Our lesson: \1, ?""", "", b)  # 'Our lesson: ', {k: ...}
+            # the spoken label is gone, so the lesson's first pill comes in at once (short pill offsets only)
+            b = re.sub(r"""(\[\[(['"])[^'"]+\2, )\d+(?:\.\d+)?\]""", r"\g<1>0.2]", b, count=1)
+            b = re.sub(r"""(pills: \[\[(['"])[^'"]+\2, L\[\d+\] \+ )\d+(?:\.\d+)?\]""", r"\g<1>0.2]", b, count=1)
+            beats[n] = b
     for k, v in c.get("beats", {}).items():
         beats[int(k)] = "    " + v.strip().rstrip(",")
     missing = [n for n in range(n_new) if n not in beats]

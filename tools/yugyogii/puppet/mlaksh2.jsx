@@ -214,7 +214,7 @@ const BEATS = (L, DUR) => {
     b(8, [['यहाँ नहीं', 0.4], ['आलस, एहसान भूलना', 1.6], ['कड़वी बोली', 3]], ['I do not live with ', {k: 'shirkers, the ungrateful, the harsh-spoken'}, ',']),
     b(9, [['बड़ों का अपमान', 0.4], ['हर समय क्रोध', 1.8]], ['those who insult elders, or ', {k: 'are always angry'}, '.']),
     b(10, [['झगड़ा, गंदगी', 0.6], ['बहुत नींद', 2.6]], ['Nor in a home of ', {k: 'quarrels, dirt and too much sleep'}, '.']),
-    b(11, [['टिकती हैं आदतों से', 1.8]], ['Lakshmi comes with worship, but ', {k: 'stays because of habits'}, '.']),
+    b(11, [['टिकती हैं आदतों से', 0.2]], ['Lakshmi comes with worship, but ', {k: 'stays because of habits'}, '.']),
     b(12, [['ये उसे भेजिए', 0.2]], ['Send this to someone who ', {k: 'worships Lakshmi every Friday'}, '.']),
     b(13, [['कमेंट कीजिए', 0], ['1 या 2', 1.4]], ['Which matters most? Comment ', {k: '1 or 2'}, '.']),
     b(14, [['ॐ महालक्ष्म्यै नमः', 0], ['फ़ॉलो कीजिए', 0.8]], [{k: 'Om Mahalakshmyai Namah'}, '. Follow for more.']),

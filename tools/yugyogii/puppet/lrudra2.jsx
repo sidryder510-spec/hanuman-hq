@@ -233,7 +233,7 @@ const BEATS = (L, DUR) => {
     {t: L[19], e: nx(19), pills: [["पत्नी और पुत्र", L[19] + 0.2]], cap: ["Each form was also given ", {k: "a wife and a son"}, "."]},
     {t: L[20], e: nx(20), pills: [["अष्टमूर्ति", L[20] + 0.2]], cap: ["So Mahadev is called ", {k: "Ashtamurti"}, ", living in all creation in eight forms."]},
     {t: L[21], e: nx(21), pills: [["सब में शिव", L[21] + 0.2]], cap: ["Water, earth, fire, air, sky, sun, moon, yajna: ", {k: "nowhere without Shiva"}, "."]},
-    {t: L[22], e: nx(22), pills: [["पहले सुनिए", L[22] + 1.8]], cap: ["Behind every tear is a need. ", {k: "Listen first"}, ", then explain."]},
+    {t: L[22], e: nx(22), pills: [["पहले सुनिए", L[22] + 0.2]], cap: ["Behind every tear is a need. ", {k: "Listen first"}, ", then explain."]},
     {t: L[23], e: nx(23), pills: [["ये उसे भेजिए", L[23] + 0.2]], cap: ["Send this to someone whose ", {k: "child cries a lot"}, "."]},
     {t: L[24], e: nx(24), pills: [["आपकी राय", L[24] + 0.2], ["कमेंट कीजिए", L[24] + 1.8]], cap: ["Your view: was Mahadev born, or ", {k: "self-born"}, "? Comment below."]},
     {t: L[25], e: nx(25), pills: [["हर हर महादेव", L[25] + 0.2], ["सब्सक्राइब कीजिए", L[25] + 1.8]], cap: [{k: "Har Har Mahadev"}, "."]},

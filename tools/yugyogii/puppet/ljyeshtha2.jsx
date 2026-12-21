@@ -217,7 +217,7 @@ const BEATS = (L, DUR) => {
     {t: L[19], e: nx(19), pills: [["पद्म पुराण", L[19] + 0.2]], cap: ["The ", {k: "Padma Purana"}, " says the same: homes of quarrels and harsh speech."]},
     {t: L[20], e: nx(20), pills: [["स्त्रियों का अर्पण", L[20] + 0.2]], cap: ["The Linga Purana adds: pleased by ", {k: "women's offerings"}, ", she keeps away."]},
     {t: L[21], e: nx(21), pills: [["सूप बजाना", L[21] + 0.2], ["लोक परंपरा", L[21] + 1.8]], cap: ["So on Diwali morning, women in many homes ", {k: "beat the soop"}, ". A folk custom."]},
-    {t: L[22], e: nx(22), pills: [["शांति से जाती है", L[22] + 1.8]], cap: ["Poverty comes with quarrels and ", {k: "leaves with peace"}, "."]},
+    {t: L[22], e: nx(22), pills: [["शांति से जाती है", L[22] + 0.2]], cap: ["Poverty comes with quarrels and ", {k: "leaves with peace"}, "."]},
     {t: L[23], e: nx(23), pills: [["ये उसे भेजिए", L[23] + 0.2]], cap: ["Send this to someone who ", {k: "wants peace at home"}, "."]},
     {t: L[24], e: nx(24), pills: [["कमेंट कीजिए", L[24] + 0.2], ["सूप बजाते हैं?", L[24] + 1.8]], cap: ["Does your home ", {k: "beat the soop"}, "? Comment."]},
     {t: L[25], e: nx(25), pills: [["जय माँ लक्ष्मी", L[25] + 0.2], ["सब्सक्राइब कीजिए", L[25] + 1.8]], cap: [{k: "Jai Maa Lakshmi"}, "."]},

@@ -25,7 +25,7 @@ const BEATS = (L, DUR) => {
     b(9, [['विष्णु पुराण', 0.4], ['मनु कई हुए', 2.6]], ['The Vishnu Purana adds: there was ', {k: 'not one Manu, but many'}, '.']),
     b(10, [['आज: 7वें मनु', 1.6], ['वैवस्वत मनु', 3.4]], ['Svayambhuva was the first. Our age belongs to the ', {k: 'seventh, Vaivasvata Manu'}, '.']),
     b(11, [['सूर्य के पुत्र', 0.4], ['गीता 4.1', 2.6]], ['Vaivasvata means son of the Sun: the Manu who ', {k: 'received the Gita from Surya'}, '.']),
-    b(12, [['सबका मूल एक', 2.2]], ['Look down on no one. ', {k: 'We all share one root'}, '.']),
+    b(12, [['सबका मूल एक', 0.2]], ['Look down on no one. ', {k: 'We all share one root'}, '.']),
     b(13, [['ये उसे भेजिए', 0.2]], ['Send this to someone who ', {k: 'divides people'}, '.']),
     b(14, [['कमेंट कीजिए', 0], ['फ़ॉलो कीजिए', 0.8]], ['Did you know this? Comment ', {k: '1 or 2'}, '.']),
   ];
