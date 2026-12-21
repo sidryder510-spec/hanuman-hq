@@ -1,0 +1,32 @@
+name: YugYogii YouTube channel description (one-off, on Sid's yes)
+
+# Sid, 21 Dec 2026: "Both" (audit fix 7). Changes only the channel description and keywords listed in
+# teams/yugyogii/channel_profile.json, once; does nothing when that file says done.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["teams/yugyogii/channel_profile.json", "tools/yugyogii/channel_profile.py"]
+
+permissions:
+  contents: write
+
+concurrency: {group: yugyogii-channel-profile, cancel-in-progress: false}
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u tools/yugyogii/test_channel_profile.py
+      - run: python -u tools/yugyogii/channel_profile.py
+        env:
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          YT_WRITE_TOKEN_YUGYOGII: ${{ secrets.YT_WRITE_TOKEN_YUGYOGII }}
+      - name: Record done
+        run: |
+          git diff --quiet teams/yugyogii/channel_profile.json && exit 0
+          git config user.name hanuman && git config user.email hanuman@users.noreply.github.com
+          git commit -am "yugyogii: channel description and keywords set" && git pull -q --rebase && git push
