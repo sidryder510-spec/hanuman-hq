@@ -79,6 +79,9 @@ Prompts are private; images are made by Sid.
 
 ## Last sessions
 <!-- Newest first. One entry per session: date/time IST, who (Claude Duet or Claude Code), done, in flight, next, waiting on Sid. -->
+- **21 Dec 2026, ~20:15 IST (Claude Duet thread, YouTube queue):** Rudra long cut uploaded private (cnp6D4tPgSI, public 23 Dec 19:30). All five long cuts
+  at 9/10 (Rudra, Ketaki, Ram naam, Udupi, Jyeshtha spare). Recipe uploads at 9/10 with yt.json: yt-sampati (27 AM), yt-ravan-seekh (27 PM), yt-bhairav
+  (28 AM); yt-shishupal/tulsi/shanta need voice after the 22 Dec Charon reset, then render. Nothing new queued. **Waiting on Sid:** Ketaki for YT 24 Dec.
 - **21 Dec 2026, ~18:45 IST (Claude Duet thread, YouTube queue to 26 Dec):** All 24-26 Dec IG/FB re-cuts at 9/10: Anna (24 AM), Lakshmi (25 AM),
   Manav (25 PM), Sankashti (26 AM), Sabarimala (26 PM); not swapped yet (Sid's yes needed). **Anna date fix:** Margashirsha Purnima / Annapurna
   Jayanti are 23 Dec 2026 (Drik Panchang), but the queued original (24 Dec 07:30) says "आज मार्गशीर्ष पूर्णिमा" with a "पूर्णिमा 24" card, and its
