@@ -37,7 +37,7 @@ const KR = ({x = 540, s = 0.85, t, o = 1}) => (
 const Diya = ({x, y, s = 0.32, t}) => <g transform={`translate(${x} ${y})`}><Agni t={t} s={s} /></g>;
 const Drop = ({x, y, s = 1}) => <path transform={`translate(${x} ${y}) scale(${s})`} d="M0 -70 C 30 -30 46 0 46 22 A 46 46 0 0 1 -46 22 C -46 0 -30 -30 0 -70Z" fill="#5aa8e0" stroke="#2a5a8a" strokeWidth="5" />;
 const BookL = ({x = 540, y = 860, s = 1.4, label, o = 1, t}) => (
-  <g opacity={o}><g transform={`translate(${x} ${y}) scale(${s})`}><Book glow={1} /></g>{label && <Tx x={x} y={y + 150 * s / 1.4} s={60} c="#f5c542">{label}</Tx>}</g>
+  <g opacity={o}><g transform={`translate(${x} ${y}) scale(${s})`}><Book glow={1} /></g>{label && <Tx x={x} y={y + 210 * s / 1.4} s={60} c="#f5c542">{label}</Tx>}</g>
 );
 const DAWN = ['#3a2a5a', '#c0708a', '#f6c89a'];
 const DAY = ['#2f5a7a', '#6a9ac0', '#d8e8c8'];

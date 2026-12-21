@@ -37,7 +37,7 @@ const KR = ({x = 540, s = 0.85, t, o = 1}) => (
 const Diya = ({x, y, s = 0.32, t}) => <g transform={`translate(${x} ${y})`}><Agni t={t} s={s} /></g>;
 const Drop = ({x, y, s = 1}) => <path transform={`translate(${x} ${y}) scale(${s})`} d="M0 -70 C 30 -30 46 0 46 22 A 46 46 0 0 1 -46 22 C -46 0 -30 -30 0 -70Z" fill="#5aa8e0" stroke="#2a5a8a" strokeWidth="5" />;
 const BookL = ({x = 540, y = 860, s = 1.4, label, o = 1, t}) => (
-  <g opacity={o}><g transform={`translate(${x} ${y}) scale(${s})`}><Book glow={1} /></g>{label && <Tx x={x} y={y + 150 * s / 1.4} s={60} c="#f5c542">{label}</Tx>}</g>
+  <g opacity={o}><g transform={`translate(${x} ${y}) scale(${s})`}><Book glow={1} /></g>{label && <Tx x={x} y={y + 210 * s / 1.4} s={60} c="#f5c542">{label}</Tx>}</g>
 );
 const DAWN = ['#3a2a5a', '#c0708a', '#f6c89a'];
 const DAY = ['#2f5a7a', '#6a9ac0', '#d8e8c8'];
@@ -80,7 +80,7 @@ const scenes = [
   // 3 the four, opened
   ({t, k}) => (<g>{FOUR.map(([w, c], i) => <g key={w} transform={`translate(${210 + i * 220} 820)`} opacity={k(0.6 + i * 0.5, 1.1 + i * 0.5)}><rect x={-90} y={-90} width={180} height={180} rx={24} fill={c} stroke="#fff7e6" strokeWidth={6} /><Tx x={0} y={22} s={56}>{w}</Tx></g>)}</g>),
   // 4 grandma right: the son bows
-  ({t, k}) => (<g><At x={700} s={0.8} flip><NANI t={t} arm={0.6} /></At><g transform={`translate(380 ${FLOOR}) scale(0.78) rotate(${-28 * k(0.2, 1.2)} 0 -300)`}><Shadow><SON t={t} folded={1} /></Shadow></g><g transform="translate(700 700)"><Tick o={k(1, 1.6)} /></g></g>),
+  ({t, k}) => (<g><At x={700} s={0.8} flip><NANI t={t} arm={0.6} /></At><g transform={`translate(380 ${FLOOR}) scale(0.78) rotate(${14 * k(0.2, 1.2)})`}><Shadow><SON t={t} folded={1} /></Shadow></g><g transform="translate(700 700)"><Tick o={k(1, 1.6)} /></g></g>),
   // 5 the word abhivadana
   ({t, k}) => (<g><g transform="translate(540 820)" opacity={k(0, 0.8)}><rect x={-330} y={-110} width={660} height={190} rx={30} fill="#fff7e6" stroke="#c9a24a" strokeWidth={8} /><text x={0} y={20} textAnchor="middle" fontFamily="Poppins" fontWeight="800" fontSize={96} fill="#7a1d12">अभिवादन</text></g><Tx x={540} y={1060} s={54} o={k(1, 1.8)}>= आदर से प्रणाम</Tx></g>),
   // 6 the word seva: feet touched, ears closed
