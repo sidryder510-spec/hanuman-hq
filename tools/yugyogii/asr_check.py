@@ -4,8 +4,9 @@
     python tools/yugyogii/asr_check.py <episode-id> [...]
 
 Sends each episode's audio/voice.wav with its expected lines (timing.json) to a Gemini Flash model and writes
-teams/yugyogii/reviews/asr/<episode-id>.md: what is actually heard per line, and any line whose words are cut,
-missing or extra. Used by the Independent Reviewer on re-cuts (recut.py), because a cut in the wrong place can
+teams/yugyogii/reviews/asr/<episode-id>.md: each line is cut out on its own and checked (what is heard, and any
+line whose words are cut, missing or extra). A whole-track check passed the Narak original whose last lines were split
+one phrase late (21 Dec), so the per-line check is the default. Used by the Independent Reviewer on re-cuts (recut.py), because a cut in the wrong place can
 drop a word that the waveform alone doesn't show. Reads only; posts nothing.
 """
 import base64
@@ -30,6 +31,36 @@ Answer in plain text, two parts:
    say exactly what differs: a word cut off at the start or end, a missing word, an extra word, a word from another line,
    or a click/jump in the audio. End with one line "VERDICT: PASS" if every line is OK, else "VERDICT: FIX lines ...".
 """
+
+
+PROMPT_LINES = """Each audio clip below is ONE line cut from a Hindi narration, followed by the text it should contain.
+Listen to each clip on its own. For every clip write one line:
+<index>: HEARD "<the exact words in that clip, Devanagari>" -> OK, or what differs (words cut at the start or end,
+missing words, extra words that belong to another line, a click or jump).
+End with "VERDICT: PASS" if every clip is OK, else "VERDICT: FIX clips ...".
+"""
+
+
+def check_lines(ep: str, key: str, model: str) -> str:
+    """One request, one short clip per line: a whole-track check can miss a line split one phrase late."""
+    import subprocess
+    import tempfile
+    d = ROOT / "teams/yugyogii/episodes" / ep
+    t = json.loads((d / "audio/timing.json").read_text())
+    parts = [{"text": PROMPT_LINES}]
+    with tempfile.TemporaryDirectory() as tmp:
+        for x in t["lines"]:
+            f = f"{tmp}/{x['i']}.wav"
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(d / "audio/voice.wav"), "-ss", str(x["start"]),
+                            "-to", str(x["end"]), f], check=True)
+            parts += [{"text": f"Clip {x['i']} should say: {x['text']}"},
+                      {"inline_data": {"mime_type": "audio/wav", "data": base64.b64encode(open(f, "rb").read()).decode()}}]
+    body = {"contents": [{"parts": parts}], "generationConfig": {"temperature": 0.1}}
+    r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                      headers={"x-goog-api-key": key}, json=body, timeout=300).json()
+    if "error" in r:
+        return f"ERROR {model}: {r['error'].get('message', '')[:300]}"
+    return "\n".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"]).strip()
 
 
 def check(ep: str, key: str, model: str) -> str:
@@ -65,7 +96,7 @@ def main(eps):
     for ep in eps:
         assert ep.replace("-", "").isalnum(), ep
         for model in cands:  # a busy model answers "high demand": try the next one
-            res = check(ep, key, model)
+            res = check_lines(ep, key, model)
             if not res.startswith("ERROR"):
                 break
         (out / f"{ep}.md").write_text(f"# Listen check: {ep} ({model})\n\n{res}\n")
