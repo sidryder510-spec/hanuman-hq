@@ -430,7 +430,7 @@ const BEATS = (L, DUR) => {
   const P = (i, a, b) => [[a, L[i] + 0.2]].concat(b ? [[b, L[i] + 1.8]] : []);
   const B = (i, pills, cap) => ({t: i ? L[i] : -0.3, e: nx(i), pills, cap});
   return [
-    B(0, [["जटायु का भाई", -0.5], ["सूरज ने जलाए पंख!", 1.2]], [{k: "Jatayu’s elder brother"}, ": the sun burned his wings."]),
+    B(0, [["जटायु का भाई", -0.5], ["सूरज ने जलाए पंख!", 0.3]], [{k: "Jatayu’s elder brother"}, ": the sun burned his wings."]),
     B(1, P(1, "बिना पंख", "सीता का पता"), ["And without wings, ", {k: "he found Sita"}, "."]),
     B(2, P(2, "वाल्मीकि रामायण", "किष्किंधा कांड"), ["This is in the ", {k: "Valmiki Ramayana"}, ", Kishkindha Kanda."]),
     B(3, P(3, "संपाती बड़े", "जटायु छोटे"), [{k: "Sampati and Jatayu"}, ": two vulture brothers. Sampati was the elder."]),

@@ -430,7 +430,7 @@ const BEATS = (L, DUR) => {
   const P = (i, a, b, bt = 1.8) => [[a, L[i] + 0.2]].concat(b ? [[b, L[i] + bt]] : []);
   const B = (i, pills, cap) => ({t: i ? L[i] : -0.3, e: nx(i), pills, cap});
   return [
-    B(0, [["भैरव के हाथ में", -0.5], ["खोपड़ी चिपकी!", 1.0]], ["A skull ", {k: "stuck to Kaal Bhairav’s hand"}, "."]),
+    B(0, [["भैरव के हाथ में", -0.5], ["खोपड़ी चिपकी!", 0.3]], ["A skull ", {k: "stuck to Kaal Bhairav’s hand"}, "."]),
     B(1, P(1, "छूटी सिर्फ़ काशी में"), ["It came off ", {k: "only in Kashi"}, ". Why?"]),
     B(2, P(2, "शिव पुराण", "शतरुद्र संहिता", 1.4), ["This is in the ", {k: "Shiva Purana"}, ", Shatarudra Samhita."]),
     B(3, P(3, "ब्रह्मा के 5 सिर"), ["Back then Brahma had ", {k: "five heads, not four"}, "."]),

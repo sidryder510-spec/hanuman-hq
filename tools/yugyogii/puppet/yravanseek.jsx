@@ -430,7 +430,7 @@ const BEATS = (L, DUR) => {
   const P = (i, a, b, bt = 1.8) => [[a, L[i] + 0.2]].concat(b ? [[b, L[i] + bt]] : []);
   const B = (i, pills, cap) => ({t: i ? L[i] : -0.3, e: nx(i), pills, cap});
   return [
-    B(0, [["मरते रावण की", -0.5], ["3 सीख!", 1.0]], ["Dying, ", {k: "Ravana taught Lakshmana three things"}, "."]),
+    B(0, [["मरते रावण की", -0.5], ["3 सीख!", 0.3]], ["Dying, ", {k: "Ravana taught Lakshmana three things"}, "."]),
     B(1, P(1, "पहले चुप क्यों?"), ["But first, ", {k: "why was he silent?"}]),
     B(2, P(2, "लोक कथा", "वाल्मीकि में नहीं"), ["A folk tale: ", {k: "not in the Valmiki Ramayana"}, "."]),
     B(3, P(3, "युद्ध खत्म", "श्रीराम का बाण"), ["The war of Lanka was over; ", {k: "Shri Ram’s arrow had struck Ravana"}, "."]),

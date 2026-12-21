@@ -430,7 +430,7 @@ const BEATS = (L, DUR) => {
   const P = (i, a, b, bt = 1.8) => [[a, L[i] + 0.2]].concat(b ? [[b, L[i] + bt]] : []);
   const B = (i, pills, cap) => ({t: i ? L[i] : -0.3, e: nx(i), pills, cap});
   return [
-    B(0, [["राम की बड़ी बहन!", -0.5], ["शांता", 1.6]], ["Shri Ram had an elder sister: ", {k: "Shanta"}, "."]),
+    B(0, [["राम की बड़ी बहन!", -0.5], ["शांता", 0.3]], ["Shri Ram had an elder sister: ", {k: "Shanta"}, "."]),
     B(1, P(1, "दिखती क्यों नहीं?"), ["So why don’t we ", {k: "see her in the Ramayana story"}, "?"]),
     B(2, P(2, "वाल्मीकि: बाल कांड", "रोमपाद की बेटी", 2.6), ["In Valmiki’s Bala Kanda, Shanta is ", {k: "King Romapada’s daughter"}, "."]),
     B(3, P(3, "बाद की मान्यता", "दशरथ की बेटी", 2.8), ["Later tradition holds she was ", {k: "Dasharatha’s daughter, given in adoption"}, "."]),

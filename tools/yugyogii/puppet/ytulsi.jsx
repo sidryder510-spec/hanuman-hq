@@ -430,7 +430,7 @@ const BEATS = (L, DUR) => {
   const P = (i, a, b, bt = 1.8) => [[a, L[i] + 0.2]].concat(b ? [[b, L[i] + bt]] : []);
   const B = (i, pills, cap) => ({t: i ? L[i] : -0.3, e: nx(i), pills, cap});
   return [
-    B(0, [["पूरी रसोई खाई", -0.5], ["भूख नहीं मिटी!", 1.2]], ["Hanuman ate the whole kitchen, ", {k: "and was still hungry"}, "."]),
+    B(0, [["पूरी रसोई खाई", -0.5], ["भूख नहीं मिटी!", 0.3]], ["Hanuman ate the whole kitchen, ", {k: "and was still hungry"}, "."]),
     B(1, P(1, "एक तुलसी पत्ता?"), ["Then what did ", {k: "one tulsi leaf"}, " do?"]),
     B(2, P(2, "लोक कथा", "ग्रंथ का कथन नहीं", 1.4), ["A folk tale, ", {k: "not a scripture’s word"}, "."]),
     B(3, P(3, "अयोध्या वापसी"), ["After Lanka, ", {k: "Shri Ram and Sita returned to Ayodhya"}, "."]),

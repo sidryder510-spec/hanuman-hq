@@ -445,7 +445,7 @@ const BEATS = (L, DUR) => {
   const P = (i, a, b, bt = 1.8) => [[a, L[i] + 0.2]].concat(b ? [[b, L[i] + bt]] : []);
   const B = (i, pills, cap) => ({t: i ? L[i] : -0.3, e: nx(i), pills, cap});
   return [
-    B(0, [["100 गालियाँ", -0.5], ["कृष्ण चुप!", 1.4]], ["A king insulted Shri Krishna ", {k: "a hundred times"}, ", and Krishna stayed silent."]),
+    B(0, [["100 गालियाँ", -0.5], ["कृष्ण चुप!", 0.3]], ["A king insulted Shri Krishna ", {k: "a hundred times"}, ", and Krishna stayed silent."]),
     B(1, P(1, "फिर 101वीं?"), ["Then, ", {k: "at the 101st"}, "?"]),
     B(2, P(2, "महाभारत", "सभा पर्व", 1.4), ["This is in the ", {k: "Mahabharata"}, ", Sabha Parva."]),
     B(3, P(3, "चेदि देश", "शिशुपाल"), ["In the king of Chedi’s home a strange child was born: ", {k: "Shishupala"}, "."]),
