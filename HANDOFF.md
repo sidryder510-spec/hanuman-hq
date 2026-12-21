@@ -79,6 +79,15 @@ Prompts are private; images are made by Sid.
 
 ## Last sessions
 <!-- Newest first. One entry per session: date/time IST, who (Claude Duet or Claude Code), done, in flight, next, waiting on Sid. -->
+- **21 Dec 2026, ~17:45 IST (Claude Duet thread, 14 reels for 27 Dec-2 Jan):** Sid "Build the 14 reels". **Done:** 14 FB+IG reels on the
+  21 Dec recipe (strange fact as picture + words in the first 2 s, mid-story share ask, one-line lesson joined to the share ask),
+  two a day 07:30 / 19:30 IST, Sun 27 Dec to Sat 2 Jan; puppet style, Gemini Charon; each scored 9/10 by the reviewer
+  (teams/yugyogii/ROLE_LOG_reels-2026-12-27.md); blind listen check all pass; packs in each episode's PUBLISH_PACK.md (no
+  yt_description, so they stay off YouTube). Kit: Royal got an opt-in `lift` pose (raised arm, default off). Voice workflow push now
+  retries (a lost race had dropped 3 takes); listen check now tries the next model on a timeout instead of stopping the batch.
+  **Waiting on Sid:** one yes to queue all 14 in meta_queue.json (entries ready in the packs). Note: the 5 Panchmukhi follow-up reels
+  proposed for FB/IG 27-31 Dec in another task would double those slots if he approves both. Renders share the one puppet render
+  line with the YouTube-queue thread (media branch is force-pushed, so renders must stay one at a time).
 - **21 Dec 2026, ~16:20 IST (Claude Duet thread, YouTube queue to 26 Dec):** Sid "Yes swap": Guru + Kutta (23 Dec, IG+FB) and Dwarka (24 Dec, all three)
   re-cuts are in their slots. Sid "Yes": Rudra long cut (2:10) queued for YouTube 23 Dec 19:30 IST (`yt_queue` long-rudra-naam-v2, uploads on the
   cron once inside 48 h). **Old parked YouTube copies of Gotra and Narak:** the swaps had parked them with a 2027 date (the API can't clear
