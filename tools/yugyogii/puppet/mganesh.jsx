@@ -535,7 +535,7 @@ const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'mganesh', o
 
 const Thumb = () => (
   <Cover sky={GLOOM} title="शनि की नज़र?" pill="गजानन का रहस्य">
-    <g transform="translate(540 1440) scale(1.3) translate(-540 -1440)"><g><At x={300} y={FLOOR} s={0.6}><Shani t={0.2} staff={0} down={1} /></At><g transform="translate(760 1120)"><GHead s={1.2} /></g></g></g>
+    <g transform="translate(540 1440) scale(1.3) translate(-540 -1440)"><g><At x={300} y={FLOOR} s={0.6}><Shani t={0.2} staff={0} down={1} /></At><g transform="translate(700 1120)"><GHead s={1.0} /></g></g></g>
   </Cover>
 );
 
