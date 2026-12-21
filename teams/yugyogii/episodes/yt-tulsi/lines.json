@@ -1,0 +1,150 @@
+{
+ "id": "yt-tulsi",
+ "title": "हनुमान जी की भूख एक तुलसी पत्ते से कैसे मिटी? 🚩 Hanuman Lok Katha #shorts",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 175.0,
+ "length_arm": "YouTube recipe upload (growth fix 1 + 3): 120-170 s long cut, same story as the FB/IG reel morning-tulsi",
+ "slot_proposed": "2026-12-29T07:30:00+05:30",
+ "platforms": "YouTube only (recipe upload)",
+ "comp": "ytulsi",
+ "proof_1m": "'हनुमान जी की भूख तुलसी के एक पत्ते से कैसे मिटी?' 1,909,259 views, 49 s (data/scout views-gap-2026-12-15.json)",
+ "idea_kind": "(a) practice question (tulsi in Hanuman bhog) + folk story, Tuesday, Hanuman",
+ "sources": "Folk story (लोक कथा), told in Hanuman bhakti tradition; not in Valmiki or Ramcharitmanas. Versions differ on who cooks (Sita here) and on 'Ram' written on the leaf; told as लोक कथा on screen and in the caption. No result is promised for offering tulsi. Lesson line is the channel's own.",
+ "label": "लोक कथा",
+ "cover_text": [
+  "भूख किससे मिटी?",
+  "एक तुलसी पत्ता"
+ ],
+ "options": [
+  "हाँ, हर बार",
+  "कभी-कभी",
+  "पहली बार सुना"
+ ],
+ "first_comment_question": "आप हनुमान जी के भोग में तुलसी रखते हैं? 1 हाँ हर बार 2 कभी-कभी 3 पहली बार सुना। नंबर लिखिए 🚩",
+ "recipe": "YouTube recipe (fixes 1-4 + 21 Dec additions): fact in line 1 and on screen at frame 0, mid-story share ask at the high point, one-line lesson joined to the share ask over the final picture, comment question; about 10 s after the last story beat.",
+ "status": "SCRIPT (Writer). Waits for the Reviewer, then one Charon request.",
+ "est_words": 366,
+ "lines": [
+  {
+   "src": "-",
+   "text": "पूरी रसोई खाकर भी, हनुमान जी की भूख नहीं मिटी।"
+  },
+  {
+   "src": "-",
+   "text": "फिर एक तुलसी के पत्ते ने, ऐसा क्या किया?"
+  },
+  {
+   "src": "-",
+   "text": "ये एक लोक कथा है, किसी ग्रंथ का कथन नहीं।"
+  },
+  {
+   "src": "-",
+   "text": "लंका विजय के बाद, श्रीराम और सीता जी अयोध्या लौट आए।"
+  },
+  {
+   "src": "-",
+   "text": "अयोध्या में उत्सव था, और हनुमान जी, हर पल प्रभु की सेवा में लगे रहते।"
+  },
+  {
+   "src": "-",
+   "text": "एक दिन सीता जी ने सोचा, जिस हनुमान ने मुझे खोजा, उन्हें अपने हाथों से भोजन कराऊँगी।"
+  },
+  {
+   "src": "-",
+   "text": "उन्होंने खुद रसोई बनाई। पूरी, सब्ज़ी, खीर, लड्डू, सब कुछ।"
+  },
+  {
+   "src": "-",
+   "text": "हनुमान जी आए, और माता के सामने, हाथ जोड़कर बैठ गए।"
+  },
+  {
+   "src": "-",
+   "text": "सीता जी प्रेम से परोसने लगीं। पहली थाली खत्म, दूसरी खत्म।"
+  },
+  {
+   "src": "-",
+   "text": "हनुमान जी बोले, माँ, आपके हाथ का भोजन, अमृत से भी मीठा है।"
+  },
+  {
+   "src": "-",
+   "text": "हनुमान जी प्रेम से खाते रहे, और उनकी भूख, और बढ़ती गई।"
+  },
+  {
+   "src": "-",
+   "text": "दास दासियाँ दौड़ दौड़कर अन्न लाने लगीं। फिर भी थाली खाली की खाली।"
+  },
+  {
+   "src": "-",
+   "text": "रसोइयों ने फिर से चूल्हे जलाए, फिर से पकाया। पर हर थाली के बाद, हनुमान जी कहते, माँ, थोड़ा और।"
+  },
+  {
+   "src": "-",
+   "text": "देखते देखते, महल की पूरी रसोई का अन्न, खत्म हो गया।"
+  },
+  {
+   "src": "-",
+   "text": "सीता जी घबरा गईं। घर आया अतिथि, भूखा कैसे उठे?"
+  },
+  {
+   "src": "-",
+   "text": "और ये कोई साधारण अतिथि नहीं, उनका अपना बेटा, हनुमान था।"
+  },
+  {
+   "src": "-",
+   "text": "ये कथा उसे भेजिए, जो हर मंगलवार हनुमान जी को भोग लगाता है।"
+  },
+  {
+   "src": "-",
+   "text": "सीता जी ने आँखें बंद कीं, और श्रीराम का स्मरण किया।"
+  },
+  {
+   "src": "-",
+   "text": "तभी उनके मन में एक बात आई। इसकी भूख अन्न की नहीं है।"
+  },
+  {
+   "src": "-",
+   "text": "उन्होंने आँगन के तुलसी के पौधे से, एक पत्ता तोड़ा।"
+  },
+  {
+   "src": "-",
+   "text": "उस पत्ते पर, उन्होंने प्रेम से लिखा, राम।"
+  },
+  {
+   "src": "-",
+   "text": "और वो पत्ता, हनुमान जी की थाली में रख दिया।"
+  },
+  {
+   "src": "-",
+   "text": "हनुमान जी ने वो पत्ता उठाया, माथे से लगाया, और खा लिया।"
+  },
+  {
+   "src": "-",
+   "text": "उनकी आँखें भर आईं। बोले, माँ, पेट ही नहीं, मन भी भर गया।"
+  },
+  {
+   "src": "-",
+   "text": "सीता जी मुस्कुराईं। जिसकी भूख राम नाम हो, उसे अन्न नहीं, नाम चाहिए।"
+  },
+  {
+   "src": "-",
+   "text": "उस दिन सीता जी समझ गईं, हनुमान जी को भोजन नहीं, भाव तृप्त करता है।"
+  },
+  {
+   "src": "-",
+   "text": "कहते हैं, इसीलिए हनुमान जी के भोग में, तुलसी का पत्ता रखा जाता है।"
+  },
+  {
+   "src": "-",
+   "text": "भोग से बड़ा भाव है। ये कथा हर हनुमान भक्त को भेजिए।"
+  },
+  {
+   "src": "-",
+   "text": "आप हनुमान जी के भोग में तुलसी रखते हैं? 1 हाँ, हर बार, 2 कभी कभी, या 3 पहली बार सुना? कमेंट कीजिए, और YugYogii को सब्सक्राइब कीजिए।"
+  }
+ ]
+}

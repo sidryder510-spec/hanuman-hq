@@ -1,0 +1,154 @@
+{
+ "id": "yt-sampati",
+ "title": "जटायु के भाई के पंख सूरज ने क्यों जलाए? संपाती की कथा 🚩 Ramayana #shorts",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 175.0,
+ "length_arm": "YouTube recipe upload (growth fix 1 + 3): 120-170 s long cut, same story as the FB/IG reel morning-sampati",
+ "slot_proposed": "2026-12-27T07:30:00+05:30",
+ "platforms": "YouTube only (recipe upload 1 of 20)",
+ "comp": "ysampati",
+ "proof_1m": "'Jatayu's last flight' reel 17.8M plays (research/2026-12-12-niche-50-accounts.md, unknown-character row)",
+ "idea_kind": "(b) hidden fact about a figure everyone knows (Jatayu) + Sunday, Surya",
+ "sources": "Valmiki Ramayana, Kishkindha Kanda sargas 56-63 (Gita Press / valmikiramayan.net): Angada laments Jatayu's death within Sampati's hearing (56-57); Sampati tells how, as young birds, he and Jatayu raced towards the sun, Jatayu was overcome by the heat and Sampati covered him with his wings, which burned, and he fell on the Vindhya (58); he tells the vanaras that Sita is in Lanka, a hundred yojanas across the sea (58); his new wings grow as the sage Nishakara foretold (63). Lesson line is the channel's own. Long cut adds: Sampati is the elder brother (Aranya Kanda 14); sage Nishakara foretold the wings would regrow when he served Rama (Kishkindha 60-63); the vanaras sat in prayopavesha before Angada spoke of Jatayu (55-56); vultures see far (58).",
+ "label": "",
+ "cover_text": [
+  "जटायु का भाई?",
+  "सूरज से जले पंख"
+ ],
+ "options": [
+  "भाई",
+  "बहन",
+  "दोस्त"
+ ],
+ "first_comment_question": "आपके लिए हर धूप कौन सहता है? 1 भाई 2 बहन 3 दोस्त। नंबर लिखिए 🚩",
+ "recipe": "YouTube recipe (fixes 1-4 + 21 Dec additions): fact in line 1 and on screen at frame 0, mid-story share ask at the high point (line 12), one-line lesson joined to the share ask over the final picture, comment question; about 10 s after the last story beat.",
+ "status": "SCRIPT (Writer). Waits for the Reviewer, then one Charon request.",
+ "est_words": 390,
+ "lines": [
+  {
+   "src": "-",
+   "text": "जटायु के बड़े भाई के पंख, सूरज ने जला दिए थे।"
+  },
+  {
+   "src": "-",
+   "text": "और बिना पंखों के, उसी ने सीता जी का पता बताया था।"
+  },
+  {
+   "src": "-",
+   "text": "ये कथा वाल्मीकि रामायण के किष्किंधा कांड में है।"
+  },
+  {
+   "src": "-",
+   "text": "संपाती और जटायु, दो गिद्ध भाई थे। संपाती बड़े थे, जटायु छोटे।"
+  },
+  {
+   "src": "-",
+   "text": "जवानी के जोश में, दोनों भाइयों ने एक दिन होड़ लगाई, कौन ज़्यादा ऊँचा उड़ेगा।"
+  },
+  {
+   "src": "-",
+   "text": "दोनों ने पंख फैलाए, और सीधे सूरज की ओर उड़ चले।"
+  },
+  {
+   "src": "-",
+   "text": "बादल नीचे छूट गए, धरती एक छोटी सी थाली जैसी दिखने लगी।"
+  },
+  {
+   "src": "-",
+   "text": "पर सूरज जितना पास आता गया, हवा उतनी ही आग बनती गई।"
+  },
+  {
+   "src": "-",
+   "text": "छोटा जटायु तपने लगा। उसके पंख झुलसने लगे, और वो नीचे गिरने लगा।"
+  },
+  {
+   "src": "-",
+   "text": "तभी संपाती ने अपने बड़े पंख फैलाए, और छोटे भाई को सूरज की धूप से ढक लिया।"
+  },
+  {
+   "src": "-",
+   "text": "जटायु बच गया। पर संपाती के अपने पंख, सूरज की आग में जल गए।"
+  },
+  {
+   "src": "-",
+   "text": "वो आसमान से गिरा, और विंध्य पर्वत पर जा पड़ा। फिर कभी उड़ नहीं सका।"
+  },
+  {
+   "src": "-",
+   "text": "ये कथा उसे भेजिए, जो आपके लिए हर धूप सह लेता है।"
+  },
+  {
+   "src": "-",
+   "text": "उसी पर्वत पर निशाकर नाम के एक ऋषि रहते थे।"
+  },
+  {
+   "src": "-",
+   "text": "उन्होंने संपाती से कहा, धीरज रखो। एक दिन तुम श्रीराम के काम आओगे।"
+  },
+  {
+   "src": "-",
+   "text": "और उसी दिन, तुम्हारे पंख फिर से उग आएँगे।"
+  },
+  {
+   "src": "-",
+   "text": "बरसों बीत गए। संपाती अकेला, बिना पंखों के, उसी पर्वत पर दिन काटता रहा।"
+  },
+  {
+   "src": "-",
+   "text": "उधर रावण सीता जी को हर ले गया, और रास्ते में जटायु ने उससे युद्ध किया।"
+  },
+  {
+   "src": "-",
+   "text": "जटायु ने सीता जी के लिए अपने प्राण दे दिए।"
+  },
+  {
+   "src": "-",
+   "text": "फिर एक दिन, सीता जी को खोजते हुए, अंगद और वानरों का दल उसी पर्वत पर पहुँचा।"
+  },
+  {
+   "src": "-",
+   "text": "थके और निराश वानर, उपवास करके, वहीं प्राण त्यागने बैठ गए।"
+  },
+  {
+   "src": "-",
+   "text": "अंगद बोले, धन्य था जटायु, जिसने सीता जी के लिए प्राण दे दिए।"
+  },
+  {
+   "src": "-",
+   "text": "जटायु का नाम सुनते ही, संपाती चौंक उठा। मेरे भाई को किसने मारा?"
+  },
+  {
+   "src": "-",
+   "text": "वानरों ने बताया, रावण ने। और संपाती की आँखों से आँसू बह निकले।"
+  },
+  {
+   "src": "-",
+   "text": "फिर संपाती बोला, गिद्ध की आँखें बहुत दूर तक देखती हैं।"
+  },
+  {
+   "src": "-",
+   "text": "सीता लंका में हैं, समुद्र के सौ योजन पार, रावण की वाटिका में।"
+  },
+  {
+   "src": "-",
+   "text": "और उसी पल, ऋषि की बात सच हुई। संपाती के नए पंख उग आए।"
+  },
+  {
+   "src": "-",
+   "text": "वो फिर से आसमान में उड़ा, और वानरों में नई आशा जाग उठी।"
+  },
+  {
+   "src": "-",
+   "text": "भाई का साथ, सूरज से भी नहीं जलता। ये कथा अपने भाई को भेजिए।"
+  },
+  {
+   "src": "-",
+   "text": "आपके लिए हर धूप कौन सहता है? 1 भाई, 2 बहन, या 3 दोस्त? कमेंट कीजिए, और YugYogii को सब्सक्राइब कीजिए।"
+  }
+ ]
+}

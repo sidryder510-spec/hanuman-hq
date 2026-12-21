@@ -1,0 +1,154 @@
+{
+ "id": "yt-ravan-seekh",
+ "title": "मरते रावण ने लक्ष्मण को कौन सी 3 बातें सिखाईं? 🚩 Ramayana Lok Katha #shorts",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 175.0,
+ "length_arm": "YouTube recipe upload (growth fix 1 + 3): 120-170 s long cut, same story as the FB/IG reel evening-ravan-seekh",
+ "slot_proposed": "2026-12-27T19:30:00+05:30",
+ "platforms": "YouTube only (recipe upload)",
+ "comp": "yravansee",
+ "proof_1m": "'Ravana's 3 Final Lessons to Lakshman Before Death!' 19,499,926 views, 179 s (data/scout views-gap-2026-12-15.json)",
+ "idea_kind": "(b) hidden fact about a figure everyone knows, numbered lessons; outlier remake (own script and art)",
+ "sources": "Folk story (लोक कथा) of Ravana teaching Lakshmana before death; not in Valmiki Ramayana (Yuddha Kanda has no such scene), said on line 3. The three lessons follow the common telling. Ravana's boon left out men and monkeys (Valmiki Uttara Kanda 10); Vibhishana tells Rama where Ravana's life is in later tellings (folk). Lesson line is the channel's own.",
+ "label": "लोक कथा",
+ "cover_text": [
+  "रावण की 3 सीख",
+  "मरते समय"
+ ],
+ "options": [
+  "पहली",
+  "दूसरी",
+  "तीसरी"
+ ],
+ "first_comment_question": "तीनों में सबसे बड़ी सीख कौन सी? 1 शुभ काम में देर नहीं 2 शत्रु को छोटा मत समझो 3 राज़ मत बताओ। नंबर लिखिए 🚩",
+ "recipe": "YouTube recipe (fixes 1-4 + 21 Dec additions): fact in line 1 and on screen at frame 0, mid-story share ask at the high point, one-line lesson joined to the share ask over the final picture, comment question; about 10 s after the last story beat.",
+ "status": "SCRIPT (Writer). Waits for the Reviewer, then one Charon request.",
+ "est_words": 370,
+ "lines": [
+  {
+   "src": "-",
+   "text": "मरते हुए रावण ने, लक्ष्मण जी को तीन बातें सिखाईं।"
+  },
+  {
+   "src": "-",
+   "text": "पर पहले, रावण चुप क्यों रहा?"
+  },
+  {
+   "src": "-",
+   "text": "ये एक लोक कथा है। वाल्मीकि रामायण में ये प्रसंग नहीं है।"
+  },
+  {
+   "src": "-",
+   "text": "लंका का युद्ध खत्म हो चुका था। श्रीराम का बाण, रावण को लग चुका था।"
+  },
+  {
+   "src": "-",
+   "text": "रावण धरती पर पड़ा, अपनी अंतिम साँसें गिन रहा था।"
+  },
+  {
+   "src": "-",
+   "text": "दस सिर, बीस भुजाएँ, जिसने देवताओं तक को हराया था, आज धूल में पड़ा था।"
+  },
+  {
+   "src": "-",
+   "text": "तब श्रीराम ने लक्ष्मण से कहा, रावण जैसा विद्वान, इस संसार में दूसरा नहीं।"
+  },
+  {
+   "src": "-",
+   "text": "वो वेदों का ज्ञाता है, महान शिव भक्त है। जाओ, जाते जाते उससे कुछ सीख लो।"
+  },
+  {
+   "src": "-",
+   "text": "लक्ष्मण जी हैरान हुए। बोले, भैया, जिसने माता सीता का हरण किया, उससे क्या सीखूँ?"
+  },
+  {
+   "src": "-",
+   "text": "श्रीराम बोले, उसकी बुराई उसके साथ जाएगी, पर उसका ज्ञान, संसार में रह जाना चाहिए।"
+  },
+  {
+   "src": "-",
+   "text": "लक्ष्मण जी, भाई की आज्ञा मानकर गए।"
+  },
+  {
+   "src": "-",
+   "text": "वे रावण के सिर के पास जाकर खड़े हुए, और बोले, मुझे ज्ञान दो।"
+  },
+  {
+   "src": "-",
+   "text": "रावण ने आँखें फेर लीं, और कुछ नहीं बोला।"
+  },
+  {
+   "src": "-",
+   "text": "लक्ष्मण जी लौटकर बोले, भैया, वो तो अहंकार में चुप है।"
+  },
+  {
+   "src": "-",
+   "text": "श्रीराम मुस्कुराए, और बोले, सीखने वाला सिर के पास नहीं, चरणों में खड़ा होता है।"
+  },
+  {
+   "src": "-",
+   "text": "लक्ष्मण जी फिर गए, इस बार रावण के चरणों के पास, हाथ जोड़कर।"
+  },
+  {
+   "src": "-",
+   "text": "और तब रावण बोला।"
+  },
+  {
+   "src": "-",
+   "text": "ये कथा उसे भेजिए, जो आज भी सीखने को तैयार है।"
+  },
+  {
+   "src": "-",
+   "text": "पहली बात: शुभ काम में कभी देर मत करना, और अशुभ को जितना टाल सको, टालो।"
+  },
+  {
+   "src": "-",
+   "text": "मैं स्वर्ग तक सीढ़ी बनाना चाहता था, पर टालता रहा। और सीता हरण में, एक पल न लगाया।"
+  },
+  {
+   "src": "-",
+   "text": "दूसरी बात: अपने शत्रु को कभी छोटा मत समझना।"
+  },
+  {
+   "src": "-",
+   "text": "मैंने वर माँगते समय, मनुष्य और वानर को इतना छोटा समझा, कि उनका नाम तक नहीं लिया।"
+  },
+  {
+   "src": "-",
+   "text": "और आज, एक मनुष्य और वानरों की सेना ने, मेरी लंका जीत ली।"
+  },
+  {
+   "src": "-",
+   "text": "तीसरी बात: अपने जीवन का राज़, किसी को मत बताना।"
+  },
+  {
+   "src": "-",
+   "text": "मेरी मृत्यु का राज़, मेरे अपने भाई विभीषण जानते थे। और वही राज़, मेरा अंत बना।"
+  },
+  {
+   "src": "-",
+   "text": "लक्ष्मण जी ने रावण के चरणों में, सिर झुकाया।"
+  },
+  {
+   "src": "-",
+   "text": "इतना कहकर, रावण ने प्राण त्याग दिए।"
+  },
+  {
+   "src": "-",
+   "text": "श्रीराम बोले, लक्ष्मण, आज तुमने शत्रु से भी, गुरु की तरह सीखा।"
+  },
+  {
+   "src": "-",
+   "text": "झुककर सीखो, तो शत्रु भी गुरु बन जाता है। ये कथा अपनों को भेजिए।"
+  },
+  {
+   "src": "-",
+   "text": "इनमें सबसे बड़ी सीख कौन सी? 1, 2 या 3? कमेंट कीजिए, और YugYogii को सब्सक्राइब कीजिए।"
+  }
+ ]
+}
