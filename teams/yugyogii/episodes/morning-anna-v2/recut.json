@@ -12,9 +12,6 @@
    "line": 1
   },
   {
-   "line": 2
-  },
-  {
    "line": 3
   },
   {
@@ -55,9 +52,16 @@
   "base": "manna",
   "new": "manna2",
   "beats": {
-   "8": "b(8, [['ये उसे भेजिए', 0.2]], ['Send this to a home where ', {k: 'no guest leaves hungry'}, '.'])",
-   "11": "b(11, [['ये उसे भेजिए', 0.2]], ['Send this to someone who ', {k: 'finds fault with food'}, '.'])"
+   "7": "b(7, [['ये उसे भेजिए', 0.2]], ['Send this to a home where ', {k: 'no guest leaves hungry'}, '.'])",
+   "10": "b(10, [['ये उसे भेजिए', 0.2]], ['Send this to someone who ', {k: 'finds fault with food'}, '.'])"
   },
-  "make": "bubble: {line: 8, text: 'ये उसे भेजिए', y: 400}"
- }
+  "make": "bubble: {line: 7, text: 'ये उसे भेजिए', y: 400}",
+  "replace": [
+   [
+    "[[0, ...EMBER], [L[2], ...NIGHT], [L[2], ...GOLD]",
+    "[[0, ...EMBER], [L[2], ...GOLD]"
+   ]
+  ]
+ },
+ "date_note": "Line 2 ('आज मार्गशीर्ष पूर्णिमा का स्नान-दान है...') dropped 21 Dec: Margashirsha Purnima and Annapurna Jayanti are Wed 23 Dec 2026 (Drik Panchang: tithi 10:47 AM 23 Dec to 06:57 AM 24 Dec, New Delhi; udaya tithi 23 Dec), so it is wrong for the 24 Dec 07:30 post."
 }

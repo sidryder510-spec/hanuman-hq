@@ -205,22 +205,21 @@ const BEATS = (L, DUR) => {
   return [
     b(0, [['खाने में नुक्स?', 0], ['उपनिषद में मना!', 1.4]], ['Why does the Upanishad say ', {k: 'never find fault with food'}, '?']),
     b(1, [['चौथा नियम', 0.4], ['मेहमान का', 1.6]], ['And the fourth rule ', {k: 'is about a guest at your door'}, '.']),
-    b(2, [['आज मार्गशीर्ष पूर्णिमा', 0.2], ['माँ अन्नपूर्णा जयंती', 2.6]], ['Today is ', {k: 'Margashirsha Purnima'}, '. Annapurna Jayanti is kept on this full moon.']),
-    b(3, [['तैत्तिरीय उपनिषद', 0.2], ['अन्न के 4 नियम', 1.8]], ['The Taittiriya Upanishad gives ', {k: 'four rules of food'}, '.']),
-    b(4, [['1. अन्नं न निन्द्यात्', 0.2], ['प्राण ही अन्न है', 2.6]], ['One: ', {k: 'do not insult food'}, '; food is life itself.']),
-    b(5, [['2. अन्नं न परिचक्षीत', 0.2], ['ठुकराओ मत', 2]], ['Two: ', {k: 'do not turn food away'}, '.']),
-    b(6, [['3. अन्नं बहु कुर्वीत', 0.2], ['खूब बढ़ाओ', 2]], ['Three: ', {k: 'make food plentiful'}, '.']),
-    b(7, [['4. किसी को मना नहीं', 0.4]], ['Four: ', {k: 'turn no one away'}, ' who comes to your home.']),
-    b(8, [['ये उसे भेजिए', 0.2]], ['Send this to a home where ', {k: 'no guest leaves hungry'}, '.']),
-    b(9, [['भोजन तैयार है', 1.6]], ['So gather plenty, to be able to say: ', {k: 'food is ready'}, '.']),
-    b(10, [['नुक्स नहीं, धन्यवाद', 0.2]], ['Whatever is on the plate is prasad. ', {k: 'Not a complaint, a thank you'}, '.']),
-    b(11, [['ये उसे भेजिए', 0.2]], ['Send this to someone who ', {k: 'finds fault with food'}, '.']),
-    b(12, [['कमेंट कीजिए', 0], ['1 या 2', 1.4]], ['Do you find fault with food? Comment ', {k: '1 or 2'}, '.']),
-    b(13, [['जय माँ अन्नपूर्णा', 0], ['फ़ॉलो कीजिए', 0.8]], [{k: 'Jai Maa Annapurna'}, '. Follow for more.']),
+    b(2, [['तैत्तिरीय उपनिषद', 0.2], ['अन्न के 4 नियम', 1.8]], ['The Taittiriya Upanishad gives ', {k: 'four rules of food'}, '.']),
+    b(3, [['1. अन्नं न निन्द्यात्', 0.2], ['प्राण ही अन्न है', 2.6]], ['One: ', {k: 'do not insult food'}, '; food is life itself.']),
+    b(4, [['2. अन्नं न परिचक्षीत', 0.2], ['ठुकराओ मत', 2]], ['Two: ', {k: 'do not turn food away'}, '.']),
+    b(5, [['3. अन्नं बहु कुर्वीत', 0.2], ['खूब बढ़ाओ', 2]], ['Three: ', {k: 'make food plentiful'}, '.']),
+    b(6, [['4. किसी को मना नहीं', 0.4]], ['Four: ', {k: 'turn no one away'}, ' who comes to your home.']),
+    b(7, [['ये उसे भेजिए', 0.2]], ['Send this to a home where ', {k: 'no guest leaves hungry'}, '.']),
+    b(8, [['भोजन तैयार है', 1.6]], ['So gather plenty, to be able to say: ', {k: 'food is ready'}, '.']),
+    b(9, [['नुक्स नहीं, धन्यवाद', 0.2]], ['Whatever is on the plate is prasad. ', {k: 'Not a complaint, a thank you'}, '.']),
+    b(10, [['ये उसे भेजिए', 0.2]], ['Send this to someone who ', {k: 'finds fault with food'}, '.']),
+    b(11, [['कमेंट कीजिए', 0], ['1 या 2', 1.4]], ['Do you find fault with food? Comment ', {k: '1 or 2'}, '.']),
+    b(12, [['जय माँ अन्नपूर्णा', 0], ['फ़ॉलो कीजिए', 0.8]], [{k: 'Jai Maa Annapurna'}, '. Follow for more.']),
   ];
 };
 
-const SKY = (L) => [[0, ...EMBER], [L[2], ...NIGHT], [L[3], ...GOLD], [L[9], ...DAWN], [L[12], ...GOLD]];
+const SKY = (L) => [[0, ...EMBER], [L[2], ...GOLD], [L[8], ...DAWN], [L[11], ...GOLD]];
 const OPT = ['कभी नहीं', 'कभी-कभी'];
 const sc = (x, s, flip) => `translate(${x} ${FLOOR}) scale(${flip ? -s : s} ${s})`;
 const Annapurna = (p) => <Royal skin="#e6b98f" robe="#e8892f" dhoti="#c43c3c" trim="#f4d35e" crown="queen" {...p} />;
@@ -248,18 +247,6 @@ const scenes = [
       <g transform="translate(330 1440) scale(1.5)"><House w={260} h={300} /></g>
       <g transform={sc(780, 0.66, true)} opacity={k(0, 0.6)}><Shadow><Common t={t} c="#8a5a32" folded={1} /></Shadow></g>
       <g transform="translate(780 700)" opacity={k(1.2, 1.8)}><Leaf n={4} s={1} /></g>
-    </g>
-  ),
-  // 2 Margashirsha Purnima + Annapurna
-  ({t, k}) => (
-    <g>
-      <g transform="translate(540 600)"><Moon r={80} /></g>
-      <g transform="translate(300 1000)" opacity={k(0, 0.6)}><Cal top="पूर्णिमा" num="24" /></g>
-      <g opacity={k(2.2, 2.8)}>
-        <Aura cx={700} cy={1080} r={300} />
-        <g transform={sc(700, 0.62)}><Shadow><Annapurna t={t} arm={0.5} /></Shadow></g>
-        <g transform="translate(830 1130) scale(0.5)"><Pot /></g>
-      </g>
     </g>
   ),
   // 3 Taittiriya: four rules
@@ -351,7 +338,7 @@ const scenes = [
   ({t}) => (<g><Opts opts={OPT} /><Aura cx={540} cy={1150} r={300} /><g transform={sc(540, 0.56)}><Annapurna t={t} folded={1} /></g></g>),
 ];
 
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'manna2', bubble: {line: 8, text: 'ये उसे भेजिए', y: 400}});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'manna2', bubble: {line: 7, text: 'ये उसे भेजिए', y: 400}});
 
 const Thumb = () => (
   <Cover sky={EMBER} title="खाने में नुक्स?" pill="उपनिषद के 4 नियम">
