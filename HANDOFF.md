@@ -79,6 +79,13 @@ Prompts are private; images are made by Sid.
 
 ## Last sessions
 <!-- Newest first. One entry per session: date/time IST, who (Claude Duet or Claude Code), done, in flight, next, waiting on Sid. -->
+- **21 Dec 2026, ~14:15 IST (Claude Duet thread, YouTube queue + re-cuts to 26 Dec):** Sid 13:31 IST "Ok": **22 Dec Atri (07:30, IG+FB)
+  and Narak (19:30, IG+FB+YouTube) swapped for their 9/10 re-cuts.** Narak re-cut on YouTube = qy4kvt8Un38 (private, publishAt 22 Dec 19:30 IST,
+  AI label on); old copy K6-r3XafvkE private (not deleted). The upload run lost a merge race again (rebase conflict, not a plain reject), so
+  record steps in yugyogii-youtube.yml and yugyogii-thumbs.yml now use `tools/yugyogii/push_records.py` (three-way JSON merge: only our changes
+  are applied onto the latest main; tested against a race). Dry run after: nothing left to upload.
+  **Next:** voice inserts-2026-12-21b (26 share lines, 1 request) and the six yt-* long scripts (6 requests) after the Charon reset, without
+  overlapping the 14-reel task's voice runs; then re-cut the 23-26 Dec reels and the five long cuts and bring 23 Dec to Sid first.
 - **21 Dec 2026, ~12:30 IST (Claude Duet thread, YouTube queue + re-cuts to 26 Dec):** Sid: "Till 26 all new rules apply with learning to be a bit shorten".
   New tools: `tools/yugyogii/puppet/recut.py` (re-cut an approved take: drop the "हमारी सीख:" label, keep parts of lines, splice in newly voiced
   share lines matched in pace and level; spec in `<episode>/recut.json`), `recut_comp.py` (builds the re-cut's comp from the base comp),
