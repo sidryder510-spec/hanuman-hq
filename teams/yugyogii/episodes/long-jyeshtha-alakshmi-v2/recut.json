@@ -93,7 +93,8 @@
   "new": "ljyeshtha2",
   "beats": {
    "18": "{t: L[18], e: nx(18), pills: [[\"घर के ग्रुप में भेजिए\", L[18] + 0.2]], cap: [\"Send this story to \", {k: \"your family group now\"}, \".\"]}",
-   "23": "{t: L[23], e: nx(23), pills: [[\"ये उसे भेजिए\", L[23] + 0.2]], cap: [\"Send this to someone who \", {k: \"wants peace at home\"}, \".\"]}"
+   "23": "{t: L[23], e: nx(23), pills: [[\"ये उसे भेजिए\", L[23] + 0.2]], cap: [\"Send this to someone who \", {k: \"wants peace at home\"}, \".\"]}",
+   "0": "{t: -0.3, e: nx(0), pills: [[\"लक्ष्मी जी की\", -0.5], [\"बड़ी बहन?\", 0.2]], cap: [\"Who is \", {k: \"Lakshmi's elder sister\"}, \"?\"]}"
   },
   "make": "bubble: {line: 18, text: 'ये उसे भेजिए', y: 400}, optionsLine: 24"
  }

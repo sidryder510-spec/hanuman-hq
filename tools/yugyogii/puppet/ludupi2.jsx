@@ -213,7 +213,7 @@ const Army = ({x, c, n = 4, o = 1, s = 0.34, flip}) => (
 const BEATS = (L, DUR) => {
   const nx = (i) => (i + 1 < L.length ? L[i + 1] : DUR + 1);
   return [
-    {t: -0.3, e: nx(0), pills: [["दोनों सेनाओं का खाना", -0.5], ["कौन बनाता?", 1.4]], cap: ["Who ", {k: "cooked for both armies"}, " in the Mahabharata?"]},
+    {t: -0.3, e: nx(0), pills: [["दोनों सेनाओं का खाना", -0.5], ["कौन बनाता?", 0.2]], cap: ["Who ", {k: "cooked for both armies"}, " in the Mahabharata?"]},
     {t: L[1], e: nx(1), pills: [["18 दिन", L[1] + 0.2], ["0 बर्बाद", L[1] + 1.8]], cap: ["18 days, lakhs of warriors, and ", {k: "not one grain"}, " wasted. Why?"]},
     {t: L[2], e: nx(2), pills: [["लोक कथा", L[2] + 0.2], ["नाम अलग अलग", L[2] + 1.8]], cap: ["A ", {k: "folk tale"}, "; the king's name differs from telling to telling."]},
     {t: L[3], e: nx(3), pills: [["कुरुक्षेत्र", L[3] + 0.2]], cap: ["At ", {k: "Kurukshetra"}, ", the war was being prepared."]},

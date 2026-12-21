@@ -195,7 +195,7 @@ const Quarrel = ({t, o = 1, a = 'झगड़ा!', b = 'झूठ!'}) => (
 const BEATS = (L, DUR) => {
   const nx = (i) => (i + 1 < L.length ? L[i + 1] : DUR + 1);
   return [
-    {t: -0.3, e: nx(0), pills: [["लक्ष्मी जी की", -0.5], ["बड़ी बहन?", 1.4]], cap: ["Who is ", {k: "Lakshmi's elder sister"}, "?"]},
+    {t: -0.3, e: nx(0), pills: [["लक्ष्मी जी की", -0.5], ["बड़ी बहन?", 0.2]], cap: ["Who is ", {k: "Lakshmi's elder sister"}, "?"]},
     {t: L[1], e: nx(1), pills: [["घर से बाहर", L[1] + 0.2], ["किस घर में?", L[1] + 1.8]], cap: ["Why is she ", {k: "sent out"}, ", and which home does she live in?"]},
     {t: L[2], e: nx(2), pills: [["लिंग पुराण", L[2] + 0.2], ["पद्म पुराण", L[2] + 1.8]], cap: ["This story is in the ", {k: "Linga and Padma Puranas"}, "."]},
     {t: L[3], e: nx(3), pills: [["समुद्र मंथन", L[3] + 0.2]], cap: ["Devas and asuras were ", {k: "churning the ocean"}, "."]},

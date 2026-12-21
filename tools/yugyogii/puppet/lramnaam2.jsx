@@ -186,7 +186,7 @@ const Throne = ({x = 540}) => (
 const BEATS = (L, DUR) => {
   const nx = (i) => (i + 1 < L.length ? L[i + 1] : DUR + 1);
   return [
-    {t: -0.3, e: nx(0), pills: [["राम का बाण", -0.5], ["राम नाम से हारा?", 1.4]], cap: ["Why did ", {k: "Shri Ram's arrow"}, " lose to Ram's name?"]},
+    {t: -0.3, e: nx(0), pills: [["राम का बाण", -0.5], ["राम नाम से हारा?", 0.2]], cap: ["Why did ", {k: "Shri Ram's arrow"}, " lose to Ram's name?"]},
     {t: L[1], e: nx(1), pills: [["हनुमान जी", L[1] + 0.2], ["प्रभु के सामने?", L[1] + 1.8]], cap: ["And why did Hanuman stand ", {k: "before his own Lord"}, "?"]},
     {t: L[2], e: nx(2), pills: [["लोक कथा", L[2] + 0.2], ["रूप बदलते हैं", L[2] + 1.8]], cap: ["A ", {k: "folk tale"}, ", not in Valmiki; its tellings vary by place."]},
     {t: L[3], e: nx(3), pills: [["अयोध्या के राजा", L[3] + 0.2]], cap: ["Shri Ram had become ", {k: "king of Ayodhya"}, "."]},
