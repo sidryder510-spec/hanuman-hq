@@ -1,0 +1,58 @@
+# Mahadev role log: 14 FB/IG reels for 27 Dec 2026 - 2 Jan 2027
+Sid, 21 Dec 2026 11:30 IST: "Build the 14 reels" (two a day, 07:30 and 19:30 IST, Instagram + Facebook; the Meta queue ends 26 Dec).
+Scope: FB/IG only. The YouTube 20-upload recipe from 27 Dec is a separate workstream: no YouTube entry, no yt_description, no YouTube schedule touched.
+Nothing is queued until the Reviewer scores script, video and kit 9/10 and Sid says yes to the list.
+
+**1. Trend & Topic Scout / 8. Niche Researcher.** Read data/scout (views-gap-2026-12-15.json, 2026-12-16..20), research/2026-12-05-visual-10x.md,
+2026-12-10-small-channel-outliers.md, 2026-12-12-niche-50-accounts.md. Every topic has a 1M+ niche video (fix 4); two are kind matches,
+said so (Ganesha/Shani: Shani's gaze 3.39M; Vidur: "does God eat prasad" 1.9M). Avoided: every 20-26 Dec queue topic, the five
+Panchmukhi follow-ups (another task, waiting on Sid for FB/IG 27-31 Dec), the ig-* test, the debate-* drafts (after 12 Jan), every
+episode folder topic. Calendar (hindu-blog.com Jan 2027, thedailyjagran Dec 2026, read 21 Dec): nothing big 27 Dec - 2 Jan;
+Saphala Ekadashi Sun 3 Jan -> 2 Jan morning. Mornings = weekday practice (Sun Surya, Mon Shiv, Tue Hanuman, Wed Ganesh,
+Thu Vishnu/Krishna, Fri Lakshmi + New Year) or the Ekadashi eve; evenings = our own takes on niche outliers.
+
+| Slot (IST) | Episode | Topic | Proof |
+|---|---|---|---|
+| Sun 27 Dec 07:30 | morning-sampati | Jatayu's brother's wings burned by the sun | Jatayu 17.8M |
+| Sun 27 Dec 19:30 | evening-ravan-seekh | Ravana's 3 lessons to Lakshman (लोक कथा) | 19.5M |
+| Mon 28 Dec 07:30 | morning-bhairav | Skull stuck to Kaal Bhairav's hand, Kashi | 11.7M |
+| Mon 28 Dec 19:30 | evening-shishupal | Krishna bore 100 insults | 2.69M |
+| Tue 29 Dec 07:30 | morning-tulsi | Hanuman's hunger and one tulsi leaf (लोक कथा) | 1.91M |
+| Tue 29 Dec 19:30 | evening-shanta | Ram's elder sister Shanta (मान्यता) | 1.57M |
+| Wed 30 Dec 07:30 | morning-ganesh-shani | Ganesha's head and Shani's glance (BVP) | 3.39M kind |
+| Wed 30 Dec 19:30 | evening-lakshman-rekha | No Lakshman Rekha in Valmiki | 5.96M |
+| Thu 31 Dec 07:30 | morning-vidur | Krishna ate the banana peels (लोक कथा part) | 1.9M kind |
+| Thu 31 Dec 19:30 | evening-govardhan | Govardhan first in Hanuman's hands (लोक कथा) | 1.8M |
+| Fri 1 Jan 07:30 | morning-kalawa | Why Bali's name when tying kalawa (मान्यता) | 1.06M |
+| Fri 1 Jan 19:30 | evening-jagannath | Why Jagannath's idol is unfinished (मान्यता) | 22M |
+| Sat 2 Jan 07:30 | morning-puri-ekadashi | Rice on Ekadashi in Puri (मान्यता) | 9.7M |
+| Sat 2 Jan 19:30 | evening-hanuman-seena | Hanuman tears open his chest (लोक कथा) | 1.0M |
+
+**2. Hook & Script Writer.** 14 lines each, 146-167 words. 21 Dec recipe in every script: the strange fact itself in line 1
+(and on screen at frame 0 as pills + picture), a share ask at the emotional high point mid-story, one lesson line under about
+4-5 s joined to a second share ask over the final picture, then the comment question + spoken follow line. Story in second 1
+(fix 2). Source line 3 with the label where a part is folk or belief (stand-out rule 6). No boon or result promised.
+Scripts: episodes/<id>/lines.json.
+
+**3. Visual Designer.** Puppet stage (Sid rejected the realistic look 18 Dec). One scene per line, no repeats, tools/yugyogii/puppet/<comp>.jsx
+(msampati, eravan, mbhairav, eshishu, mtulsi, eshanta, mganesh, erekha, mvidur, egovar, mkalawa, ejagan, mpuri, eseena).
+Cover = the render's Thumb composition: hook question + answer pill in the centre 1:1, art scaled 1.3x.
+
+**4. Editor.** Gemini Charon, one request per reel, makeRemake timing (gap 0.6 s), -15 LUFS, captions in house style.
+
+**5. Publisher.** episodes/<id>/PUBLISH_PACK.md: FB caption (follow line), IG caption (follow line, share line, 5 hashtags),
+first comment (numbered question), cover, slot, "After Sid's OK" meta_queue entry (no yt_description).
+
+**6. Data Miner.** Read at 48 h and 7 d against the evening remakes of 20-26 Dec: IG saves + shares and follows per 1,000 views,
+FB follows per 1,000 plays (the 27 Dec review measure).
+
+**9. Independent Reviewer.** Scores below. The piece's score is its lowest item.
+
+## Reviewer: scripts and kits (21 Dec)
+First pass on all 14: hook 9 (fact complete in line 1, 2.8-3.8 s, picture + pills at frame 0), pacing 9, shlokas 10 (at most one,
+sourced: kalawa mantra; Mandodari's line given in Hindi), cover text 9, title/captions 9, first comment + CTA 9 (numbered,
+share asks mid-story and at the end, spoken follow line). Notes taken: Ganesha reel says on line 3 that the Shiva Purana
+version differs; Shanta reel says Valmiki calls her Romapada's daughter before the Dasharatha belief; Lakshman Rekha reel claims
+only Valmiki (no line) and Manas (Mandodari's taunt), not where the line first appears. Script and kit: 9/10 each.
+
+## Reviewer: rendered videos
