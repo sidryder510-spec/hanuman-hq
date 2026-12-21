@@ -40,7 +40,6 @@ jobs:
       - name: Record what was uploaded
         if: always() && github.ref == 'refs/heads/main'
         run: |
-          git add teams/yugyogii/yt_done.json teams/yugyogii/ai_label_done.json teams/yugyogii/yt_deleted.json 2>/dev/null || true
-          git diff --cached --quiet && exit 0
+          git diff --quiet -- teams/yugyogii/yt_done.json teams/yugyogii/ai_label_done.json && [ -z "$(git ls-files -o -m teams/yugyogii/yt_deleted.json)" ] && exit 0
           git config user.name hanuman && git config user.email hanuman@users.noreply.github.com
-          git commit -m "yugyogii: youtube uploaded" && for i in 1 2 3 4 5 6; do git pull -q --rebase && git push && break; [ $i = 6 ] && exit 1; sleep $((i * 4)); done
+          python tools/yugyogii/push_records.py "yugyogii: youtube uploaded" teams/yugyogii/yt_done.json teams/yugyogii/ai_label_done.json teams/yugyogii/yt_deleted.json
