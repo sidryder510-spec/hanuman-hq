@@ -67,3 +67,8 @@ only Valmiki (no line) and Manas (Mandodari's taunt), not where the line first a
 - **morning-kalawa** (57.8 s): first frame = the wrist with the red thread + "कलावा / असुर राजा का नाम?"; the Bhavishya Purana mantra on its own scroll, giant Vamana, Vishnu at Bali's gate, Lakshmi tying the thread as a belief. 1 hook 9, 2 pacing 9, 3 shlokas 10 (one mantra, sourced), 4 visuals 9, 5 voice 9, 6 cover 9 ("बलि का नाम क्यों?" inside the centre square), 7 title/captions 9, 8 CTA 9 (3 numbered options). **9/10.**
 - **evening-hanuman-seena** (56.5 s): caught before render: the Ram-Sita picture in the chest was too small to read at phone size. Hook, reveal and climax are now close-ups (Hanuman 2x, chest picture ~230 px), cover figure larger. Render queued.
 - **evening-jagannath** (59.7 s): first frame = Jagannath with stub arms beside a devotee + "न हाथ पूरे / न पैर"; Skanda Purana and "closed door = belief" on one scroll, the log at sea, 21-day door, chisel sound, empty doorway, the three deities; cover "मूर्ति अधूरी क्यों?" inside the centre square. 1 hook 9, 2 pacing 9, 3 shlokas 10, 4 visuals 9, 5 voice 9, 6 cover 9, 7 title/captions 9, 8 CTA 9. **9/10.**
+
+## Listen check (blind transcript vs script, 21 Dec)
+All 14 pass. Lines flagged only for "YugYogii" heard as "युग योगी" or digits vs words (101वीं, 56) count as pass. Bhairav: the
+split puts "और वो छूटी" at the end of line 0's clip (captions change ~1 s late on line 1); accepted. Puri: the first take said extra
+words in the closing question ("क्या आप भी ये कड़ा व्रत...") — re-voiced (60.3 s), recheck PASS.
