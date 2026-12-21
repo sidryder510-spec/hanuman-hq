@@ -85,7 +85,7 @@ const Brahma4 = (p) => (
 );
 const Ram = (p) => <Royal skin="#4f93b8" robe="#e8c24a" dhoti="#f4f1e8" crown="prince" {...p} />;
 const King = ({c = '#2a5aa8', ...p}) => <Royal skin="#e6b98f" robe="#f4c542" dhoti={c} trim="#c43c3c" crown="king" {...p} />;
-const Hanuman = ({t, swing = 0, folded = 0, c = '#c0502d'}) => (
+const Hanuman = ({t, swing = 0, folded = 0, lift = 0, c = '#c0502d'}) => (
   <g>
     <path d={`M-40 -120 Q -170 -110 -160 -240 Q -150 -${330 + Math.sin(t * 3) * 15} -60 -320`} stroke={c} strokeWidth="24" fill="none" strokeLinecap="round" />
     <Limb x={-28} y={-190} len={190} w={36} rot={6} color={c} />
@@ -94,7 +94,12 @@ const Hanuman = ({t, swing = 0, folded = 0, c = '#c0502d'}) => (
     <Stitch d="M-70 -250 L-80 -180 M70 -250 L80 -180" />
     <path d="M-70 -470 Q 0 -495 70 -470 L 80 -260 L -80 -260Z" fill="#d0613a" />
     <path d="M-70 -440 L80 -300" stroke="#f4d35e" strokeWidth="12" />
-    {folded > 0.5 ? (
+    {lift > 0.5 ? (
+      <g>
+        <Limb x={70} y={-455} len={95} rot={-165} color={c}><Limb x={0} y={95} len={85} rot={0} color={c}><Limb x={0} y={85} len={30} w={22} rot={0} color={c} /></Limb></Limb>
+        <Limb x={-70} y={-455} len={95} rot={35} color={c}><Limb x={0} y={95} len={80} rot={-25} color={c} /></Limb>
+      </g>
+    ) : folded > 0.5 ? (
       <g>
         <Limb x={70} y={-455} len={90} rot={-125} color={c}><Limb x={0} y={90} len={75} rot={-80} color={c} /></Limb>
         <Limb x={-70} y={-455} len={90} rot={-55} color={c}><Limb x={0} y={90} len={95} rot={80} color={c} /></Limb>
@@ -424,6 +429,15 @@ const RavanaLying = ({x = 900, s = 0.8, t = 0}) => (
   </g>
 );
 
+// a lifted mountain resting on the raised hand (Krishna: finger; Hanuman: palm)
+const MtOn = ({x, y, s = 0.6, bob = 0}) => <g transform={`translate(${x} ${y - bob})`}><ellipse cx="0" cy="6" rx={250 * s} ry={22 * s} fill="#3a2a1a" opacity="0.8" /><Mountain s={s} /></g>;
+const KLift = ({x, s = 0.6, ms = 0.62, bob = 0, flip}) => (
+  <g><MtOn x={x + (flip ? -1 : 1) * s * 129} y={FLOOR - s * 731} s={ms} bob={bob} /><At x={x} s={s} flip={flip}><Krishna lift={1} /></At></g>
+);
+const HLift = ({x, y = FLOOR, s = 0.6, ms = 0.6, bob = 0, t = 0}) => (
+  <g><MtOn x={x + s * 124} y={y - s * 658} s={ms} bob={bob} /><At x={x} y={y} s={s}><Hanuman t={t} lift={1} /></At></g>
+);
+
 const BEATS = (L, DUR) => {
   const nx = (i) => (i + 1 < L.length ? L[i + 1] : DUR + 1);
   return [
@@ -460,11 +474,11 @@ const SKY = (L) => [[0, ...DAY], [L[2], ...DAWN], [L[3], ...DAY], [L[6], ...GLOO
 const scenes = [
   // 0 गोवर्धन पर्वत, पहले हनुमान जी के हाथों म
   ({t, k}) => (
-    <g><g transform={`translate(540 ${760 + 10 * Math.sin(t * 2)})`}><Mountain s={0.9} /></g><At x={540} s={0.6}><Hanuman t={t} swing={1} /></At></g>
+    <g><HLift x={480} s={0.66} ms={0.72} bob={8 * Math.sin(t * 2)} t={t} /></g>
   ),
   // 1 फिर कृष्ण ने उसे, उँगली पर क्यों उठाया?
   ({t, k}) => (
-    <g><At x={540} s={0.62}><Krishna arm={1} /></At><g transform="translate(600 640)"><Mountain s={0.5} /></g><g transform="translate(840 700)"><Q t={t} s={0.45} /></g></g>
+    <g><KLift x={460} s={0.64} ms={0.62} bob={6 * Math.sin(t * 2)} /><g transform="translate(880 760)"><Q t={t} s={0.45} /></g></g>
   ),
   // 2 ये ब्रज की लोक कथा है।
   ({t, k}) => (
@@ -472,11 +486,11 @@ const scenes = [
   ),
   // 3 राम सेतु बन रहा था। हनुमान जी, हिमालय से
   ({t, k}) => (
-    <g><Peak x={240} y={FLOOR} s={0.8} c="#d8d8e8" /><g transform={`translate(${300 + 400 * k(0, 2.4)} ${900 - 200 * k(0, 2.4)})`}><g transform="translate(0 -260)"><Mountain s={0.55} /></g><g transform="scale(0.55)"><Hanuman t={t} swing={1} /></g></g></g>
+    <g><Peak x={240} y={FLOOR} s={0.8} c="#d8d8e8" /><HLift x={300 + 380 * k(0, 2.4)} y={1250 - 200 * k(0, 2.4)} s={0.55} ms={0.55} t={t} /></g>
   ),
   // 4 ब्रज के ऊपर ही थे, कि खबर आई, सेतु पूरा 
   ({t, k}) => (
-    <g><g transform="translate(540 560)"><g transform="translate(0 -260)"><Mountain s={0.55} /></g><g transform="scale(0.55)"><Hanuman t={t} swing={1} /></g></g><Sea t={t} y={1300} /><Tag y={1060} text="सेतु पूरा!" bg="#2f6a2a" o={k(0.4, 0.9)} /></g>
+    <g><HLift x={470} y={1000} s={0.5} ms={0.5} t={t} /><Sea t={t} y={1300} /><Tag y={1140} text="सेतु पूरा!" bg="#2f6a2a" o={k(0.4, 0.9)} /></g>
   ),
   // 5 हनुमान जी ने पर्वत, वहीं धीरे से नीचे रख
   ({t, k}) => (
@@ -504,7 +518,7 @@ const scenes = [
   ),
   // 11 तब कृष्ण ने, उसी गोवर्धन को, सात दिन तक,
   ({t, k}) => (
-    <g><Rain t={t} o={0.6} /><g transform={`translate(540 ${740 - 40 * k(0, 1)})`}><Mountain s={1} /></g><At x={540} s={0.6}><Krishna arm={1} /></At><At x={240} s={0.4}><Common /></At><At x={840} s={0.4} flip><Lady /></At></g>
+    <g><Rain t={t} o={0.6} /><KLift x={470} s={0.62} ms={0.95} bob={40 * k(0, 1)} /><At x={200} s={0.4}><Common /></At><At x={880} s={0.4} flip><Lady /></At></g>
   ),
   // 12 प्रभु का वचन, युग बदलकर भी पूरा होता है।
   ({t, k}) => (
@@ -520,7 +534,7 @@ const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'egovar', op
 
 const Thumb = () => (
   <Cover sky={DAY} title="गोवर्धन किसका?" pill="हनुमान जी से कृष्ण तक">
-    <g transform="translate(540 1440) scale(1.3) translate(-540 -1440)"><g><g transform="translate(540 1000)"><Mountain s={0.7} /></g><At x={360} y={FLOOR} s={0.56}><Hanuman t={0.2} swing={1} /></At><At x={760} y={FLOOR} s={0.56} flip><Krishna arm={1} /></At></g></g>
+    <g transform="translate(540 1440) scale(1.3) translate(-540 -1440)"><g><HLift x={250} s={0.56} ms={0.42} t={0.2} /><KLift x={830} s={0.56} ms={0.42} flip /></g></g>
   </Cover>
 );
 
