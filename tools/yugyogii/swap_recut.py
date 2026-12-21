@@ -35,7 +35,7 @@ def main(qid, rid, ok):
     e["video_original"] = e["video"]
     e["video"] = MEDIA + f"{rid}-puppet.mp4"
     e["note"] = e.get("note", "") + f"; re-cut {rid} swapped in on Sid's OK ({ok})"
-    if e.get("yt_description"):
+    if e.get("yt_description") and not e.get("yt_hold"):  # held entries are FB/IG only
         yt = json.loads((Y / "episodes" / rid / "yt.json").read_text())
         e["yt_hold"] = f"{ok} - replaced on YouTube by {rid} (re-cut, 9/10)"
         yq = json.loads((Y / "yt_queue.json").read_text())
