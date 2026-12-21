@@ -41,15 +41,29 @@
   },
   {
    "line": 11,
-   "drop_prefix": true,
-   "lesson_first_sentence": true
+   "keep_s": [
+    0,
+    2.75
+   ],
+   "no_label": true,
+   "text": "पाप-पुण्य जानवर में नहीं, हमारे बर्ताव में है।"
   },
   {
    "insert": 3,
    "scene": 11
   },
   {
-   "line": 12
+   "line": 11,
+   "keep_s": [
+    6.15,
+    7.29
+   ],
+   "text": "आपके घर में कोई पालतू है?",
+   "scene": 12
+  },
+  {
+   "line": 12,
+   "text": "1 कुत्ता, 2 बिल्ली, 3 गाय, या 4 कोई नहीं?"
   }
  ],
  "comp": {
@@ -57,8 +71,18 @@
   "new": "rkutta2",
   "beats": {
    "9": "b(9, [['पालतू वाले को भेजिए', 0.2]], ['Anyone at home with a pet? ', {k: 'Send them this story'}, '.'])",
-   "12": "b(12, [['ये कथा उसे भेजिए', 0.2]], ['Send this to someone who ', {k: 'puts loyalty first'}, '.'])"
+   "12": "b(12, [['ये कथा उसे भेजिए', 0.2]], ['Send this to someone who ', {k: 'puts loyalty first'}, '.'])",
+   "11": "b(11, [['बर्ताव में धर्म', 0.3]], ['Sin and virtue are ', {k: 'in how we treat them'}, '.'])",
+   "13": "b(13, [['कमेंट कीजिए', 0]], ['Is there a ', {k: 'pet at home'}, '?'])",
+   "14": "b(14, [['कमेंट कीजिए', -1.1], ['फ़ॉलो कीजिए', 0.8]], ['Comment ', {k: '1, 2, 3 or 4'}, '.'])"
   },
-  "make": "bubble: {line: 9, text: 'ये उसे भेजिए', y: 400}"
- }
+  "make": "bubble: {line: 9, text: 'ये उसे भेजिए', y: 400}",
+  "replace": [
+   [
+    "[L[10], ...GOLD], [L[13], ...DAY], [L[13], ...GOLD], [L[14], '#241a52', '#5a4598', '#a88bd6']",
+    "[L[10], ...GOLD], [L[13], '#241a52', '#5a4598', '#a88bd6']"
+   ]
+  ]
+ },
+ "split_note": "Base take is split one phrase late around the lesson (listen check 21 Dec); keep_s from the pause analysis."
 }

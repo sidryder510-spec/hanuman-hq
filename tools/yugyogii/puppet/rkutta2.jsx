@@ -23,9 +23,10 @@ const BEATS = (L, DUR) => {
     b(8, [['आश्रित को नहीं छोड़ूँगा', 1.0]], ['Yudhishthira said: ', {k: 'I will not abandon one who depends on me'}, ', not even for heaven.']),
     b(9, [['पालतू वाले को भेजिए', 0.2]], ['Anyone at home with a pet? ', {k: 'Send them this story'}, '.']),
     b(10, [['कुत्ता = धर्मराज', 1.2]], ['At that moment the dog changed. ', {k: 'It was Dharma himself'}, ', testing him.']),
-    b(11, [['बर्ताव में धर्म', 1.6]], ['Sin and virtue are ', {k: 'in how we treat them'}, '. Standing by those who depend on us is dharma.']),
+    b(11, [['बर्ताव में धर्म', 0.3]], ['Sin and virtue are ', {k: 'in how we treat them'}, '.']),
     b(12, [['ये कथा उसे भेजिए', 0.2]], ['Send this to someone who ', {k: 'puts loyalty first'}, '.']),
-    b(13, [['कमेंट कीजिए', 0], ['फ़ॉलो कीजिए', 0.8]], ['Is there a pet at home? Comment ', {k: '1, 2, 3 or 4'}, '.']),
+    b(13, [['कमेंट कीजिए', 0]], ['Is there a ', {k: 'pet at home'}, '?']),
+    b(14, [['कमेंट कीजिए', -1.1], ['फ़ॉलो कीजिए', 0.8]], ['Comment ', {k: '1, 2, 3 or 4'}, '.']),
   ];
 };
 
@@ -33,7 +34,7 @@ const SNOW = ['#3a4a6a', '#8aa0c0', '#e8eef4'];
 const DUSK = ['#241a3a', '#4a3a5a', '#8a6a7a'];
 const GOLD = ['#e39a55', '#f4c77e', '#fbe6b4'];
 const DAY = ['#2f5a7a', '#6a9ac0', '#d8e8c8'];
-const SKY = (L) => [[0, ...DUSK], [L[2], ...SNOW], [L[4], ...DUSK], [L[5], ...GOLD], [L[7], ...DUSK], [L[10], ...GOLD], [L[11], ...DAY], [L[11], ...GOLD], [L[13], '#241a52', '#5a4598', '#a88bd6']];
+const SKY = (L) => [[0, ...DUSK], [L[2], ...SNOW], [L[4], ...DUSK], [L[5], ...GOLD], [L[7], ...DUSK], [L[10], ...GOLD], [L[13], '#241a52', '#5a4598', '#a88bd6']];
 
 const Himalaya = ({o = 1}) => (
   <g opacity={o}>
@@ -158,6 +159,8 @@ const scenes = [
       <g transform="translate(540 760)"><Tick o={k(1.6, 2.2)} /></g>
     </g>
   ),
+  // 12 CTA
+  ({t}) => (<g><g transform={`translate(540 ${FLOOR})`}><Dog t={t} s={0.6} /></g></g>),
   // 12 CTA
   ({t}) => (<g><g transform={`translate(540 ${FLOOR})`}><Dog t={t} s={0.6} /></g></g>),
 ];

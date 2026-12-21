@@ -60,7 +60,7 @@ def main(ep):
             line = re.sub(r"e: (?:nx\(\d+\)|DUR \+ 1)", f"e: nx({n})", line)
             beats[n] = line
     for n, s in enumerate(seq):  # a lesson whose "हमारी सीख:" label was cut loses its label pill and "Our lesson:" too
-        if s.get("drop_prefix") and n in beats and str(n) not in c.get("beats", {}):
+        if (s.get("drop_prefix") or s.get("no_label")) and n in beats and str(n) not in c.get("beats", {}):
             b = re.sub(r"""\[(['"])हमारी सीख\1, [^\[\]]*(?:\[\d+\][^\[\]]*)?\], ?""", "", beats[n])
             beats[n] = re.sub(r"Our lesson: (\w)", lambda m: m.group(1).upper(), b)
     for k, v in c.get("beats", {}).items():
