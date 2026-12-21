@@ -1,0 +1,13 @@
+# morning-anna-v2 (re-cut of morning-anna for Thu 24 Dec 07:30 IST, Annapurna Jayanti, Instagram + Facebook)
+Ask: Sid 21 Dec 11:40 IST "Till 26 all new rules apply with learning to be a bit shorten".
+
+**1. Strategist.** Same approved story (Taittiriya Upanishad's four rules of food), voice and look; question on screen at once, a mid-story share ask after rule four, shorter lesson joined to the end share ask.
+**2. Scriptwriter.** New lines (inserts-2026-12-21b 4-5): after the fourth rule -> "ये उसे भेजिए..." (a home where no guest leaves hungry);
+after the lesson -> "ये उसे भेजिए, जो खाने में नुक्स निकालता है।". Lesson: spoken "हमारी सीख:" label cut, caption and pill timing too.
+**3. Voice.** Base take passed the blind listen check (21 Dec). Same Charon take + two new lines matched in pace and level.
+**4. Editor.** manna2.jsx: bubble "ये उसे भेजिए" on the mid ask; lesson pill at once; options "कभी नहीं / कभी-कभी".
+Rendered: media/yugyogi/morning-anna-v2-puppet.mp4 (58.7 s, -15.8 LUFS); QA sheet checked line by line.
+**5. Publisher.** Same slot, captions, first comment and cover. Not on YouTube (Instagram + Facebook entry). Swap only on Sid's yes.
+
+**9. Independent Reviewer.** 1 Hook 9 · 2 Pacing 9 · 3 Source 9 (Taittiriya Upanishad, named) · 4 Visuals 9 · 5 Voice 9 · 6 Cover 9 (unchanged) · 7 Caption 9 · 8 CTA 9.
+**Score: 9/10.**
