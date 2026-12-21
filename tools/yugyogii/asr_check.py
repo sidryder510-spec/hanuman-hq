@@ -17,7 +17,7 @@ import sys
 import requests
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
-from linkreader.read_link import gemini_model  # noqa: E402
+from linkreader.read_link import gemini_model  # noqa: E402  (picks the newest Flash text model)
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 PROMPT = """You are checking a Hindi narration track against its script. Listen carefully.
@@ -47,14 +47,27 @@ def check(ep: str, key: str, model: str) -> str:
     return "\n".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"]).strip()
 
 
+def models(key):
+    ms = requests.get("https://generativelanguage.googleapis.com/v1beta/models", timeout=60,
+                      headers={"x-goog-api-key": key}, params={"pageSize": 200}).json().get("models", [])
+    bad = ("tts", "image", "live", "audio", "embedding", "robotics", "computer")
+    ok = [m["name"].split("/", 1)[1] for m in ms if "flash" in m["name"] and "generateContent" in m.get("supportedGenerationMethods", [])
+          and not any(b in m["name"] for b in bad)]
+    first = gemini_model(key)
+    return ([first] if first else []) + [m for m in ok if m != first and "lite" not in m][:3]
+
+
 def main(eps):
     key = os.environ["GEMINI_API_KEY"].strip()
-    model = gemini_model(key)
+    cands = models(key)
     out = ROOT / "teams/yugyogii/reviews/asr"
     out.mkdir(parents=True, exist_ok=True)
     for ep in eps:
         assert ep.replace("-", "").isalnum(), ep
-        res = check(ep, key, model)
+        for model in cands:  # a busy model answers "high demand": try the next one
+            res = check(ep, key, model)
+            if not res.startswith("ERROR"):
+                break
         (out / f"{ep}.md").write_text(f"# Listen check: {ep} ({model})\n\n{res}\n")
         print(f"== {ep}\n{res[-400:]}")
 
