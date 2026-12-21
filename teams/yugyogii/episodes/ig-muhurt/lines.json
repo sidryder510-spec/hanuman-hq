@@ -1,0 +1,62 @@
+{
+ "id": "ig-muhurt",
+ "title": "रात 2 बजे सोए, फिर भी ब्रह्म मुहूर्त?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 80.0,
+ "length_arm": "Instagram-native test 3-7 Jan 2027 (aim 55-70 s; Facebook Reels cap 90 s; same arm for all 5)",
+ "slot": "2027-01-07T13:00:00+05:30",
+ "lesson_applied": "Instagram-native test (audit fix 6; Sid 21 Dec: \"Both\"): a family argument as on-screen chat at frame 0, answered from scripture fair to both sides; one-word comment ask (Reviewer 18 Dec: numbered choices get ~0 replies); follow pill on screen (visual only); long Instagram caption; Instagram + the usual Facebook cross-post, never YouTube.",
+ "cover_text": [
+  "ब्रह्म मुहूर्त ज़रूरी?",
+  "शास्त्र की एक शर्त"
+ ],
+ "first_comment_question": "एक शब्द में बताइए: आपके घर में सुबह सबसे पहले कौन उठता है? 🙏",
+ "sources": "Manusmriti 4.92 (brahme muhurte budhyeta dharmarthau chanuchintayet), Ganganath Jha translation; brahma muhurta as about 1.5 hours (two muhurtas) before sunrise is tradition, said as परंपरा; Bhagavad Gita 6.16 (na chati-svapna-shilasya jagrato naiva charjuna) named, not quoted. Line 9 is the channel's own advice.",
+ "lines": [
+  {
+   "src": "-",
+   "text": "रात दो बजे सोए हों, फिर भी ब्रह्म मुहूर्त में उठना ज़रूरी है?"
+  },
+  {
+   "src": "-",
+   "text": "शास्त्र पापा के साथ हैं, पर एक शर्त के साथ।"
+  },
+  {
+   "src": "-",
+   "text": "मनुस्मृति कहती है: ब्राह्मे मुहूर्ते बुध्येत।"
+  },
+  {
+   "src": "-",
+   "text": "यानी ब्रह्म मुहूर्त में जागो, और दिन के धर्म और काम के बारे में सोचो।"
+  },
+  {
+   "src": "-",
+   "text": "परंपरा में ब्रह्म मुहूर्त, सूरज उगने से करीब डेढ़ घंटा पहले का समय है।"
+  },
+  {
+   "src": "-",
+   "text": "तो जल्दी उठना पुरानी सीख है। इसमें पापा सही हैं।"
+  },
+  {
+   "src": "-",
+   "text": "पर गीता के छठे अध्याय में कृष्ण कहते हैं, बहुत जागने वाले का योग भी नहीं सधता।"
+  },
+  {
+   "src": "-",
+   "text": "रात दो बजे तक जागना और पाँच बजे उठना, ये दोनों अतियाँ एक साथ हैं।"
+  },
+  {
+   "src": "-",
+   "text": "इसलिए बेटा भी ग़लत नहीं। जल्दी उठने की शुरुआत, जल्दी सोने से होती है।"
+  },
+  {
+   "src": "-",
+   "text": "आपके घर में सुबह सबसे पहले कौन उठता है? एक शब्द में लिखिए।"
+  }
+ ]
+}

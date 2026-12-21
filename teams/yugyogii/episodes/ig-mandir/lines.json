@@ -1,0 +1,58 @@
+{
+ "id": "ig-mandir",
+ "title": "भगवान हर जगह हैं, तो मंदिर क्यों?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 80.0,
+ "length_arm": "Instagram-native test 3-7 Jan 2027 (aim 55-70 s; Facebook Reels cap 90 s; same arm for all 5)",
+ "slot": "2027-01-03T13:00:00+05:30",
+ "lesson_applied": "Instagram-native test (audit fix 6; Sid 21 Dec: \"Both\"): a family argument as on-screen chat at frame 0, answered from scripture fair to both sides; one-word comment ask (Reviewer 18 Dec: numbered choices get ~0 replies); follow pill on screen (visual only); long Instagram caption; Instagram + the usual Facebook cross-post, never YouTube.",
+ "cover_text": [
+  "मंदिर क्यों जाएँ?",
+  "गीता: दोनों सही"
+ ],
+ "first_comment_question": "एक शब्द में बताइए: आपके घर में कौन सही होता, बेटा या माँ? 🙏",
+ "sources": "Bhagavad Gita 18.61 (ishvarah sarva-bhutanam hrid-deshe 'rjuna tishthati: the Lord dwells in the heart of all beings) and 9.26 (patram pushpam phalam toyam: a leaf, flower, fruit or water offered with devotion I accept), Gita Press / Gambhirananda text. Lines 6-8 are the channel's own explanation, worded as such.",
+ "lines": [
+  {
+   "src": "-",
+   "text": "भगवान हर जगह हैं, तो मंदिर क्यों जाएँ?"
+  },
+  {
+   "src": "-",
+   "text": "इस बहस में गीता बेटे को भी सही कहती है, और माँ को भी।"
+  },
+  {
+   "src": "-",
+   "text": "श्रीकृष्ण कहते हैं: ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति।"
+  },
+  {
+   "src": "-",
+   "text": "यानी भगवान हर प्राणी के हृदय में रहते हैं। उन्हें ढूँढने कहीं जाना नहीं पड़ता।"
+  },
+  {
+   "src": "-",
+   "text": "पर इसी गीता में कृष्ण कहते हैं, प्रेम से दिया एक पत्ता, एक फूल, थोड़ा जल भी मैं स्वीकार करता हूँ।"
+  },
+  {
+   "src": "-",
+   "text": "मंदिर वो जगह है जहाँ हम रुककर ये प्रेम देते हैं।"
+  },
+  {
+   "src": "-",
+   "text": "भगवान को मंदिर की ज़रूरत नहीं, हमें उस रुकने की ज़रूरत है।"
+  },
+  {
+   "src": "-",
+   "text": "जिस दिन मंदिर न जा सकें, घर में एक दिया जलाइए। हृदय वाले भगवान वहीं हैं।"
+  },
+  {
+   "src": "-",
+   "text": "आपके घर में कौन सही होता, बेटा या माँ? एक शब्द में लिखिए।"
+  }
+ ]
+}
