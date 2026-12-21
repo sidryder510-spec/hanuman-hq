@@ -415,6 +415,14 @@ const Dark = ({x, y, o = 1, t = 0}) => (
     <ellipse rx="150" ry="60" fill="#3a3448" /><ellipse cx="-80" cy="10" rx="80" ry="46" fill="#4a4258" /><ellipse cx="90" cy="14" rx="86" ry="44" fill="#2e2a3a" />
   </g>
 );
+// fallen ten-headed Ravana lying on the stage floor: feet at x, head to the left, nine more heads fanned in an arc round the main head
+const RavanaLying = ({x = 900, s = 0.8, t = 0}) => (
+  <g transform={`translate(${x} 1370) scale(${s})`}>
+    <g transform="rotate(-90)"><Royal skin="#8a7a9a" robe="#6a2a4a" dhoti="#3a2a3a" trim="#c9a24a" crown="king" /></g>
+    {Array.from({length: 9}, (_, j) => { const a = Math.PI * (0.05 + 0.9 * j / 8); return <g key={j} transform={`translate(${-585 - 150 * Math.cos(a)} ${-150 * Math.sin(a)}) scale(0.5)`}><Face r={58} skin="#8a7a9a" tilak="#c9a24a" mustache /></g>; })}
+    {[0, 1, 2].map((i) => <path key={i} d={`M${-300 + i * 120} ${-90 - i * 10} l ${-60 + i * 10} -120`} stroke="#6a4a2a" strokeWidth="8" />)}
+  </g>
+);
 
 const BEATS = (L, DUR) => {
   const nx = (i) => (i + 1 < L.length ? L[i + 1] : DUR + 1);
@@ -452,11 +460,11 @@ const SKY = (L) => [[0, ...DUSK], [L[2], ...DAWN], [L[3], ...FIRE], [L[4], ...DU
 const scenes = [
   // 0 मरते हुए रावण ने, लक्ष्मण जी को तीन बाते
   ({t, k}) => (
-    <g><At x={930} y={1420} s={0.82} rot={-90}><Ravana heads={1} /></At><At x={200} s={0.56}><Lakshman folded={1} /></At><Num x={540} y={700} n="3" o={k(0, 0.4)} /></g>
+    <g><RavanaLying t={t} /><At x={200} s={0.56}><Lakshman folded={1} /></At><Num x={540} y={700} n="3" o={k(0, 0.4)} /></g>
   ),
   // 1 पर पहले, रावण चुप क्यों रहा?
   ({t, k}) => (
-    <g><At x={930} y={1420} s={0.82} rot={-90}><Ravana heads={1} /></At><g transform="translate(540 760)"><Q t={t} s={0.5} /></g></g>
+    <g><RavanaLying t={t} /><g transform="translate(540 760)"><Q t={t} s={0.5} /></g></g>
   ),
   // 2 ये लोक कथा है। वाल्मीकि रामायण में ये प्
   ({t, k}) => (
@@ -464,7 +472,7 @@ const scenes = [
   ),
   // 3 युद्ध खत्म हुआ। रावण अंतिम साँसें गिन रह
   ({t, k}) => (
-    <g><g transform="translate(540 1440)"><Agni t={t} s={0.9} /></g><At x={930} y={1420} s={0.82} rot={-90}><Ravana heads={1} /></At><g transform="translate(860 1300)"><Arrow x1={0} y1={0} x2={-120} y2={-60} /></g></g>
+    <g><Peak x={260} y={FLOOR} s={0.6} c="#3a1a2a" /><RavanaLying t={t} /><Tag y={720} text="अंतिम साँसें" bg="#3a1a2a" o={k(0.6, 1.1)} /></g>
   ),
   // 4 श्रीराम बोले, लक्ष्मण, उस महा ज्ञानी से 
   ({t, k}) => (
@@ -472,7 +480,7 @@ const scenes = [
   ),
   // 5 लक्ष्मण उसके सिर के पास जाकर खड़े हुए, प
   ({t, k}) => (
-    <g><At x={930} y={1420} s={0.82} rot={-90}><Ravana heads={1} /></At><At x={200} s={0.56}><Lakshman /></At><Bub x={360} y={1060} text="..." s={0.7} o={k(0.6, 1)} /></g>
+    <g><RavanaLying t={t} /><At x={200} s={0.56}><Lakshman /></At><Bub x={360} y={1060} text="..." s={0.7} o={k(0.6, 1)} /></g>
   ),
   // 6 श्रीराम बोले, सीखने वाला, सिर के पास नही
   ({t, k}) => (
@@ -480,7 +488,7 @@ const scenes = [
   ),
   // 7 लक्ष्मण चरणों में आए, तो रावण बोला।
   ({t, k}) => (
-    <g><At x={930} y={1420} s={0.82} rot={-90}><Ravana heads={1} /></At><At x={980} s={0.5} flip><Lakshman folded={1} /></At></g>
+    <g><RavanaLying t={t} /><At x={980} s={0.5} flip><Lakshman folded={1} /></At></g>
   ),
   // 8 पहली बात: शुभ काम में देर मत करना, और अश
   ({t, k}) => (
@@ -496,7 +504,7 @@ const scenes = [
   ),
   // 11 तीसरी: अपना राज़, किसी को मत बताना। मेरी
   ({t, k}) => (
-    <g><Num x={540} y={720} n="3" o={k(0, 0.4)} /><At x={930} y={1420} s={0.82} rot={-90}><Ravana heads={1} /></At><At x={180} s={0.5}><Royal skin="#5a4a6a" robe="#2a5aa8" dhoti="#f4f1e8" crown="prince" /></At><Bub x={260} y={820} text="राज़" spiky s={0.7} o={k(0.6, 1.1)} /></g>
+    <g><Num x={540} y={720} n="3" o={k(0, 0.4)} /><RavanaLying t={t} /><At x={180} s={0.5}><Royal skin="#5a4a6a" robe="#2a5aa8" dhoti="#f4f1e8" crown="prince" /></At><Bub x={260} y={820} text="राज़" spiky s={0.7} o={k(0.6, 1.1)} /></g>
   ),
   // 12 झुककर सीखो, तो शत्रु भी गुरु बन जाता है।
   ({t, k}) => (
@@ -504,7 +512,7 @@ const scenes = [
   ),
   // 13 सबसे बड़ी सीख कौन सी? कमेंट कीजिए, और Yu
   ({t, k}) => (
-    <g><At x={930} y={1420} s={0.82} rot={-90}><Ravana heads={1} /></At></g>
+    <g><RavanaLying t={t} /></g>
   ),
 ];
 
@@ -512,7 +520,7 @@ const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'eravan', op
 
 const Thumb = () => (
   <Cover sky={DUSK} title="रावण की 3 सीख" pill="मरते समय">
-    <g transform="translate(540 1440) scale(1.3) translate(-540 -1440)"><g><At x={330} y={1440} s={0.52} rot={-80}><Ravana heads={1} /></At><At x={800} y={FLOOR} s={0.58} flip><Lakshman folded={1} /></At></g></g>
+    <g transform="translate(540 1440) scale(1.3) translate(-540 -1440)"><g><RavanaLying x={1000} s={0.75} /><At x={170} y={FLOOR} s={0.52}><Lakshman folded={1} /></At></g></g>
   </Cover>
 );
 
