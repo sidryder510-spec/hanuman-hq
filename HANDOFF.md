@@ -79,6 +79,13 @@ Prompts are private; images are made by Sid.
 
 ## Last sessions
 <!-- Newest first. One entry per session: date/time IST, who (Claude Duet or Claude Code), done, in flight, next, waiting on Sid. -->
+- **21 Dec 2026, ~15:30 IST (Claude Duet thread, re-cuts to 26 Dec + YouTube recipe):** All 13 re-cut specs built (*-v2: guru, kutta, anna, lakshmi,
+  dwarka, manav, sabarimala, sankashti + long ketaki, rudra, ramnaam, jyeshtha, udupi). Several base takes are split one phrase late around the
+  lesson (kutta, sabarimala, sankashti, ketaki, udupi): captions follow the words as spoken, cuts only at clear pauses. Kit: `optionsLine` lets comment
+  options come in with the question. New `tools/yugyogii/queue_long.py` queues a YouTube-only long cut on Sid's yes. Long recipe comps ysampati.jsx,
+  yravanseek.jsx written; ybhairav/yshishup/ytulsi/yshanta still to write; yt-shishupal/tulsi/shanta still to voice (next Charon reset).
+  **Waiting on Sid:** swap Guru + Kutta (23 Dec) and Dwarka (24 Dec) re-cuts (asked ~15:30 IST). Rudra long cut for YT 23 Dec 19:30 to ask next.
+  Renders feed one at a time (the shared queue keeps one pending run; a newer pending one cancels it). Listen-check text quota ran out today.
 - **21 Dec 2026, ~14:15 IST (Claude Duet thread, YouTube queue + re-cuts to 26 Dec):** Sid 13:31 IST "Ok": **22 Dec Atri (07:30, IG+FB)
   and Narak (19:30, IG+FB+YouTube) swapped for their 9/10 re-cuts.** Narak re-cut on YouTube = qy4kvt8Un38 (private, publishAt 22 Dec 19:30 IST,
   AI label on); old copy K6-r3XafvkE private (not deleted). The upload run lost a merge race again (rebase conflict, not a plain reject), so
