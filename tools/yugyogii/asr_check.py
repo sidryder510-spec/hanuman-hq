@@ -66,7 +66,7 @@ def compare(ep: str, heard: str) -> str:
     import difflib
     import re
     t = json.loads((ROOT / "teams/yugyogii/episodes" / ep / "audio/timing.json").read_text())
-    got = {int(m.group(1)): m.group(2).strip() for m in re.finditer(r"^\W*(\d+)\W*[:.]\s*(.*)$", heard, re.M)}
+    got = {int(m.group(1)): m.group(2).strip() for m in re.finditer(r"^\W*(?:clip\s*)?(\d+)\W*[:.]\s*(.*)$", heard, re.M | re.I)}
     norm = lambda x: re.sub(r"[^\w\u0900-\u097F]+", "", x).replace("़", "")
     out, bad = [], []
     for x in t["lines"]:

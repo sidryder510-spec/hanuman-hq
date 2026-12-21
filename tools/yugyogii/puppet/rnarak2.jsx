@@ -23,11 +23,13 @@ const BEATS = (L, DUR) => {
     b(8, [['आत्मा का नाश', 0.8]], ['Note: Krishna calls them ', {k: 'destroyers of the self'}, '.']),
     b(9, [['मरने के बाद नहीं', 0.6], ['आज, मन में', 2.6]], ['These gates open not after death but ', {k: 'today, in our own mind'}, '.']),
     b(10, [['आज कितनी बार?', 0.6]], ['Look at today: ', {k: 'how many times'}, ' did these three come knocking?']),
-    b(11, [['गीता 16.22', 0.6]], ['But the Gita does not frighten. The next verse: ', {k: 'one freed from these three'}, ',']),
-    b(12, [['परम गति', 0.8]], ['does good for himself, and ', {k: 'reaches the highest goal'}, '.']),
-    b(13, [['डर से नहीं, समझ से', 0.2], ['रोज़ एक दरवाज़ा बंद', 1.8]], ['Leave them through understanding, not fear. ', {k: 'Close one gate a day'}, '.']),
-    b(14, [['रोज़ एक दरवाज़ा बंद', -0.5], ['ये श्लोक उसे भेजिए', 0.2]], ['Send this verse to ', {k: 'someone you do not want to lose'}, '.']),
-    b(15, [['कमेंट कीजिए', 0], ['फ़ॉलो कीजिए', 0.8]], ['Which is hardest for you? Comment ', {k: '1, 2 or 3'}, '.']),
+    b(11, [['गीता डराती नहीं', 0.2]], ['But the Gita ', {k: 'does not frighten'}, '.']),
+    b(12, [['गीता 16.22', 0.3], ['परम गति', 3.4]], ['The next verse: one freed from these three does good for himself, and ', {k: 'reaches the highest goal'}, '.']),
+    b(13, [['डर से नहीं, समझ से', 0.1]], ['Leave them through ', {k: 'understanding, not fear'}, '.']),
+    b(14, [['डर से नहीं, समझ से', -1.6], ['रोज़ एक दरवाज़ा बंद', 0.1]], [{k: 'Close one gate a day'}, '.']),
+    b(15, [['रोज़ एक दरवाज़ा बंद', -0.5], ['ये श्लोक उसे भेजिए', 0.2]], ['Send this verse to ', {k: 'someone you do not want to lose'}, '.']),
+    b(16, [['कमेंट कीजिए', 0], ['फ़ॉलो कीजिए', 0.8]], ['Which is hardest for you? ', {k: 'Comment 1, 2 or 3'}, '.']),
+    b(17, [['कमेंट कीजिए', -2], ['फ़ॉलो कीजिए', -1.2]], ['Which is hardest for you? ', {k: 'Comment 1, 2 or 3'}, '.']),
   ];
 };
 
@@ -35,7 +37,7 @@ const EMBER = ['#1a0a14', '#4a1a1a', '#a0402a'];
 const DUSK = ['#241a3a', '#4a3a5a', '#8a6a7a'];
 const GOLD = ['#e39a55', '#f4c77e', '#fbe6b4'];
 const DAY = ['#2f5a7a', '#6a9ac0', '#d8e8c8'];
-const SKY = (L) => [[0, ...EMBER], [L[1], ...DUSK], [L[2], ...GOLD], [L[4], ...EMBER], [L[8], ...DUSK], [L[11], ...GOLD], [L[12], ...DAY], [L[13], ...GOLD], [L[15], '#241a52', '#5a4598', '#a88bd6']];
+const SKY = (L) => [[0, ...EMBER], [L[1], ...DUSK], [L[2], ...GOLD], [L[4], ...EMBER], [L[8], ...DUSK], [L[12], ...GOLD], [L[13], ...DAY], [L[16], ...GOLD], [L[17], '#241a52', '#5a4598', '#a88bd6']];
 
 const LAB = ['काम', 'क्रोध', 'लोभ'];
 const Three = ({y = 1180, s = 0.62, open = [1, 1, 1], labels = true, dx = 300}) => (
@@ -151,6 +153,13 @@ const scenes = [
       {[0, 1, 2].map((i) => <g key={i} transform={`translate(${240 + i * 300} 920)`}><Tick o={k(2 + i * 1.2, 2.4 + i * 1.2)} /></g>)}
     </g>
   ),
+  // 12 lesson: close one gate a day
+  ({t, k}) => (
+    <g>
+      <Three y={1280} s={0.62} open={[1 - k(1.2, 2), 1 - k(2.4, 3.2), 1 - k(3.6, 4.4)]} />
+      {[0, 1, 2].map((i) => <g key={i} transform={`translate(${240 + i * 300} 920)`}><Tick o={k(2 + i * 1.2, 2.4 + i * 1.2)} /></g>)}
+    </g>
+  ),
   // new 14: end share ask over the lesson picture (final picture)
   ({t, k}) => (
     <g>
@@ -158,6 +167,8 @@ const scenes = [
       {[0, 1, 2].map((i) => <g key={i} transform={`translate(${240 + i * 300} 920)`}><Tick o={1} /></g>)}
     </g>
   ),
+  // 13 CTA
+  ({t}) => <g><Three y={FLOOR - 20} s={0.36} dx={220} open={[0.5, 0.5, 0.5]} /></g>,
   // 13 CTA
   ({t}) => <g><Three y={FLOOR - 20} s={0.36} dx={220} open={[0.5, 0.5, 0.5]} /></g>,
 ];

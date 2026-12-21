@@ -9,6 +9,7 @@ Reads <new-episode>/recut.json. Its "comp" block:
    "scenes": {"6": "  // ...\\n  ({t, k}) => (<g>...</g>),\\n"},  # scenes for inserted lines; a base scene is reused unless replaced here
    "make": "bubble: {line: 6, text: '...', y: 600}",            # extra makeRemake args (optional)
    "replace": [["old js", "new js"], ...]}                       # plain text swaps applied last (optional)
+A seq entry may carry "scene": <base scene index> to reuse that picture (e.g. for half of a split line).
 Base beats b(i, ...) and SKY keys L[i] are renumbered to the new line order; base lines that were dropped lose their
 beat and scene. The base comp's file stays as it is (it may still be queued).
 """
@@ -73,6 +74,8 @@ def main(ep):
     for n, s in enumerate(seq):
         if str(n) in c.get("scenes", {}):
             out.append(c["scenes"][str(n)].rstrip("\n") + "\n")
+        elif "scene" in s:  # reuse another base scene (a line split in two, or the same picture again)
+            out.append(base_scenes[s["scene"]])
         elif "line" in s:
             out.append(base_scenes[s["line"]])
         else:

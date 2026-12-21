@@ -2,8 +2,8 @@
  "base": "remake-narak-dwar",
  "inserts": "inserts-2026-12-21a",
  "gap_s": 0.45,
- "tail_s": 0,
- "why": "Sid 21 Dec: 'Till 26 all new rules apply with learning to be a bit shorten'. Recipe 3(a), 3(b), 3(d) on the 22 Dec evening reel.",
+ "tail_s": 0.6,
+ "why": "Sid 21 Dec: 'Till 26 all new rules apply with learning to be a bit shorten'. Recipe 3(a), 3(b), 3(d) on the 22 Dec evening reel. Also fixes the original's split: from 'पर गीता डराती नहीं' on, its captions ran one phrase late (blind listen check 21 Dec).",
  "seq": [
   {
    "line": 0
@@ -36,24 +36,62 @@
    "line": 8
   },
   {
-   "line": 9
+   "line": 9,
+   "keep_s": [
+    0,
+    3.37
+   ],
+   "text": "आज का दिन ही देख लीजिए: कितनी बार ये तीनों दरवाज़े पर आए?",
+   "scene": 9
   },
   {
-   "line": 10
+   "line": 9,
+   "keep_s": [
+    4.29,
+    5.34
+   ],
+   "text": "पर गीता डराती नहीं।",
+   "scene": 10
   },
   {
-   "line": 11
+   "line": 10,
+   "text": "अगला श्लोक कहता है: जो इन तीनों से छूट जाता है, वो अपना भला करता है, और परम गति पाता है।",
+   "scene": 11
+  },
+  {
+   "line": 11,
+   "keep_s": [
+    1.17,
+    3.38
+   ],
+   "text": "डर से नहीं, समझ से छोड़िए।",
+   "scene": 12
   },
   {
    "line": 12,
-   "drop_prefix": true,
-   "text": "डर से नहीं, समझ से छोड़िए। रोज़ एक दरवाज़ा बंद कीजिए।"
+   "keep_s": [
+    0,
+    1.66
+   ],
+   "text": "रोज़ एक दरवाज़ा बंद कीजिए।",
+   "scene": 12
   },
   {
    "insert": 5
   },
   {
-   "line": 13
+   "line": 12,
+   "keep_s": [
+    2.23,
+    4.72
+   ],
+   "text": "आपके लिए सबसे मुश्किल कौन-सा है?",
+   "scene": 13
+  },
+  {
+   "line": 13,
+   "text": "1 काम, 2 क्रोध, या 3 लोभ?",
+   "scene": 13
   }
  ],
  "lines_json": {
@@ -65,12 +103,18 @@
   "beats": {
    "0": "b(0, [['नरक के 3 दरवाज़े?', 0], ['तीनों आपके घर में!', 0.6]], ['Which are the ', {k: 'three gates of hell'}, '?'])",
    "6": "b(6, [['ग़ुस्सा जल्दी आता है?', 0.2]], ['Know someone who ', {k: 'gets angry fast'}, '? Send them this.'])",
-   "13": "b(13, [['डर से नहीं, समझ से', 0.2], ['रोज़ एक दरवाज़ा बंद', 1.8]], ['Leave them through understanding, not fear. ', {k: 'Close one gate a day'}, '.'])",
-   "14": "b(14, [['रोज़ एक दरवाज़ा बंद', -0.5], ['ये श्लोक उसे भेजिए', 0.2]], ['Send this verse to ', {k: 'someone you do not want to lose'}, '.'])"
+   "10": "b(10, [['आज कितनी बार?', 0.6]], ['Look at today: ', {k: 'how many times'}, ' did these three come knocking?'])",
+   "11": "b(11, [['गीता डराती नहीं', 0.2]], ['But the Gita ', {k: 'does not frighten'}, '.'])",
+   "12": "b(12, [['गीता 16.22', 0.3], ['परम गति', 3.4]], ['The next verse: one freed from these three does good for himself, and ', {k: 'reaches the highest goal'}, '.'])",
+   "13": "b(13, [['डर से नहीं, समझ से', 0.1]], ['Leave them through ', {k: 'understanding, not fear'}, '.'])",
+   "14": "b(14, [['डर से नहीं, समझ से', -1.6], ['रोज़ एक दरवाज़ा बंद', 0.1]], [{k: 'Close one gate a day'}, '.'])",
+   "15": "b(15, [['रोज़ एक दरवाज़ा बंद', -0.5], ['ये श्लोक उसे भेजिए', 0.2]], ['Send this verse to ', {k: 'someone you do not want to lose'}, '.'])",
+   "16": "b(16, [['कमेंट कीजिए', 0], ['फ़ॉलो कीजिए', 0.8]], ['Which is hardest for you? ', {k: 'Comment 1, 2 or 3'}, '.'])",
+   "17": "b(17, [['कमेंट कीजिए', -2], ['फ़ॉलो कीजिए', -1.2]], ['Which is hardest for you? ', {k: 'Comment 1, 2 or 3'}, '.'])"
   },
   "scenes": {
    "6": "  // new 6: mid-story share ask: the two people after anger, apart, the fire low\n  ({t, k}) => (\n    <g>\n      <g transform=\"translate(540 880) scale(0.6)\"><Gate k={0.8} label=\"क्रोध\" /></g>\n      <g transform={`translate(540 ${FLOOR - 10}) scale(0.5)`}><Agni t={t} /></g>\n      <g transform={`translate(210 ${FLOOR}) scale(-0.7 0.7)`}><Shadow><Common t={t} arm={0} /></Shadow></g>\n      <g transform={`translate(870 ${FLOOR}) scale(0.7)`}><Shadow><Common t={t} c=\"#2a5aa8\" arm={0} /></Shadow></g>\n    </g>\n  ),\n",
-   "14": "  // new 14: end share ask over the lesson picture (final picture)\n  ({t, k}) => (\n    <g>\n      <Three y={1280} s={0.62} open={[1 - 1, 1 - 1, 1 - 1]} />\n      {[0, 1, 2].map((i) => <g key={i} transform={`translate(${240 + i * 300} 920)`}><Tick o={1} /></g>)}\n    </g>\n  ),\n"
+   "15": "  // new 14: end share ask over the lesson picture (final picture)\n  ({t, k}) => (\n    <g>\n      <Three y={1280} s={0.62} open={[1 - 1, 1 - 1, 1 - 1]} />\n      {[0, 1, 2].map((i) => <g key={i} transform={`translate(${240 + i * 300} 920)`}><Tick o={1} /></g>)}\n    </g>\n  ),\n"
   },
   "make": "bubble: {line: 6, text: 'ये उसे भेजिए', y: 400}"
  }
