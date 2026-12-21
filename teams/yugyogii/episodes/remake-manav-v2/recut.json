@@ -1,0 +1,66 @@
+{
+ "base": "remake-manav",
+ "inserts": "inserts-2026-12-21b",
+ "gap_s": 0.45,
+ "tail_s": 0.6,
+ "why": "Sid 21 Dec: 'Till 26 all new rules apply with learning to be a bit shorten'. Recipe 3(a) mid-story share ask, 3(b) fact on screen early, 3(d) one-line lesson joined to the share ask, no explanation tail or separate subscribe line.",
+ "seq": [
+  {
+   "line": 0
+  },
+  {
+   "line": 1
+  },
+  {
+   "line": 2
+  },
+  {
+   "line": 3
+  },
+  {
+   "line": 4
+  },
+  {
+   "line": 5
+  },
+  {
+   "line": 6
+  },
+  {
+   "line": 7
+  },
+  {
+   "insert": 10,
+   "scene": 7
+  },
+  {
+   "line": 8
+  },
+  {
+   "line": 9
+  },
+  {
+   "line": 10
+  },
+  {
+   "line": 11,
+   "drop_prefix": true
+  },
+  {
+   "insert": 11,
+   "scene": 11
+  },
+  {
+   "line": 12
+  }
+ ],
+ "comp": {
+  "base": "rmanav",
+  "new": "rmanav2",
+  "beats": {
+   "8": "b(8, [['ये उसे भेजिए', 0.2]], ['Send this to someone who ', {k: 'did not know this'}, '.'])",
+   "13": "b(13, [['ये उसे भेजिए', 0.2]], ['Send this to someone who ', {k: 'divides people'}, '.'])"
+  },
+  "make": "bubble: {line: 8, text: 'ये उसे भेजिए', y: 400}"
+ }
+}

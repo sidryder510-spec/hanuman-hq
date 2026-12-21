@@ -1,0 +1,119 @@
+{
+ "id": "inserts-2026-12-21b",
+ "title": "Share-ask inserts for the 23-26 Dec re-cuts and the five long YouTube cuts",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 110.0,
+ "note": "Not a video. One Charon request voices 26 share lines for the re-cuts of the 23-26 Dec reels and the five long YouTube cuts (Sid 21 Dec: 'Till 26 all new rules apply with learning to be a bit shorten'). recut.py splices them into each approved take.",
+ "sources": "Channel's own share asks, no scripture claim.",
+ "lines": [
+  {
+   "src": "morning-24-guru mid",
+   "text": "ये उसे भेजिए, जो कहता है उसे कोई सिखाने वाला नहीं मिला।"
+  },
+  {
+   "src": "morning-24-guru end",
+   "text": "आज दत्त जयंती पर, ये कथा अपने गुरु को भेजिए।"
+  },
+  {
+   "src": "remake-kutta-dharma mid",
+   "text": "जिसके घर कोई पालतू है, ये कथा उसे ज़रूर भेजिए।"
+  },
+  {
+   "src": "remake-kutta-dharma end",
+   "text": "ये कथा उसे भेजिए, जो वफ़ादारी को सबसे ऊपर रखता है।"
+  },
+  {
+   "src": "morning-anna mid",
+   "text": "ये उसे भेजिए, जिसके घर मेहमान कभी भूखा नहीं जाता।"
+  },
+  {
+   "src": "morning-anna end",
+   "text": "ये उसे भेजिए, जो खाने में नुक्स निकालता है।"
+  },
+  {
+   "src": "remake-dwarka mid",
+   "text": "ये कथा उस कृष्ण भक्त को भेजिए, जो द्वारका जाना चाहता है।"
+  },
+  {
+   "src": "remake-dwarka end",
+   "text": "ये उसे भेजिए, जिसे भगवान पर पूरा भरोसा है।"
+  },
+  {
+   "src": "morning-lakshmi mid",
+   "text": "ये बात अपने परिवार को ज़रूर भेजिए, ख़ासकर आज शुक्रवार को।"
+  },
+  {
+   "src": "morning-lakshmi end",
+   "text": "ये उसे भेजिए, जो हर शुक्रवार लक्ष्मी पूजा करता है।"
+  },
+  {
+   "src": "remake-manav mid",
+   "text": "ये बात उसे भेजिए, जिसे ये पता नहीं था।"
+  },
+  {
+   "src": "remake-manav end",
+   "text": "ये उसे भेजिए, जो इंसानों में फ़र्क़ करता है।"
+  },
+  {
+   "src": "morning-sankashti mid",
+   "text": "ये कथा गणेश जी के हर भक्त को भेजिए।"
+  },
+  {
+   "src": "morning-sankashti end",
+   "text": "ये उसे भेजिए, जो आज व्रत रख रहा है।"
+  },
+  {
+   "src": "remake-sabarimala mid",
+   "text": "जिसने कभी इरुमुडी उठाई है, ये उसे ज़रूर भेजिए।"
+  },
+  {
+   "src": "remake-sabarimala end",
+   "text": "ये उसे भेजिए, जो इस साल सबरीमाला जा रहा है।"
+  },
+  {
+   "src": "long-ketaki-shiv mid",
+   "text": "जो कहता है एक छोटा झूठ चलता है, उसे ये कथा भेजिए।"
+  },
+  {
+   "src": "long-ketaki-shiv end",
+   "text": "ये उसे भेजिए, जो हर सोमवार शिव जी को फूल चढ़ाता है।"
+  },
+  {
+   "src": "long-rudra-naam mid",
+   "text": "हर शिव भक्त को ये कथा भेजिए, जिसने ये पहले नहीं सुनी।"
+  },
+  {
+   "src": "long-rudra-naam end",
+   "text": "ये उसे भेजिए, जिसका बच्चा बहुत रोता है।"
+  },
+  {
+   "src": "long-ramnaam-baan mid",
+   "text": "जो रोज़ राम नाम लेता है, ये कथा उसे ज़रूर भेजिए।"
+  },
+  {
+   "src": "long-ramnaam-baan end",
+   "text": "ये उसे भेजिए, जो मुश्किल में राम नाम पर भरोसा रखता है।"
+  },
+  {
+   "src": "long-jyeshtha-alakshmi mid",
+   "text": "ये कथा अपने घर के ग्रुप में अभी भेजिए।"
+  },
+  {
+   "src": "long-jyeshtha-alakshmi end",
+   "text": "ये उसे भेजिए, जो घर में शांति रखना चाहता है।"
+  },
+  {
+   "src": "long-udupi-mungfali mid",
+   "text": "ये कथा उसे भेजिए, जिसे खाना बनाना और खिलाना पसंद है।"
+  },
+  {
+   "src": "long-udupi-mungfali end",
+   "text": "ये उसे भेजिए, जो चुपचाप सबकी सेवा करता है।"
+  }
+ ]
+}

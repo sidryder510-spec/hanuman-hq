@@ -1,0 +1,66 @@
+{
+ "base": "morning-lakshmi",
+ "inserts": "inserts-2026-12-21b",
+ "gap_s": 0.45,
+ "tail_s": 0.6,
+ "why": "Sid 21 Dec: 'Till 26 all new rules apply with learning to be a bit shorten'. Recipe 3(a) mid-story share ask, 3(b) fact on screen early, 3(d) one-line lesson joined to the share ask, no explanation tail or separate subscribe line.",
+ "seq": [
+  {
+   "line": 0
+  },
+  {
+   "line": 1
+  },
+  {
+   "line": 2
+  },
+  {
+   "line": 3
+  },
+  {
+   "line": 4
+  },
+  {
+   "line": 5
+  },
+  {
+   "line": 6
+  },
+  {
+   "insert": 8,
+   "scene": 6
+  },
+  {
+   "line": 7
+  },
+  {
+   "line": 8
+  },
+  {
+   "line": 9
+  },
+  {
+   "line": 10,
+   "drop_prefix": true
+  },
+  {
+   "insert": 9,
+   "scene": 10
+  },
+  {
+   "line": 11
+  },
+  {
+   "line": 12
+  }
+ ],
+ "comp": {
+  "base": "mlaksh",
+  "new": "mlaksh2",
+  "beats": {
+   "7": "b(7, [['परिवार को भेजिए', 0.2]], ['Send this to your family, ', {k: 'especially today, Friday'}, '.'])",
+   "12": "b(12, [['ये उसे भेजिए', 0.2]], ['Send this to someone who ', {k: 'worships Lakshmi every Friday'}, '.'])"
+  },
+  "make": "bubble: {line: 7, text: 'ये उसे भेजिए', y: 400}"
+ }
+}

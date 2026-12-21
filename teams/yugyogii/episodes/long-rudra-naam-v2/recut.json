@@ -1,0 +1,99 @@
+{
+ "base": "long-rudra-naam",
+ "inserts": "inserts-2026-12-21b",
+ "gap_s": 0.45,
+ "tail_s": 0.6,
+ "why": "Sid 21 Dec: 'Till 26 all new rules apply with learning to be a bit shorten'. Recipe 3(a) mid-story share ask, 3(b) fact on screen early, 3(d) one-line lesson joined to the share ask, no explanation tail or separate subscribe line.",
+ "seq": [
+  {
+   "line": 0
+  },
+  {
+   "line": 1
+  },
+  {
+   "line": 2
+  },
+  {
+   "line": 4
+  },
+  {
+   "line": 5
+  },
+  {
+   "line": 6
+  },
+  {
+   "line": 7
+  },
+  {
+   "line": 8
+  },
+  {
+   "line": 9
+  },
+  {
+   "line": 10
+  },
+  {
+   "line": 11
+  },
+  {
+   "line": 12
+  },
+  {
+   "insert": 18,
+   "scene": 12
+  },
+  {
+   "line": 13
+  },
+  {
+   "line": 14
+  },
+  {
+   "line": 15
+  },
+  {
+   "line": 16
+  },
+  {
+   "line": 17
+  },
+  {
+   "line": 18
+  },
+  {
+   "line": 19
+  },
+  {
+   "line": 20
+  },
+  {
+   "line": 21
+  },
+  {
+   "line": 23,
+   "drop_prefix": true
+  },
+  {
+   "insert": 19,
+   "scene": 23
+  },
+  {
+   "line": 24
+  },
+  {
+   "line": 27
+  }
+ ],
+ "comp": {
+  "base": "lrudra",
+  "new": "lrudra2",
+  "beats": {
+   "12": "{t: L[12], e: nx(12), pills: [[\"शिव भक्त को भेजिए\", L[12] + 0.2]], cap: [\"Send this to every Shiva devotee \", {k: \"who has not heard it\"}, \".\"]}",
+   "23": "{t: L[23], e: nx(23), pills: [[\"ये उसे भेजिए\", L[23] + 0.2]], cap: [\"Send this to someone whose \", {k: \"child cries a lot\"}, \".\"]}"
+  },
+  "make": "bubble: {line: 12, text: 'ये उसे भेजिए', y: 400}"
+ }
+}

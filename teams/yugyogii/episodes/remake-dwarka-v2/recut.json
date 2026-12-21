@@ -1,0 +1,60 @@
+{
+ "base": "remake-dwarka",
+ "inserts": "inserts-2026-12-21b",
+ "gap_s": 0.45,
+ "tail_s": 0.6,
+ "why": "Sid 21 Dec: 'Till 26 all new rules apply with learning to be a bit shorten'. Recipe 3(a) mid-story share ask, 3(b) fact on screen early, 3(d) one-line lesson joined to the share ask, no explanation tail or separate subscribe line.",
+ "seq": [
+  {
+   "line": 0
+  },
+  {
+   "line": 1
+  },
+  {
+   "line": 2
+  },
+  {
+   "line": 3
+  },
+  {
+   "line": 4
+  },
+  {
+   "line": 5
+  },
+  {
+   "line": 6
+  },
+  {
+   "line": 7
+  },
+  {
+   "insert": 6,
+   "scene": 7
+  },
+  {
+   "line": 8
+  },
+  {
+   "line": 10,
+   "drop_prefix": true
+  },
+  {
+   "insert": 7,
+   "scene": 10
+  },
+  {
+   "line": 11
+  }
+ ],
+ "comp": {
+  "base": "rdwarka",
+  "new": "rdwarka2",
+  "beats": {
+   "8": "b(8, [['कृष्ण भक्त को भेजिए', 0.2]], ['Send this to a Krishna devotee who ', {k: 'wants to visit Dwarka'}, '.'])",
+   "11": "b(11, [['ये उसे भेजिए', 0.2]], ['Send this to someone with ', {k: 'full faith in God'}, '.'])"
+  },
+  "make": "bubble: {line: 8, text: 'ये उसे भेजिए', y: 400}"
+ }
+}

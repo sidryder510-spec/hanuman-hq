@@ -51,6 +51,18 @@ def main(ep):
         if i in new_of:
             line = m.group(0).rstrip(",")
             beats[new_of[i]] = re.sub(r"^    b\(\d+, ", f"    b({new_of[i]}, ", line)
+    # the long cuts' format: one object per line, {t: L[i], e: nx(i), pills: [[.., L[i] + d]], cap: [...]}
+    objs = [m.group(0) for m in re.finditer(r"^    \{t: .*\},?$", src[a:z], re.M)]
+    for i, line in enumerate(objs):
+        if i in new_of:
+            n = new_of[i]
+            line = re.sub(r"L\[\d+\]", f"L[{n}]", line.rstrip(","))
+            line = re.sub(r"e: (?:nx\(\d+\)|DUR \+ 1)", f"e: nx({n})", line)
+            beats[n] = line
+    for n, s in enumerate(seq):  # a lesson whose "हमारी सीख:" label was cut loses its label pill and "Our lesson:" too
+        if s.get("drop_prefix") and n in beats and str(n) not in c.get("beats", {}):
+            b = re.sub(r"""\[(['"])हमारी सीख\1, [^\[\]]*(?:\[\d+\][^\[\]]*)?\], ?""", "", beats[n])
+            beats[n] = re.sub(r"Our lesson: (\w)", lambda m: m.group(1).upper(), b)
     for k, v in c.get("beats", {}).items():
         beats[int(k)] = "    " + v.strip().rstrip(",")
     missing = [n for n in range(n_new) if n not in beats]

@@ -1,0 +1,66 @@
+{
+ "base": "remake-sabarimala",
+ "inserts": "inserts-2026-12-21b",
+ "gap_s": 0.45,
+ "tail_s": 0.6,
+ "why": "Sid 21 Dec: 'Till 26 all new rules apply with learning to be a bit shorten'. Recipe 3(a) mid-story share ask, 3(b) fact on screen early, 3(d) one-line lesson joined to the share ask, no explanation tail or separate subscribe line.",
+ "seq": [
+  {
+   "line": 0
+  },
+  {
+   "line": 1
+  },
+  {
+   "line": 2
+  },
+  {
+   "line": 3
+  },
+  {
+   "line": 4
+  },
+  {
+   "line": 5
+  },
+  {
+   "line": 6
+  },
+  {
+   "line": 7
+  },
+  {
+   "line": 8
+  },
+  {
+   "insert": 14,
+   "scene": 8
+  },
+  {
+   "line": 9
+  },
+  {
+   "line": 10
+  },
+  {
+   "line": 12,
+   "drop_prefix": true
+  },
+  {
+   "insert": 15,
+   "scene": 12
+  },
+  {
+   "line": 13
+  }
+ ],
+ "comp": {
+  "base": "rsabari",
+  "new": "rsabari2",
+  "beats": {
+   "9": "b(9, [['ये उसे भेजिए', 0.2]], ['Send this to someone who has ', {k: 'carried the irumudi'}, '.'])",
+   "13": "b(13, [['ये उसे भेजिए', 0.2]], ['Send this to someone ', {k: 'going to Sabarimala this year'}, '.'])"
+  },
+  "make": "bubble: {line: 9, text: 'ये उसे भेजिए', y: 400}"
+ }
+}

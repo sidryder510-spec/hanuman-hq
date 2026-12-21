@@ -1,0 +1,64 @@
+{
+ "base": "remake-kutta-dharma",
+ "inserts": "inserts-2026-12-21b",
+ "gap_s": 0.45,
+ "tail_s": 0.6,
+ "why": "Sid 21 Dec: 'Till 26 all new rules apply with learning to be a bit shorten'. Recipe 3(a) mid-story share ask, 3(b) fact on screen early, 3(d) one-line lesson joined to the share ask, no explanation tail or separate subscribe line.",
+ "seq": [
+  {
+   "line": 0
+  },
+  {
+   "line": 1
+  },
+  {
+   "line": 2
+  },
+  {
+   "line": 3
+  },
+  {
+   "line": 4
+  },
+  {
+   "line": 5
+  },
+  {
+   "line": 6
+  },
+  {
+   "line": 7
+  },
+  {
+   "line": 8
+  },
+  {
+   "insert": 2,
+   "scene": 8
+  },
+  {
+   "line": 9
+  },
+  {
+   "line": 11,
+   "drop_prefix": true,
+   "lesson_first_sentence": true
+  },
+  {
+   "insert": 3,
+   "scene": 11
+  },
+  {
+   "line": 12
+  }
+ ],
+ "comp": {
+  "base": "rkutta",
+  "new": "rkutta2",
+  "beats": {
+   "9": "b(9, [['पालतू वाले को भेजिए', 0.2]], ['Anyone at home with a pet? ', {k: 'Send them this story'}, '.'])",
+   "12": "b(12, [['ये कथा उसे भेजिए', 0.2]], ['Send this to someone who ', {k: 'puts loyalty first'}, '.'])"
+  },
+  "make": "bubble: {line: 9, text: 'ये उसे भेजिए', y: 400}"
+ }
+}

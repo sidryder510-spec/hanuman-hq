@@ -1,0 +1,102 @@
+{
+ "base": "long-ketaki-shiv",
+ "inserts": "inserts-2026-12-21b",
+ "gap_s": 0.45,
+ "tail_s": 0.6,
+ "why": "Sid 21 Dec: 'Till 26 all new rules apply with learning to be a bit shorten'. Recipe 3(a) mid-story share ask, 3(b) fact on screen early, 3(d) one-line lesson joined to the share ask, no explanation tail or separate subscribe line.",
+ "seq": [
+  {
+   "line": 0
+  },
+  {
+   "line": 1
+  },
+  {
+   "line": 2
+  },
+  {
+   "line": 3
+  },
+  {
+   "line": 4
+  },
+  {
+   "line": 5
+  },
+  {
+   "line": 6
+  },
+  {
+   "line": 7
+  },
+  {
+   "line": 8
+  },
+  {
+   "line": 9
+  },
+  {
+   "line": 10
+  },
+  {
+   "line": 11
+  },
+  {
+   "line": 12
+  },
+  {
+   "line": 13
+  },
+  {
+   "line": 14
+  },
+  {
+   "line": 15
+  },
+  {
+   "line": 16
+  },
+  {
+   "insert": 16,
+   "scene": 16
+  },
+  {
+   "line": 17
+  },
+  {
+   "line": 18
+  },
+  {
+   "line": 19
+  },
+  {
+   "line": 20
+  },
+  {
+   "line": 21
+  },
+  {
+   "line": 23,
+   "drop_prefix": true
+  },
+  {
+   "insert": 17,
+   "scene": 23
+  },
+  {
+   "line": 24
+  },
+  {
+   "line": 26
+  }
+ ],
+ "comp": {
+  "base": "lketaki",
+  "new": "lketaki2",
+  "beats": {
+   "17": "{t: L[17], e: nx(17), pills: [[\"छोटा झूठ?\", L[17] + 0.2]], cap: [\"Think a small lie is fine? \", {k: \"Send this to them\"}, \".\"]}",
+   "24": "{t: L[24], e: nx(24), pills: [[\"ये उसे भेजिए\", L[24] + 0.2]], cap: [\"Send this to someone who \", {k: \"offers flowers to Shiva every Monday\"}, \".\"]}"
+  },
+  "make": "bubble: {line: 17, text: 'ये उसे भेजिए', y: 400}"
+ }
+}
