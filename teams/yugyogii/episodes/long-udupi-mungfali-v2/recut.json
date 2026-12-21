@@ -108,7 +108,8 @@
   "new": "ludupi2",
   "beats": {
    "19": "{t: L[19], e: nx(19), pills: [[\"ये उसे भेजिए\", L[19] + 0.2]], cap: [\"Send this to someone who \", {k: \"loves to cook and feed others\"}, \".\"]}",
-   "25": "{t: L[25], e: nx(25), pills: [[\"ये उसे भेजिए\", L[25] + 0.2]], cap: [\"Send this to someone who \", {k: \"quietly serves everyone\"}, \".\"]}"
+   "25": "{t: L[25], e: nx(25), pills: [[\"ये उसे भेजिए\", L[25] + 0.2]], cap: [\"Send this to someone who \", {k: \"quietly serves everyone\"}, \".\"]}",
+   "24": "{t: L[24], e: nx(24), pills: [[\"कम बोलता है\", L[24] + 0.2]], cap: [\"The one who knows most \", {k: \"speaks least\"}, \".\"]}"
   },
   "make": "bubble: {line: 19, text: 'ये उसे भेजिए', y: 400}, optionsLine: 26",
   "replace": [

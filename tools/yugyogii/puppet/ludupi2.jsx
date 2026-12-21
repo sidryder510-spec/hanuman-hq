@@ -237,7 +237,7 @@ const BEATS = (L, DUR) => {
     {t: L[21], e: nx(21), pills: [["जानते सब", L[21] + 0.2], ["बोलते नहीं", L[21] + 1.8]], cap: ["Krishna knew the whole reckoning of the war, ", {k: "yet said nothing"}, "."]},
     {t: L[22], e: nx(22), pills: [["ये मान्यता है", L[22] + 0.2]], cap: ["So it is said Udupi's cooks ", {k: "trace their tradition"}, " to this service."]},
     {t: L[23], e: nx(23), pills: [["उडुपी", L[23] + 0.2]], cap: ["Even today, Udupi is ", {k: "known across India for its food"}, "."]},
-    {t: L[24], e: nx(24), pills: [["सेवा भी बड़ी", L[24] + 0.2]], cap: ["The one who knows most ", {k: "speaks least"}, ". Service can be as great as war."]},
+    {t: L[24], e: nx(24), pills: [["कम बोलता है", L[24] + 0.2]], cap: ["The one who knows most ", {k: "speaks least"}, "."]},
     {t: L[25], e: nx(25), pills: [["ये उसे भेजिए", L[25] + 0.2]], cap: ["Send this to someone who ", {k: "quietly serves everyone"}, "."]},
     {t: L[26], e: nx(26), pills: [["कमेंट कीजिए", L[26] + 0.2], ["उडुपी का खाना?", L[26] + 1.8]], cap: ["Have you ever eaten ", {k: "Udupi food"}, "? Comment."]},
     {t: L[27], e: nx(27), pills: [["जय श्री कृष्ण", L[27] + 0.2], ["सब्सक्राइब कीजिए", L[27] + 1.8]], cap: [{k: "Jai Shri Krishna"}, "."]},
