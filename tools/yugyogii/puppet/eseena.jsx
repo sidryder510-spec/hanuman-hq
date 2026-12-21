@@ -85,7 +85,7 @@ const Brahma4 = (p) => (
 );
 const Ram = (p) => <Royal skin="#4f93b8" robe="#e8c24a" dhoti="#f4f1e8" crown="prince" {...p} />;
 const King = ({c = '#2a5aa8', ...p}) => <Royal skin="#e6b98f" robe="#f4c542" dhoti={c} trim="#c43c3c" crown="king" {...p} />;
-const Hanuman = ({t, swing = 0, folded = 0, c = '#c0502d'}) => (
+const Hanuman = ({t, swing = 0, folded = 0, lift = 0, c = '#c0502d'}) => (
   <g>
     <path d={`M-40 -120 Q -170 -110 -160 -240 Q -150 -${330 + Math.sin(t * 3) * 15} -60 -320`} stroke={c} strokeWidth="24" fill="none" strokeLinecap="round" />
     <Limb x={-28} y={-190} len={190} w={36} rot={6} color={c} />
@@ -94,7 +94,12 @@ const Hanuman = ({t, swing = 0, folded = 0, c = '#c0502d'}) => (
     <Stitch d="M-70 -250 L-80 -180 M70 -250 L80 -180" />
     <path d="M-70 -470 Q 0 -495 70 -470 L 80 -260 L -80 -260Z" fill="#d0613a" />
     <path d="M-70 -440 L80 -300" stroke="#f4d35e" strokeWidth="12" />
-    {folded > 0.5 ? (
+    {lift > 0.5 ? (
+      <g>
+        <Limb x={70} y={-455} len={95} rot={-165} color={c}><Limb x={0} y={95} len={85} rot={0} color={c}><Limb x={0} y={85} len={30} w={22} rot={0} color={c} /></Limb></Limb>
+        <Limb x={-70} y={-455} len={95} rot={35} color={c}><Limb x={0} y={95} len={80} rot={-25} color={c} /></Limb>
+      </g>
+    ) : folded > 0.5 ? (
       <g>
         <Limb x={70} y={-455} len={90} rot={-125} color={c}><Limb x={0} y={90} len={75} rot={-80} color={c} /></Limb>
         <Limb x={-70} y={-455} len={90} rot={-55} color={c}><Limb x={0} y={90} len={95} rot={80} color={c} /></Limb>
@@ -424,6 +429,15 @@ const RavanaLying = ({x = 900, s = 0.8, t = 0}) => (
   </g>
 );
 
+// a lifted mountain resting on the raised hand (Krishna: finger; Hanuman: palm)
+const MtOn = ({x, y, s = 0.6, bob = 0}) => <g transform={`translate(${x} ${y - bob})`}><ellipse cx="0" cy="6" rx={250 * s} ry={22 * s} fill="#3a2a1a" opacity="0.8" /><Mountain s={s} /></g>;
+const KLift = ({x, s = 0.6, ms = 0.62, bob = 0, flip}) => (
+  <g><MtOn x={x + (flip ? -1 : 1) * s * 129} y={FLOOR - s * 731} s={ms} bob={bob} /><At x={x} s={s} flip={flip}><Krishna lift={1} /></At></g>
+);
+const HLift = ({x, y = FLOOR, s = 0.6, ms = 0.6, bob = 0, t = 0}) => (
+  <g><MtOn x={x + s * 124} y={y - s * 658} s={ms} bob={bob} /><At x={x} y={y} s={s}><Hanuman t={t} lift={1} /></At></g>
+);
+
 const BEATS = (L, DUR) => {
   const nx = (i) => (i + 1 < L.length ? L[i + 1] : DUR + 1);
   return [
@@ -460,7 +474,7 @@ const SKY = (L) => [[0, ...FIRE], [L[2], ...DAWN], [L[3], ...GOLD], [L[5], ...DA
 const scenes = [
   // 0 हनुमान जी ने भरी सभा में, अपना सीना चीर 
   ({t, k}) => (
-    <g><At x={540} s={0.64}><Hanuman t={t} folded={0} /></At><g transform="translate(540 1440) scale(0.64)"><ChestGlow o={k(0, 0.6)} t={t} /></g></g>
+    <g><Aura cx={540} cy={1100} r={420} o={0.8} /><At x={540} y={1720} s={1.3}><Hanuman t={t} folded={0} /></At><g transform="translate(540 1720) scale(1.3)"><ChestGlow o={k(0, 0.6)} t={t} /></g></g>
   ),
   // 1 और इसकी शुरुआत, एक मोतियों की माला से हु
   ({t, k}) => (
@@ -500,7 +514,7 @@ const scenes = [
   ),
   // 10 हनुमान जी ने अपना सीना चीर दिया, और भीतर
   ({t, k}) => (
-    <g><Aura cx={540} cy={1000} r={480} o={k(0.4, 1)} /><At x={540} s={0.66}><Hanuman t={t} /></At><g transform="translate(540 1440) scale(0.66)"><ChestGlow o={k(0.4, 1.2)} t={t} /></g></g>
+    <g><Aura cx={540} cy={1100} r={480} o={k(0.4, 1)} /><At x={540} y={1720} s={1.3}><Hanuman t={t} /></At><g transform="translate(540 1720) scale(1.3)"><ChestGlow o={k(0.4, 1.2)} t={t} /></g></g>
   ),
   // 11 सारी सभा, सिर झुकाकर खड़ी रह गई।
   ({t, k}) => (
@@ -508,7 +522,7 @@ const scenes = [
   ),
   // 12 जहाँ राम हैं, वही असली मोती है। ये कथा ह
   ({t, k}) => (
-    <g><Aura cx={540} cy={1000} r={500} o={0.9} /><At x={540} s={0.64}><Hanuman t={t} /></At><g transform="translate(540 1440) scale(0.64)"><ChestGlow t={t} /></g><Lbl y={600} text="असली मोती" c="#f5c542" o={k(0.2, 0.7)} /></g>
+    <g><Aura cx={540} cy={1100} r={500} o={0.9} /><At x={540} y={1720} s={1.3}><Hanuman t={t} /></At><g transform="translate(540 1720) scale(1.3)"><ChestGlow t={t} /></g><Lbl y={600} text="असली मोती" c="#f5c542" o={k(0.2, 0.7)} /></g>
   ),
   // 13 आप ये कथा जानते थे? कमेंट कीजिए, और YugY
   ({t, k}) => (
@@ -520,7 +534,7 @@ const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'eseena', op
 
 const Thumb = () => (
   <Cover sky={FIRE} title="सीने में कौन?" pill="मोतियों की माला">
-    <g transform="translate(540 1440) scale(1.3) translate(-540 -1440)"><g><At x={540} y={FLOOR} s={0.64}><Hanuman t={0.2} /></At><g transform="translate(540 1440) scale(0.64)"><ChestGlow t={0.2} /></g></g></g>
+    <g transform="translate(540 1440) scale(1.3) translate(-540 -1440)"><g><At x={540} y={FLOOR} s={0.85}><Hanuman t={0.2} /></At><g transform="translate(540 1440) scale(0.85)"><ChestGlow t={0.2} /></g></g></g>
   </Cover>
 );
 
