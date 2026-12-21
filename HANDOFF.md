@@ -79,6 +79,16 @@ Prompts are private; images are made by Sid.
 
 ## Last sessions
 <!-- Newest first. One entry per session: date/time IST, who (Claude Duet or Claude Code), done, in flight, next, waiting on Sid. -->
+- **21 Dec 2026, ~16:20 IST (Claude Duet thread, YouTube queue to 26 Dec):** Sid "Yes swap": Guru + Kutta (23 Dec, IG+FB) and Dwarka (24 Dec, all three)
+  re-cuts are in their slots. Sid "Yes": Rudra long cut (2:10) queued for YouTube 23 Dec 19:30 IST (`yt_queue` long-rudra-naam-v2, uploads on the
+  cron once inside 48 h). **Old parked YouTube copies of Gotra and Narak:** the swaps had parked them with a 2027 date (the API can't clear
+  publishAt). Sid set both to Private himself in Studio (21 Dec): do NOT delete them; `unschedule()` skips videos already private with no publishAt,
+  so they won't be re-parked. Future swaps: ask Sid about deleting the old copy instead of parking it.
+  Sid "Use the long cuts": YouTube 24, 25, 26 Dec 19:30 get the remaining long cuts (plan Ketaki 24, Ram naam 25, Udupi 26; Jyeshtha spare)
+  instead of the 1-min Dwarka/Manav/Sabarimala re-cuts, which stay on IG+FB. **Each long cut needs Sid's own yes first**; Dwarka-v2's YT copy
+  enters the 48 h window 22 Dec ~14:00 UTC, so the 24 Dec question goes first. On a yes: `yt_hold` the re-cut's YT entry, then `queue_long.py`.
+  Renders done and at 9/10: guru, kutta, dwarka, anna, lakshmi, manav (v2), rudra long. Sabarimala-v2 rendered; sankashti in render; then
+  ketaki, jyeshtha, ramnaam, udupi, ysampati, yravanseek. Long recipe comps all 6 written; yshishup/ytulsi/yshanta need voice (next Charon reset).
 - **21 Dec 2026, ~15:30 IST (Claude Duet thread, re-cuts to 26 Dec + YouTube recipe):** All 13 re-cut specs built (*-v2: guru, kutta, anna, lakshmi,
   dwarka, manav, sabarimala, sankashti + long ketaki, rudra, ramnaam, jyeshtha, udupi). Several base takes are split one phrase late around the
   lesson (kutta, sabarimala, sankashti, ketaki, udupi): captions follow the words as spoken, cuts only at clear pauses. Kit: `optionsLine` lets comment
