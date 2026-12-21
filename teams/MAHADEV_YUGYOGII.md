@@ -89,6 +89,10 @@ Where an older line in this file differs for a new reel, this section wins. Ever
      and that test is read on clean data. 20 uploads at 2 a day run to about 5 Jan; the Reviewer reads them 7 days after the 20th (about 12 Jan).
    - While the 20 run, **no new test changes the YouTube reels**: not the debate-hook test proposed for 28-29 Dec (it waits until after the 20,
      unless Sid makes it the recipe's opening for all 20), and not a new hook, cover or slot rule. The Reviewer holds any that would.
+   - **Early warning check, Sat 2 Jan 2027 at 10 AM IST (Sid, 21 Dec: "Add the 2 Jan check").** A Claude Duet routine reads only the
+     swipe-away share and average % viewed of the recipe uploads that are 48 h or older (about 10 by then) and compares them with the
+     YouTube Shorts from before 27 Dec. Only if most of the recipe uploads are clearly worse does the recipe stop for rework; otherwise
+     nothing changes and the full read stays around 12 Jan. It is a check, not a test: it changes no reel.
    - Hit rule 2 still applies inside the recipe (a hit's kind of idea is reused for the next 5 topics); hit rule 3 is why nothing is judged before ~12 Jan.
 4. **Topics: proven stories only.** Each topic has already reached 1M+ views on another channel in the niche (the Researcher's list), told with our own
    script, art and Charon voice, never their footage. Sources and "लोक कथा"/"मान्यता" labels as before.

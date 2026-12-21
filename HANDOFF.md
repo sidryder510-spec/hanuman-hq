@@ -79,6 +79,12 @@ Prompts are private; images are made by Sid.
 
 ## Last sessions
 <!-- Newest first. One entry per session: date/time IST, who (Claude Duet or Claude Code), done, in flight, next, waiting on Sid. -->
+- **21 Dec 2026, ~10:35 IST (Claude Duet thread, audit fixes 5-10):** Sid: "Add the 2 Jan check" (10:29 IST). Early warning check on the
+  YouTube recipe, Sat 2 Jan 10 AM IST, run by a Claude Duet routine: swipe-away share and average % viewed of recipe uploads 48 h+ old vs
+  the Shorts before 27 Dec; the recipe stops for rework only if most are clearly worse, else the ~12 Jan read stands (growth fix 3 in
+  teams/MAHADEV_YUGYOGII.md). Same day, on Sid's "Both": YouTube channel description + keywords set (channel_profile.yml, done); Facebook
+  name/intro and Instagram bio are Sid's pastes; 5 Instagram-native reels (episodes ig-*) voiced and rendering for 13:00 IST 3-7 Jan,
+  each waiting for the 9/10 review and Sid's posting OK. Not queued.
 - **21 Dec 2026, ~09:45 IST (Claude Duet thread, audit fixes 5-10):** Sid: "Start fixes 5 to 10" (21 Dec 08:56 IST). New section
   "Growth fixes 5-10" in teams/MAHADEV_YUGYOGII.md. **In force:** YouTube first (posting unchanged), YouTube text for new packs
   (800-1,500 char description, 9-12 hashtags), Facebook bars dropped as targets. **Live:** read-only profile pull
