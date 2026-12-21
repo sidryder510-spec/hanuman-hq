@@ -1,2 +1,3 @@
 imandir
 # Instagram-native test reel 1, Sun 3 Jan 2027 13:00 IST
+# re-render 21 Dec: reviewer fixes (leaf, diya, halo, text)
