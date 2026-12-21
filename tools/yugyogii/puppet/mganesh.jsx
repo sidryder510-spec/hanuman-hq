@@ -85,7 +85,7 @@ const Brahma4 = (p) => (
 );
 const Ram = (p) => <Royal skin="#4f93b8" robe="#e8c24a" dhoti="#f4f1e8" crown="prince" {...p} />;
 const King = ({c = '#2a5aa8', ...p}) => <Royal skin="#e6b98f" robe="#f4c542" dhoti={c} trim="#c43c3c" crown="king" {...p} />;
-const Hanuman = ({t, swing = 0, folded = 0, c = '#c0502d'}) => (
+const Hanuman = ({t, swing = 0, folded = 0, lift = 0, c = '#c0502d'}) => (
   <g>
     <path d={`M-40 -120 Q -170 -110 -160 -240 Q -150 -${330 + Math.sin(t * 3) * 15} -60 -320`} stroke={c} strokeWidth="24" fill="none" strokeLinecap="round" />
     <Limb x={-28} y={-190} len={190} w={36} rot={6} color={c} />
@@ -94,7 +94,12 @@ const Hanuman = ({t, swing = 0, folded = 0, c = '#c0502d'}) => (
     <Stitch d="M-70 -250 L-80 -180 M70 -250 L80 -180" />
     <path d="M-70 -470 Q 0 -495 70 -470 L 80 -260 L -80 -260Z" fill="#d0613a" />
     <path d="M-70 -440 L80 -300" stroke="#f4d35e" strokeWidth="12" />
-    {folded > 0.5 ? (
+    {lift > 0.5 ? (
+      <g>
+        <Limb x={70} y={-455} len={95} rot={-165} color={c}><Limb x={0} y={95} len={85} rot={0} color={c}><Limb x={0} y={85} len={30} w={22} rot={0} color={c} /></Limb></Limb>
+        <Limb x={-70} y={-455} len={95} rot={35} color={c}><Limb x={0} y={95} len={80} rot={-25} color={c} /></Limb>
+      </g>
+    ) : folded > 0.5 ? (
       <g>
         <Limb x={70} y={-455} len={90} rot={-125} color={c}><Limb x={0} y={90} len={75} rot={-80} color={c} /></Limb>
         <Limb x={-70} y={-455} len={90} rot={-55} color={c}><Limb x={0} y={90} len={95} rot={80} color={c} /></Limb>
@@ -206,8 +211,9 @@ const Baby = ({head = 'boy', glow = 0, extra = 0}) => (
     {glow > 0 && <circle cy="-120" r="200" fill="url(#aura)" opacity={glow} />}
     <rect x="-170" y="-60" width="340" height="60" rx="14" fill="#8a5a2a" /><rect x="-150" y="0" width="20" height="60" fill="#6a4a2a" /><rect x="130" y="0" width="20" height="60" fill="#6a4a2a" />
     <ellipse cx="0" cy="-92" rx="110" ry="42" fill="#f4d35e" stroke="#b8860b" strokeWidth="4" />
-    {extra > 0 && <g opacity={extra}><Limb x={40} y={-120} len={90} w={26} rot={150} color="#e6b98f" /><Limb x={150} y={-120} len={90} w={26} rot={-150} color="#e6b98f" /></g>}
-    {head === 'boy' && <g transform="translate(110 -110) scale(0.62)"><Face r={58} skin="#e6b98f" tilak="#c43c3c" />{extra > 0 && <ellipse cy="-32" rx="9" ry="14" fill="#2b1a10" opacity={extra} />}</g>}
+    <Limb x={40} y={-120} len={90} w={26} rot={150} color="#e6b98f" /><Limb x={150} y={-120} len={90} w={26} rot={-150} color="#e6b98f" />
+    {extra > 0 && <g opacity={extra}><Limb x={20} y={-110} len={95} w={26} rot={105} color="#e6b98f" /><Limb x={170} y={-110} len={95} w={26} rot={-105} color="#e6b98f" /></g>}
+    {head === 'boy' && <g transform="translate(110 -110) scale(0.62)"><Face r={58} skin="#e6b98f" tilak="#c43c3c" />{extra > 0 && <ellipse cy="-34" rx="12" ry="18" fill="#2b1a10" stroke="#fff" strokeWidth="5" opacity={extra} />}</g>}
     {head === 'ganesh' && <g transform="translate(118 -120) scale(0.42)"><GHead /></g>}
   </g>
 );
@@ -422,6 +428,15 @@ const RavanaLying = ({x = 900, s = 0.8, t = 0}) => (
     {Array.from({length: 9}, (_, j) => { const a = Math.PI * (0.05 + 0.9 * j / 8); return <g key={j} transform={`translate(${-585 - 150 * Math.cos(a)} ${-150 * Math.sin(a)}) scale(0.5)`}><Face r={58} skin="#8a7a9a" tilak="#c9a24a" mustache /></g>; })}
     {[0, 1, 2].map((i) => <path key={i} d={`M${-300 + i * 120} ${-90 - i * 10} l ${-60 + i * 10} -120`} stroke="#6a4a2a" strokeWidth="8" />)}
   </g>
+);
+
+// a lifted mountain resting on the raised hand (Krishna: finger; Hanuman: palm)
+const MtOn = ({x, y, s = 0.6, bob = 0}) => <g transform={`translate(${x} ${y - bob})`}><ellipse cx="0" cy="6" rx={250 * s} ry={22 * s} fill="#3a2a1a" opacity="0.8" /><Mountain s={s} /></g>;
+const KLift = ({x, s = 0.6, ms = 0.62, bob = 0, flip}) => (
+  <g><MtOn x={x + (flip ? -1 : 1) * s * 129} y={FLOOR - s * 731} s={ms} bob={bob} /><At x={x} s={s} flip={flip}><Krishna lift={1} /></At></g>
+);
+const HLift = ({x, y = FLOOR, s = 0.6, ms = 0.6, bob = 0, t = 0}) => (
+  <g><MtOn x={x + s * 124} y={y - s * 658} s={ms} bob={bob} /><At x={x} y={y} s={s}><Hanuman t={t} lift={1} /></At></g>
 );
 
 const BEATS = (L, DUR) => {
