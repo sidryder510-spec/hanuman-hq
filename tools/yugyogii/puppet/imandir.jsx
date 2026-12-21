@@ -34,7 +34,7 @@ const Pair = ({A, B, t, gap = 250, s = 0.78, fa = 0, fb = 0}) => (
 const KR = ({x = 540, s = 0.85, t, o = 1}) => (
   <g opacity={o}><Aura cx={x} cy={FLOOR - 420 * s} r={330 * s + 60} /><At x={x} s={s}><Krishna t={t} arm={0.6} /></At></g>
 );
-const Diya = ({x, y, s = 0.32, t}) => <g transform={`translate(${x} ${y})`}><Agni t={t} s={s} /></g>;
+const Diya = ({x, y, s = 0.2, t}) => <g transform={`translate(${x} ${y})`}><Agni t={t} s={s} /></g>;
 const Drop = ({x, y, s = 1}) => <path transform={`translate(${x} ${y}) scale(${s})`} d="M0 -70 C 30 -30 46 0 46 22 A 46 46 0 0 1 -46 22 C -46 0 -30 -30 0 -70Z" fill="#5aa8e0" stroke="#2a5a8a" strokeWidth="5" />;
 const BookL = ({x = 540, y = 860, s = 1.4, label, o = 1, t}) => (
   <g opacity={o}><g transform={`translate(${x} ${y}) scale(${s})`}><Book glow={1} /></g>{label && <Tx x={x} y={y + 210 * s / 1.4} s={60} c="#f5c542">{label}</Tx>}</g>
