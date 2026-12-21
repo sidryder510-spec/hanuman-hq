@@ -94,7 +94,7 @@ const scenes = [
   // 3 desire -> anger: steps 3-4 light, anger red
   ({t, k}) => (<g><Stair lit={3} hot={3} t={t} /><Aura cx={485} cy={870} r={160} o={k(0.6, 1.4)} /></g>),
   // 4 Krishna speaks
-  ({t, k}) => (<g><g transform="translate(540 650)"><Halo r={140} t={t} o={k(0, 1)} /></g><KR t={t} s={0.88} /></g>),
+  ({t, k}) => (<g><g transform="translate(540 915)"><Halo r={110} t={t} o={k(0, 1)} /></g><KR t={t} s={0.88} /></g>),
   // 5 fog, forgetting, understanding gone
   ({t, k}) => (
     <g>

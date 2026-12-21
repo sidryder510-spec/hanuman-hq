@@ -77,7 +77,7 @@ const scenes = [
     <g><Pair A={SON} B={MOM} t={t} gap={240} /><g transform="translate(300 760)"><Tick o={k(0.4, 1)} /></g><g transform="translate(780 760)"><Tick o={k(1.6, 2.2)} /></g><Tx x={540} y={640} s={70} c="#f5c542" o={k(0.8, 1.6)}>दोनों सही?</Tx></g>
   ),
   // 2 Krishna speaks
-  ({t, k}) => (<g><g transform="translate(540 640)"><Halo r={150} t={t} o={k(0, 1)} /></g><KR t={t} s={0.9} /></g>),
+  ({t, k}) => (<g><g transform="translate(540 905)"><Halo r={110} t={t} o={k(0, 1)} /></g><KR t={t} s={0.9} /></g>),
   // 3 a light in every heart
   ({t, k}) => (
     <g>
@@ -94,7 +94,7 @@ const scenes = [
   ({t, k}) => (
     <g>
       <KR x={760} s={0.7} t={t} />
-      <g transform="translate(250 620)" opacity={k(0.6, 1.1)}><Leaf n="" s={0.9} /></g>
+      <g transform="translate(250 640) rotate(-20)" opacity={k(0.6, 1.1)}><path d="M0 90 C -80 40 -90 -50 0 -110 C 90 -50 80 40 0 90Z" fill="#4f9a45" stroke="#2f6a2a" strokeWidth="6" /><path d="M0 90 V -100" stroke="#2f6a2a" strokeWidth="5" /></g>
       <g transform="translate(250 900)" opacity={k(1.6, 2.1)}><Lotus s={0.8} /></g>
       <g opacity={k(2.6, 3.1)}><Drop x={250} y={1140} s={1.1} /></g>
       <Arrow x1={360} y1={900} x2={560} y2={900} o={k(3.2, 3.8)} />
@@ -105,12 +105,12 @@ const scenes = [
     <g><g transform={`translate(540 ${FLOOR - 60}) scale(${1.15 + 0.08 * k(0, 2)})`}><Temple t={t} /></g><At x={540} s={0.5}><MOM t={t} folded={1} /></At></g>
   ),
   // 6 we need the pause: the son sits still, a calm glow
-  ({t, k}) => (<g><Aura cx={540} cy={FLOOR - 300} r={360} o={k(0, 1.5)} /><At x={540} s={0.85}><SON t={t} folded={1} /></At><Tx x={540} y={560} s={64} c="#f5c542" o={k(0.6, 1.4)}>रुकिए। प्रेम दीजिए।</Tx></g>),
+  ({t, k}) => (<g><Aura cx={540} cy={FLOOR - 300} r={360} o={k(0, 1.5)} /><At x={540} s={0.85}><SON t={t} folded={1} /></At><Tx x={540} y={560} s={64} c="#f5c542" o={k(0.6, 1.4)}>रुकिए, प्रेम दीजिए</Tx></g>),
   // 7 a diya at home
   ({t, k}) => (
     <g>
       <g transform={`translate(540 ${FLOOR}) scale(1.3)`}><House w={420} h={360} c="#e8c48a" t={t} /></g>
-      <Diya x={540} y={FLOOR - 40} s={0.4 + 0.1 * k(0, 1.5)} t={t} />
+      <Diya x={540} y={FLOOR - 30} s={0.2 + 0.04 * k(0, 1.5)} t={t} />
       <Aura cx={540} cy={FLOOR - 160} r={300} o={k(0.4, 1.6)} />
     </g>
   ),

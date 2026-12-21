@@ -89,7 +89,7 @@ const scenes = [
     </g>
   ),
   // 1 Krishna
-  ({t, k}) => (<g><g transform="translate(540 650)"><Halo r={140} t={t} o={k(0, 1)} /></g><KR t={t} s={0.88} /></g>),
+  ({t, k}) => (<g><g transform="translate(540 915)"><Halo r={110} t={t} o={k(0, 1)} /></g><KR t={t} s={0.88} /></g>),
   // 2 the book
   ({t, k}) => (<g><BookL label="गीता 6.16" o={k(0, 0.8)} /><At x={850} s={0.6} flip><Arjuna t={t} folded={1} /></At></g>),
   // 3 a heaped plate (cross) and an empty plate (cross)

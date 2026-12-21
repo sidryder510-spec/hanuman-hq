@@ -1,6 +1,6 @@
 # Fix 6: Instagram-native test (plan + first draft, 21 Dec 2026)
 
-Status: **plan ready, waits for Sid's yes to start.** Nothing is made or queued.
+Status: **started on Sid's "Both" (21 Dec 09:11 IST).** Each reel still needs the Reviewer's 9/10 and Sid's posting OK; nothing is queued.
 
 ## Why
 granthvani grew to about 190k followers on 80 posts with one format: a family argument on screen, answered from scripture,
@@ -9,7 +9,7 @@ with a long caption. Our Instagram gets the same reel as Facebook and YouTube: 6
 
 ## The test
 - **What:** 5 reels in one format. Frame 0 shows an argument at home as two chat-style lines on the puppet stage
-  (for example, a son and his mother). Charon then answers from scripture, fair to both sides, in 45-60 s.
+  (for example, a son and his mother). Charon then answers from scripture, fair to both sides, in 40-60 s.
   The argument lines are on-screen text only, so the voice lock (Gemini Charon only, one voice) holds.
 - **Caption:** 800-1,000 characters: line 1 = the argument, then the answer in 3 short paragraphs, then the source and AI line,
   then 5 hashtags, then the follow line. Comment ask: "आपके घर में कौन सही होता?" (one word answers).
@@ -23,12 +23,15 @@ with a long caption. Our Instagram gets the same reel as Facebook and YouTube: 6
 - **Cost:** 5 Charon requests (one per reel, inside the free daily quota), free stills, no spend.
 - Every reel still needs the Reviewer's 9/10 and Sid's posting OK.
 
-## Five topics (each answer sourced; folk beliefs labelled मान्यता)
-1. "भगवान तो हर जगह हैं, फिर मंदिर क्यों?" Gita 18.61, with 9.26 named in the caption.
-2. "गुस्से में बोल दिया तो क्या हुआ?" Gita 2.62-63 (the chain from anger to ruin).
-3. "थाली में खाना छोड़ना इतना बुरा क्यों?" Taittiriya Upanishad 3.7 (अन्नं न निन्द्यात्).
-4. "रोज़ पूजा का समय नहीं, तो?" Gita 9.26 (a leaf, a flower, water, given with love).
-5. "दादी कहती हैं शाम को झाड़ू नहीं" labelled मान्यता, with what the belief is about and that no scripture rule is claimed.
+## Five reels (Sid said "Both", 21 Dec 09:11 IST; episodes `ig-mandir`, `ig-krodh`, `ig-pranam`, `ig-vrat`, `ig-muhurt`)
+1. Sun 3 Jan: "भगवान हर जगह हैं, तो मंदिर क्यों?" son vs mother. Gita 18.61 quoted, 9.26 named.
+2. Mon 4 Jan: "गुस्से में बोल दिया, तो क्या हुआ?" father vs daughter. Gita 2.62-63, the eight steps.
+3. Tue 5 Jan: "पैर छूना ज़रूरी है, या नमस्ते काफ़ी?" son vs grandmother. Manusmriti 2.121.
+4. Wed 6 Jan: "कड़ा उपवास, बड़ा पुण्य?" mother vs daughter. Gita 6.16-17; phalahar as परंपरा; ask a doctor first.
+5. Thu 7 Jan: "रात 2 बजे सोए, फिर भी ब्रह्म मुहूर्त?" father vs son. Manusmriti 4.92; Gita 6.16 named.
+(The 21 Dec draft list had a food-waste topic, which the 24 Dec morning reel already covers, and a folk-belief broom topic
+with no scripture source; both were replaced.) Charon voiced them at 40-53 s. Scripts, packs and posting packs are in each
+episode folder.
 
 ## Reel 1 draft: script (Hook & Script Writer)
 On screen at frame 0 (two chat lines, moving in):

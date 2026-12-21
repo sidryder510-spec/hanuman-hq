@@ -99,7 +99,7 @@ const scenes = [
   // 5 dad is right
   ({t, k}) => (<g><g transform="translate(300 900)"><SunGod t={t} r={90} glow={0.6} /></g><At x={720} s={0.82}><DAD t={t} folded={1} /></At><g transform="translate(720 720)"><Tick o={k(0.4, 1)} /></g></g>),
   // 6 Krishna, chapter 6
-  ({t, k}) => (<g><g transform="translate(540 650)"><Halo r={140} t={t} o={k(0, 1)} /></g><KR t={t} s={0.88} /></g>),
+  ({t, k}) => (<g><g transform="translate(540 915)"><Halo r={110} t={t} o={k(0, 1)} /></g><KR t={t} s={0.88} /></g>),
   // 7 two clocks: 2 a.m. and 5 a.m.
   ({t, k}) => (<g><Clock x={290} y={800} r={150} h={2} label="रात 2" o={k(0, 0.6)} /><Clock x={790} y={800} r={150} h={5} label="सुबह 5" o={k(1, 1.6)} /><Tx x={540} y={1180} s={60} c="#ffb4a8" o={k(2, 2.6)}>दो अतियाँ</Tx></g>),
   // 8 the son goes to bed early
