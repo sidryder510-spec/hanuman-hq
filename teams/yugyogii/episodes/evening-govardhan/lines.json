@@ -1,0 +1,89 @@
+{
+ "id": "evening-govardhan",
+ "title": "गोवर्धन पर्वत पहले हनुमान जी के हाथ में था?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.6,
+ "max_total_s": 72.0,
+ "length_arm": "FB/IG reel at the current FB/IG length (aim 48-65 s); E3 length decision 2 Jan",
+ "slot_proposed": "2026-12-31T19:30:00+05:30",
+ "platforms": "Instagram + Facebook only (no YouTube: the 27 Dec YouTube recipe is a separate workstream)",
+ "comp": "egovar",
+ "proof_1m": "'Hanuman's body turns to stone while lifting Govardhan' 1.8M plays, 158 s (research/2026-12-12-niche-50-accounts.md, Hanuman row); kind match: Hanuman and Govardhan",
+ "idea_kind": "(b) hidden fact joining two figures everyone knows (Hanuman, Krishna); outlier remake",
+ "sources": "Folk story of Braj (लोक कथा): Hanuman carries a mountain for the Setu, puts it down in Braj when the Setu is finished, and Rama promises to lift it in his next birth; said on line 3. Krishna lifting Govardhan for seven days against Indra's rain: Bhagavata Purana 10.25. Lesson line is the channel's own.",
+ "label": "लोक कथा",
+ "cover_text": [
+  "गोवर्धन किसका?",
+  "हनुमान जी से कृष्ण तक"
+ ],
+ "options": [
+  "हाँ",
+  "अभी नहीं"
+ ],
+ "first_comment_question": "आप गोवर्धन परिक्रमा कर चुके हैं? 1 हाँ 2 अभी नहीं। नंबर लिखिए 🚩",
+ "recipe": "21 Dec recipe: the strange fact itself in line 1 (picture + words at frame 0), a share ask at the emotional high point mid-story, a one-line lesson under 5 s joined to the share ask over the final picture, then the comment question + follow line; nothing after the last story beat beyond about 10 s.",
+ "status": "SCRIPT 9/10 (Reviewer, 21 Dec). Not voiced yet.",
+ "est_words": 152,
+ "lines": [
+  {
+   "src": "-",
+   "text": "गोवर्धन पर्वत, पहले हनुमान जी के हाथों में था।"
+  },
+  {
+   "src": "-",
+   "text": "फिर कृष्ण ने उसे, उँगली पर क्यों उठाया?"
+  },
+  {
+   "src": "-",
+   "text": "ये ब्रज की लोक कथा है।"
+  },
+  {
+   "src": "F",
+   "text": "राम सेतु बन रहा था। हनुमान जी, हिमालय से एक विशाल पर्वत उठा लाए।"
+  },
+  {
+   "src": "F",
+   "text": "ब्रज के ऊपर ही थे, कि खबर आई, सेतु पूरा हो गया।"
+  },
+  {
+   "src": "F",
+   "text": "हनुमान जी ने पर्वत, वहीं धीरे से नीचे रख दिया।"
+  },
+  {
+   "src": "F",
+   "text": "पर्वत रो पड़ा। बोला, मुझे प्रभु के काम आना था, और मैं यहीं छूट गया।"
+  },
+  {
+   "src": "F",
+   "text": "ये कथा उसे भेजिए, जिसे लगता है, उसकी मेहनत बेकार गई।"
+  },
+  {
+   "src": "F",
+   "text": "हनुमान जी ने ये बात, श्रीराम को बताई।"
+  },
+  {
+   "src": "F",
+   "text": "श्रीराम बोले, अगले अवतार में, मैं स्वयं उसे उठाऊँगा।"
+  },
+  {
+   "src": "F",
+   "text": "द्वापर में, इंद्र ने ब्रज पर मूसलधार बारिश की।"
+  },
+  {
+   "src": "F",
+   "text": "तब कृष्ण ने, उसी गोवर्धन को, सात दिन तक, उँगली पर उठाए रखा।"
+  },
+  {
+   "src": "F",
+   "text": "प्रभु का वचन, युग बदलकर भी पूरा होता है। ये कथा हर भक्त को भेजिए।"
+  },
+  {
+   "src": "F",
+   "text": "आप गोवर्धन परिक्रमा कर चुके हैं? कमेंट कीजिए, और YugYogii को फ़ॉलो कीजिए।"
+  }
+ ]
+}

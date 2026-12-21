@@ -1,0 +1,90 @@
+{
+ "id": "evening-lakshman-rekha",
+ "title": "वाल्मीकि रामायण में लक्ष्मण रेखा है ही नहीं?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.6,
+ "max_total_s": 72.0,
+ "length_arm": "FB/IG reel at the current FB/IG length (aim 48-65 s); E3 length decision 2 Jan",
+ "slot_proposed": "2026-12-30T19:30:00+05:30",
+ "platforms": "Instagram + Facebook only (no YouTube: the 27 Dec YouTube recipe is a separate workstream)",
+ "comp": "erekha",
+ "proof_1m": "'Sita Haran: What Does Valmiki Actually Say?' 5,959,545 views, 75 s (research/2026-12-05-visual-10x.md); 6.5M in research/2026-12-10-small-channel-outliers.md",
+ "idea_kind": "(b) hidden fact / myth check about a scene everyone knows; outlier remake",
+ "sources": "Valmiki Ramayana, Aranya Kanda sargas 44-45: Maricha cries 'हा सीते, हा लक्ष्मण' in Rama's voice; Sita urges Lakshmana to go; he refuses, saying no one can defeat Rama; she speaks harsh words; he leaves her in the care of the forest deities; no line is drawn. Ramcharitmanas, Lanka Kanda (doha 35, chaupai): Mandodari taunts Ravana, 'रामानुज लघु रेख खचाई। सोउ नहिं नाघेहु असि मनुसाई॥'. The reel claims only these two facts, not where the line first appears. Lesson line is the channel's own.",
+ "label": "",
+ "cover_text": [
+  "लक्ष्मण रेखा?",
+  "वाल्मीकि क्या कहते हैं"
+ ],
+ "options": [
+  "टीवी रामायण",
+  "घर के बड़े",
+  "रामचरितमानस"
+ ],
+ "first_comment_question": "आपने लक्ष्मण रेखा पहली बार कहाँ सुनी? 1 टीवी रामायण 2 घर के बड़ों से 3 रामचरितमानस। नंबर लिखिए 🚩",
+ "recipe": "21 Dec recipe: the strange fact itself in line 1 (picture + words at frame 0), a share ask at the emotional high point mid-story, a one-line lesson under 5 s joined to the share ask over the final picture, then the comment question + follow line; nothing after the last story beat beyond about 10 s.",
+ "status": "SCRIPT 9/10 (Reviewer, 21 Dec). Not voiced yet.",
+ "est_words": 167,
+ "lines": [
+  {
+   "src": "-",
+   "text": "वाल्मीकि रामायण में, लक्ष्मण रेखा है ही नहीं।"
+  },
+  {
+   "src": "-",
+   "text": "तो फिर ये रेखा, आई कहाँ से?"
+  },
+  {
+   "src": "-",
+   "text": "वाल्मीकि रामायण का अरण्य कांड, सर्ग पैंतालीस, यही बताता है।"
+  },
+  {
+   "src": "F",
+   "text": "सोने का हिरण दिखा, और श्रीराम उसके पीछे गए।"
+  },
+  {
+   "src": "F",
+   "text": "दूर से राम की आवाज़ में पुकार आई, हा सीते, हा लक्ष्मण!"
+  },
+  {
+   "src": "F",
+   "text": "सीता जी घबरा गईं। बोलीं, लक्ष्मण जाओ, भैया संकट में हैं।"
+  },
+  {
+   "src": "F",
+   "text": "लक्ष्मण जानते थे, राम को कोई नहीं हरा सकता। वे नहीं गए।"
+  },
+  {
+   "src": "F",
+   "text": "तब सीता जी ने, उन पर कठोर आरोप लगाए। लक्ष्मण का मन टूट गया।"
+  },
+  {
+   "src": "F",
+   "text": "ये कथा उसे भेजिए, जिसने किसी अपने के कड़वे बोल सहे हैं।"
+  },
+  {
+   "src": "F",
+   "text": "लक्ष्मण ने, वन देवताओं को सीता जी की रक्षा सौंपी, और चले गए। कोई रेखा नहीं खींची।"
+  },
+  {
+   "src": "F",
+   "text": "रेखा, तुलसीदास जी के रामचरितमानस में, लंका कांड में, मंदोदरी के ताने में आती है।"
+  },
+  {
+   "src": "F",
+   "text": "वो रावण से कहती हैं, तुम लक्ष्मण की खींची, छोटी सी रेखा भी, नहीं लाँघ सके।"
+  },
+  {
+   "src": "F",
+   "text": "कथा एक, कहने वाले अनेक। ये बात हर राम भक्त को भेजिए।"
+  },
+  {
+   "src": "F",
+   "text": "आपने ये रेखा कहाँ सुनी? कमेंट कीजिए, और YugYogii को फ़ॉलो कीजिए।"
+  }
+ ]
+}

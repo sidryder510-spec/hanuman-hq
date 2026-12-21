@@ -1,0 +1,90 @@
+{
+ "id": "morning-kalawa",
+ "title": "कलावा बाँधते समय राजा बलि का नाम क्यों?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.6,
+ "max_total_s": 72.0,
+ "length_arm": "FB/IG reel at the current FB/IG length (aim 48-65 s); E3 length decision 2 Jan",
+ "slot_proposed": "2027-01-01T07:30:00+05:30",
+ "platforms": "Instagram + Facebook only (no YouTube: the 27 Dec YouTube recipe is a separate workstream)",
+ "comp": "mkalawa",
+ "proof_1m": "'कलावा क्यों बांधते हैं' 1,057,015 views, 179 s (data/scout views-gap-2026-12-15.json)",
+ "idea_kind": "(a) practice question about something viewers do (kalawa), Friday, Lakshmi; New Year morning",
+ "sources": "The raksha mantra 'येन बद्धो बलि राजा दानवेन्द्रो महाबलः। तेन त्वामनुबध्नामि रक्षे मा चल मा चल॥' is given in the Bhavishya Purana (Uttara Parva, raksha-bandhana vidhi). Vamana takes the three worlds in three steps and Bali goes to Sutala (Bhagavata Purana 8.18-23), where Vishnu stays as his gatekeeper (Bhagavata 8.23). Lakshmi tying the thread on Bali's wrist and asking for Vishnu back is a popular belief (मान्यता), said on screen. Lesson line is the channel's own.",
+ "label": "मान्यता",
+ "cover_text": [
+  "बलि का नाम क्यों?",
+  "कलावे का रहस्य"
+ ],
+ "options": [
+  "दाएँ हाथ",
+  "बाएँ हाथ",
+  "नहीं बाँधते"
+ ],
+ "first_comment_question": "आप कलावा किस हाथ में बाँधते हैं? 1 दाएँ 2 बाएँ 3 नहीं बाँधते। नंबर लिखिए 🚩",
+ "recipe": "21 Dec recipe: the strange fact itself in line 1 (picture + words at frame 0), a share ask at the emotional high point mid-story, a one-line lesson under 5 s joined to the share ask over the final picture, then the comment question + follow line; nothing after the last story beat beyond about 10 s.",
+ "status": "SCRIPT 9/10 (Reviewer, 21 Dec). Not voiced yet.",
+ "est_words": 163,
+ "lines": [
+  {
+   "src": "-",
+   "text": "कलावा बाँधते समय, एक असुर राजा का नाम लिया जाता है।"
+  },
+  {
+   "src": "-",
+   "text": "वो कौन था, और ये धागा उससे कैसे जुड़ा?"
+  },
+  {
+   "src": "-",
+   "text": "मंत्र है, येन बद्धो बलि राजा, दानवेन्द्रो महाबलः। भविष्य पुराण का रक्षा मंत्र।"
+  },
+  {
+   "src": "F",
+   "text": "राजा बलि, बड़े दानी असुर राजा थे।"
+  },
+  {
+   "src": "F",
+   "text": "विष्णु जी वामन बनकर आए, और तीन पग में, उनका सब कुछ ले लिया।"
+  },
+  {
+   "src": "F",
+   "text": "बलि की भक्ति देखकर, विष्णु जी पाताल में, उनके द्वारपाल बनकर रहने लगे।"
+  },
+  {
+   "src": "F",
+   "text": "वैकुंठ सूना हो गया, और माता लक्ष्मी अकेली रह गईं।"
+  },
+  {
+   "src": "F",
+   "text": "ये कथा उसे भेजिए, जिसकी कलाई पर आज कलावा है।"
+  },
+  {
+   "src": "F",
+   "text": "मान्यता है, लक्ष्मी जी एक साधारण स्त्री बनकर, बलि के पास गईं, और उनकी कलाई पर रक्षा सूत्र बाँधा।"
+  },
+  {
+   "src": "F",
+   "text": "बलि ने बहन मानकर पूछा, बोलो, क्या भेंट दूँ?"
+  },
+  {
+   "src": "F",
+   "text": "लक्ष्मी जी बोलीं, मेरे पति, जो आपके द्वार पर खड़े हैं।"
+  },
+  {
+   "src": "F",
+   "text": "बलि ने वचन निभाया, और विष्णु जी, वैकुंठ लौट गए।"
+  },
+  {
+   "src": "F",
+   "text": "एक धागा, वचन की डोर बन गया। ये कथा अपनी बहन को भेजिए।"
+  },
+  {
+   "src": "F",
+   "text": "आप कलावा किस हाथ में बाँधते हैं? कमेंट कीजिए, और YugYogii को फ़ॉलो कीजिए।"
+  }
+ ]
+}

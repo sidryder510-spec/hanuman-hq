@@ -1,0 +1,89 @@
+{
+ "id": "evening-jagannath",
+ "title": "जगन्नाथ जी की मूर्ति अधूरी क्यों है?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.6,
+ "max_total_s": 72.0,
+ "length_arm": "FB/IG reel at the current FB/IG length (aim 48-65 s); E3 length decision 2 Jan",
+ "slot_proposed": "2027-01-01T19:30:00+05:30",
+ "platforms": "Instagram + Facebook only (no YouTube: the 27 Dec YouTube recipe is a separate workstream)",
+ "comp": "ejagan",
+ "proof_1m": "Jagannath reels: 32M, 22M (Jagannath stories, 130 s) (research/2026-12-12-niche-50-accounts.md, temple secret row)",
+ "idea_kind": "(c) temple mystery everyone has seen; outlier remake",
+ "sources": "Skanda Purana, Vaishnava Khanda, Purushottama-kshetra Mahatmya: King Indradyumna and the making of the wooden images of Jagannath, Balabhadra and Subhadra from the sacred log. The old carpenter (Vishwakarma or Vishnu in disguise), the 21-day closed door, the queen Gundicha opening it early and the images left without full hands and feet is the popular temple belief (मान्यता), said on line 3. Lesson line is the channel's own.",
+ "label": "मान्यता",
+ "cover_text": [
+  "मूर्ति अधूरी क्यों?",
+  "पुरी का रहस्य"
+ ],
+ "options": [
+  "हाँ",
+  "अभी नहीं"
+ ],
+ "first_comment_question": "आप जगन्नाथ पुरी जा चुके हैं? 1 हाँ 2 अभी नहीं। नंबर लिखिए 🚩",
+ "recipe": "21 Dec recipe: the strange fact itself in line 1 (picture + words at frame 0), a share ask at the emotional high point mid-story, a one-line lesson under 5 s joined to the share ask over the final picture, then the comment question + follow line; nothing after the last story beat beyond about 10 s.",
+ "status": "SCRIPT 9/10 (Reviewer, 21 Dec). Not voiced yet.",
+ "est_words": 162,
+ "lines": [
+  {
+   "src": "-",
+   "text": "जगन्नाथ जी के न हाथ पूरे हैं, न पैर।"
+  },
+  {
+   "src": "-",
+   "text": "तो दुनिया के इतने बड़े मंदिर में, मूर्ति अधूरी क्यों?"
+  },
+  {
+   "src": "-",
+   "text": "मूर्ति की कथा स्कंद पुराण में है। बंद दरवाज़े वाली बात, मंदिर की मान्यता है।"
+  },
+  {
+   "src": "F",
+   "text": "राजा इंद्रद्युम्न को सपना आया, समुद्र में बहकर एक पवित्र लकड़ी आएगी।"
+  },
+  {
+   "src": "F",
+   "text": "लकड़ी आई, पर कोई कारीगर उसे छू भी न सका।"
+  },
+  {
+   "src": "F",
+   "text": "तब एक बूढ़ा कारीगर आया। बोला, इक्कीस दिन, दरवाज़ा बंद रहेगा। कोई नहीं खोलेगा।"
+  },
+  {
+   "src": "F",
+   "text": "भीतर से छेनी की आवाज़ आती रही।"
+  },
+  {
+   "src": "F",
+   "text": "फिर एक दिन, आवाज़ आनी बंद हो गई।"
+  },
+  {
+   "src": "F",
+   "text": "रानी घबरा गईं, कहीं कारीगर भूखा तो नहीं मर गया? और दरवाज़ा खुलवा दिया।"
+  },
+  {
+   "src": "F",
+   "text": "ये कथा उसे भेजिए, जो जगन्नाथ जी का भक्त है।"
+  },
+  {
+   "src": "F",
+   "text": "भीतर कारीगर गायब था। मूर्तियाँ अधूरी थीं, बिना पूरे हाथ, बिना पैर के।"
+  },
+  {
+   "src": "F",
+   "text": "मान्यता है, वो स्वयं विश्वकर्मा थे, और भगवान ने अधूरे रूप में ही रहना चुना।"
+  },
+  {
+   "src": "F",
+   "text": "भगवान अधूरे रूप में भी, पूरे हैं। ये कथा हर भक्त को भेजिए।"
+  },
+  {
+   "src": "F",
+   "text": "आप पुरी जा चुके हैं? कमेंट कीजिए, और YugYogii को फ़ॉलो कीजिए।"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "id": "evening-hanuman-seena",
+ "title": "हनुमान जी ने सीना चीरकर क्या दिखाया?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.6,
+ "max_total_s": 72.0,
+ "length_arm": "FB/IG reel at the current FB/IG length (aim 48-65 s); E3 length decision 2 Jan",
+ "slot_proposed": "2027-01-02T19:30:00+05:30",
+ "platforms": "Instagram + Facebook only (no YouTube: the 27 Dec YouTube recipe is a separate workstream)",
+ "comp": "eseena",
+ "proof_1m": "'Hanuman opening his chest' reel 1.0M plays, 86 s (research/2026-12-12-niche-50-accounts.md, Hanuman row)",
+ "idea_kind": "(b) hidden fact / famous image explained; outlier remake; Saturday, Hanuman",
+ "sources": "Valmiki Ramayana, Yuddha Kanda sarga 128 (Gita Press, after the coronation): Sita gives Hanuman a pearl necklace. Breaking the pearls to look for Rama and opening his chest to show Rama and Sita is a later devotional tradition (लोक कथा), said on line 3. Lesson line is the channel's own.",
+ "label": "लोक कथा",
+ "cover_text": [
+  "सीने में कौन?",
+  "मोतियों की माला"
+ ],
+ "options": [
+  "हाँ",
+  "नहीं",
+  "आज पता चला"
+ ],
+ "first_comment_question": "क्या आप मोतियों वाली ये कथा जानते थे? 1 हाँ 2 नहीं 3 आज पता चला। नंबर लिखिए 🚩",
+ "recipe": "21 Dec recipe: the strange fact itself in line 1 (picture + words at frame 0), a share ask at the emotional high point mid-story, a one-line lesson under 5 s joined to the share ask over the final picture, then the comment question + follow line; nothing after the last story beat beyond about 10 s.",
+ "status": "SCRIPT 9/10 (Reviewer, 21 Dec). Not voiced yet.",
+ "est_words": 157,
+ "lines": [
+  {
+   "src": "-",
+   "text": "हनुमान जी ने भरी सभा में, अपना सीना चीर दिया था।"
+  },
+  {
+   "src": "-",
+   "text": "और इसकी शुरुआत, एक मोतियों की माला से हुई।"
+  },
+  {
+   "src": "-",
+   "text": "माला की बात वाल्मीकि रामायण में है। सीना चीरना, बाद की लोक कथा है।"
+  },
+  {
+   "src": "F",
+   "text": "राज्याभिषेक के बाद, सीता जी ने हनुमान जी को, मोतियों की एक माला दी।"
+  },
+  {
+   "src": "F",
+   "text": "हनुमान जी एक एक मोती तोड़कर, दाँत से परखने लगे।"
+  },
+  {
+   "src": "F",
+   "text": "सभा हँस पड़ी। किसी ने कहा, वानर को मोतियों की क्या कदर?"
+  },
+  {
+   "src": "F",
+   "text": "हनुमान जी बोले, मैं देख रहा हूँ, इनमें मेरे राम हैं या नहीं।"
+  },
+  {
+   "src": "F",
+   "text": "जिसमें राम नहीं, वो मेरे किस काम का?"
+  },
+  {
+   "src": "F",
+   "text": "तब किसी ने ताना मारा, तो क्या तुम्हारे भीतर राम हैं?"
+  },
+  {
+   "src": "F",
+   "text": "ये कथा उसे भेजिए, जिसके दिल में राम बसते हैं।"
+  },
+  {
+   "src": "F",
+   "text": "हनुमान जी ने अपना सीना चीर दिया, और भीतर, राम और सीता दिखे।"
+  },
+  {
+   "src": "F",
+   "text": "सारी सभा, सिर झुकाकर खड़ी रह गई।"
+  },
+  {
+   "src": "F",
+   "text": "जहाँ राम हैं, वही असली मोती है। ये कथा हर भक्त को भेजिए।"
+  },
+  {
+   "src": "F",
+   "text": "आप ये कथा जानते थे? कमेंट कीजिए, और YugYogii को फ़ॉलो कीजिए।"
+  }
+ ]
+}

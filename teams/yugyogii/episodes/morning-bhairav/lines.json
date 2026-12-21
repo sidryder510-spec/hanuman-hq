@@ -1,0 +1,89 @@
+{
+ "id": "morning-bhairav",
+ "title": "काल भैरव के हाथ से खोपड़ी क्यों चिपक गई?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.6,
+ "max_total_s": 72.0,
+ "length_arm": "FB/IG reel at the current FB/IG length (aim 48-65 s); E3 length decision 2 Jan",
+ "slot_proposed": "2026-12-28T07:30:00+05:30",
+ "platforms": "Instagram + Facebook only (no YouTube: the 27 Dec YouTube recipe is a separate workstream)",
+ "comp": "mbhairav",
+ "proof_1m": "Kaal Bhairav reels: hidden silver face 11.7M; that account's median 771K (research/2026-12-12-niche-50-accounts.md, temple secret row)",
+ "idea_kind": "(b) hidden fact + (c) temple rule (Kashi kotwal), Monday, Shiv",
+ "sources": "Shiva Purana, Shatarudra Samhita ch. 8-9 (Bhairava avatara, wisdomlib translation): Brahma's fifth head speaks with pride against Shiva; Bhairava, born of Shiva, cuts it off with the tip of his fingernail; the skull stays in his hand and Brahmahatya follows him through the worlds; on reaching Kashi it leaves him and the skull falls, the place is Kapalamochana; Shiva makes him the ruler of Kashi who punishes wrongdoers there. 'Kotwal' is the popular name, said as माने जाते हैं. Lesson line is the channel's own.",
+ "label": "मान्यता",
+ "cover_text": [
+  "खोपड़ी हाथ में क्यों?",
+  "काशी का कोतवाल"
+ ],
+ "options": [
+  "हाँ",
+  "अभी नहीं"
+ ],
+ "first_comment_question": "आप काशी जा चुके हैं? 1 हाँ 2 अभी नहीं। नंबर लिखिए 🚩",
+ "recipe": "21 Dec recipe: the strange fact itself in line 1 (picture + words at frame 0), a share ask at the emotional high point mid-story, a one-line lesson under 5 s joined to the share ask over the final picture, then the comment question + follow line; nothing after the last story beat beyond about 10 s.",
+ "status": "SCRIPT 9/10 (Reviewer, 21 Dec). Not voiced yet.",
+ "est_words": 146,
+ "lines": [
+  {
+   "src": "-",
+   "text": "काल भैरव के हाथ से, एक खोपड़ी चिपक गई थी।"
+  },
+  {
+   "src": "-",
+   "text": "और वो छूटी, सिर्फ़ काशी में। क्यों?"
+  },
+  {
+   "src": "-",
+   "text": "ये कथा शिव पुराण की शतरुद्र संहिता में है।"
+  },
+  {
+   "src": "F",
+   "text": "तब ब्रह्मा जी के पाँच सिर थे।"
+  },
+  {
+   "src": "F",
+   "text": "अहंकार में, उनके पाँचवें सिर ने महादेव का अपमान कर दिया।"
+  },
+  {
+   "src": "F",
+   "text": "तभी शिव जी से, एक भयंकर रूप प्रकट हुआ, काल भैरव।"
+  },
+  {
+   "src": "F",
+   "text": "भैरव ने नाखून से, ब्रह्मा जी का पाँचवाँ सिर काट दिया।"
+  },
+  {
+   "src": "F",
+   "text": "पर वो कपाल उनके हाथ से चिपक गया, और ब्रह्महत्या पीछे पड़ गई।"
+  },
+  {
+   "src": "F",
+   "text": "भैरव तीनों लोकों में भटके, पर कपाल नहीं छूटा।"
+  },
+  {
+   "src": "F",
+   "text": "ये कथा हर शिव भक्त को भेजिए।"
+  },
+  {
+   "src": "F",
+   "text": "जैसे ही उन्होंने काशी में कदम रखा, कपाल अपने आप गिर गया।"
+  },
+  {
+   "src": "F",
+   "text": "वो जगह आज कपाल मोचन कहलाती है, और भैरव, काशी के कोतवाल माने जाते हैं।"
+  },
+  {
+   "src": "F",
+   "text": "अहंकार का सिर, एक दिन झुकता ही है। ये कथा अपनों को भेजिए।"
+  },
+  {
+   "src": "F",
+   "text": "आप काशी गए हैं? कमेंट कीजिए, और YugYogii को फ़ॉलो कीजिए।"
+  }
+ ]
+}

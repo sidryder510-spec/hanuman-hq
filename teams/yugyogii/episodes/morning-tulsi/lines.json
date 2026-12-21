@@ -1,0 +1,90 @@
+{
+ "id": "morning-tulsi",
+ "title": "हनुमान जी की भूख एक तुलसी पत्ते से कैसे मिटी?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.6,
+ "max_total_s": 72.0,
+ "length_arm": "FB/IG reel at the current FB/IG length (aim 48-65 s); E3 length decision 2 Jan",
+ "slot_proposed": "2026-12-29T07:30:00+05:30",
+ "platforms": "Instagram + Facebook only (no YouTube: the 27 Dec YouTube recipe is a separate workstream)",
+ "comp": "mtulsi",
+ "proof_1m": "'हनुमान जी की भूख तुलसी के एक पत्ते से कैसे मिटी?' 1,909,259 views, 49 s (data/scout views-gap-2026-12-15.json)",
+ "idea_kind": "(a) practice question (tulsi in Hanuman bhog) + folk story, Tuesday, Hanuman",
+ "sources": "Folk story (लोक कथा), told in Hanuman bhakti tradition; not in Valmiki or Ramcharitmanas. Versions differ on who cooks (Sita here) and on 'Ram' written on the leaf; told as लोक कथा on screen and in the caption. No result is promised for offering tulsi. Lesson line is the channel's own.",
+ "label": "लोक कथा",
+ "cover_text": [
+  "भूख किससे मिटी?",
+  "एक तुलसी पत्ता"
+ ],
+ "options": [
+  "हाँ, हर बार",
+  "कभी-कभी",
+  "पहली बार सुना"
+ ],
+ "first_comment_question": "आप हनुमान जी के भोग में तुलसी रखते हैं? 1 हाँ हर बार 2 कभी-कभी 3 पहली बार सुना। नंबर लिखिए 🚩",
+ "recipe": "21 Dec recipe: the strange fact itself in line 1 (picture + words at frame 0), a share ask at the emotional high point mid-story, a one-line lesson under 5 s joined to the share ask over the final picture, then the comment question + follow line; nothing after the last story beat beyond about 10 s.",
+ "status": "SCRIPT 9/10 (Reviewer, 21 Dec). Not voiced yet.",
+ "est_words": 153,
+ "lines": [
+  {
+   "src": "-",
+   "text": "पूरी रसोई खाकर भी, हनुमान जी की भूख नहीं मिटी।"
+  },
+  {
+   "src": "-",
+   "text": "फिर एक तुलसी के पत्ते ने, ऐसा क्या किया?"
+  },
+  {
+   "src": "-",
+   "text": "ये एक लोक कथा है, किसी ग्रंथ का कथन नहीं।"
+  },
+  {
+   "src": "F",
+   "text": "लंका विजय के बाद, सीता जी ने हनुमान जी को भोजन पर बुलाया।"
+  },
+  {
+   "src": "F",
+   "text": "अपने हाथों से, थाली पर थाली परोसती गईं।"
+  },
+  {
+   "src": "F",
+   "text": "हनुमान जी प्रेम से खाते रहे, और भूख बढ़ती गई।"
+  },
+  {
+   "src": "F",
+   "text": "देखते देखते, रसोई का सारा अन्न खत्म हो गया।"
+  },
+  {
+   "src": "F",
+   "text": "सीता जी घबरा गईं। अब अतिथि भूखा कैसे उठे?"
+  },
+  {
+   "src": "F",
+   "text": "ये कथा उसे भेजिए, जो हर मंगलवार हनुमान जी को भोग लगाता है।"
+  },
+  {
+   "src": "F",
+   "text": "तब उन्होंने एक तुलसी पत्ते पर, राम नाम लिखा, और थाली में रख दिया।"
+  },
+  {
+   "src": "F",
+   "text": "हनुमान जी ने जैसे ही वो पत्ता खाया, बोले, माँ, पेट भर गया।"
+  },
+  {
+   "src": "F",
+   "text": "जिसकी भूख राम नाम हो, उसे अन्न नहीं, नाम चाहिए।"
+  },
+  {
+   "src": "F",
+   "text": "भोग से बड़ा भाव है। ये कथा हर हनुमान भक्त को भेजिए।"
+  },
+  {
+   "src": "F",
+   "text": "आप भोग में तुलसी रखते हैं? कमेंट कीजिए, और YugYogii को फ़ॉलो कीजिए।"
+  }
+ ]
+}

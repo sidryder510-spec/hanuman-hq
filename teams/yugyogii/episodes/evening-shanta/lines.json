@@ -1,0 +1,90 @@
+{
+ "id": "evening-shanta",
+ "title": "श्रीराम की बड़ी बहन शांता कौन थीं?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.6,
+ "max_total_s": 72.0,
+ "length_arm": "FB/IG reel at the current FB/IG length (aim 48-65 s); E3 length decision 2 Jan",
+ "slot_proposed": "2026-12-29T19:30:00+05:30",
+ "platforms": "Instagram + Facebook only (no YouTube: the 27 Dec YouTube recipe is a separate workstream)",
+ "comp": "eshanta",
+ "proof_1m": "'Shanta, Ram's elder sister' reel 1.57M plays, 108 s (research/2026-12-12-niche-50-accounts.md, unknown-character row)",
+ "idea_kind": "(b) unknown character reveal (hidden fact about Ram); outlier remake",
+ "sources": "Valmiki Ramayana, Bala Kanda sargas 9-11: Shanta is the daughter of King Romapada of Anga, a friend of Dasharatha; drought in Anga ends when the sage Rishyashringa is brought there, and Romapada gives Shanta to him in marriage; later Rishyashringa leads Dasharatha's putrakameshti yajna, after which Rama, Lakshmana, Bharata and Shatrughna are born. Shanta as Dasharatha's own daughter, given to Romapada, is a later tradition (मान्यता), said on lines 2-3. Lesson line is the channel's own.",
+ "label": "मान्यता",
+ "cover_text": [
+  "राम की बड़ी बहन?",
+  "शांता की कथा"
+ ],
+ "options": [
+  "हाँ",
+  "नहीं",
+  "आज पता चला"
+ ],
+ "first_comment_question": "क्या आप शांता के बारे में जानते थे? 1 हाँ 2 नहीं 3 आज पता चला। नंबर लिखिए 🚩",
+ "recipe": "21 Dec recipe: the strange fact itself in line 1 (picture + words at frame 0), a share ask at the emotional high point mid-story, a one-line lesson under 5 s joined to the share ask over the final picture, then the comment question + follow line; nothing after the last story beat beyond about 10 s.",
+ "status": "SCRIPT 9/10 (Reviewer, 21 Dec). Not voiced yet.",
+ "est_words": 159,
+ "lines": [
+  {
+   "src": "-",
+   "text": "श्रीराम की एक बड़ी बहन भी थीं, नाम था शांता।"
+  },
+  {
+   "src": "-",
+   "text": "तो वो रामायण की कथा में, दिखती क्यों नहीं?"
+  },
+  {
+   "src": "-",
+   "text": "वाल्मीकि रामायण में शांता, अंग देश के राजा रोमपाद की बेटी हैं।"
+  },
+  {
+   "src": "F",
+   "text": "पर बाद की परंपराओं में मान्यता है, वे दशरथ जी की बेटी थीं, जिन्हें गोद दिया गया।"
+  },
+  {
+   "src": "F",
+   "text": "रोमपाद, दशरथ जी के मित्र थे, और उनकी कोई संतान नहीं थी।"
+  },
+  {
+   "src": "F",
+   "text": "तब दशरथ जी ने, अपनी लाड़ली शांता उन्हें सौंप दी।"
+  },
+  {
+   "src": "F",
+   "text": "फिर अंग देश में भयंकर सूखा पड़ा। ऋषि ऋष्यशृंग आए, तो बारिश हुई।"
+  },
+  {
+   "src": "F",
+   "text": "राजा ने शांता का विवाह, उन्हीं ऋष्यशृंग से कर दिया।"
+  },
+  {
+   "src": "F",
+   "text": "ये कथा उसे भेजिए, जिसे अपने घर की बेटी पर गर्व है।"
+  },
+  {
+   "src": "F",
+   "text": "बरसों बाद, दशरथ जी पुत्र के लिए तरस रहे थे।"
+  },
+  {
+   "src": "F",
+   "text": "उनका पुत्रकामेष्टि यज्ञ, उन्हीं ऋष्यशृंग ने कराया।"
+  },
+  {
+   "src": "F",
+   "text": "और उसी यज्ञ के बाद, राम, लक्ष्मण, भरत और शत्रुघ्न जन्मे।"
+  },
+  {
+   "src": "F",
+   "text": "बेटी घर छोड़कर भी, घर बसाती है। ये कथा अपनी बहन को भेजिए।"
+  },
+  {
+   "src": "F",
+   "text": "क्या आप शांता को जानते थे? कमेंट कीजिए, और YugYogii को फ़ॉलो कीजिए।"
+  }
+ ]
+}

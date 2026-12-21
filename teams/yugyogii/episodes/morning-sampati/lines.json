@@ -1,0 +1,90 @@
+{
+ "id": "morning-sampati",
+ "title": "जटायु के भाई के पंख सूरज ने क्यों जलाए?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.6,
+ "max_total_s": 72.0,
+ "length_arm": "FB/IG reel at the current FB/IG length (aim 48-65 s); E3 length decision 2 Jan",
+ "slot_proposed": "2026-12-27T07:30:00+05:30",
+ "platforms": "Instagram + Facebook only (no YouTube: the 27 Dec YouTube recipe is a separate workstream)",
+ "comp": "msampati",
+ "proof_1m": "'Jatayu's last flight' reel 17.8M plays (research/2026-12-12-niche-50-accounts.md, unknown-character row)",
+ "idea_kind": "(b) hidden fact about a figure everyone knows (Jatayu) + Sunday, Surya",
+ "sources": "Valmiki Ramayana, Kishkindha Kanda sargas 56-63 (Gita Press / valmikiramayan.net): Angada laments Jatayu's death within Sampati's hearing (56-57); Sampati tells how, as young birds, he and Jatayu raced towards the sun, Jatayu was overcome by the heat and Sampati covered him with his wings, which burned, and he fell on the Vindhya (58); he tells the vanaras that Sita is in Lanka, a hundred yojanas across the sea (58); his new wings grow as the sage Nishakara foretold (63). Lesson line is the channel's own.",
+ "label": "",
+ "cover_text": [
+  "जटायु का भाई?",
+  "सूरज से जले पंख"
+ ],
+ "options": [
+  "भाई",
+  "बहन",
+  "दोस्त"
+ ],
+ "first_comment_question": "आपके लिए हर धूप कौन सहता है? 1 भाई 2 बहन 3 दोस्त। नंबर लिखिए 🚩",
+ "recipe": "21 Dec recipe: the strange fact itself in line 1 (picture + words at frame 0), a share ask at the emotional high point mid-story, a one-line lesson under 5 s joined to the share ask over the final picture, then the comment question + follow line; nothing after the last story beat beyond about 10 s.",
+ "status": "SCRIPT 9/10 (Reviewer, 21 Dec). Not voiced yet.",
+ "est_words": 162,
+ "lines": [
+  {
+   "src": "-",
+   "text": "जटायु के बड़े भाई के पंख, सूरज ने जला दिए थे।"
+  },
+  {
+   "src": "-",
+   "text": "और बिना पंखों के, उसी ने सीता जी का पता बताया।"
+  },
+  {
+   "src": "-",
+   "text": "ये कथा वाल्मीकि रामायण के किष्किंधा कांड में है।"
+  },
+  {
+   "src": "F",
+   "text": "जवानी में संपाती और जटायु ने होड़ लगाई, कौन ऊँचा उड़ेगा।"
+  },
+  {
+   "src": "F",
+   "text": "दोनों सीधे सूरज की ओर उड़ चले।"
+  },
+  {
+   "src": "F",
+   "text": "पास पहुँचते ही, जटायु तपने लगा, और गिरने लगा।"
+  },
+  {
+   "src": "F",
+   "text": "संपाती ने अपने पंख फैलाकर, छोटे भाई को धूप से ढक लिया।"
+  },
+  {
+   "src": "F",
+   "text": "जटायु बच गया, पर संपाती के पंख जल गए, और वो विंध्य पर्वत पर गिरा।"
+  },
+  {
+   "src": "F",
+   "text": "ये कथा उसे भेजिए, जो आपके लिए हर धूप सह लेता है।"
+  },
+  {
+   "src": "F",
+   "text": "बरसों बाद, सीता जी को खोजते वानर वहीं पहुँचे, और जटायु की मृत्यु की बात की।"
+  },
+  {
+   "src": "F",
+   "text": "संपाती रो पड़ा, फिर बोला, सीता लंका में हैं, समुद्र के सौ योजन पार।"
+  },
+  {
+   "src": "F",
+   "text": "और उसी पल, उसके नए पंख उग आए।"
+  },
+  {
+   "src": "F",
+   "text": "भाई का साथ, सूरज से भी नहीं जलता। ये कथा अपने भाई को भेजिए।"
+  },
+  {
+   "src": "F",
+   "text": "आपके लिए धूप कौन सहता है? कमेंट कीजिए, और YugYogii को फ़ॉलो कीजिए।"
+  }
+ ]
+}

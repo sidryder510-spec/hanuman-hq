@@ -1,0 +1,90 @@
+{
+ "id": "evening-shishupal",
+ "title": "कृष्ण ने शिशुपाल की 100 गालियाँ क्यों सहीं?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.6,
+ "max_total_s": 72.0,
+ "length_arm": "FB/IG reel at the current FB/IG length (aim 48-65 s); E3 length decision 2 Jan",
+ "slot_proposed": "2026-12-28T19:30:00+05:30",
+ "platforms": "Instagram + Facebook only (no YouTube: the 27 Dec YouTube recipe is a separate workstream)",
+ "comp": "eshishu",
+ "proof_1m": "'Gaali dene waalon ka kya hota hai? | Mahabharat aur Gita kya kehte hai' 2,690,124 views, 70 s (data/scout views-gap-2026-12-15.json)",
+ "idea_kind": "(a) viewer's own life (insults, patience) answered from scripture + (b) hidden fact; outlier remake",
+ "sources": "Mahabharata, Sabha Parva ch. 40-42 (BORI / Ganguli, Shishupala-vadha): Shishupala is born with three eyes and four arms; a voice says the one in whose lap the extra limbs fall will be his death; they fall in Krishna's lap; his mother, Krishna's father's sister, begs and Krishna promises to pardon a hundred offences; at Yudhishthira's Rajasuya Krishna gets the first worship (arghya), Shishupala abuses him, and after the hundredth Krishna's discus cuts off his head. Lesson line is the channel's own.",
+ "label": "",
+ "cover_text": [
+  "100 गालियाँ सहीं",
+  "फिर 101वीं"
+ ],
+ "options": [
+  "सब कुछ",
+  "एक हद तक",
+  "बिल्कुल नहीं"
+ ],
+ "first_comment_question": "आप कितना सहते हैं? 1 सब कुछ 2 एक हद तक 3 बिल्कुल नहीं। नंबर लिखिए 🚩",
+ "recipe": "21 Dec recipe: the strange fact itself in line 1 (picture + words at frame 0), a share ask at the emotional high point mid-story, a one-line lesson under 5 s joined to the share ask over the final picture, then the comment question + follow line; nothing after the last story beat beyond about 10 s.",
+ "status": "SCRIPT 9/10 (Reviewer, 21 Dec). Not voiced yet.",
+ "est_words": 165,
+ "lines": [
+  {
+   "src": "-",
+   "text": "एक राजा ने, श्रीकृष्ण को सौ गालियाँ दीं, और कृष्ण चुप रहे।"
+  },
+  {
+   "src": "-",
+   "text": "फिर एक सौ एकवीं पर, क्या हुआ?"
+  },
+  {
+   "src": "-",
+   "text": "ये कथा महाभारत के सभा पर्व में है।"
+  },
+  {
+   "src": "F",
+   "text": "शिशुपाल जन्म से ही अनोखा था, तीन आँखें, और चार भुजाएँ।"
+  },
+  {
+   "src": "F",
+   "text": "आकाशवाणी हुई, जिसकी गोद में ये ठीक होगा, वही इसका काल बनेगा।"
+  },
+  {
+   "src": "F",
+   "text": "कृष्ण ने उसे गोद में लिया, और उसी पल, आँख और भुजाएँ गायब हो गईं।"
+  },
+  {
+   "src": "F",
+   "text": "शिशुपाल की माँ, कृष्ण की बुआ, रो पड़ीं। बोलीं, इसे क्षमा करना।"
+  },
+  {
+   "src": "F",
+   "text": "कृष्ण ने वचन दिया, इसके सौ अपराध, मैं क्षमा करूँगा।"
+  },
+  {
+   "src": "F",
+   "text": "बरसों बाद, युधिष्ठिर के राजसूय यज्ञ में, पहली पूजा कृष्ण की हुई।"
+  },
+  {
+   "src": "F",
+   "text": "शिशुपाल भड़क उठा, और भरी सभा में, गाली पर गाली देने लगा।"
+  },
+  {
+   "src": "F",
+   "text": "कृष्ण गिनते रहे, और मुस्कुराते रहे। ये कथा उसे भेजिए, जो सब सहकर भी चुप रहता है।"
+  },
+  {
+   "src": "F",
+   "text": "जैसे ही सौ पूरी हुईं, सुदर्शन चक्र चला, और शिशुपाल का अंत हो गया।"
+  },
+  {
+   "src": "F",
+   "text": "धैर्य की भी एक सीमा होती है। ये कथा अपनों को भेजिए।"
+  },
+  {
+   "src": "F",
+   "text": "आप कितना सहते हैं? कमेंट कीजिए, और YugYogii को फ़ॉलो कीजिए।"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "id": "morning-ganesh-shani",
+ "title": "गणेश जी का सिर शनि देव की नज़र से कटा था?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.6,
+ "max_total_s": 72.0,
+ "length_arm": "FB/IG reel at the current FB/IG length (aim 48-65 s); E3 length decision 2 Jan",
+ "slot_proposed": "2026-12-30T07:30:00+05:30",
+ "platforms": "Instagram + Facebook only (no YouTube: the 27 Dec YouTube recipe is a separate workstream)",
+ "comp": "mganesh",
+ "proof_1m": "'Shani Dev Ki Drishti' 3,386,536 views, 158 s (data/scout views-gap-2026-12-15.json); kind match (Shani's gaze), not the same story",
+ "idea_kind": "(b) hidden fact / paradox about the best-known figure in every home, Wednesday, Ganesha",
+ "sources": "Brahma Vaivarta Purana, Ganapati Khanda ch. 11-12 (wisdomlib / Sanskrit summaries): Shani's wife cursed him that whoever he looked at would be destroyed, so he kept his eyes down; at the birth festival of Ganesha, Parvati asked him to look at the child; he glanced with the corner of his eye and the head was severed; Vishnu went on Garuda and brought an elephant's head, and the child lived again. The Shiva Purana (Rudra Samhita, Kumara Khanda) tells a different version, where Shiva's ganas cut the head; the reel says so on line 3. Lesson line is the channel's own.",
+ "label": "",
+ "cover_text": [
+  "शनि की नज़र?",
+  "गजानन का रहस्य"
+ ],
+ "options": [
+  "शिव जी वाली",
+  "शनि देव वाली",
+  "दोनों नई थीं"
+ ],
+ "first_comment_question": "आपने पहले कौन सी कथा सुनी थी? 1 शिव जी वाली 2 शनि देव वाली 3 दोनों नई थीं। नंबर लिखिए 🚩",
+ "recipe": "21 Dec recipe: the strange fact itself in line 1 (picture + words at frame 0), a share ask at the emotional high point mid-story, a one-line lesson under 5 s joined to the share ask over the final picture, then the comment question + follow line; nothing after the last story beat beyond about 10 s.",
+ "status": "SCRIPT 9/10 (Reviewer, 21 Dec). Not voiced yet.",
+ "est_words": 165,
+ "lines": [
+  {
+   "src": "-",
+   "text": "गणेश जी का सिर, शनि देव की एक नज़र से कटा था।"
+  },
+  {
+   "src": "-",
+   "text": "और शनि देव आज भी, नज़रें झुकाकर क्यों रहते हैं?"
+  },
+  {
+   "src": "-",
+   "text": "ये कथा ब्रह्मवैवर्त पुराण में है। शिव पुराण की कथा अलग है।"
+  },
+  {
+   "src": "F",
+   "text": "शनि देव की पत्नी ने उन्हें श्राप दिया था, तुम जिसे देखोगे, उसका अनिष्ट होगा।"
+  },
+  {
+   "src": "F",
+   "text": "तभी से शनि देव, हमेशा नज़रें नीचे रखते थे।"
+  },
+  {
+   "src": "F",
+   "text": "गणेश जी का जन्म हुआ, तो सब देवता बालक को देखने आए। शनि देव भी।"
+  },
+  {
+   "src": "F",
+   "text": "वे सिर झुकाए खड़े रहे। माता पार्वती बोलीं, मेरे पुत्र को देखो।"
+  },
+  {
+   "src": "F",
+   "text": "शनि देव ने, बस आँख के कोने से, एक झलक देखी।"
+  },
+  {
+   "src": "F",
+   "text": "और उसी पल, बालक का सिर धड़ से अलग हो गया।"
+  },
+  {
+   "src": "F",
+   "text": "ये कथा हर गणेश भक्त को भेजिए।"
+  },
+  {
+   "src": "F",
+   "text": "माता रो पड़ीं। तब विष्णु जी, गरुड़ पर जाकर, एक हाथी का सिर लाए, और बालक जी उठा।"
+  },
+  {
+   "src": "F",
+   "text": "उसी दिन से वे गजानन कहलाए।"
+  },
+  {
+   "src": "F",
+   "text": "जिस विघ्न से सिर गया, उसी से विघ्नहर्ता बने। ये कथा अपनों को भेजिए।"
+  },
+  {
+   "src": "F",
+   "text": "आपने कौन सी कथा सुनी थी? कमेंट कीजिए, और YugYogii को फ़ॉलो कीजिए।"
+  }
+ ]
+}
