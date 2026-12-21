@@ -537,7 +537,7 @@ const scenes = [
   ({t, k}) => <g><Num x={540} y={720} n="2" o={k(0, 0.4)} /><At x={360} s={0.5 * (0.6 + 0.4 * k(0.8, 2))}><Monkey t={t} /></At><At x={720} s={0.5 * (0.6 + 0.4 * k(0.8, 2))} flip><Common c="#2a5aa8" /></At></g>,
   // 21 boons: man and vanara not even named
   ({t, k}) => (
-    <g><g transform="translate(540 600)" opacity={k(0, 0.5)}><Brahma t={t} /></g><At x={540} s={0.5}><Ravana heads={1} folded={1} /></At>
+    <g><g transform="translate(540 950) scale(0.7)" opacity={k(0, 0.5)}><Brahma t={t} /></g><At x={540} s={0.5}><Ravana heads={1} folded={1} /></At>
       <At x={180} s={0.22}><Monkey t={t} /></At><At x={900} s={0.22} flip><Common c="#2a5aa8" /></At></g>
   ),
   // 22 today they won Lanka
