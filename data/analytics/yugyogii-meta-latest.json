@@ -39,7 +39,7 @@
     ],
     [
      "2026-12-21",
-     3
+     5
     ]
    ],
    "page_video_views": [
@@ -69,7 +69,7 @@
     ],
     [
      "2026-12-21",
-     21
+     55
     ]
    ],
    "page_follows": [
@@ -143,19 +143,19 @@
      "blue_reels_play_count": [
       [
        "",
-       16
+       129
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       16
+       138
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       1637
+       4392
       ]
      ],
      "post_video_followers": [
@@ -183,19 +183,19 @@
      "blue_reels_play_count": [
       [
        "",
-       31
+       32
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       33
+       34
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       7815
+       7712
       ]
      ],
      "post_video_followers": [
@@ -545,16 +545,16 @@
    "username": "yug.yogii"
   },
   "last_7d": {
-   "reach": 1998,
-   "views": 2343,
+   "reach": 2001,
+   "views": 2364,
    "accounts_engaged": 122,
-   "total_interactions": 180,
-   "likes": 148,
+   "total_interactions": 183,
+   "likes": 151,
    "comments": 17,
    "shares": 6,
    "saves": 4,
    "follows_and_unfollows": null,
-   "profile_views": 4,
+   "profile_views": 5,
    "follower_count_daily": null
   },
   "recent_media": [
@@ -562,7 +562,7 @@
     "id": "18130415581927872",
     "caption": "महादेव के भक्तों को भेजिए 🚩 नीलकंठ का नीला निशान, भागवत उसे गहना कहता है। क्यों?",
     "comments_count": 1,
-    "like_count": 14,
+    "like_count": 15,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/DhMW0owSPyw/",
@@ -571,13 +571,13 @@
      "views": [
       [
        "",
-       113
+       128
       ]
      ],
      "reach": [
       [
        "",
-       105
+       115
       ]
      ],
      "saved": [
@@ -595,19 +595,19 @@
      "total_interactions": [
       [
        "",
-       15
+       16
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       6741
+       7849
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       734856
+       941887
       ]
      ]
     }
@@ -625,13 +625,13 @@
      "views": [
       [
        "",
-       118
+       123
       ]
      ],
      "reach": [
       [
        "",
-       98
+       104
       ]
      ],
      "saved": [
@@ -655,13 +655,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       9247
+       10086
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       971003
+       1129635
       ]
      ]
     }
