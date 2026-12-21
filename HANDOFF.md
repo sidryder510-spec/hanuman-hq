@@ -79,6 +79,11 @@ Prompts are private; images are made by Sid.
 
 ## Last sessions
 <!-- Newest first. One entry per session: date/time IST, who (Claude Duet or Claude Code), done, in flight, next, waiting on Sid. -->
+- **21 Dec 2026, ~10:45 IST (Claude Duet thread, audit fixes 5-10):** Dog story v2 (YouTube px5nr9FdlNs) logged as the YouTube baseline
+  from Sid's Studio screenshots: 930 views, 74.6% stayed to watch, 84% average view of 2:29, +1 subscriber
+  (teams/yugyogii/reviews/baseline-2026-12-21-yt-dog-v2.md). Recipe additions for uploads from the 27 Dec slots: share ask at the
+  mid-story high point, the strange fact shown in the first 2 s, this video as the model; the 20-upload count starts 27 Dec. Reviewer
+  rubric items 1 and 8 updated. Nothing scheduled changed.
 - **21 Dec 2026, ~10:35 IST (Claude Duet thread, audit fixes 5-10):** Sid: "Add the 2 Jan check" (10:29 IST). Early warning check on the
   YouTube recipe, Sat 2 Jan 10 AM IST, run by a Claude Duet routine: swipe-away share and average % viewed of recipe uploads 48 h+ old vs
   the Shorts before 27 Dec; the recipe stops for rework only if most are clearly worse, else the ~12 Jan read stands (growth fix 3 in

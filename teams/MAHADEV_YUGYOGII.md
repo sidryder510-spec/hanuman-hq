@@ -89,9 +89,18 @@ Where an older line in this file differs for a new reel, this section wins. Ever
      and that test is read on clean data. 20 uploads at 2 a day run to about 5 Jan; the Reviewer reads them 7 days after the 20th (about 12 Jan).
    - While the 20 run, **no new test changes the YouTube reels**: not the debate-hook test proposed for 28-29 Dec (it waits until after the 20,
      unless Sid makes it the recipe's opening for all 20), and not a new hook, cover or slot rule. The Reviewer holds any that would.
+   - **Three additions from the dog story (21 Dec 2026; baseline in `reviews/baseline-2026-12-21-yt-dog-v2.md`).** That upload
+     (long-kutta-dharma-v2) held 84% of its 2:29 but 25% swiped away, views flattened after half a day and it gained 1 subscriber.
+     So every recipe upload from the 27 Dec slots also has:
+     (a) **a share ask at the emotional high point** in the middle of the story (one short spoken line plus an on-screen pill,
+     e.g. "ये कथा उसे भेजिए जो वफ़ादारी को सबसे ऊपर रखता है"), as well as the end-of-video ask, because the last ~20 s lose viewers;
+     (b) **the strange fact itself in the first 2 seconds**, as a picture and on-screen words, not only spoken; target 80%+ stayed to watch;
+     (c) **this video as the model**: its length (2-2.5 min), pace, voice and look. Keep the lesson and the end ask inside the last 15 s.
+     The 20-upload count starts with the first 27 Dec slot; the 18-20 Dec long cuts are the pilot and the baseline. Already scheduled
+     uploads are not changed.
    - **Early warning check, Sat 2 Jan 2027 at 10 AM IST (Sid, 21 Dec: "Add the 2 Jan check").** A Claude Duet routine reads only the
      swipe-away share and average % viewed of the recipe uploads that are 48 h or older (about 10 by then) and compares them with the
-     YouTube Shorts from before 27 Dec. Only if most of the recipe uploads are clearly worse does the recipe stop for rework; otherwise
+     YouTube Shorts from before 27 Dec and the dog-story baseline. Only if most of the recipe uploads are clearly worse does the recipe stop for rework; otherwise
      nothing changes and the full read stays around 12 Jan. It is a check, not a test: it changes no reel.
    - Hit rule 2 still applies inside the recipe (a hit's kind of idea is reused for the next 5 topics); hit rule 3 is why nothing is judged before ~12 Jan.
 4. **Topics: proven stories only.** Each topic has already reached 1M+ views on another channel in the niche (the Researcher's list), told with our own
@@ -149,7 +158,7 @@ From the Kathayan Abhimanyu reel Sid shared (Instagram, 29 Nov 2026: 1,449,959 p
 ## YouTube redo from 18 Dec (Sid, 17 Dec 2026: "redo the yt videos with the new rules ... start working from today")
 - The Reviewer pulled 10 weak YouTube items from 18 Dec (`reviews/review-2026-12-17-yt-schedule.md`); they carry `yt_hold` (YouTube only, FB/IG unchanged). Deletion waits for Sid's yes.
 - Long cuts (fix 1) of the 7 evening remake topics are made in slot order and each takes the earliest open YouTube evening slot; approved ones go in `yt_queue.json`, and that topic's YouTube short gets `yt_hold`.
-- So **fix 3's 20-upload recipe starts with the first approved long cut** (not 27 Dec); kept shorts don't count; the read is 7 days after the 20th recipe upload. The 27 Dec review reads the evening remake test on FB/IG.
+- (Changed 21 Dec: the 20-upload count starts with the first 27 Dec slot; the 18-20 Dec long cuts are the pilot and baseline. See growth fix 3.) Kept shorts don't count; the read is 7 days after the 20th recipe upload. The 27 Dec review reads the evening remake test on FB/IG.
 
 ## 9/10 gate for every video and its kit (Sid, 18 Dec 2026: "Always ensure the script and video with it's kit reaches atleast a 9 before we finalize it")
 Nothing is finalized, and nothing goes to Sid for his posting OK, until the script, the rendered video and its kit
@@ -158,6 +167,7 @@ Nothing is finalized, and nothing goes to Sid for his posting OK, until the scri
   The reviewer scores the rendered video itself (first frame, contact sheet, the audio), not only the script.
 - **Rubric (score each 0-10; the piece's score is its LOWEST item, so every part must reach 9):**
   1. Hook: the story's strangest fact in the first 3 s, with no intro and no filler line anywhere in the first 15 s (e.g. "पूरी कथा सुनिए").
+     For YouTube recipe uploads (from 27 Dec): the fact is shown as a picture and on-screen words in the first 2 s.
   2. Pacing: every line moves the story; no sermon or explanation stretch in the middle.
   3. Shlokas: one at most, unless the story is the shloka; quoted only with its source.
   4. Visuals: the first frame grabs on its own, images match the line spoken, characters look the same in every shot, no repeats.
@@ -165,6 +175,7 @@ Nothing is finalized, and nothing goes to Sid for his posting OK, until the scri
   6. Cover: readable inside the centre 1:1 square at phone size; text, faces and key object inside it.
   7. Title and description: the hook in plain words, source cited, AI line present.
   8. First comment and CTA: a question that invites a reply; the CTA spoken in the voice and shown on screen.
+     For YouTube recipe uploads (from 27 Dec): also a share ask at the story's emotional high point, mid-video, and the end ask inside the last 15 s.
 - **Record:** the score for each item and one line of reasons go in the piece's `ROLE_LOG.md` (and the posting pack's top line).
 - **Under 9:** the piece goes back to the role that owns the weak item for rework, then is scored again. It never goes to Sid below 9.
 - **Already scheduled items:** this gate applies from 18 Dec to everything not yet sent to Sid. Items Sid has already approved
