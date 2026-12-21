@@ -79,6 +79,13 @@ Prompts are private; images are made by Sid.
 
 ## Last sessions
 <!-- Newest first. One entry per session: date/time IST, who (Claude Duet or Claude Code), done, in flight, next, waiting on Sid. -->
+- **21 Dec 2026, ~18:45 IST (Claude Duet thread, YouTube queue to 26 Dec):** All 24-26 Dec IG/FB re-cuts at 9/10: Anna (24 AM), Lakshmi (25 AM),
+  Manav (25 PM), Sankashti (26 AM), Sabarimala (26 PM); not swapped yet (Sid's yes needed). **Anna date fix:** Margashirsha Purnima / Annapurna
+  Jayanti are 23 Dec 2026 (Drik Panchang), but the queued original (24 Dec 07:30) says "आज मार्गशीर्ष पूर्णिमा" with a "पूर्णिमा 24" card, and its
+  FB caption opens "आज मार्गशीर्ष पूर्णिमा है". anna-v2 drops that line; on swap also drop the caption opener. Long cuts at 9/10: Ketaki (24), Udupi (26);
+  Ram naam re-rendering (hook fix), Jyeshtha spare. Fixes today: render runs now named by episode (`run-name`); re-cut hooks show the whole
+  question at once (recut.json beat "0" overrides); Udupi lesson caption matched its trimmed line. **Waiting on Sid:** Ketaki on YouTube 24 Dec
+  instead of the Dwarka re-cut (asked ~16:50 IST; Dwarka-v2's YT copy uploads ~22 Dec 19:30 IST unless held). Then: the five IG/FB swaps, Ram naam (25), Udupi (26).
 - **21 Dec 2026, ~17:45 IST (Claude Duet thread, 14 reels for 27 Dec-2 Jan):** Sid "Build the 14 reels". **Done:** 14 FB+IG reels on the
   21 Dec recipe (strange fact as picture + words in the first 2 s, mid-story share ask, one-line lesson joined to the share ask),
   two a day 07:30 / 19:30 IST, Sun 27 Dec to Sat 2 Jan; puppet style, Gemini Charon; each scored 9/10 by the reviewer
