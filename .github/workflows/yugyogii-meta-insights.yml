@@ -44,4 +44,4 @@ jobs:
           git add data/analytics/yugyogii-meta-*.json data/analytics/yugyogii-profiles-*.json teams/yugyogii/video-reports
           git diff --cached --quiet && exit 0
           git config user.name hanuman && git config user.email hanuman@users.noreply.github.com
-          git commit -m "yugyogii: insights + video report" && git pull -q --rebase && git push
+          git commit -m "yugyogii: insights + video report" && for i in 1 2 3 4 5 6; do git pull -q --rebase && git push && break; [ $i = 6 ] && exit 1; sleep $((i * 4)); done

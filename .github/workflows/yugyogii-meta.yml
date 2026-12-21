@@ -31,4 +31,4 @@ jobs:
         run: |
           git diff --quiet teams/yugyogii/meta_queue.json && exit 0
           git config user.name hanuman && git config user.email hanuman@users.noreply.github.com
-          git commit -am "yugyogii: instagram/facebook posted" && git pull -q --rebase && git push
+          git commit -am "yugyogii: instagram/facebook posted" && for i in 1 2 3 4 5 6; do git pull -q --rebase && git push && break; [ $i = 6 ] && exit 1; sleep $((i * 4)); done
