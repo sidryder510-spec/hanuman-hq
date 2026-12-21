@@ -96,6 +96,8 @@ def main(ep_dir):
                 cut = first_pause(x)[1]
                 print(f"line {s['line']}: prefix dropped, first {cut:.2f}s")
                 x = x[int(cut * SR):]
+                if "text" not in s and ":" in text:  # the caption loses the spoken label too
+                    text = text.split(":", 1)[1].strip()
             if s.get("keep_prefix"):
                 cut = first_pause(x, search=s.get("search", 0.6))[0]
                 print(f"line {s['line']}: kept up to the first pause, {cut:.2f}s")

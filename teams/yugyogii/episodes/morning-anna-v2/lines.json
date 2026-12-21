@@ -1,0 +1,79 @@
+{
+ "id": "morning-anna-v2",
+ "title": "खाने में नुक्स निकालना, उपनिषद में मना क्यों है?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 62.0,
+ "length_arm": "morning dated-event / weekday test 20-26 Dec (aim 50-60 s, cap 62 s; same arm for all 7 so topic is the only change)",
+ "slot": "2026-12-24T07:30:00+05:30",
+ "lesson_applied": "Morning rule (Sid 16 Dec): dated event on the day or a day early, otherwise a weekday practice. Analyst 16 Dec: the dated-event morning reel (Shani Margi, 10 Dec) was the breakout (FB 16.7k plays, 127 follows). Frame-0 question, second open loop by ~1.5-3 s, numbered comment ask, follow pill on screen (visual only), no boon promised.",
+ "cover_text": [
+  "खाने में नुक्स?",
+  "उपनिषद के 4 नियम"
+ ],
+ "first_comment_question": "आप खाने में नुक्स निकालते हैं? 1 कभी नहीं 2 कभी-कभी। नंबर लिखिए 🚩",
+ "sources": "Taittiriya Upanishad, Bhrigu Valli 3.7-3.10 (shlokam.org, read 17 Dec 2026): 3.7 'annaṃ na nindyāt, tad vratam; prāṇo vā annam' do not disparage food, that is the vow, prana is food; 3.8 'annaṃ na paricakṣīta' do not shun food; 3.9 'annaṃ bahu kurvīta' make food plentiful; 3.10 'na kañcana vasatau pratyācakṣīta, tad vratam; tasmād yayā kayā ca vidhayā bahv annaṃ prāpnuyāt; arādhy asmā annam ity ācakṣate' turn no one away from shelter; so get much food by any means; they say to him, food is ready. Margashirsha Purnima snan-daan Thu 24 Dec 2026 (thedailyjagran, hindutone). Annapurna Jayanti date differs by source (23 or 24), so the script says 'इसी पूर्णिमा पर' and never 'आज'. Lesson line is the channel's own. Script NOT yet approved by Sid.",
+ "lines": [
+  {
+   "src": "morning-anna#0",
+   "text": "खाने में नुक्स निकालना, उपनिषद में मना क्यों है?"
+  },
+  {
+   "src": "morning-anna#1",
+   "text": "और चौथा नियम तो, घर आए मेहमान का है।"
+  },
+  {
+   "src": "morning-anna#2",
+   "text": "आज मार्गशीर्ष पूर्णिमा का स्नान-दान है। इसी पूर्णिमा पर, माँ अन्नपूर्णा की जयंती मनाई जाती है।"
+  },
+  {
+   "src": "morning-anna#3",
+   "text": "तैत्तिरीय उपनिषद में, अन्न के चार नियम हैं।"
+  },
+  {
+   "src": "morning-anna#4",
+   "text": "पहला: अन्नं न निन्द्यात्। अन्न की निंदा मत करो, क्योंकि प्राण ही अन्न है।"
+  },
+  {
+   "src": "morning-anna#5",
+   "text": "दूसरा: अन्नं न परिचक्षीत। अन्न को ठुकराओ मत।"
+  },
+  {
+   "src": "morning-anna#6",
+   "text": "तीसरा: अन्नं बहु कुर्वीत। अन्न खूब बढ़ाओ।"
+  },
+  {
+   "src": "morning-anna#7",
+   "text": "और चौथा: घर आए किसी को भी, ठहरने से मना मत करो।"
+  },
+  {
+   "src": "inserts-2026-12-21b#4",
+   "text": "ये उसे भेजिए, जिसके घर मेहमान कभी भूखा नहीं जाता।"
+  },
+  {
+   "src": "morning-anna#8",
+   "text": "इसीलिए उपनिषद कहता है, खूब अन्न जुटाओ, ताकि मेहमान से कह सको, भोजन तैयार है।"
+  },
+  {
+   "src": "morning-anna#9",
+   "text": "थाली में जो आए, उसे प्रसाद समझिए। नुक्स नहीं, धन्यवाद।"
+  },
+  {
+   "src": "inserts-2026-12-21b#5",
+   "text": "ये उसे भेजिए, जो खाने में नुक्स निकालता है।"
+  },
+  {
+   "src": "morning-anna#10",
+   "text": "आप खाने में नुक्स निकालते हैं? 1 कभी नहीं, या 2 कभी-कभी?"
+  },
+  {
+   "src": "morning-anna#11",
+   "text": "जय माँ अन्नपूर्णा।"
+  }
+ ],
+ "recut_of": "morning-anna"
+}
