@@ -33,11 +33,9 @@ Answer in plain text, two parts:
 """
 
 
-PROMPT_LINES = """Each audio clip below is ONE line cut from a Hindi narration, followed by the text it should contain.
-Listen to each clip on its own. For every clip write one line:
-<index>: HEARD "<the exact words in that clip, Devanagari>" -> OK, or what differs (words cut at the start or end,
-missing words, extra words that belong to another line, a click or jump).
-End with "VERDICT: PASS" if every clip is OK, else "VERDICT: FIX clips ...".
+PROMPT_LINES = """Each audio clip below is one short piece of a Hindi narration. Transcribe each clip on its own, word for
+word, in Devanagari, exactly as spoken (numbers as digits). Do not guess or complete sentences: if a clip starts or ends
+mid-word, write only what is audible. Answer one line per clip, in order: "<index>: <words>". Nothing else.
 """
 
 
@@ -53,7 +51,7 @@ def check_lines(ep: str, key: str, model: str) -> str:
             f = f"{tmp}/{x['i']}.wav"
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(d / "audio/voice.wav"), "-ss", str(x["start"]),
                             "-to", str(x["end"]), f], check=True)
-            parts += [{"text": f"Clip {x['i']} should say: {x['text']}"},
+            parts += [{"text": f"Clip {x['i']}:"},
                       {"inline_data": {"mime_type": "audio/wav", "data": base64.b64encode(open(f, "rb").read()).decode()}}]
     body = {"contents": [{"parts": parts}], "generationConfig": {"temperature": 0.1}}
     r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
@@ -61,6 +59,24 @@ def check_lines(ep: str, key: str, model: str) -> str:
     if "error" in r:
         return f"ERROR {model}: {r['error'].get('message', '')[:300]}"
     return "\n".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"]).strip()
+
+
+def compare(ep: str, heard: str) -> str:
+    """Blind transcript vs the script, line by line (the model never sees the script, so it can't echo it)."""
+    import difflib
+    import re
+    t = json.loads((ROOT / "teams/yugyogii/episodes" / ep / "audio/timing.json").read_text())
+    got = {int(m.group(1)): m.group(2).strip() for m in re.finditer(r"^\W*(\d+)\W*[:.]\s*(.*)$", heard, re.M)}
+    norm = lambda x: re.sub(r"[^\w\u0900-\u097F]+", "", x).replace("़", "")
+    out, bad = [], []
+    for x in t["lines"]:
+        h = got.get(x["i"], "")
+        r = difflib.SequenceMatcher(None, norm(x["text"]), norm(h)).ratio()
+        ok = r >= 0.8
+        bad += [] if ok else [x["i"]]
+        out.append(f"{x['i']}: {'OK ' if ok else 'CHECK'} {r:.2f} | script: {x['text']} | heard: {h}")
+    out.append("VERDICT: PASS" if not bad else f"VERDICT: CHECK lines {bad} (match under 0.80)")
+    return "\n".join(out)
 
 
 def check(ep: str, key: str, model: str) -> str:
@@ -99,7 +115,9 @@ def main(eps):
             res = check_lines(ep, key, model)
             if not res.startswith("ERROR"):
                 break
-        (out / f"{ep}.md").write_text(f"# Listen check: {ep} ({model})\n\n{res}\n")
+        if not res.startswith("ERROR"):
+            res = compare(ep, res) + "\n\nRaw transcript:\n" + res
+        (out / f"{ep}.md").write_text(f"# Listen check (blind): {ep} ({model})\n\n{res}\n")
         print(f"== {ep}\n{res[-400:]}")
 
 
