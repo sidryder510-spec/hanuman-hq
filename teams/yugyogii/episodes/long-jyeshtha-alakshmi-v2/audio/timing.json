@@ -1,0 +1,272 @@
+{
+ "total_s": 100.31,
+ "median_wps": 3.34,
+ "voice": "Charon",
+ "rate": "",
+ "mode": "recut",
+ "recut_of": "long-jyeshtha-alakshmi",
+ "lines": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 1.761,
+   "words": 7,
+   "wps": 3.98,
+   "text": "माँ लक्ष्मी की बड़ी बहन कौन हैं?",
+   "tempo": 1.0,
+   "from": "long-jyeshtha-alakshmi#0"
+  },
+  {
+   "i": 1,
+   "start": 2.211,
+   "end": 6.317,
+   "words": 15,
+   "wps": 3.65,
+   "text": "और उन्हें घर से बाहर क्यों भेजा जाता है? वो किस घर में रहती हैं?",
+   "tempo": 0.97,
+   "from": "long-jyeshtha-alakshmi#1"
+  },
+  {
+   "i": 2,
+   "start": 6.767,
+   "end": 9.761,
+   "words": 10,
+   "wps": 3.34,
+   "text": "ये कथा लिंग पुराण और पद्म पुराण में मिलती है।",
+   "tempo": 1.0,
+   "from": "long-jyeshtha-alakshmi#2"
+  },
+  {
+   "i": 3,
+   "start": 10.211,
+   "end": 12.823,
+   "words": 8,
+   "wps": 3.06,
+   "text": "देवता और असुर, समुद्र मंथन कर रहे थे।",
+   "tempo": 1.0,
+   "from": "long-jyeshtha-alakshmi#3"
+  },
+  {
+   "i": 4,
+   "start": 13.273,
+   "end": 16.421,
+   "words": 9,
+   "wps": 2.86,
+   "text": "सबसे पहले विष निकला, जिसे महादेव ने पी लिया।",
+   "tempo": 1.077,
+   "from": "long-jyeshtha-alakshmi#4"
+  },
+  {
+   "i": 5,
+   "start": 16.871,
+   "end": 20.355,
+   "words": 10,
+   "wps": 2.87,
+   "text": "फिर सागर से एक देवी प्रकट हुईं, लाल वस्त्रों में।",
+   "tempo": 1.009,
+   "from": "long-jyeshtha-alakshmi#5"
+  },
+  {
+   "i": 6,
+   "start": 20.805,
+   "end": 24.305,
+   "words": 10,
+   "wps": 2.86,
+   "text": "उनका नाम पड़ा ज्येष्ठा, यानी बड़ी। और आगे चलकर, अलक्ष्मी।",
+   "tempo": 1.609,
+   "from": "long-jyeshtha-alakshmi#6"
+  },
+  {
+   "i": 7,
+   "start": 24.755,
+   "end": 29.02,
+   "words": 14,
+   "wps": 3.28,
+   "text": "मंथन से माँ लक्ष्मी भी प्रकट हुईं, और उन्होंने विष्णु जी का वरण किया।",
+   "tempo": 1.0,
+   "from": "long-jyeshtha-alakshmi#7"
+  },
+  {
+   "i": 8,
+   "start": 29.47,
+   "end": 32.961,
+   "words": 10,
+   "wps": 2.86,
+   "text": "ज्येष्ठा ने देवताओं से पूछा, मैं क्या करूँ, कहाँ रहूँ?",
+   "tempo": 1.009,
+   "from": "long-jyeshtha-alakshmi#8"
+  },
+  {
+   "i": 9,
+   "start": 33.411,
+   "end": 37.276,
+   "words": 12,
+   "wps": 3.1,
+   "text": "लिंग पुराण के अनुसार, उनका विवाह दुःसह नाम के ऋषि से हुआ।",
+   "tempo": 1.0,
+   "from": "long-jyeshtha-alakshmi#9"
+  },
+  {
+   "i": 10,
+   "start": 37.726,
+   "end": 42.951,
+   "words": 15,
+   "wps": 2.87,
+   "text": "पर ऋषि ने देखा, ज्येष्ठा से शुभ ध्वनि, पूजा, और मंगल दृश्य सहन नहीं होते।",
+   "tempo": 1.002,
+   "from": "long-jyeshtha-alakshmi#10"
+  },
+  {
+   "i": 11,
+   "start": 43.401,
+   "end": 45.775,
+   "words": 8,
+   "wps": 3.37,
+   "text": "जहाँ शंख बजता, वहाँ से वो दूर भागतीं।",
+   "tempo": 1.0,
+   "from": "long-jyeshtha-alakshmi#11"
+  },
+  {
+   "i": 12,
+   "start": 46.225,
+   "end": 49.383,
+   "words": 11,
+   "wps": 3.48,
+   "text": "ऋषि विष्णु जी के पास गए, और पूछा, इन्हें कहाँ रखूँ?",
+   "tempo": 1.0,
+   "from": "long-jyeshtha-alakshmi#12"
+  },
+  {
+   "i": 13,
+   "start": 49.833,
+   "end": 54.167,
+   "words": 14,
+   "wps": 3.23,
+   "text": "विष्णु जी ने कहा, इन्हें केवल वहीं ले जाइए, जहाँ शुभ कुछ न हो।",
+   "tempo": 1.0,
+   "from": "long-jyeshtha-alakshmi#13"
+  },
+  {
+   "i": 14,
+   "start": 54.617,
+   "end": 57.349,
+   "words": 10,
+   "wps": 3.66,
+   "text": "जिस घर में परिवार के लोग रोज़ आपस में झगड़ें।",
+   "tempo": 0.916,
+   "from": "long-jyeshtha-alakshmi#14"
+  },
+  {
+   "i": 15,
+   "start": 57.799,
+   "end": 59.991,
+   "words": 7,
+   "wps": 3.19,
+   "text": "जहाँ कठोर और झूठे बोल बोले जाएँ।",
+   "tempo": 1.0,
+   "from": "long-jyeshtha-alakshmi#15"
+  },
+  {
+   "i": 16,
+   "start": 60.441,
+   "end": 63.235,
+   "words": 10,
+   "wps": 3.58,
+   "text": "और जहाँ बड़े, बच्चों को भूखा छोड़कर खुद खा लें।",
+   "tempo": 1.0,
+   "from": "long-jyeshtha-alakshmi#16"
+  },
+  {
+   "i": 17,
+   "start": 63.685,
+   "end": 66.475,
+   "words": 8,
+   "wps": 2.87,
+   "text": "वहीं ज्येष्ठा का वास होगा। यानी दरिद्रता का।",
+   "tempo": 1.03,
+   "from": "long-jyeshtha-alakshmi#17"
+  },
+  {
+   "i": 18,
+   "start": 66.925,
+   "end": 69.341,
+   "words": 9,
+   "wps": 3.72,
+   "text": "ये कथा अपने घर के ग्रुप में अभी भेजिए।",
+   "tempo": 0.9,
+   "from": "inserts-2026-12-21b#22"
+  },
+  {
+   "i": 19,
+   "start": 69.791,
+   "end": 74.483,
+   "words": 17,
+   "wps": 3.62,
+   "text": "पद्म पुराण भी यही कहता है, कि वे झगड़े और कठोर वाणी वाले घरों में रहती हैं।",
+   "tempo": 1.0,
+   "from": "long-jyeshtha-alakshmi#18"
+  },
+  {
+   "i": 20,
+   "start": 74.933,
+   "end": 80.134,
+   "words": 19,
+   "wps": 3.65,
+   "text": "लिंग पुराण ये भी कहता है, कि स्त्रियों के अर्पण से वे संतुष्ट होकर, घर से दूर रहती हैं।",
+   "tempo": 0.932,
+   "from": "long-jyeshtha-alakshmi#19"
+  },
+  {
+   "i": 21,
+   "start": 80.584,
+   "end": 87.68,
+   "words": 22,
+   "wps": 3.1,
+   "text": "शायद इसीलिए, कई घरों में दीपावली की सुबह, घर की स्त्रियाँ सूप बजाकर दरिद्रता को बाहर करती हैं। ये लोक परंपरा है।",
+   "tempo": 1.0,
+   "from": "long-jyeshtha-alakshmi#20"
+  },
+  {
+   "i": 22,
+   "start": 88.13,
+   "end": 91.506,
+   "words": 12,
+   "wps": 3.55,
+   "text": "दरिद्रता झगड़े से घर में आती है, और शांति से जाती है।",
+   "tempo": 1.0,
+   "from": "long-jyeshtha-alakshmi#23"
+  },
+  {
+   "i": 23,
+   "start": 91.956,
+   "end": 94.804,
+   "words": 10,
+   "wps": 3.51,
+   "text": "ये उसे भेजिए, जो घर में शांति रखना चाहता है।",
+   "tempo": 0.9,
+   "from": "inserts-2026-12-21b#23"
+  },
+  {
+   "i": 24,
+   "start": 95.254,
+   "end": 98.483,
+   "words": 11,
+   "wps": 3.41,
+   "text": "आपके घर में सूप बजाने की परंपरा है? कमेंट में लिखिए।",
+   "tempo": 1.0,
+   "from": "long-jyeshtha-alakshmi#24"
+  },
+  {
+   "i": 25,
+   "start": 98.933,
+   "end": 100.31,
+   "words": 3,
+   "wps": 3.86,
+   "text": "जय माँ लक्ष्मी।",
+   "tempo": 1.0,
+   "from": "long-jyeshtha-alakshmi#26"
+  }
+ ],
+ "speed_outliers": [],
+ "even_paced": true
+}

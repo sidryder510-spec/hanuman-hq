@@ -1,0 +1,133 @@
+{
+ "id": "long-rudra-naam-v2",
+ "title": "महादेव का नाम 'रुद्र' क्यों पड़ा?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 172.0,
+ "length_arm": "YouTube long cut, growth fix 1 and fix 3 recipe: aim 120-170 s, YouTube only",
+ "slot_proposed": "2026-12-28T19:30:00+05:30",
+ "proof_1m": "'भगवान शिव का जन्म कैसे हुआ? माता के बिना कैसे प्रकट हुए महादेव!' 3,624,863 views, 155 s (views-gap 15 Dec); same video 3,591,940 at 546x its channel in research/2026-12-05-visual-10x.md",
+ "idea_kind": "(b) hidden fact about a known figure + (d) debate (Vishnu Purana birth vs Shiva Purana swayambhu)",
+ "sources": "Vishnu Purana Book 1 ch. 8 (H.H. Wilson translation, sacred-texts.com vp042, read 18 Dec 2026): at the start of the kalpa Brahma meditates on a son like himself; a youth of purple (nila-lohita) complexion appears 'crying with a low cry'; Brahma asks why he weeps; 'Give me a name'; 'Rudra be thy name ... desist from tears'; he weeps seven more times and gets seven more names: Bhava, Sharva, Ishana, Pashupati, Bhima, Ugra, Mahadeva; stations in order: sun, water, earth, air, fire, ether, the ministrant Brahman, moon. Footnote links Rudra to rud, to weep. Shiva Purana holds Shiva to be self-born (swayambhu); line 3 says both views aloud. The lesson line is the channel's own.",
+ "label": "",
+ "cover_text": [
+  "रुद्र नाम क्यों?",
+  "महादेव के 8 नाम"
+ ],
+ "first_comment_question": "महादेव के बारे में आप क्या मानते हैं? 1 स्वयंभू हैं 2 ब्रह्मा जी से प्रकट हुए 3 दोनों कथाएँ सही, अलग कल्प की। नंबर लिखिए 🚩 चैनल सब्सक्राइब कीजिए 🔔",
+ "lesson_applied": "Panchmukhi recipe (17 Dec hit, 978 YT views in under a day vs ~50 usual): a why-question about a well-known form, figure or practice in line 1, second open loop in line 2, source/label line 3, story beats, channel lesson, own-life comment question, spoken follow/subscribe CTA, closing jaykara. Fix 2 story in second 1; fix 4 proven 1M+ topic.",
+ "status": "RENDERED and checked at 9/10 (20 Dec). Proposed: YouTube Wed 23 Dec 7:30 PM IST. Not queued: waits for Sid's posting OK.",
+ "est_words": 333,
+ "est_seconds": 131.1,
+ "lines": [
+  {
+   "src": "long-rudra-naam#0",
+   "text": "महादेव का पहला नाम 'रुद्र' क्यों पड़ा?"
+  },
+  {
+   "src": "long-rudra-naam#1",
+   "text": "और प्रकट होते ही, वे रोए क्यों?"
+  },
+  {
+   "src": "long-rudra-naam#2",
+   "text": "ये कथा विष्णु पुराण में मिलती है। शिव पुराण में महादेव स्वयंभू हैं, यानी उनका कोई जन्म नहीं।"
+  },
+  {
+   "src": "long-rudra-naam#4",
+   "text": "कल्प के आरंभ में, ब्रह्मा जी सृष्टि रच रहे थे।"
+  },
+  {
+   "src": "long-rudra-naam#5",
+   "text": "उन्होंने ध्यान किया, कि मुझे अपने जैसा एक पुत्र मिले।"
+  },
+  {
+   "src": "long-rudra-naam#6",
+   "text": "तभी उनके सामने, नील-लोहित वर्ण का एक बालक प्रकट हुआ।"
+  },
+  {
+   "src": "long-rudra-naam#7",
+   "text": "वो बालक धीमे स्वर में रो रहा था, और इधर उधर दौड़ रहा था।"
+  },
+  {
+   "src": "long-rudra-naam#8",
+   "text": "नीला भी, और लाल भी। इसीलिए शिव का एक नाम नीललोहित भी है।"
+  },
+  {
+   "src": "long-rudra-naam#9",
+   "text": "ब्रह्मा जी ने पूछा, पुत्र, क्यों रोते हो?"
+  },
+  {
+   "src": "long-rudra-naam#10",
+   "text": "बालक ने कोई कारण नहीं बताया। बस इतना कहा, मुझे नाम दीजिए।"
+  },
+  {
+   "src": "long-rudra-naam#11",
+   "text": "ब्रह्मा जी बोले, तुम रोए हो, इसलिए तुम्हारा नाम रुद्र होगा। अब शांत हो जाओ।"
+  },
+  {
+   "src": "long-rudra-naam#12",
+   "text": "संस्कृत में 'रुद्' का अर्थ है रोना। यहीं से नाम बना, रुद्र।"
+  },
+  {
+   "src": "inserts-2026-12-21b#18",
+   "text": "हर शिव भक्त को ये कथा भेजिए, जिसने ये पहले नहीं सुनी।"
+  },
+  {
+   "src": "long-rudra-naam#13",
+   "text": "पर बालक शांत नहीं हुआ। वो सात बार और रोया।"
+  },
+  {
+   "src": "long-rudra-naam#14",
+   "text": "और हर बार, ब्रह्मा जी ने उसे एक नया नाम दिया।"
+  },
+  {
+   "src": "long-rudra-naam#15",
+   "text": "भव, शर्व, ईशान, पशुपति, भीम, उग्र, और आठवाँ नाम, महादेव।"
+  },
+  {
+   "src": "long-rudra-naam#16",
+   "text": "फिर हर नाम को, सृष्टि में एक स्थान मिला।"
+  },
+  {
+   "src": "long-rudra-naam#17",
+   "text": "रुद्र को सूर्य, भव को जल, शर्व को पृथ्वी, ईशान को वायु।"
+  },
+  {
+   "src": "long-rudra-naam#18",
+   "text": "पशुपति को अग्नि, भीम को आकाश, उग्र को यज्ञ करने वाला ब्राह्मण, और महादेव को चंद्रमा।"
+  },
+  {
+   "src": "long-rudra-naam#19",
+   "text": "कथा आगे बताती है, कि हर रूप को एक पत्नी और एक पुत्र भी मिला।"
+  },
+  {
+   "src": "long-rudra-naam#20",
+   "text": "इसीलिए महादेव को अष्टमूर्ति भी कहा जाता है, आठ रूपों में पूरी सृष्टि में बसे हुए।"
+  },
+  {
+   "src": "long-rudra-naam#21",
+   "text": "जल, पृथ्वी, अग्नि, वायु, आकाश, सूर्य, चंद्रमा, और यज्ञ। ऐसा कुछ नहीं, जहाँ शिव न हों।"
+  },
+  {
+   "src": "long-rudra-naam#23",
+   "text": "हर आँसू के पीछे एक माँग होती है। पहले उसे सुनिए, फिर समझाइए।"
+  },
+  {
+   "src": "inserts-2026-12-21b#19",
+   "text": "ये उसे भेजिए, जिसका बच्चा बहुत रोता है।"
+  },
+  {
+   "src": "long-rudra-naam#24",
+   "text": "अब आपकी राय: महादेव जन्मे थे, या स्वयंभू हैं? कमेंट में लिखिए।"
+  },
+  {
+   "src": "long-rudra-naam#27",
+   "text": "हर हर महादेव।"
+  }
+ ],
+ "recut_of": "long-rudra-naam"
+}
