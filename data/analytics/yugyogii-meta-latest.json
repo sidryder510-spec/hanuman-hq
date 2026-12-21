@@ -1,5 +1,5 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "window": "last 7 days to today 00:00",
  "facebook": {
   "page": {
@@ -13,10 +13,6 @@
   },
   "last_7d": {
    "page_post_engagements": [
-    [
-     "2026-12-14",
-     1
-    ],
     [
      "2026-12-15",
      3
@@ -40,13 +36,13 @@
     [
      "2026-12-20",
      7
+    ],
+    [
+     "2026-12-21",
+     3
     ]
    ],
    "page_video_views": [
-    [
-     "2026-12-14",
-     7
-    ],
     [
      "2026-12-15",
      13
@@ -70,13 +66,13 @@
     [
      "2026-12-20",
      25
+    ],
+    [
+     "2026-12-21",
+     21
     ]
    ],
    "page_follows": [
-    [
-     "2026-12-14",
-     138
-    ],
     [
      "2026-12-15",
      139
@@ -100,13 +96,13 @@
     [
      "2026-12-20",
      139
+    ],
+    [
+     "2026-12-21",
+     139
     ]
    ],
    "page_daily_follows_unique": [
-    [
-     "2026-12-14",
-     0
-    ],
     [
      "2026-12-15",
      1
@@ -130,10 +126,134 @@
     [
      "2026-12-20",
      0
+    ],
+    [
+     "2026-12-21",
+     0
     ]
    ]
   },
   "recent_videos": [
+   {
+    "id": "2393904854764757",
+    "created_time": "2026-12-21T02:01:41+0000",
+    "length": 49.8,
+    "permalink_url": "/reel/2393904854764757/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       16
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       16
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       1637
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
+   {
+    "id": "1499881028236694",
+    "created_time": "2026-12-20T14:16:22+0000",
+    "length": 69.7,
+    "permalink_url": "/reel/1499881028236694/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       31
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       33
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       7815
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
+   {
+    "id": "1484168460494369",
+    "created_time": "2026-12-20T14:01:54+0000",
+    "length": 69.7,
+    "permalink_url": "/reel/1484168460494369/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       57
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       62
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       3730
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
    {
     "id": "1807718740332724",
     "created_time": "2026-12-20T02:01:47+0000",
@@ -143,19 +263,19 @@
      "blue_reels_play_count": [
       [
        "",
-       48
+       49
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       49
+       50
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       6066
+       6069
       ]
      ],
      "post_video_followers": [
@@ -414,126 +534,6 @@
       ]
      ]
     }
-   },
-   {
-    "id": "1527682072570604",
-    "created_time": "2026-12-17T02:02:24+0000",
-    "length": 76.8,
-    "permalink_url": "/reel/1527682072570604/",
-    "insights": {
-     "blue_reels_play_count": [
-      [
-       "",
-       113
-      ]
-     ],
-     "fb_reels_total_plays": [
-      [
-       "",
-       120
-      ]
-     ],
-     "post_video_avg_time_watched": [
-      [
-       "",
-       3900
-      ]
-     ],
-     "post_video_followers": [
-      [
-       "",
-       0
-      ]
-     ],
-     "post_video_social_actions": [
-      [
-       "",
-       {
-        "COMMENT": 1
-       }
-      ]
-     ]
-    }
-   },
-   {
-    "id": "1146524684924044",
-    "created_time": "2026-12-16T14:01:39+0000",
-    "length": 83.6,
-    "permalink_url": "/reel/1146524684924044/",
-    "insights": {
-     "blue_reels_play_count": [
-      [
-       "",
-       204
-      ]
-     ],
-     "fb_reels_total_plays": [
-      [
-       "",
-       208
-      ]
-     ],
-     "post_video_avg_time_watched": [
-      [
-       "",
-       3153
-      ]
-     ],
-     "post_video_followers": [
-      [
-       "",
-       0
-      ]
-     ],
-     "post_video_social_actions": [
-      [
-       "",
-       {
-        "COMMENT": 1
-       }
-      ]
-     ]
-    }
-   },
-   {
-    "id": "1994410141518208",
-    "created_time": "2026-12-16T02:02:01+0000",
-    "length": 43.6,
-    "permalink_url": "/reel/1994410141518208/",
-    "insights": {
-     "blue_reels_play_count": [
-      [
-       "",
-       80
-      ]
-     ],
-     "fb_reels_total_plays": [
-      [
-       "",
-       82
-      ]
-     ],
-     "post_video_avg_time_watched": [
-      [
-       "",
-       3594
-      ]
-     ],
-     "post_video_followers": [
-      [
-       "",
-       0
-      ]
-     ],
-     "post_video_social_actions": [
-      [
-       "",
-       {
-        "COMMENT": 1
-       }
-      ]
-     ]
-    }
    }
   ]
  },
@@ -541,23 +541,131 @@
   "account": {
    "id": "17841465964250799",
    "followers_count": 6,
-   "media_count": 36,
+   "media_count": 38,
    "username": "yug.yogii"
   },
   "last_7d": {
-   "reach": 1943,
-   "views": 2277,
-   "accounts_engaged": 104,
-   "total_interactions": 160,
-   "likes": 132,
-   "comments": 15,
+   "reach": 1998,
+   "views": 2343,
+   "accounts_engaged": 122,
+   "total_interactions": 180,
+   "likes": 148,
+   "comments": 17,
    "shares": 6,
-   "saves": 2,
+   "saves": 4,
    "follows_and_unfollows": null,
    "profile_views": 4,
    "follower_count_daily": null
   },
   "recent_media": [
+   {
+    "id": "18130415581927872",
+    "caption": "महादेव के भक्तों को भेजिए 🚩 नीलकंठ का नीला निशान, भागवत उसे गहना कहता है। क्यों?",
+    "comments_count": 1,
+    "like_count": 14,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhMW0owSPyw/",
+    "timestamp": "2026-12-21T02:01:31+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       113
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       105
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       15
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       6741
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       734856
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18088951511345012",
+    "caption": "ये उस दोस्त को भेजिए जो आज अकेला महसूस कर रहा है 🚩 पहला क़दम आपका, और साथ भगवान ",
+    "comments_count": 2,
+    "like_count": 13,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhLEbY1BX12/",
+    "timestamp": "2026-12-20T14:01:44+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       118
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       98
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       2
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       17
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       9247
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       971003
+      ]
+     ]
+    }
+   },
    {
     "id": "18144326500538173",
     "caption": "एकादशी का व्रत रखने वालों को भेजिए 🚩 राजा अंबरीष ने बस एक घूँट जल पिया, और दुर्व",
@@ -577,7 +685,7 @@
      "reach": [
       [
        "",
-       114
+       115
       ]
      ],
      "saved": [
@@ -601,13 +709,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       6412
+       6620
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       737469
+       767947
       ]
      ]
     }
@@ -625,13 +733,13 @@
      "views": [
       [
        "",
-       11
+       13
       ]
      ],
      "reach": [
       [
        "",
-       9
+       11
       ]
      ],
      "saved": [
@@ -655,13 +763,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       27229
+       22277
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       272290
+       289601
       ]
      ]
     }
@@ -679,13 +787,13 @@
      "views": [
       [
        "",
-       182
+       185
       ]
      ],
      "reach": [
       [
        "",
-       163
+       166
       ]
      ],
      "saved": [
@@ -697,25 +805,25 @@
      "shares": [
       [
        "",
-       0
+       1
       ]
      ],
      "total_interactions": [
       [
        "",
-       17
+       18
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       11657
+       11490
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1935133
+       1941908
       ]
      ]
     }
@@ -945,7 +1053,7 @@
      "reach": [
       [
        "",
-       124
+       125
       ]
      ],
      "saved": [
@@ -1246,114 +1354,6 @@
       [
        "",
        3773731
-      ]
-     ]
-    }
-   },
-   {
-    "id": "17944381257416372",
-    "caption": "पढ़ाई में मन नहीं लगता? हनुमान जी की ये बात सेव कर लीजिए 🚩 गुरु का वचन मिला, पर ",
-    "comments_count": 1,
-    "like_count": 16,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/Dg6VtdjOGzb/",
-    "timestamp": "2026-12-14T02:05:30+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       464
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       415
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       1
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       4
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       22
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       8011
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       3437114
-      ]
-     ]
-    }
-   },
-   {
-    "id": "18035539916916254",
-    "caption": "पाँच हज़ार लोग जिस धनुष को खींच लाए, राम ने उसे कैसे उठाया? 🚩 विवाह पंचमी 14 दिस",
-    "comments_count": 1,
-    "like_count": 7,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/Dg3xCkYRox0/",
-    "timestamp": "2026-12-13T02:06:45+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       191
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       181
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       0
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       0
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       8
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       8756
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       1576196
       ]
      ]
     }
