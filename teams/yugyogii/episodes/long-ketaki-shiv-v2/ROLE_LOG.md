@@ -10,3 +10,4 @@ Rendered: media/yugyogi/long-ketaki-shiv-v2-puppet.mp4 (116.2 s, -14.9 LUFS, 108
 
 **9. Independent Reviewer.** 1 Hook 9 · 2 Pacing 9 · 3 Sources 9 · 4 Visuals 9 · 5 Voice 9 · 6 Cover 9 · 7 Title/description 9 · 8 CTA 9.
 **Score: 9/10.**
+**5. Publisher (queued).** Sid 21 Dec 23:23 IST "Swap both": yt_queue long-ketaki-shiv-v2 at 24 Dec 19:30 IST (uploads private with publishAt once inside 48 h, AI label on, first comment by thumbs.json); remake-dwarka-v2 YouTube entry held before upload (b21c0b4).
