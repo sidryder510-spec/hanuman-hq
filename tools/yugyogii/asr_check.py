@@ -108,6 +108,14 @@ def models(key):
     return ([first] if first else []) + [m for m in ok if m != first and "lite" not in m][:3]
 
 
+def safe(ep, key, model, only=None):
+    # a read timeout on one request must not stop the whole batch: count it as a busy model
+    try:
+        return check_lines(ep, key, model, only=only) if only else check_lines(ep, key, model)
+    except Exception as e:  # noqa: BLE001
+        return f"ERROR {model}: {type(e).__name__}"
+
+
 def main(eps):
     key = os.environ["GEMINI_API_KEY"].strip()
     cands = models(key)
@@ -116,7 +124,7 @@ def main(eps):
     for ep in eps:
         assert ep.replace("-", "").isalnum(), ep
         for model in cands:  # a busy model answers "high demand": try the next one
-            res = check_lines(ep, key, model)
+            res = safe(ep, key, model)
             if not res.startswith("ERROR"):
                 break
         if not res.startswith("ERROR"):
@@ -126,7 +134,7 @@ def main(eps):
                 # confirm each flagged line alone, so a word heard in a neighbouring clip can't be borrowed
                 alone = []
                 for i in bad:
-                    a = check_lines(ep, key, model, only=[i])
+                    a = safe(ep, key, model, only=[i])
                     alone.append(a if not a.startswith("ERROR") else f"{i}: ")
                 rep2 = compare(ep, "\n".join(alone))
                 keep = [l for l in rep2.splitlines() if re.match(r"(\d+):", l) and int(l.split(":")[0]) in bad]
