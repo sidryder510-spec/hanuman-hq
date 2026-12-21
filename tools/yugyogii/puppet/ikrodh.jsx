@@ -25,7 +25,7 @@ const Bub = ({x = 540, y, w = 900, who, lines, o = 1, b = '#7a1d12', left = true
 const SON = (p) => <Common c="#2a5aa8" {...p} />;
 const MOM = (p) => <Lady {...p} />;
 const DAD = (p) => <Common c="#6a9e5a" beard="dark" {...p} />;
-const GIRL = (p) => <Royal skin="#e6b98f" robe="#e0892f" dhoti="#f4f1e8" trim="#c43c3c" braid {...p} />;
+const GIRL = (p) => <Royal skin="#e6b98f" robe="#e0892f" dhoti="#f4f1e8" trim="#c43c3c" crown="queen" braid {...p} />;
 const NANI = (p) => <Royal skin="#d9a77a" robe="#f4f1e8" dhoti="#f4f1e8" trim="#c9a24a" crown="veil" {...p} />;
 const At = ({x, s = 0.8, flip, o = 1, children}) => <g opacity={o} transform={`translate(${x} ${FLOOR}) scale(${flip ? -s : s} ${s})`}><Shadow>{children}</Shadow></g>;
 const Pair = ({A, B, t, gap = 250, s = 0.78, fa = 0, fb = 0}) => (
@@ -108,7 +108,7 @@ const scenes = [
   // 7 the daughter is right
   ({t, k}) => (<g><At x={540} s={0.85}><GIRL t={t} /></At><g transform="translate(700 760)"><Tick o={k(0.5, 1.1)} /></g></g>),
   // 8 the father too: stop at step 1
-  ({t, k}) => (<g><Stair lit={1} t={t} o={0.6} /><At x={760} s={0.7}><DAD t={t} folded={1} /></At><g transform="translate(185 520)"><Tick o={k(2.6, 3.2)} /></g></g>),
+  ({t, k}) => (<g><g transform="translate(330 820)"><rect x={-170} y={-75} width={340} height={150} rx={22} fill="#f5c542" stroke="#1d1124" strokeWidth={8} /><text x={0} y={28} textAnchor="middle" fontFamily="Poppins" fontWeight="800" fontSize={72} fill="#1d1124">सोचना</text></g><Tx x={330} y={980} s={46}>पहली सीढ़ी</Tx><g transform="translate(470 720)"><Tick o={k(2.6, 3.2)} /></g><At x={780} s={0.72}><DAD t={t} folded={1} /></At></g>),
   // 9 one long breath
   ({t, k}) => {
     const b = 1 + 0.12 * Math.sin(t * 1.6);

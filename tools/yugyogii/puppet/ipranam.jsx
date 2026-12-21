@@ -25,7 +25,7 @@ const Bub = ({x = 540, y, w = 900, who, lines, o = 1, b = '#7a1d12', left = true
 const SON = (p) => <Common c="#2a5aa8" {...p} />;
 const MOM = (p) => <Lady {...p} />;
 const DAD = (p) => <Common c="#6a9e5a" beard="dark" {...p} />;
-const GIRL = (p) => <Royal skin="#e6b98f" robe="#e0892f" dhoti="#f4f1e8" trim="#c43c3c" braid {...p} />;
+const GIRL = (p) => <Royal skin="#e6b98f" robe="#e0892f" dhoti="#f4f1e8" trim="#c43c3c" crown="queen" braid {...p} />;
 const NANI = (p) => <Royal skin="#d9a77a" robe="#f4f1e8" dhoti="#f4f1e8" trim="#c9a24a" crown="veil" {...p} />;
 const At = ({x, s = 0.8, flip, o = 1, children}) => <g opacity={o} transform={`translate(${x} ${FLOOR}) scale(${flip ? -s : s} ${s})`}><Shadow>{children}</Shadow></g>;
 const Pair = ({A, B, t, gap = 250, s = 0.78, fa = 0, fb = 0}) => (
