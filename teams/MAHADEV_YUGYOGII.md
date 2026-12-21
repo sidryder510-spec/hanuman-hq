@@ -95,7 +95,12 @@ Where an older line in this file differs for a new reel, this section wins. Ever
      (a) **a share ask at the emotional high point** in the middle of the story (one short spoken line plus an on-screen pill,
      e.g. "ये कथा उसे भेजिए जो वफ़ादारी को सबसे ऊपर रखता है"), as well as the end-of-video ask, because the last ~20 s lose viewers;
      (b) **the strange fact itself in the first 2 seconds**, as a picture and on-screen words, not only spoken; target 80%+ stayed to watch;
-     (c) **this video as the model**: its length (2-2.5 min), pace, voice and look. Keep the lesson and the end ask inside the last 15 s.
+     (c) **this video as the model**: its length (2-2.5 min), pace, voice and look.
+     (d) **A one-line ending (Sid, 21 Dec: "Add it to the recipe").** In the dog video the "हमारी सीख" line starts at 2:09 and the
+     retention curve falls from about 80% to about 40% from there to the end (lesson 8 s, then a 10 s pet question). So: end on the story's
+     last strong picture (e.g. the dog turning into Dharma); one lesson line of under 5 seconds, said over that picture and joined to the
+     share ask ("ये कथा उसे भेजिए जो..."); then the comment question and the follow pill. No "सोचिए..." explanation tail, no separate
+     subscribe sentence; everything after the story's last beat fits in about 10 seconds.
      The 20-upload count starts with the first 27 Dec slot; the 18-20 Dec long cuts are the pilot and the baseline. Already scheduled
      uploads are not changed.
    - **Early warning check, Sat 2 Jan 2027 at 10 AM IST (Sid, 21 Dec: "Add the 2 Jan check").** A Claude Duet routine reads only the
@@ -175,7 +180,8 @@ Nothing is finalized, and nothing goes to Sid for his posting OK, until the scri
   6. Cover: readable inside the centre 1:1 square at phone size; text, faces and key object inside it.
   7. Title and description: the hook in plain words, source cited, AI line present.
   8. First comment and CTA: a question that invites a reply; the CTA spoken in the voice and shown on screen.
-     For YouTube recipe uploads (from 27 Dec): also a share ask at the story's emotional high point, mid-video, and the end ask inside the last 15 s.
+     For YouTube recipe uploads (from 27 Dec): also a share ask at the story's emotional high point, mid-video; the ending is the story's
+     last picture with one lesson line under 5 s joined to the share ask, and everything after the last story beat fits in about 10 s.
 - **Record:** the score for each item and one line of reasons go in the piece's `ROLE_LOG.md` (and the posting pack's top line).
 - **Under 9:** the piece goes back to the role that owns the weak item for rework, then is scored again. It never goes to Sid below 9.
 - **Already scheduled items:** this gate applies from 18 Dec to everything not yet sent to Sid. Items Sid has already approved

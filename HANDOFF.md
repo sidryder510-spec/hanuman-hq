@@ -79,6 +79,11 @@ Prompts are private; images are made by Sid.
 
 ## Last sessions
 <!-- Newest first. One entry per session: date/time IST, who (Claude Duet or Claude Code), done, in flight, next, waiting on Sid. -->
+- **21 Dec 2026, ~10:55 IST (Claude Duet thread, audit fixes 5-10):** Sid: "Add it to the recipe" = one-line ending for YouTube recipe
+  uploads from the 27 Dec slots (growth fix 3 (d) and rubric items 1/8): end on the last story picture, one lesson line under 5 s joined
+  to the share ask, about 10 s after the last story beat, no explanation tail. Confirmed on the dog video: the lesson starts at 2:09, where
+  the retention curve falls. No recipe upload exists yet, so nothing to rework. Not touched: the five 18 Dec follow-up long cuts
+  (jyeshtha, ketaki, ramnaam, rudra, udupi), owned by another task and waiting on Sid's posting OK; they end with 15-25 s tails.
 - **21 Dec 2026, ~10:45 IST (Claude Duet thread, audit fixes 5-10):** Dog story v2 (YouTube px5nr9FdlNs) logged as the YouTube baseline
   from Sid's Studio screenshots: 930 views, 74.6% stayed to watch, 84% average view of 2:29, +1 subscriber
   (teams/yugyogii/reviews/baseline-2026-12-21-yt-dog-v2.md). Recipe additions for uploads from the 27 Dec slots: share ask at the

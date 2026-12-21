@@ -22,6 +22,8 @@ about 2.6 days after publishing. Reviewer's reading below; numbers quoted from t
   to a first group and did not widen. The stay rate is the lever; aim 80%+ stayed to watch.
 - **The ending loses people.** The curve drops sharply in the last ~20 s (lesson and calls to action). Asks placed only at the end reach fewer
   viewers.
+- **The drop starts at the lesson.** Script timing: the last story line (Narada) ends at 2:08; "हमारी सीख" runs 2:09-2:17, then the
+  pet question 2:17-2:27. The curve's fall from about 2:10 lines up with the lesson's start.
 - **Nobody shared or followed.** +1 subscriber, 0 hypes. There was no share ask before the ending.
 - One video. It is the model, not proof.
 
