@@ -236,7 +236,7 @@ const Bhairav = ({t = 0, fierce = 1, arm = 0, skull = 0}) => (
     <Royal skin="#2e3446" robe="#1a1a24" dhoti="#8a1c14" trim="#f4d35e" jata arm={arm} />
     <path d="M-20 -548 l 6 16 l 6 -16 M8 -548 l 6 16 l 6 -16" stroke="#fff" strokeWidth="5" fill="none" opacity={fierce} />
     <circle cx="-20" cy="-600" r="7" fill="#e8582a" /><circle cx="20" cy="-600" r="7" fill="#e8582a" />
-    {skull > 0 && <g opacity={skull} transform={`translate(${140 + 60 * arm} ${-560 - 120 * arm})`}><Skull s={0.6} /></g>}
+    {skull > 0 && <g opacity={skull} transform={`translate(${150 + 120 * arm} ${-380 - 90 * arm})`}><circle r="120" fill="url(#aura)" /><Skull s={1.05} /></g>}
     <g transform="translate(-150 0)"><Trident s={0.9} /></g>
   </g>
 );
@@ -380,7 +380,7 @@ const Hut = ({s = 1}) => (
     <rect x="-50" y="-140" width="100" height="140" fill="#4a2a14" />
   </g>
 );
-const Rekha = ({k = 1, o = 1}) => <path d={`M${540 - 360 * k} 1420 L ${540 + 360 * k} 1420`} stroke="#ffcf5a" strokeWidth="14" opacity={o} strokeLinecap="round" style={{filter: 'drop-shadow(0 0 12px #ffb347)'}} />;
+const Rekha = ({k = 1, o = 1}) => <path d={`M${540 - 380 * k} 1405 L ${540 + 380 * k} 1405`} stroke="#ffcf5a" strokeWidth="20" opacity={o} strokeLinecap="round" style={{filter: 'drop-shadow(0 0 12px #ffb347)'}} />;
 const Pearls = ({n = 14, broken = 0, s = 1}) => (
   <g transform={`scale(${s})`}>
     {Array.from({length: n}, (_, i) => { const a = Math.PI * (0.1 + 0.8 * i / (n - 1)); const gone = i < broken * n; return <circle key={i} cx={Math.cos(a) * -150} cy={Math.sin(a) * 120} r="18" fill="#fbf6ee" stroke="#c8bba8" strokeWidth="3" opacity={gone ? 0.15 : 1} />; })}
@@ -480,7 +480,7 @@ const scenes = [
   ),
   // 7 राजा ने शांता का विवाह, उन्हीं ऋष्यशृंग 
   ({t, k}) => (
-    <g><Aura cx={540} cy={1100} r={420} o={0.9} /><At x={380} s={0.58}><Rishi folded={1} /></At><At x={700} s={0.56} flip><Lady folded={1} /></At><Agni t={t} s={0.6} /></g>
+    <g><Aura cx={540} cy={1100} r={420} o={0.9} /><At x={380} s={0.58}><Rishi folded={1} /></At><At x={700} s={0.56} flip><Lady folded={1} /></At><g transform="translate(540 1440)"><Agni t={t} s={0.6} /></g></g>
   ),
   // 8 ये कथा उसे भेजिए, जिसे अपने घर की बेटी प
   ({t, k}) => (
@@ -492,7 +492,7 @@ const scenes = [
   ),
   // 10 उनका पुत्रकामेष्टि यज्ञ, उन्हीं ऋष्यशृंग
   ({t, k}) => (
-    <g><Agni t={t} s={1.4} /><At x={240} s={0.54}><Rishi arm={0.8} /></At><At x={840} s={0.54} flip><King c="#2a5aa8" folded={1} /></At></g>
+    <g><g transform="translate(540 1440)"><Agni t={t} s={1.4} /></g><At x={240} s={0.54}><Rishi arm={0.8} /></At><At x={840} s={0.54} flip><King c="#2a5aa8" folded={1} /></At></g>
   ),
   // 11 और उसी यज्ञ के बाद, राम, लक्ष्मण, भरत और
   ({t, k}) => (
@@ -512,7 +512,7 @@ const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'eshanta', o
 
 const Thumb = () => (
   <Cover sky={GOLD} title="राम की बड़ी बहन?" pill="शांता की कथा">
-    <g><Aura cx={360} cy={1100} r={360} o={0.9} /><At x={360} y={FLOOR} s={0.6}><Lady /></At><At x={760} y={FLOOR} s={0.52} flip><Ram /></At></g>
+    <g transform="translate(540 1440) scale(1.3) translate(-540 -1440)"><g><Aura cx={360} cy={1100} r={360} o={0.9} /><At x={360} y={FLOOR} s={0.6}><Lady /></At><At x={760} y={FLOOR} s={0.52} flip><Ram /></At></g></g>
   </Cover>
 );
 

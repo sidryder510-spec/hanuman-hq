@@ -236,7 +236,7 @@ const Bhairav = ({t = 0, fierce = 1, arm = 0, skull = 0}) => (
     <Royal skin="#2e3446" robe="#1a1a24" dhoti="#8a1c14" trim="#f4d35e" jata arm={arm} />
     <path d="M-20 -548 l 6 16 l 6 -16 M8 -548 l 6 16 l 6 -16" stroke="#fff" strokeWidth="5" fill="none" opacity={fierce} />
     <circle cx="-20" cy="-600" r="7" fill="#e8582a" /><circle cx="20" cy="-600" r="7" fill="#e8582a" />
-    {skull > 0 && <g opacity={skull} transform={`translate(${140 + 60 * arm} ${-560 - 120 * arm})`}><Skull s={0.6} /></g>}
+    {skull > 0 && <g opacity={skull} transform={`translate(${150 + 120 * arm} ${-380 - 90 * arm})`}><circle r="120" fill="url(#aura)" /><Skull s={1.05} /></g>}
     <g transform="translate(-150 0)"><Trident s={0.9} /></g>
   </g>
 );
@@ -380,7 +380,7 @@ const Hut = ({s = 1}) => (
     <rect x="-50" y="-140" width="100" height="140" fill="#4a2a14" />
   </g>
 );
-const Rekha = ({k = 1, o = 1}) => <path d={`M${540 - 360 * k} 1420 L ${540 + 360 * k} 1420`} stroke="#ffcf5a" strokeWidth="14" opacity={o} strokeLinecap="round" style={{filter: 'drop-shadow(0 0 12px #ffb347)'}} />;
+const Rekha = ({k = 1, o = 1}) => <path d={`M${540 - 380 * k} 1405 L ${540 + 380 * k} 1405`} stroke="#ffcf5a" strokeWidth="20" opacity={o} strokeLinecap="round" style={{filter: 'drop-shadow(0 0 12px #ffb347)'}} />;
 const Pearls = ({n = 14, broken = 0, s = 1}) => (
   <g transform={`scale(${s})`}>
     {Array.from({length: n}, (_, i) => { const a = Math.PI * (0.1 + 0.8 * i / (n - 1)); const gone = i < broken * n; return <circle key={i} cx={Math.cos(a) * -150} cy={Math.sin(a) * 120} r="18" fill="#fbf6ee" stroke="#c8bba8" strokeWidth="3" opacity={gone ? 0.15 : 1} />; })}
@@ -464,7 +464,7 @@ const scenes = [
   ),
   // 3 शिशुपाल जन्म से ही अनोखा था, तीन आँखें, 
   ({t, k}) => (
-    <g><g transform="translate(540 1420) scale(1.2)"><Baby extra={1} /></g><Lbl y={800} text="तीन आँखें, चार भुजाएँ" s={0.8} c="#f5c542" o={k(0.3, 0.8)} /></g>
+    <g><g transform="translate(540 1420) scale(1.7)"><Baby extra={1} /></g><Lbl y={800} text="तीन आँखें, चार भुजाएँ" s={0.8} c="#f5c542" o={k(0.3, 0.8)} /></g>
   ),
   // 4 आकाशवाणी हुई, जिसकी गोद में ये ठीक होगा,
   ({t, k}) => (
@@ -484,7 +484,7 @@ const scenes = [
   ),
   // 8 बरसों बाद, युधिष्ठिर के राजसूय यज्ञ में,
   ({t, k}) => (
-    <g><Agni t={t} s={1.1} /><At x={240} s={0.5}><Yudhi /></At><At x={820} s={0.54} flip><Krishna /></At><Aura cx={820} cy={1100} r={260} o={0.8} /></g>
+    <g><g transform="translate(540 1440)"><Agni t={t} s={1.1} /></g><At x={240} s={0.5}><Yudhi /></At><At x={820} s={0.54} flip><Krishna /></At><Aura cx={820} cy={1100} r={260} o={0.8} /></g>
   ),
   // 9 शिशुपाल भड़क उठा, और भरी सभा में, गाली प
   ({t, k}) => (
@@ -512,7 +512,7 @@ const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'eshishu', o
 
 const Thumb = () => (
   <Cover sky={FIRE} title="100 गालियाँ सहीं" pill="फिर 101वीं">
-    <g><At x={300} y={FLOOR} s={0.58}><Shishupal extra={0} arm={0.9} angry={1} t={0.3} /></At><At x={780} y={FLOOR} s={0.6} flip><Krishna folded={1} /></At></g>
+    <g transform="translate(540 1440) scale(1.3) translate(-540 -1440)"><g><At x={300} y={FLOOR} s={0.58}><Shishupal extra={0} arm={0.9} angry={1} t={0.3} /></At><At x={780} y={FLOOR} s={0.6} flip><Krishna folded={1} /></At></g></g>
   </Cover>
 );
 

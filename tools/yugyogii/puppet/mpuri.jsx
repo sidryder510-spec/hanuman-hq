@@ -236,7 +236,7 @@ const Bhairav = ({t = 0, fierce = 1, arm = 0, skull = 0}) => (
     <Royal skin="#2e3446" robe="#1a1a24" dhoti="#8a1c14" trim="#f4d35e" jata arm={arm} />
     <path d="M-20 -548 l 6 16 l 6 -16 M8 -548 l 6 16 l 6 -16" stroke="#fff" strokeWidth="5" fill="none" opacity={fierce} />
     <circle cx="-20" cy="-600" r="7" fill="#e8582a" /><circle cx="20" cy="-600" r="7" fill="#e8582a" />
-    {skull > 0 && <g opacity={skull} transform={`translate(${140 + 60 * arm} ${-560 - 120 * arm})`}><Skull s={0.6} /></g>}
+    {skull > 0 && <g opacity={skull} transform={`translate(${150 + 120 * arm} ${-380 - 90 * arm})`}><circle r="120" fill="url(#aura)" /><Skull s={1.05} /></g>}
     <g transform="translate(-150 0)"><Trident s={0.9} /></g>
   </g>
 );
@@ -380,7 +380,7 @@ const Hut = ({s = 1}) => (
     <rect x="-50" y="-140" width="100" height="140" fill="#4a2a14" />
   </g>
 );
-const Rekha = ({k = 1, o = 1}) => <path d={`M${540 - 360 * k} 1420 L ${540 + 360 * k} 1420`} stroke="#ffcf5a" strokeWidth="14" opacity={o} strokeLinecap="round" style={{filter: 'drop-shadow(0 0 12px #ffb347)'}} />;
+const Rekha = ({k = 1, o = 1}) => <path d={`M${540 - 380 * k} 1405 L ${540 + 380 * k} 1405`} stroke="#ffcf5a" strokeWidth="20" opacity={o} strokeLinecap="round" style={{filter: 'drop-shadow(0 0 12px #ffb347)'}} />;
 const Pearls = ({n = 14, broken = 0, s = 1}) => (
   <g transform={`scale(${s})`}>
     {Array.from({length: n}, (_, i) => { const a = Math.PI * (0.1 + 0.8 * i / (n - 1)); const gone = i < broken * n; return <circle key={i} cx={Math.cos(a) * -150} cy={Math.sin(a) * 120} r="18" fill="#fbf6ee" stroke="#c8bba8" strokeWidth="3" opacity={gone ? 0.15 : 1} />; })}
@@ -464,7 +464,7 @@ const scenes = [
   ),
   // 3 एकादशी के व्रत में, अन्न, खासकर चावल, नह
   ({t, k}) => (
-    <g><g transform="translate(540 1300)"><Plate s={1.3} /></g><g transform="translate(540 1270)"><Cross o={k(0.6, 1.2)} /></g><Cal top="एकादशी" num="11" /></g>
+    <g><g transform="translate(540 1300)"><Plate s={1.3} /></g><g transform="translate(540 1270)"><Cross o={k(0.6, 1.2)} /></g><g transform="translate(800 820)"><Cal top="एकादशी" num="11" /></g></g>
   ),
   // 4 मान्यता है, एक एकादशी को ब्रह्मा जी, जगन
   ({t, k}) => (
@@ -484,7 +484,7 @@ const scenes = [
   ),
   // 8 ये कथा उसे भेजिए, जो कल सफला एकादशी का व
   ({t, k}) => (
-    <g><Aura cx={540} cy={1000} r={460} o={0.9} /><g transform="translate(540 1300)"><Plate s={1.1} full={0} /></g><Cal top="कल" num="11" /><Tag y={600} text="भेजिए" bg="#2f6a2a" o={k(0.2, 0.7)} /></g>
+    <g><Aura cx={540} cy={1000} r={460} o={0.9} /><g transform="translate(540 1300)"><Plate s={1.1} full={0} /></g><g transform="translate(800 820)"><Cal top="कल" num="11" /></g><Tag y={600} text="भेजिए" bg="#2f6a2a" o={k(0.2, 0.7)} /></g>
   ),
   // 9 ये सुनकर जगन्नाथ जी बोले, मेरे महाप्रसाद
   ({t, k}) => (
@@ -512,7 +512,7 @@ const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'mpuri', opt
 
 const Thumb = () => (
   <Cover sky={GOLD} title="एकादशी पर चावल?" pill="पुरी का नियम">
-    <g><Trio s={0.7} /><Grains n={12} y={1420} /></g>
+    <g transform="translate(540 1440) scale(1.3) translate(-540 -1440)"><g><Trio s={0.7} /><Grains n={12} y={1420} /></g></g>
   </Cover>
 );
 

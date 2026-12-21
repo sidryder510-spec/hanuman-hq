@@ -236,7 +236,7 @@ const Bhairav = ({t = 0, fierce = 1, arm = 0, skull = 0}) => (
     <Royal skin="#2e3446" robe="#1a1a24" dhoti="#8a1c14" trim="#f4d35e" jata arm={arm} />
     <path d="M-20 -548 l 6 16 l 6 -16 M8 -548 l 6 16 l 6 -16" stroke="#fff" strokeWidth="5" fill="none" opacity={fierce} />
     <circle cx="-20" cy="-600" r="7" fill="#e8582a" /><circle cx="20" cy="-600" r="7" fill="#e8582a" />
-    {skull > 0 && <g opacity={skull} transform={`translate(${140 + 60 * arm} ${-560 - 120 * arm})`}><Skull s={0.6} /></g>}
+    {skull > 0 && <g opacity={skull} transform={`translate(${150 + 120 * arm} ${-380 - 90 * arm})`}><circle r="120" fill="url(#aura)" /><Skull s={1.05} /></g>}
     <g transform="translate(-150 0)"><Trident s={0.9} /></g>
   </g>
 );
@@ -380,7 +380,7 @@ const Hut = ({s = 1}) => (
     <rect x="-50" y="-140" width="100" height="140" fill="#4a2a14" />
   </g>
 );
-const Rekha = ({k = 1, o = 1}) => <path d={`M${540 - 360 * k} 1420 L ${540 + 360 * k} 1420`} stroke="#ffcf5a" strokeWidth="14" opacity={o} strokeLinecap="round" style={{filter: 'drop-shadow(0 0 12px #ffb347)'}} />;
+const Rekha = ({k = 1, o = 1}) => <path d={`M${540 - 380 * k} 1405 L ${540 + 380 * k} 1405`} stroke="#ffcf5a" strokeWidth="20" opacity={o} strokeLinecap="round" style={{filter: 'drop-shadow(0 0 12px #ffb347)'}} />;
 const Pearls = ({n = 14, broken = 0, s = 1}) => (
   <g transform={`scale(${s})`}>
     {Array.from({length: n}, (_, i) => { const a = Math.PI * (0.1 + 0.8 * i / (n - 1)); const gone = i < broken * n; return <circle key={i} cx={Math.cos(a) * -150} cy={Math.sin(a) * 120} r="18" fill="#fbf6ee" stroke="#c8bba8" strokeWidth="3" opacity={gone ? 0.15 : 1} />; })}
@@ -452,7 +452,7 @@ const SKY = (L) => [[0, ...GLOOM], [L[2], ...DAWN], [L[3], ...GLOOM], [L[5], ...
 const scenes = [
   // 0 गणेश जी का सिर, शनि देव की एक नज़र से कट
   ({t, k}) => (
-    <g><At x={300} s={0.58}><Shani t={t} staff={0} /></At><g transform="translate(720 1400)"><Baby head={k(0.6, 1.1) > 0.5 ? 'none' : 'boy'} /></g><path d="M370 1060 L 640 1320" stroke="#e8582a" strokeWidth="8" strokeDasharray="14 12" opacity={k(0, 0.6)} /></g>
+    <g><At x={300} s={0.58}><Shani t={t} staff={0} /></At><g transform="translate(700 1400) scale(1.5)"><Baby head={k(0.6, 1.1) > 0.5 ? 'none' : 'boy'} /></g><path d="M370 1060 L 640 1320" stroke="#e8582a" strokeWidth="8" strokeDasharray="14 12" opacity={k(0, 0.6)} /></g>
   ),
   // 1 और शनि देव आज भी, नज़रें झुकाकर क्यों रह
   ({t, k}) => (
@@ -468,7 +468,7 @@ const scenes = [
   ),
   // 4 तभी से शनि देव, हमेशा नज़रें नीचे रखते थ
   ({t, k}) => (
-    <g><At x={540} s={0.64}><Shani t={t} down={k(0, 0.6)} /></At><path d="M500 900 L 540 1000 L 580 900" stroke="#f5c542" strokeWidth="10" fill="none" opacity={k(0.4, 0.9)} /></g>
+    <g><At x={540} s={0.64}><Shani t={t} down={k(0, 0.6)} /></At></g>
   ),
   // 5 गणेश जी का जन्म हुआ, तो सब देवता बालक को
   ({t, k}) => (
@@ -480,11 +480,11 @@ const scenes = [
   ),
   // 7 शनि देव ने, बस आँख के कोने से, एक झलक दे
   ({t, k}) => (
-    <g><At x={760} s={0.58} flip><Shani t={t} down={1 - k(0.3, 0.7)} staff={0} /></At><g transform="translate(330 1400)"><Baby /></g><path d="M650 1010 L 420 1320" stroke="#e8582a" strokeWidth="8" strokeDasharray="14 12" opacity={k(0.6, 1)} /></g>
+    <g><At x={760} s={0.58} flip><Shani t={t} down={1 - k(0.3, 0.7)} staff={0} /></At><g transform="translate(330 1400) scale(1.4)"><Baby /></g><path d="M650 1010 L 420 1320" stroke="#e8582a" strokeWidth="8" strokeDasharray="14 12" opacity={k(0.6, 1)} /></g>
   ),
   // 8 और उसी पल, बालक का सिर धड़ से अलग हो गया
   ({t, k}) => (
-    <g><g transform="translate(540 1400) scale(1.3)"><Baby head="none" /></g><Lbl y={760} text="सिर अलग!" c="#f5c542" o={k(0, 0.4)} /></g>
+    <g><g transform="translate(540 1400) scale(1.8)"><Baby head="none" /></g><Lbl y={760} text="सिर अलग!" c="#f5c542" o={k(0, 0.4)} /></g>
   ),
   // 9 ये कथा हर गणेश भक्त को भेजिए।
   ({t, k}) => (
@@ -512,7 +512,7 @@ const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'mganesh', o
 
 const Thumb = () => (
   <Cover sky={GLOOM} title="शनि की नज़र?" pill="गजानन का रहस्य">
-    <g><At x={300} y={FLOOR} s={0.6}><Shani t={0.2} staff={0} down={1} /></At><g transform="translate(760 1120)"><GHead s={1.2} /></g></g>
+    <g transform="translate(540 1440) scale(1.3) translate(-540 -1440)"><g><At x={300} y={FLOOR} s={0.6}><Shani t={0.2} staff={0} down={1} /></At><g transform="translate(760 1120)"><GHead s={1.2} /></g></g></g>
   </Cover>
 );
 
