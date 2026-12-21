@@ -1,0 +1,21 @@
+{"base": "morning-atri-tridev", "inserts": "inserts-2026-12-21a", "gap_s": 0.45, "tail_s": 0.6,
+ "why": "Sid 21 Dec: 'Till 26 all new rules apply with learning to be a bit shorten'. Recipe 3(a), 3(b), 3(d) on the 22 Dec morning reel.",
+ "seq": [{"line": 0}, {"line": 1}, {"line": 2}, {"line": 3}, {"line": 4}, {"line": 5}, {"line": 6}, {"line": 7},
+         {"insert": 2},
+         {"line": 8}, {"line": 9},
+         {"line": 10, "drop_prefix": true, "text": "तीनों देव अलग दिखते हैं, पर पुकार एक ही तक पहुँचती है।"},
+         {"insert": 3},
+         {"line": 11, "keep_prefix": true, "search": 0.85, "text": "आपके घर दत्त जयंती मनाई जाती है?"},
+         {"line": 12}],
+ "lines_json": {"lesson_applied": "Re-cut of morning-atri-tridev to the 21 Dec recipe additions: 1 -> 3 fact on screen from frame 0, mid-story share ask after the Tridev's promise, lesson cut to one line (हमारी सीख: label dropped) joined to the share ask, spoken options dropped (shown on screen). Same Charon take; only the two share lines are new."},
+ "comp": {"base": "matri", "new": "matri2",
+   "beats": {
+     "8": "b(8, [['कल जयंती से पहले', 0.2], ['घर के बड़ों को भेजिए', 1.4]], ['Before tomorrow\\'s jayanti, ', {k: 'send this to the elders at home'}, '.'])",
+     "11": "b(11, [['पुकार एक तक', 0.4]], ['The three look different, but ', {k: 'a call reaches the One'}, '.'])",
+     "12": "b(12, [['पुकार एक तक', -0.5], ['ये कथा उसे भेजिए', 0.2]], ['Send this to someone who ', {k: 'follows Datta Guru'}, '.'])"},
+   "scenes": {
+     "8": "  // new 8: mid-story share ask: the three smile over Atri\n  ({t, k}) => (\n    <g>\n      <Three t={t} y={660} r={100} />\n      <g transform={sc(540, 0.62)}><Shadow><Atri t={t} folded={1} /></Shadow></g>\n    </g>\n  ),\n",
+     "12": "  // new 12: end share ask, over the lesson picture (three forms, one diya)\n  ({t, k}) => (\n    <g>\n      <Three t={t} y={660} r={95} />\n      {[-290, 0, 290].map((dx) => <Branch key={dx} x1={540 + dx} y1={830} x2={540} y2={1080} />)}\n      <g transform=\"translate(540 1220)\"><Diya t={t} s={1.2} /></g>\n    </g>\n  ),\n"},
+   "make": "bubble: {line: 8, text: 'ये कथा भेजिए', y: 400}",
+   "replace": [["<Three t={t} y={660} r={100} o={[k(0.6, 1), k(0, 0.4), k(1, 1.4)]} />\n      <g transform={sc(540, 0.62)}><Shadow><Atri t={t} folded={1} /></Shadow></g>\n      <Lbl x={540} y={960} text=\"1 → 3 ?\" o={k(1.4, 2)} />",
+                "<Three t={t} y={660} r={100} o={[k(0.25, 0.5), k(0, 0.25), k(0.5, 0.75)]} />\n      <g transform={sc(540, 0.62)}><Shadow><Atri t={t} folded={1} /></Shadow></g>\n      <Lbl x={540} y={960} text=\"1 → 3 ?\" o={k(0.6, 1)} />"]]}}

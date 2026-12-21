@@ -1,0 +1,83 @@
+{
+ "id": "morning-atri-tridev-v2",
+ "title": "एक ऋषि ने एक भगवान को बुलाया, तीन क्यों आ गए?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 62.0,
+ "length_arm": "morning dated-event / weekday test 20-26 Dec (aim 50-60 s, cap 62 s; same arm for all 7 so topic is the only change)",
+ "slot": "2026-12-22T07:30:00+05:30",
+ "lesson_applied": "Re-cut of morning-atri-tridev to the 21 Dec recipe additions: 1 -> 3 fact on screen from frame 0, mid-story share ask after the Tridev's promise, lesson cut to one line (हमारी सीख: label dropped) joined to the share ask, spoken options dropped (shown on screen). Same Charon take; only the two share lines are new.",
+ "cover_text": [
+  "एक बुलाया, तीन आए?",
+  "कल दत्त जयंती"
+ ],
+ "first_comment_question": "आपके घर दत्त जयंती मनाई जाती है? 1 हाँ 2 नहीं। नंबर लिखिए 🚩",
+ "sources": "Bhagavata Purana 4.1 (Ganguli-era and BBT text via krishnakosh/vedabase, read 17 Dec 2026): 4.1.17-20 Atri does tapas on Riksha mountain standing on one leg for a hundred years and prays to the Lord of the universe for a son like Him; 4.1.21-23 Brahma, Vishnu and Shiva appear; 4.1.26-29 Atri asks which of them he called; 4.1.30-32 they smile: as you resolved, so it will be; from our parts you will have three sons; 4.1.15, 4.1.33 Soma from Brahma, Dattatreya from Vishnu, Durvasa from Shiva, mother Anasuya; 2.7.4 Dattatreya is the Lord as Atri's son. Datta Jayanti Wed 23 Dec 2026 (hindutone, hindu-blog, prokerala) so 'कल' on Tue 22 is correct. Lesson line is the channel's own. Script NOT yet approved by Sid.",
+ "lines": [
+  {
+   "src": "morning-atri-tridev#0",
+   "text": "एक ऋषि ने एक भगवान को बुलाया, तीन क्यों आ गए?"
+  },
+  {
+   "src": "morning-atri-tridev#1",
+   "text": "और उन्हीं तीनों से, कल की जयंती जुड़ी है।"
+  },
+  {
+   "src": "morning-atri-tridev#2",
+   "text": "कल दत्तात्रेय जयंती है। भागवत पुराण, चौथा स्कंध।"
+  },
+  {
+   "src": "morning-atri-tridev#3",
+   "text": "अत्रि ऋषि ने, सौ साल एक पैर पर खड़े होकर तप किया।"
+  },
+  {
+   "src": "morning-atri-tridev#4",
+   "text": "उन्होंने प्रार्थना की: जगत के स्वामी, मुझे आप जैसा पुत्र दीजिए।"
+  },
+  {
+   "src": "morning-atri-tridev#5",
+   "text": "तभी उनके सामने, ब्रह्मा, विष्णु और महेश, तीनों प्रकट हो गए।"
+  },
+  {
+   "src": "morning-atri-tridev#6",
+   "text": "अत्रि हैरान थे: मैंने तो एक को पुकारा था, आप तीनों कैसे?"
+  },
+  {
+   "src": "morning-atri-tridev#7",
+   "text": "तीनों मुस्कुराए: तुमने जैसा संकल्प किया, वैसा ही होगा। हमारे अंश से, तुम्हारे तीन पुत्र होंगे।"
+  },
+  {
+   "src": "inserts-2026-12-21a#2",
+   "text": "कल जयंती से पहले, ये कथा अपने घर के बड़ों को भेजिए।"
+  },
+  {
+   "src": "morning-atri-tridev#8",
+   "text": "ब्रह्मा जी के अंश से चंद्रमा, शिव जी के अंश से दुर्वासा,"
+  },
+  {
+   "src": "morning-atri-tridev#9",
+   "text": "और विष्णु जी के अंश से, दत्तात्रेय। माता थीं, सती अनसूया।"
+  },
+  {
+   "src": "morning-atri-tridev#10",
+   "text": "तीनों देव अलग दिखते हैं, पर पुकार एक ही तक पहुँचती है।"
+  },
+  {
+   "src": "inserts-2026-12-21a#3",
+   "text": "ये कथा उसे भेजिए, जो दत्त गुरु को मानता है।"
+  },
+  {
+   "src": "morning-atri-tridev#11",
+   "text": "आपके घर दत्त जयंती मनाई जाती है?"
+  },
+  {
+   "src": "morning-atri-tridev#12",
+   "text": "श्री गुरुदेव दत्त।"
+  }
+ ],
+ "recut_of": "morning-atri-tridev"
+}

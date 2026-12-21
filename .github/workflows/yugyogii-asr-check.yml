@@ -1,0 +1,45 @@
+name: YugYogii listen check (Gemini free key, reads only)
+
+# Transcribes each listed episode's audio/voice.wav and compares it with its timing.json lines
+# (tools/yugyogii/asr_check.py). Report: teams/yugyogii/reviews/asr/<id>.md. Posts nothing, uses no TTS quota.
+# Trigger: Actions tab, or commit teams/yugyogii/episodes/<id>/asr.txt (one per episode).
+on:
+  workflow_dispatch:
+    inputs:
+      episodes: {description: "Episode ids, space separated", required: true}
+  push:
+    branches: [main]
+    paths: ["teams/yugyogii/episodes/*/asr.txt"]
+
+permissions:
+  contents: write
+
+concurrency: {group: yugyogii-asr, cancel-in-progress: false}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - name: Pick episodes
+        id: ep
+        env:
+          INPUT_EPS: ${{ github.event.inputs.episodes }}
+        run: |
+          eps="$INPUT_EPS"
+          [ -n "$eps" ] || eps=$(git diff --name-only HEAD~1 HEAD | sed -n 's#^teams/yugyogii/episodes/\([^/]*\)/asr.txt$#\1#p' | tr '\n' ' ')
+          for e in $eps; do [[ "$e" =~ ^[a-z0-9-]+$ ]] || { echo "bad episode id: '$e'"; exit 1; }; done
+          [ -n "$eps" ] || { echo "no episode"; exit 1; }
+          echo "ids=$eps" >> "$GITHUB_OUTPUT"
+      - run: pip install --quiet requests
+      - run: python -u tools/yugyogii/asr_check.py ${{ steps.ep.outputs.ids }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Commit reports
+        run: |
+          git config user.name hanuman && git config user.email hanuman@users.noreply.github.com
+          git add teams/yugyogii/reviews/asr
+          git diff --cached --quiet && exit 0
+          git commit -m "yugyogii: listen check for ${{ steps.ep.outputs.ids }}" && git pull -q --rebase && git push

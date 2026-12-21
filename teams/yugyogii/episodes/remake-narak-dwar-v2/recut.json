@@ -1,0 +1,77 @@
+{
+ "base": "remake-narak-dwar",
+ "inserts": "inserts-2026-12-21a",
+ "gap_s": 0.45,
+ "tail_s": 0,
+ "why": "Sid 21 Dec: 'Till 26 all new rules apply with learning to be a bit shorten'. Recipe 3(a), 3(b), 3(d) on the 22 Dec evening reel.",
+ "seq": [
+  {
+   "line": 0
+  },
+  {
+   "line": 1
+  },
+  {
+   "line": 2
+  },
+  {
+   "line": 3
+  },
+  {
+   "line": 4
+  },
+  {
+   "line": 5
+  },
+  {
+   "insert": 4
+  },
+  {
+   "line": 6
+  },
+  {
+   "line": 7
+  },
+  {
+   "line": 8
+  },
+  {
+   "line": 9
+  },
+  {
+   "line": 10
+  },
+  {
+   "line": 11
+  },
+  {
+   "line": 12,
+   "drop_prefix": true,
+   "text": "डर से नहीं, समझ से छोड़िए। रोज़ एक दरवाज़ा बंद कीजिए।"
+  },
+  {
+   "insert": 5
+  },
+  {
+   "line": 13
+  }
+ ],
+ "lines_json": {
+  "lesson_applied": "Re-cut of remake-narak-dwar to the 21 Dec recipe additions: 'all three are in your home' on screen from frame 0, mid-story share ask after the anger gate, lesson cut to one line (हमारी सीख: label dropped) joined to the share ask, spoken options dropped (shown on screen). Same Charon take; only the two share lines are new."
+ },
+ "comp": {
+  "base": "rnarak",
+  "new": "rnarak2",
+  "beats": {
+   "0": "b(0, [['नरक के 3 दरवाज़े?', 0], ['तीनों आपके घर में!', 0.6]], ['Which are the ', {k: 'three gates of hell'}, '?'])",
+   "6": "b(6, [['ग़ुस्सा जल्दी आता है?', 0.2]], ['Know someone who ', {k: 'gets angry fast'}, '? Send them this.'])",
+   "13": "b(13, [['डर से नहीं, समझ से', 0.2], ['रोज़ एक दरवाज़ा बंद', 1.8]], ['Leave them through understanding, not fear. ', {k: 'Close one gate a day'}, '.'])",
+   "14": "b(14, [['रोज़ एक दरवाज़ा बंद', -0.5], ['ये श्लोक उसे भेजिए', 0.2]], ['Send this verse to ', {k: 'someone you do not want to lose'}, '.'])"
+  },
+  "scenes": {
+   "6": "  // new 6: mid-story share ask: the two people after anger, apart, the fire low\n  ({t, k}) => (\n    <g>\n      <g transform=\"translate(540 880) scale(0.6)\"><Gate k={0.8} label=\"क्रोध\" /></g>\n      <g transform={`translate(540 ${FLOOR - 10}) scale(0.5)`}><Agni t={t} /></g>\n      <g transform={`translate(210 ${FLOOR}) scale(-0.7 0.7)`}><Shadow><Common t={t} arm={0} /></Shadow></g>\n      <g transform={`translate(870 ${FLOOR}) scale(0.7)`}><Shadow><Common t={t} c=\"#2a5aa8\" arm={0} /></Shadow></g>\n    </g>\n  ),\n",
+   "14": "  // new 14: end share ask over the lesson picture (final picture)\n  ({t, k}) => (\n    <g>\n      <Three y={1280} s={0.62} open={[1 - 1, 1 - 1, 1 - 1]} />\n      {[0, 1, 2].map((i) => <g key={i} transform={`translate(${240 + i * 300} 920)`}><Tick o={1} /></g>)}\n    </g>\n  ),\n"
+  },
+  "make": "bubble: {line: 6, text: 'ये उसे भेजिए', y: 400}"
+ }
+}

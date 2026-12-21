@@ -1,0 +1,88 @@
+{
+ "id": "remake-narak-dwar-v2",
+ "title": "नरक के तीन दरवाज़े कौन-से हैं?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 88.0,
+ "length_arm": "evening remake test 20-26 Dec (long arm, aim 70-85 s, Facebook Reels cap 90 s; all 7 remakes on the same arm so topic is the only change)",
+ "slot": "2026-12-22T19:30:00+05:30",
+ "remake_of": "'नरक जाने वाले मनुष्य के 7 लक्षण' (1,021x its channel median, 1.87M views; scout 16 Dec)",
+ "lesson_applied": "Re-cut of remake-narak-dwar to the 21 Dec recipe additions: 'all three are in your home' on screen from frame 0, mid-story share ask after the anger gate, lesson cut to one line (हमारी सीख: label dropped) joined to the share ask, spoken options dropped (shown on screen). Same Charon take; only the two share lines are new.",
+ "cover_text": [
+  "नरक के 3 दरवाज़े?",
+  "गीता 16.21"
+ ],
+ "first_comment_question": "आपके लिए सबसे मुश्किल कौन-सा है? 1 काम (इच्छा) 2 क्रोध 3 लोभ। नंबर लिखिए 🚩",
+ "sources": "Bhagavad Gita 16.21 (holy-bhagavad-gita.org, read 16 Dec 2026): 'trividham narakasyedam dvaram nasanam atmanah, kamah krodhas tatha lobhas tasmad etat trayam tyajet' = three gates of hell that destroy the self: desire, anger, greed; give up these three. 16.22 'etair vimuktah kaunteya tamo-dvarais tribhir narah, acaraty atmanah sreyas tato yati param gatim' = freed from these three gates of darkness, a person does what is good for the self and reaches the highest goal. Changed from the Garuda Purana angle in the 16 Dec candidate list because its chapter could not be checked in a readable source; the Gita verse is the same topic with a checkable source and no fear framing. Lines 9-12 are the channel's own reading and lesson. Script approved by Sid 16 Dec 2026 ('Render all 7'); each video still needs his posting OK.",
+ "lines": [
+  {
+   "src": "remake-narak-dwar#0",
+   "text": "नरक के तीन दरवाज़े कौन-से हैं?"
+  },
+  {
+   "src": "remake-narak-dwar#1",
+   "text": "जवाब गरुड़ पुराण में नहीं, गीता में है, और तीनों हमारे घर में ही हैं।"
+  },
+  {
+   "src": "remake-narak-dwar#2",
+   "text": "सोलहवाँ अध्याय, इक्कीसवाँ श्लोक: त्रिविधं नरकस्येदं द्वारं नाशनमात्मनः।"
+  },
+  {
+   "src": "remake-narak-dwar#3",
+   "text": "श्रीकृष्ण कहते हैं: काम, क्रोध और लोभ, ये तीन नरक के द्वार हैं। इन्हें छोड़ो।"
+  },
+  {
+   "src": "remake-narak-dwar#4",
+   "text": "पहला दरवाज़ा, काम, यानी बेलगाम इच्छा: जो चाहिए, बस अभी चाहिए।"
+  },
+  {
+   "src": "remake-narak-dwar#5",
+   "text": "दूसरा, क्रोध: एक पल का ग़ुस्सा, जो बरसों का रिश्ता तोड़ देता है।"
+  },
+  {
+   "src": "inserts-2026-12-21a#4",
+   "text": "ये बात उसे भेजिए, जिसे ग़ुस्सा जल्दी आता है।"
+  },
+  {
+   "src": "remake-narak-dwar#6",
+   "text": "तीसरा, लोभ: जितना है, उससे कभी संतोष नहीं।"
+  },
+  {
+   "src": "remake-narak-dwar#7",
+   "text": "ध्यान दीजिए, कृष्ण ने इन्हें आत्मा का नाश करने वाला कहा है।"
+  },
+  {
+   "src": "remake-narak-dwar#8",
+   "text": "यानी ये दरवाज़े मरने के बाद नहीं, आज ही खुलते हैं, हमारे अपने मन में।"
+  },
+  {
+   "src": "remake-narak-dwar#9",
+   "text": "आज का दिन ही देख लीजिए: कितनी बार ये तीनों दरवाज़े पर आए?"
+  },
+  {
+   "src": "remake-narak-dwar#10",
+   "text": "पर गीता डराती नहीं। अगला श्लोक कहता है: जो इन तीनों से छूट जाता है,"
+  },
+  {
+   "src": "remake-narak-dwar#11",
+   "text": "वो अपना भला करता है, और परम गति पाता है।"
+  },
+  {
+   "src": "remake-narak-dwar#12",
+   "text": "डर से नहीं, समझ से छोड़िए। रोज़ एक दरवाज़ा बंद कीजिए।"
+  },
+  {
+   "src": "inserts-2026-12-21a#5",
+   "text": "ये श्लोक उसे भेजिए, जिसे आप खोना नहीं चाहते।"
+  },
+  {
+   "src": "remake-narak-dwar#13",
+   "text": "आपके लिए सबसे मुश्किल कौन-सा है? 1 काम, 2 क्रोध, या 3 लोभ?"
+  }
+ ],
+ "recut_of": "remake-narak-dwar"
+}
