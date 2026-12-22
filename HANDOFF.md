@@ -79,6 +79,7 @@ Prompts are private; images are made by Sid.
 
 ## Last sessions
 <!-- Newest first. One entry per session: date/time IST, who (Claude Duet or Claude Code), done, in flight, next, waiting on Sid. -->
+- **22 Dec 2026, ~08:50 IST (Claude Code, scheduled huddle):** read-only huddle; nothing queued or rendered. Found: FB Page has duplicate same-length reels 15 min apart for 18 Dec 19:30 and 20 Dec 19:30 (see ledgers/yugyogii.md 22 Dec note): check meta poster/retry for a double post. Proposed 3 Jan 07:30 = Jyeshtha (Lakshmi's sister) reel, needs Sid's OK. Stars Jan target dead.
 - **22 Dec 2026, ~06:45 IST (Claude Duet thread):** Sid's Studio screenshot + API check: the old Gotra (TWD7-S1zp3Y) and Narak (K6-r3XafvkE) copies are
   still private with publishAt Dec 2027 (parked); the RE-CUTS Gotra-v2 (yKbHis2HaN8) and Narak-v2 (qy4kvt8Un38) were private with no publishAt, so
   Sid's 21 Dec "set both private" most likely hit the re-cuts. Gotra-v2 missed 21 Dec 19:30 (still private; asked Sid: publish now / 23 Dec 07:30 /
