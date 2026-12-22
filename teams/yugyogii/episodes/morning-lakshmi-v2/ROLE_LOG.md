@@ -11,3 +11,4 @@ Rendered: media/yugyogi/morning-lakshmi-v2-puppet.mp4 (66.4 s, -14.9 LUFS); QA s
 
 **9. Independent Reviewer.** 1 Hook 9 · 2 Pacing 9 · 3 Source 9 (Anushasana Parva, named) · 4 Visuals 9 · 5 Voice 9 · 6 Cover 9 (unchanged) · 7 Caption 9 · 8 CTA 9.
 **Score: 9/10.**
+**5. Publisher (queued).** Sid 22 Dec 06:26 IST "Swap all": swapped into its IG+FB slot (meta_queue video -> v2).

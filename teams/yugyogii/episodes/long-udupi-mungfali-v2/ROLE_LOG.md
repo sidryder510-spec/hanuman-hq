@@ -11,3 +11,4 @@ Rendered: media/yugyogi/long-udupi-mungfali-v2-puppet.mp4 (125.7 s, -15.2 LUFS, 
 
 **9. Independent Reviewer.** 1 Hook 9 · 2 Pacing 9 · 3 Sources 9 · 4 Visuals 9 · 5 Voice 9 · 6 Cover 9 · 7 Title/description 9 · 8 CTA 9.
 **Score: 9/10.**
+**5. Publisher (queued).** Sid 22 Dec 06:26 IST "Swap all": yt_queue entry at 19:30 IST (uploads private with publishAt once inside 48 h, AI label on, first comment by thumbs.json).

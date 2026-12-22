@@ -79,6 +79,12 @@ Prompts are private; images are made by Sid.
 
 ## Last sessions
 <!-- Newest first. One entry per session: date/time IST, who (Claude Duet or Claude Code), done, in flight, next, waiting on Sid. -->
+- **22 Dec 2026, ~06:45 IST (Claude Duet thread, YouTube queue):** Sid "Swap both" (21 Dec 23:23): Anna re-cut in 24 Dec 07:30 IG+FB (FB caption opener
+  "आज मार्गशीर्ष पूर्णिमा है" removed); Ketaki long cut on YouTube 24 Dec 19:30, remake-dwarka-v2's YouTube entry held. Sid "Swap all" (22 Dec 06:26):
+  Lakshmi, Manav (25) and Sankashti, Sabarimala (26) re-cuts on IG+FB; Manav/Sabarimala YouTube copies held; Ram naam (25) and Udupi (26) long cuts
+  on YouTube 19:30. **Bug found and fixed:** push_records.py unioned meta_queue entries, leaving the four originals beside their re-cuts (would have
+  double-posted 25-26 Dec); duplicates removed (af7214b), queues now merge by id (7057ed3, self-checked). 21-26 Dec is fully set on all platforms.
+  **Next:** voice yt-shishupal/tulsi/shanta after the Charon reset, render, review; bring recipe batch 1 (27-29 Dec) to Sid.
 - **22 Dec 2026, ~06:30 IST (Claude Duet thread, audit fixes 5-10):** Sid "Queue all 5" (06:25 IST). The 5 Instagram-native test reels are in
   teams/yugyogii/meta_queue.json: ig-mandir 3 Jan, ig-krodh 4 Jan, ig-pranam 5 Jan, ig-vrat 6 Jan, ig-muhurt 7 Jan, 13:00 IST, IG + FB with
   first comments, no yt_description (never YouTube). If E3 on 2 Jan picks 80-120 s, re-cut them before 3 Jan and bring them back to Sid to
