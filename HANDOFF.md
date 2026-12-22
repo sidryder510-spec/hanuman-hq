@@ -79,6 +79,10 @@ Prompts are private; images are made by Sid.
 
 ## Last sessions
 <!-- Newest first. One entry per session: date/time IST, who (Claude Duet or Claude Code), done, in flight, next, waiting on Sid. -->
+- **22 Dec 2026, ~06:30 IST (Claude Duet thread, audit fixes 5-10):** Sid "Queue all 5" (06:25 IST). The 5 Instagram-native test reels are in
+  teams/yugyogii/meta_queue.json: ig-mandir 3 Jan, ig-krodh 4 Jan, ig-pranam 5 Jan, ig-vrat 6 Jan, ig-muhurt 7 Jan, 13:00 IST, IG + FB with
+  first comments, no yt_description (never YouTube). If E3 on 2 Jan picks 80-120 s, re-cut them before 3 Jan and bring them back to Sid to
+  swap (see IG_NATIVE_TEST.md). Read on Thu 14 Jan.
 - **21 Dec 2026, ~20:15 IST (Claude Duet thread, YouTube queue):** Rudra long cut uploaded private (cnp6D4tPgSI, public 23 Dec 19:30). All five long cuts
   at 9/10 (Rudra, Ketaki, Ram naam, Udupi, Jyeshtha spare). Recipe uploads at 9/10 with yt.json: yt-sampati (27 AM), yt-ravan-seekh (27 PM), yt-bhairav
   (28 AM); yt-shishupal/tulsi/shanta need voice after the 22 Dec Charon reset, then render. Nothing new queued. **Waiting on Sid:** Ketaki for YT 24 Dec.
