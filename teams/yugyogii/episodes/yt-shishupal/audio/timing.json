@@ -234,27 +234,27 @@
   {
    "i": 25,
    "start": 116.34,
-   "end": 121.999,
+   "end": 119.884,
    "words": 15,
-   "wps": 2.65,
+   "wps": 4.23,
    "text": "और सबने देखा, शिशुपाल के शरीर से एक तेज निकला, और कृष्ण में समा गया।",
    "tempo": 1.298
   },
   {
    "i": 26,
-   "start": 122.449,
-   "end": 123.271,
+   "start": 120.279,
+   "end": 121.999,
    "words": 6,
-   "wps": 7.3,
+   "wps": 3.49,
    "text": "वचन भी निभा, और धर्म भी।",
    "tempo": 1.0
   },
   {
    "i": 27,
-   "start": 123.721,
+   "start": 122.449,
    "end": 128.156,
    "words": 15,
-   "wps": 3.38,
+   "wps": 2.63,
    "text": "धैर्य बड़ा है, पर उसकी भी एक सीमा होती है। ये कथा अपनों को भेजिए।",
    "tempo": 0.901
   },
@@ -269,5 +269,6 @@
   }
  ],
  "speed_outliers": [],
- "even_paced": true
+ "even_paced": true,
+ "fix_note": "22 Dec: listen check heard line 26 inside line 25 and 'धैर्य बड़ा है' in line 26; boundaries moved to the pauses at 119.88-120.28 and 122.0-122.45"
 }
