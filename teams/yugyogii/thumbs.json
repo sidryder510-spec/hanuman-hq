@@ -181,15 +181,15 @@
   "match": "मानव' क्यों कहते",
   "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/main/teams/yugyogii/episodes/remake-manav/cover.jpg",
   "first_comment": "आपको ये पता था? 1 हाँ 2 नहीं, आज पता चला। नंबर लिखिए 🚩\nरोज़ सुबह और शाम एक नई कथा। एक भी न छूटे, चैनल सब्सक्राइब कीजिए 🔔",
-  "done": false,
-  "note": "remake-manav: evening remake; Sid approved 17 Dec 08:05 IST (\"Queue all 7\"); YouTube direct upload"
+  "done": true,
+  "note": "remake-manav: evening remake; Sid approved 17 Dec 08:05 IST (\"Queue all 7\"); YouTube direct upload; closed: Sid 22 Dec 06:26 IST: 'Swap all', YouTube slot went to a long cut"
  },
  {
   "match": "सबरीमाला की 18",
   "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/main/teams/yugyogii/episodes/remake-sabarimala/cover.jpg",
   "first_comment": "आपने कभी 41 दिन का कोई व्रत रखा है? 1 हाँ 2 नहीं 3 रखना चाहता हूँ। नंबर लिखिए 🚩 स्वामिये शरणम् अय्यप्पा\nरोज़ सुबह और शाम एक नई कथा। एक भी न छूटे, चैनल सब्सक्राइब कीजिए 🔔",
-  "done": false,
-  "note": "remake-sabarimala: evening remake; Sid approved 17 Dec 08:05 IST (\"Queue all 7\"); YouTube direct upload"
+  "done": true,
+  "note": "remake-sabarimala: evening remake; Sid approved 17 Dec 08:05 IST (\"Queue all 7\"); YouTube direct upload; closed: Sid 22 Dec 06:26 IST: 'Swap all', YouTube slot went to a long cut"
  },
  {
   "match": "चक्र ऋषि के पीछे",
@@ -306,5 +306,19 @@
   "first_comment": "आप शिव जी को क्या चढ़ाते हैं? 1 बेलपत्र 2 धतूरा 3 जल और दूध 4 फूल। नंबर लिखिए 🚩\nरोज़ नई कथा के लिए चैनल सब्सक्राइब कीजिए 🔔",
   "done": false,
   "note": "long-ketaki-shiv-v2: YouTube long cut, 2026-12-24T19:30:00+05:30; Sid approved (Sid 21 Dec 23:23 IST: 'Swap both'); reviewer 9/10; YouTube direct upload"
+ },
+ {
+  "match": "श्रीराम का बाण राम नाम से",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/long-ramnaam-baan-v2-puppet-thumb.png",
+  "first_comment": "आप दिन में कितनी बार राम नाम लेते हैं? 1 रोज़ 108 बार 2 दिन में कुछ बार 3 अभी नहीं। नंबर लिखिए 🚩\nरोज़ नई कथा के लिए चैनल सब्सक्राइब कीजिए 🔔",
+  "done": false,
+  "note": "long-ramnaam-baan-v2: YouTube long cut, 2026-12-25T19:30:00+05:30; Sid approved (Sid 22 Dec 06:26 IST: 'Swap all'); reviewer 9/10; YouTube direct upload"
+ },
+ {
+  "match": "महाभारत में दोनों सेनाओं का खाना",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/long-udupi-mungfali-v2-puppet-thumb.png",
+  "first_comment": "आपने उडुपी का खाना खाया है? 1 हाँ, उडुपी जाकर 2 हाँ, उडुपी होटल में 3 अभी नहीं। नंबर लिखिए 🚩\nरोज़ नई कथा के लिए चैनल सब्सक्राइब कीजिए 🔔",
+  "done": false,
+  "note": "long-udupi-mungfali-v2: YouTube long cut, 2026-12-26T19:30:00+05:30; Sid approved (Sid 22 Dec 06:26 IST: 'Swap all'); reviewer 9/10; YouTube direct upload"
  }
 ]
