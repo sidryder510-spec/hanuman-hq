@@ -21,12 +21,13 @@ def union(base, theirs, ours):
         return out
     if isinstance(theirs, list) and isinstance(ours, list):
         b = base if isinstance(base, list) else []
-        if all(isinstance(x, dict) and "match" in x for x in theirs + ours):
-            # thumbs.json: one item per title match; only items we changed are ours
-            bm = {x["match"]: x for x in b}
-            mine = {x["match"]: x for x in ours if bm.get(x["match"]) != x}
-            out = [mine.pop(x["match"], x) for x in theirs]
-            return out + [x for x in ours if x["match"] in mine]
+        key = next((k for k in ("match", "id") if all(isinstance(x, dict) and k in x for x in theirs + ours)), None)
+        if key:
+            # thumbs.json (match) and the queues (id): one item per key; only items we changed are ours
+            bm = {x[key]: x for x in b}
+            mine = {x[key]: x for x in ours if bm.get(x[key]) != x}
+            out = [mine.pop(x[key], x) for x in theirs]
+            return out + [x for x in ours if x[key] in mine]
         out = list(theirs)
         for x in ours:
             if x not in out and x not in b: out.append(x)
