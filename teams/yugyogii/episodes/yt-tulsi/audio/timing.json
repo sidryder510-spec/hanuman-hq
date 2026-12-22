@@ -243,18 +243,18 @@
   {
    "i": 26,
    "start": 125.322,
-   "end": 131.11,
+   "end": 129.099,
    "words": 14,
-   "wps": 2.42,
+   "wps": 3.71,
    "text": "कहते हैं, इसीलिए हनुमान जी के भोग में, तुलसी का पत्ता रखा जाता है।",
    "tempo": 1.08
   },
   {
    "i": 27,
-   "start": 131.56,
+   "start": 129.428,
    "end": 135.437,
    "words": 12,
-   "wps": 3.1,
+   "wps": 2.0,
    "text": "भोग से बड़ा भाव है। ये कथा हर हनुमान भक्त को भेजिए।",
    "tempo": 0.713
   },
@@ -269,5 +269,6 @@
   }
  ],
  "speed_outliers": [],
- "even_paced": true
+ "even_paced": true,
+ "fix_note": "22 Dec: listen check heard the lesson 'भोग से बड़ा भाव है' inside line 26; boundary moved to the pause at 129.10-129.43"
 }
