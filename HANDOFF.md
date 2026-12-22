@@ -231,3 +231,7 @@ Prompts are private; images are made by Sid.
   (YouTube public on time, FB Reel plays above 1-2), AMM IG first comment at 06:15, Buffer leftovers at ~14:00.
   Waiting on Sid: Part 2 YouTube Studio read; share the YugYogii Page once in his own groups;
   confirm Mira's "AI-generated profile" label in Instagram Account Status by 19 Dec.
+
+### 22 Dec ~06:50 IST (YugYogii YouTube queue thread)
+- Sid "7.30 am today": Gotra re-cut (yKbHis2HaN8) slot moved to 22 Dec 07:30 IST; uploader run 50943050770 set publishAt 2026-12-22T02:00Z. Thumbs item posts its first comment once public; Sid pins in Studio.
+- Open: old parked copies TWD7-S1zp3Y (Gotra) and K6-r3XafvkE (Narak) private until Dec 2027; delete waits on Sid's yes. Voice yt-shishupal/tulsi/shanta after the 08:00Z Charon reset.
