@@ -99,7 +99,8 @@ Prompts are private; images are made by Sid.
   (teams/yugyogii/ROLE_LOG_reels-2026-12-27.md); blind listen check all pass; packs in each episode's PUBLISH_PACK.md (no
   yt_description, so they stay off YouTube). Kit: Royal got an opt-in `lift` pose (raised arm, default off). Voice workflow push now
   retries (a lost race had dropped 3 takes); listen check now tries the next model on a timeout instead of stopping the batch.
-  **Waiting on Sid:** one yes to queue all 14 in meta_queue.json (entries ready in the packs). Note: the 5 Panchmukhi follow-up reels
+  **Queued 22 Dec ~06:40 IST on Sid's "Queue all 14":** 14 entries in meta_queue.json (IG + FB, first comments, no yt_description), covers as
+  episodes/<id>/cover.jpg on main, videos on the media branch. Note: the 5 Panchmukhi follow-up reels
   proposed for FB/IG 27-31 Dec in another task would double those slots if he approves both. Renders share the one puppet render
   line with the YouTube-queue thread (media branch is force-pushed, so renders must stay one at a time).
 - **21 Dec 2026, ~16:20 IST (Claude Duet thread, YouTube queue to 26 Dec):** Sid "Yes swap": Guru + Kutta (23 Dec, IG+FB) and Dwarka (24 Dec, all three)
