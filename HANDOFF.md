@@ -236,3 +236,8 @@ Prompts are private; images are made by Sid.
 ### 22 Dec ~06:50 IST (YugYogii YouTube queue thread)
 - Sid "7.30 am today": Gotra re-cut (yKbHis2HaN8) slot moved to 22 Dec 07:30 IST; uploader run 50943050770 set publishAt 2026-12-22T02:00Z. Thumbs item posts its first comment once public; Sid pins in Studio.
 - Open: old parked copies TWD7-S1zp3Y (Gotra) and K6-r3XafvkE (Narak) private until Dec 2027; delete waits on Sid's yes. Voice yt-shishupal/tulsi/shanta after the 08:00Z Charon reset.
+
+### 22 Dec ~21:15 IST (YugYogii YouTube queue thread)
+- Recipe batch 1 (27-29 Dec, YouTube only) all six at 9/10 with yt.json packs and ROLE_LOGs: Sampati 27 07:30, Ravan 27 19:30, Bhairav 28 07:30, Shishupal 28 19:30, Tulsi 29 07:30, Shanta 29 19:30. Not queued: waits on Sid's posting OK (asked on the task).
+- Voiced Shishupal/Tulsi/Shanta 22 Dec (3 Charon requests). Listen check found the lesson captions of Shishupal and Tulsi off by ~2 s (the voice split put the lesson's first sentence in the line before); fixed in timing.json at the real pauses, re-rendered, re-checked clean. Worth checking the same on future whole-take voices.
+- To queue on Sid's yes: queue_long.py <ep> <slot> "<Sid words>" for each of the six.
