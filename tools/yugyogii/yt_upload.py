@@ -255,6 +255,44 @@ def unschedule(H, q, done, t=None):
             print(f"::error::could not unschedule {e['id']} ({v['id']}); it may still publish at {pa}")
 
 
+def keep_schedule(H, q, done, t=None):
+    """Report every recent upload's status, and put back a lost schedule (22 Dec 2026: two approved re-cuts were found
+    private with no publishAt). An uploaded, not-held entry whose slot is 15+ min ahead and that is private with a
+    publishAt other than its slot gets publishAt = slot again; nothing is made public here and nothing is deleted."""
+    t = t or now()
+    recent = {}
+    for e in q:
+        if e["id"] in done:
+            at = dt.datetime.fromisoformat(e["at"]).astimezone(dt.timezone.utc).replace(microsecond=0)
+            if -dt.timedelta(days=3) < at - t < WINDOW + dt.timedelta(days=1):
+                recent[done[e["id"]]] = (e, at)
+    if not recent:
+        return
+    for v in call(f"{API}/videos?part=status&id={','.join(list(recent)[:50])}", headers=H).get("items", []):
+        (e, at), st = recent[v["id"]], v["status"]
+        pa = st.get("publishAt")
+        log(f"status {e['id']}: {v['id']} {st.get('privacyStatus')} publishAt={pa} upload={st.get('uploadStatus')}"
+            f" slot={at:%Y-%m-%dT%H:%MZ}{' held' if e.get('yt_hold') else ''}")
+        if e.get("yt_hold") or st.get("privacyStatus") != "private" or at - t <= dt.timedelta(minutes=15):
+            continue
+        want = at.strftime("%Y-%m-%dT%H:%M:%S.000Z")
+        if pa and dt.datetime.fromisoformat(pa.replace("Z", "+00:00")) == at:
+            continue
+        if not WRITE:
+            log(f"would reschedule {e['id']}: {v['id']} publishAt {pa} -> {want}")
+            continue
+        keep = {k: st[k] for k in ("embeddable", "license", "publicStatsViewable", "selfDeclaredMadeForKids",
+                                   "containsSyntheticMedia") if k in st}
+        try:
+            out = call(f"{API}/videos?part=status", data=json.dumps({"id": v["id"], "status": {**keep, "privacyStatus": "private",
+                       "publishAt": want}}).encode(), method="PUT", headers={**H, "Content-Type": "application/json"})["status"]
+        except RuntimeError as err:
+            log(f"RESCHEDULE FAILED {e['id']}: {v['id']}: {err}")
+            print(f"::error::could not put back the schedule of {e['id']} ({v['id']})")
+            continue
+        log(f"RESCHEDULED {e['id']}: {v['id']} {out.get('privacyStatus')} publishAt={out.get('publishAt')} (was {pa})")
+
+
 def delete_held(H, q, done, t=None):
     """Delete, for good, held uploads that Sid said yes to deleting (yt_delete). Only private, off-schedule videos."""
     t = t or now()
@@ -307,6 +345,7 @@ def main():
     H = {"Authorization": f"Bearer {token()}"}
     uploads = channel(H)
     unschedule(H, q, done)
+    keep_schedule(H, q, done, t)
     delete_held(H, q, done)
     lock_check(H, q, done, t)
     if not todo:

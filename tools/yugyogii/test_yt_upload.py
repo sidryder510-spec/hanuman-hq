@@ -34,6 +34,8 @@ def fake_api(calls, existing=(), public=()):
                                             "contentDetails": {"relatedPlaylists": {"uploads": "UUyy"}}}]}).encode())
         if "/playlistItems" in url:
             return R(json.dumps({"items": [{"snippet": {"title": t, "resourceId": {"videoId": "OLD"}}} for t in existing]}).encode())
+        if "/youtube/v3/videos?part=status" in url and method == "PUT":
+            return R(json.dumps({"status": json.loads(req.data)["status"]}).encode())
         if "/youtube/v3/videos?part=status" in url:
             return R(json.dumps({"items": [{"id": i, "status": {"privacyStatus": "public" if i in public else "private"}}
                                            for i in url.split("id=")[1].split(",")]}).encode())
@@ -191,6 +193,8 @@ def test_hold():
     assert "new" not in done and "remake" in done, done  # held never uploads; yt_queue.json entries do
     assert len(sessions(calls)) == 1 and not any(c[0] == "DELETE" for c in calls)
     puts.clear()
+    states["VR"] = {"privacyStatus": "private", "publishAt": dt.datetime.fromisoformat(es[4]["at"]).astimezone(
+        dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}  # the remake uploaded on its slot, so the keeper leaves it
     go(es, {"sch": "VSCH", "pub": "VPUB", "past": "VPUB", "remake": "VR"})
     assert puts == [], puts  # second run: already unscheduled, nothing changes
 
@@ -278,3 +282,20 @@ def test_delete():
 
 test_delete()
 print("delete test passed")
+
+
+def test_keep_schedule():
+    """An approved upload found private with no publishAt gets its slot back; held, public or past ones don't."""
+    es = [entry("lost", 10), entry("pub", 12), entry("held", 14, yt_hold="x"), entry("past", -2)]
+    done = {"lost": "VLOST", "pub": "VPUB", "held": "VHELD", "past": "VPAST"}
+    calls, _, _ = run(es, write=False, done=done, public=("VPUB",))
+    assert not any(c[0] == "PUT" for c in calls), calls  # dry run changes nothing
+    calls, _, _ = run(es, done=done, public=("VPUB",))
+    puts = [json.loads(c[2]) for c in calls if c[0] == "PUT"]
+    assert [p["id"] for p in puts] == ["VLOST"], puts
+    want = dt.datetime.fromisoformat(es[0]["at"]).astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+    assert puts[0]["status"]["publishAt"] == want and puts[0]["status"]["privacyStatus"] == "private", puts
+
+
+test_keep_schedule()
+print("keep-schedule test passed")
