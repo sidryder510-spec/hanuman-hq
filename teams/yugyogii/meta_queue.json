@@ -296,7 +296,8 @@
   },
   "note": "remake-gotra: evening remake; Sid approved 17 Dec 08:05 IST (\"Queue all 7\"); YouTube direct upload; re-cut remake-gotra-v2 swapped in on Sid's OK (Sid 21 Dec 12:11 IST: \"Swap it\")",
   "video_original": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/remake-gotra-puppet.mp4",
-  "yt_hold": "Sid 21 Dec 12:11 IST: \"Swap it\" - replaced on YouTube by remake-gotra-v2 (re-cut, 9/10)"
+  "yt_hold": "Sid 21 Dec 12:11 IST: \"Swap it\" - replaced on YouTube by remake-gotra-v2 (re-cut, 9/10)",
+  "yt_delete": "Sid 22 Dec 06:56 IST: \"Delete both\" (old YouTube copies parked private until Dec 2027)"
  },
  {
   "id": "remake-narak-dwar",
@@ -311,7 +312,8 @@
   "done": {},
   "note": "remake-narak-dwar: evening remake; Sid approved 17 Dec 08:05 IST (\"Queue all 7\"); YouTube direct upload; re-cut remake-narak-dwar-v2 swapped in on Sid's OK (Sid 21 Dec 13:31 IST: \"Ok\" (swap Atri and Narak))",
   "video_original": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/remake-narak-dwar-puppet.mp4",
-  "yt_hold": "Sid 21 Dec 13:31 IST: \"Ok\" (swap Atri and Narak) - replaced on YouTube by remake-narak-dwar-v2 (re-cut, 9/10)"
+  "yt_hold": "Sid 21 Dec 13:31 IST: \"Ok\" (swap Atri and Narak) - replaced on YouTube by remake-narak-dwar-v2 (re-cut, 9/10)",
+  "yt_delete": "Sid 22 Dec 06:56 IST: \"Delete both\" (old YouTube copies parked private until Dec 2027)"
  },
  {
   "id": "remake-kutta-dharma",
