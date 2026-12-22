@@ -79,6 +79,11 @@ Prompts are private; images are made by Sid.
 
 ## Last sessions
 <!-- Newest first. One entry per session: date/time IST, who (Claude Duet or Claude Code), done, in flight, next, waiting on Sid. -->
+- **22 Dec 2026, ~06:45 IST (Claude Duet thread):** Sid's Studio screenshot + API check: the old Gotra (TWD7-S1zp3Y) and Narak (K6-r3XafvkE) copies are
+  still private with publishAt Dec 2027 (parked); the RE-CUTS Gotra-v2 (yKbHis2HaN8) and Narak-v2 (qy4kvt8Un38) were private with no publishAt, so
+  Sid's 21 Dec "set both private" most likely hit the re-cuts. Gotra-v2 missed 21 Dec 19:30 (still private; asked Sid: publish now / 23 Dec 07:30 /
+  not yet). Narak-v2 rescheduled to 22 Dec 19:30 IST. yt_upload.py now logs every recent upload's status and puts back a lost schedule on approved,
+  not-held uploads (130afaf, tested). Caveat: if Sid ever privates an approved upload on purpose, add yt_hold first or the keeper restores it.
 - **22 Dec 2026, ~06:45 IST (Claude Duet thread, YouTube queue):** Sid "Swap both" (21 Dec 23:23): Anna re-cut in 24 Dec 07:30 IG+FB (FB caption opener
   "आज मार्गशीर्ष पूर्णिमा है" removed); Ketaki long cut on YouTube 24 Dec 19:30, remake-dwarka-v2's YouTube entry held. Sid "Swap all" (22 Dec 06:26):
   Lakshmi, Manav (25) and Sankashti, Sabarimala (26) re-cuts on IG+FB; Manav/Sabarimala YouTube copies held; Ram naam (25) and Udupi (26) long cuts
