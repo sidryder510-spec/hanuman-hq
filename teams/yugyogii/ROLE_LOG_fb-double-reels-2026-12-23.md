@@ -22,3 +22,10 @@ check yet; none queued through 7 Jan.
 
 **Publisher**: nothing deleted. Suggest removing the lower-play copy of each pair (1226573353484883, 1499881028236694) on Sid's yes.
 If 1499881028236694 goes, point remake-gita-akela done.fb in meta_queue.json at 1484168460494369.
+
+## 23 Dec, after Sid's "1" (= Both, 10:32 IST in the main chat)
+**Publisher**: fix merged to main (1c5dbbc); its first run posted nothing. Guarded `fb_delete` pass added (c694a1f) and run
+51253103866 deleted FB 1226573353484883 (18 Dec, 0 plays) and 1499881028236694 (20 Dec, 34 plays). Kept: 1546347724222901
+(247 plays) and 1484168460494369 (62 plays); remake-gita-akela's record now points at the kept copy.
+**Data Miner**: both IG reels show comments_count 2 (22 Dec pull), and the 14:15 UTC run logs show the poster posted the
+first comment a second time on each, so each has the same first comment twice. Removing one waits for Sid's yes.
