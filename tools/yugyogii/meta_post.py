@@ -143,6 +143,29 @@ def claim_live(x, done, mid):
         done["ig_comment"] = True
 
 
+def fb_delete_extra(x, done):
+    """Sid, 23 Dec 2026 ("1" = Both: delete the two low-play Facebook copies): "fb_delete": [video ids] on an entry deletes
+    those extra Facebook copies for good. Guarded: never the entry's recorded copy (done.fb), only a video on our Page
+    whose description is this entry's caption. Deleted ids go to done.fb_deleted and are never tried again."""
+    gone = done.setdefault("fb_deleted", [])
+    for vid in [v for v in x.get("fb_delete", []) if v not in gone]:
+        if vid == done.get("fb"):
+            print("fb_delete: not deleting the recorded copy:", x["id"], vid, flush=True); continue
+        try:
+            v = api("GET", f"{G}/{vid}", fields="description,from")
+        except RuntimeError as e:
+            if '"code":100' in str(e):  # Meta no longer has it: counts as deleted
+                gone.append(vid); print("fb_delete: already gone:", x["id"], vid, flush=True); continue
+            print("FB DELETE CHECK FAILED:", x["id"], vid, e, flush=True); continue
+        if (v.get("from") or {}).get("id") != PAGE or _norm(v.get("description")) != _norm(x["caption"]):
+            print("fb_delete: not our copy of this entry, not deleted:", x["id"], vid, flush=True); continue
+        try:
+            if api("DELETE", f"{G}/{vid}").get("success"):
+                gone.append(vid); print("facebook extra copy deleted:", x["id"], vid, flush=True)
+        except Exception as e:
+            print("FB DELETE FAILED:", x["id"], vid, e, flush=True)
+
+
 page = api("GET", f"{G}/{PAGE}", fields="name,instagram_business_account")
 IG = page["instagram_business_account"]["id"]
 print(f"token ok: page {page['name']}, instagram {IG}", flush=True)
@@ -152,6 +175,8 @@ now = dt.datetime.now(dt.timezone.utc)
 changed = False
 for x in items:
     done = x.setdefault("done", {})
+    if x.get("fb_delete") and set(x["fb_delete"]) - set(done.get("fb_deleted", [])):
+        fb_delete_extra(x, done); changed = True
     if x.pop("ig_comment_retry", False):  # Sid, 12 Dec 2026 ("Post it"): one-off, posts a missed IG first comment
         if done.get("ig") and x.get("first_comment") and not done.get("ig_comment"):
             try:

@@ -9,14 +9,18 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SCRIPT = os.path.join(HERE, "meta_post.py")
 
 
-def run(entry, reel_fails=False, live=None, ig_live=None, comments=None):
+def run(entry, reel_fails=False, live=None, ig_live=None, comments=None, videos=None):
     calls = []
 
     def fake(req, timeout=0):
         u = req.full_url.split("?")[0].replace("https://graph.facebook.com/v27.0", "")
         body = {k: v[0] for k, v in urllib.parse.parse_qs(req.data.decode()).items() if k != "access_token"} if req.data else {}
         calls.append((req.get_method(), u, body))
-        if u == "/1500039859851414":
+        if req.get_method() == "DELETE":
+            r = {"success": True}
+        elif videos is not None and u.lstrip("/") in videos and req.get_method() == "GET":
+            r = videos[u.lstrip("/")]
+        elif u == "/1500039859851414":
             r = {"name": "YugYogi", "instagram_business_account": {"id": "IG"}}
         elif u == "/IG/media" and req.get_method() == "GET":
             r = {"data": ig_live or []}
@@ -170,7 +174,22 @@ def test_other_captions_do_not_block():
     assert done["fb"] == "REEL" and done["ig"] == "IGPOST"
 
 
+def test_fb_delete_guarded():
+    e = {"id": "d", "at": "2026-12-20T19:30:00+05:30", "video": "v", "cover": "c", "title": "t", "caption": "cap",
+         "fb_delete": ["EXTRA", "KEPT", "OTHER"], "done": {"ig": "IG1", "ig_comment": True, "fb": "KEPT"}}
+    page = {"id": "1500039859851414"}
+    vids = {"EXTRA": {"description": "cap", "from": page}, "OTHER": {"description": "something else", "from": page}}
+    calls, done = run(e, videos=vids)
+    dels = [c[1] for c in calls if c[0] == "DELETE"]
+    assert dels == ["/EXTRA"], dels  # never the recorded copy, never another entry's video
+    assert done["fb_deleted"] == ["EXTRA"] and done["fb"] == "KEPT"
+    assert not any(c[0] == "POST" for c in calls)  # posts nothing
+    e["done"] = done
+    calls, done = run(e, videos=vids)
+    assert not any(c[0] == "DELETE" for c in calls)  # EXTRA is not tried again
+
+
 if __name__ == "__main__":
     test_carousel(); test_reel_unchanged(); test_reel_fail_retries_then_skips_and_alerts(); test_reel_retry_finds_live_reel()
-    test_lost_record_rerun_posts_nothing(); test_live_fb_reel_checked_without_a_failure(); test_other_captions_do_not_block()
+    test_lost_record_rerun_posts_nothing(); test_live_fb_reel_checked_without_a_failure(); test_other_captions_do_not_block(); test_fb_delete_guarded()
     print("meta_post carousel tests: OK")

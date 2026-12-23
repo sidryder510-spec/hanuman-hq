@@ -224,7 +224,10 @@
   },
   "note": "Sid approved 15 Dec 08:10 IST (\"Queue all six\"); puppet style (v3 held till Fri)",
   "yt_hold": "Reviewer 17 Dec: part 8 of a serial, needs earlier parts; later parts fall 10x (fixes 2 and 4); 42.6 s (fix 1)",
-  "yt_delete": "Sid 18 Dec 09:19 IST: \"Yes delete\""
+  "yt_delete": "Sid 18 Dec 09:19 IST: \"Yes delete\"",
+  "fb_delete": [
+   "1226573353484883"
+  ]
  },
  {
   "id": "gita-surya",
@@ -274,10 +277,13 @@
   "done": {
    "ig": "18088951511345012",
    "ig_comment": true,
-   "fb": "1499881028236694"
+   "fb": "1484168460494369"
   },
   "note": "remake-gita-akela: evening remake; Sid approved 17 Dec 08:05 IST (\"Queue all 7\"); YouTube direct upload",
-  "yt_hold": "Same story as long-gita-akela, which goes out on YouTube 18 Dec 12:30 (Sid's OK 18 Dec); YouTube only, FB/IG keep it"
+  "yt_hold": "Same story as long-gita-akela, which goes out on YouTube 18 Dec 12:30 (Sid's OK 18 Dec); YouTube only, FB/IG keep it",
+  "fb_delete": [
+   "1499881028236694"
+  ]
  },
  {
   "id": "remake-gotra",
