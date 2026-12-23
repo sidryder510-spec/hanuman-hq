@@ -324,5 +324,47 @@
   "first_comment": "आपने उडुपी का खाना खाया है? 1 हाँ, उडुपी जाकर 2 हाँ, उडुपी होटल में 3 अभी नहीं। नंबर लिखिए 🚩\nरोज़ नई कथा के लिए चैनल सब्सक्राइब कीजिए 🔔",
   "done": false,
   "note": "long-udupi-mungfali-v2: YouTube long cut, 2026-12-26T19:30:00+05:30; Sid approved (Sid 22 Dec 06:26 IST: 'Swap all'); reviewer 9/10; YouTube direct upload"
+ },
+ {
+  "match": "जटायु के भाई के पंख",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-sampati-puppet-thumb.png",
+  "first_comment": "आपके लिए हर धूप कौन सहता है? 1 भाई 2 बहन 3 दोस्त। नंबर लिखिए 🚩\nरोज़ नई कथा के लिए चैनल सब्सक्राइब कीजिए 🔔",
+  "done": false,
+  "note": "yt-sampati: YouTube long cut, 2026-12-27T07:30:00+05:30; Sid approved (Sid 23 Dec 07:58 IST: \"Queue all 6\"); reviewer 9/10; YouTube direct upload"
+ },
+ {
+  "match": "मरते रावण ने लक्ष्मण",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-ravan-seekh-puppet-thumb.png",
+  "first_comment": "इनमें सबसे बड़ी सीख कौन सी? 1 शुभ में देर नहीं 2 शत्रु को छोटा मत समझो 3 अपना राज़ मत बताओ। नंबर लिखिए 🚩\nरोज़ नई कथा के लिए चैनल सब्सक्राइब कीजिए 🔔",
+  "done": false,
+  "note": "yt-ravan-seekh: YouTube long cut, 2026-12-27T19:30:00+05:30; Sid approved (Sid 23 Dec 07:58 IST: \"Queue all 6\"); reviewer 9/10; YouTube direct upload"
+ },
+ {
+  "match": "काल भैरव के हाथ से",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-bhairav-puppet-thumb.png",
+  "first_comment": "आप काशी में भैरव जी के दर्शन कर चुके हैं? 1 हाँ 2 जाना है। नंबर लिखिए 🚩\nरोज़ नई कथा के लिए चैनल सब्सक्राइब कीजिए 🔔",
+  "done": false,
+  "note": "yt-bhairav: YouTube long cut, 2026-12-28T07:30:00+05:30; Sid approved (Sid 23 Dec 07:58 IST: \"Queue all 6\"); reviewer 9/10; YouTube direct upload"
+ },
+ {
+  "match": "शिशुपाल की 100 गालियाँ",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-shishupal-puppet-thumb.png",
+  "first_comment": "आप कितना सहते हैं? 1 सब कुछ 2 एक हद तक 3 बिल्कुल नहीं। नंबर लिखिए 🚩\nरोज़ नई कथा के लिए चैनल सब्सक्राइब कीजिए 🔔",
+  "done": false,
+  "note": "yt-shishupal: YouTube long cut, 2026-12-28T19:30:00+05:30; Sid approved (Sid 23 Dec 07:58 IST: \"Queue all 6\"); reviewer 9/10; YouTube direct upload"
+ },
+ {
+  "match": "हनुमान जी की भूख एक तुलसी",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-tulsi-puppet-thumb.png",
+  "first_comment": "आप हनुमान जी के भोग में तुलसी रखते हैं? 1 हाँ हर बार 2 कभी-कभी 3 पहली बार सुना। नंबर लिखिए 🚩\nरोज़ नई कथा के लिए चैनल सब्सक्राइब कीजिए 🔔",
+  "done": false,
+  "note": "yt-tulsi: YouTube long cut, 2026-12-29T07:30:00+05:30; Sid approved (Sid 23 Dec 07:58 IST: \"Queue all 6\"); reviewer 9/10; YouTube direct upload"
+ },
+ {
+  "match": "राम की बड़ी बहन शांता",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-shanta-puppet-thumb.png",
+  "first_comment": "क्या आप शांता के बारे में जानते थे? 1 हाँ 2 नहीं 3 आज पता चला। नंबर लिखिए 🚩\nरोज़ नई कथा के लिए चैनल सब्सक्राइब कीजिए 🔔",
+  "done": false,
+  "note": "yt-shanta: YouTube long cut, 2026-12-29T19:30:00+05:30; Sid approved (Sid 23 Dec 07:58 IST: \"Queue all 6\"); reviewer 9/10; YouTube direct upload"
  }
 ]
