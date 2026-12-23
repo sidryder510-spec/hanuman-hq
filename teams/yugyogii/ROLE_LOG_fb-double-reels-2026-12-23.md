@@ -29,3 +29,6 @@ If 1499881028236694 goes, point remake-gita-akela done.fb in meta_queue.json at 
 (247 plays) and 1484168460494369 (62 plays); remake-gita-akela's record now points at the kept copy.
 **Data Miner**: both IG reels show comments_count 2 (22 Dec pull), and the 14:15 UTC run logs show the poster posted the
 first comment a second time on each, so each has the same first comment twice. Removing one waits for Sid's yes.
+**Publisher** (Sid "Yes"/"Delete", 10:46 IST): one-off `ig_comment_dedupe` (907c923), run 51254718548 deleted the later
+copy of our first comment on each IG reel (17918153541584079 on hanuman-08, 17883242973633788 on remake-gita-akela);
+the oldest copy stays. Task done.
