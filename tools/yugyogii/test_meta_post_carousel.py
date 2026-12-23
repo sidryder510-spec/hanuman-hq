@@ -20,6 +20,8 @@ def run(entry, reel_fails=False, live=None, ig_live=None, comments=None, videos=
             r = {"success": True}
         elif videos is not None and u.lstrip("/") in videos and req.get_method() == "GET":
             r = videos[u.lstrip("/")]
+        elif u == "/IG" and req.get_method() == "GET":
+            r = {"username": "yug.yogii"}
         elif u == "/1500039859851414":
             r = {"name": "YugYogi", "instagram_business_account": {"id": "IG"}}
         elif u == "/IG/media" and req.get_method() == "GET":
@@ -189,7 +191,18 @@ def test_fb_delete_guarded():
     assert not any(c[0] == "DELETE" for c in calls)  # EXTRA is not tried again
 
 
+def test_ig_comment_dedupe():
+    e = {"id": "q", "at": "2026-12-20T19:30:00+05:30", "video": "v", "cover": "c", "title": "t", "caption": "cap",
+         "first_comment": "fc", "ig_comment_dedupe": True, "done": {"ig": "IG1", "ig_comment": True, "fb": "F"}}
+    cs = [{"id": "C2", "text": "fc", "timestamp": "2026-12-20T14:16:40+0000", "username": "yug.yogii"},
+          {"id": "C1", "text": "fc", "timestamp": "2026-12-20T14:02:10+0000", "username": "yug.yogii"},
+          {"id": "C3", "text": "fc", "timestamp": "2026-12-20T15:00:00+0000", "username": "someone"}]
+    calls, done = run(e, comments=cs)
+    assert [c[1] for c in calls if c[0] == "DELETE"] == ["/C2"]  # keeps the oldest, never another person's comment
+    assert not any(c[0] == "POST" for c in calls)
+
+
 if __name__ == "__main__":
     test_carousel(); test_reel_unchanged(); test_reel_fail_retries_then_skips_and_alerts(); test_reel_retry_finds_live_reel()
-    test_lost_record_rerun_posts_nothing(); test_live_fb_reel_checked_without_a_failure(); test_other_captions_do_not_block(); test_fb_delete_guarded()
+    test_lost_record_rerun_posts_nothing(); test_live_fb_reel_checked_without_a_failure(); test_other_captions_do_not_block(); test_fb_delete_guarded(); test_ig_comment_dedupe()
     print("meta_post carousel tests: OK")

@@ -166,6 +166,18 @@ def fb_delete_extra(x, done):
             print("FB DELETE FAILED:", x["id"], vid, e, flush=True)
 
 
+def ig_comment_dedupe(x, done):
+    """Sid, 23 Dec 2026 ("Delete"): one-off for an entry whose Instagram first comment was posted twice. Keeps the oldest
+    copy of our own first comment and deletes the later identical ones. Never touches anyone else's comment."""
+    me = api("GET", f"{G}/{IG}", fields="username")["username"]
+    cs = api("GET", f"{G}/{done['ig']}/comments", fields="id,text,timestamp,username", limit="50").get("data", [])
+    ours = sorted((c for c in cs if c.get("username") == me and _norm(c.get("text")) == _norm(x["first_comment"])),
+                  key=lambda c: c["timestamp"])
+    for c in ours[1:]:
+        if api("DELETE", f"{G}/{c['id']}").get("success"):
+            print("instagram repeated first comment deleted:", x["id"], c["id"], flush=True)
+
+
 page = api("GET", f"{G}/{PAGE}", fields="name,instagram_business_account")
 IG = page["instagram_business_account"]["id"]
 print(f"token ok: page {page['name']}, instagram {IG}", flush=True)
@@ -175,6 +187,12 @@ now = dt.datetime.now(dt.timezone.utc)
 changed = False
 for x in items:
     done = x.setdefault("done", {})
+    if x.get("ig_comment_dedupe") and done.get("ig") and x.get("first_comment"):
+        try:
+            ig_comment_dedupe(x, done); x.pop("ig_comment_dedupe")
+        except Exception as e:  # flag stays, the next run tries again
+            print("INSTAGRAM COMMENT DEDUPE FAILED:", x["id"], e, flush=True)
+        changed = True
     if x.get("fb_delete") and set(x["fb_delete"]) - set(done.get("fb_deleted", [])):
         fb_delete_extra(x, done); changed = True
     if x.pop("ig_comment_retry", False):  # Sid, 12 Dec 2026 ("Post it"): one-off, posts a missed IG first comment
