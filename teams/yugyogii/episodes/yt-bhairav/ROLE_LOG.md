@@ -11,3 +11,5 @@ Rendered: media/yugyogi/yt-bhairav-puppet.mp4 (142.9 s, -14.9 LUFS, 1080x1920). 
 
 **9. Independent Reviewer.** 1 Hook 9 · 2 Pacing 9 · 3 Sources 9 · 4 Visuals 9 · 5 Voice 9 · 6 Cover 9 · 7 Title/description 9 · 8 CTA 9.
 **Score: 9/10.**
+
+**Publisher (queued).** Sid 23 Dec 07:58 IST "Queue all 6": in yt_queue for 28 Dec 07:30 IST, YouTube only; uploads private with publishAt 48 h ahead; first comment via thumbs.json.
