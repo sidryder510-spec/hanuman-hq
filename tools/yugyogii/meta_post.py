@@ -126,13 +126,21 @@ def live_reel(x, ig):
     return None
 
 
+def comment_once(obj, msg, field):
+    """Post a first comment unless the same text is already under the post (a lost record must not add a second one)."""
+    have = api("GET", f"{G}/{obj}/comments", fields=field, limit="50").get("data", [])
+    if any(_norm(c.get(field)) == _norm(msg) for c in have):
+        return print("first comment already there:", obj, flush=True)
+    api("POST", f"{G}/{obj}/comments", message=msg)
+    print("first comment posted:", obj, flush=True)
+
+
 def claim_live(x, done, mid):
     done["ig"] = mid
     print("instagram reel already live, not posting again:", x["id"], mid, flush=True)
     if x.get("first_comment") and not done.get("ig_comment"):
-        api("POST", f"{G}/{mid}/comments", message=x["first_comment"])
+        comment_once(mid, x["first_comment"], "text")
         done["ig_comment"] = True
-        print("instagram first comment posted", flush=True)
 
 
 page = api("GET", f"{G}/{PAGE}", fields="name,instagram_business_account")
@@ -207,9 +215,17 @@ for x in items:
             if x.get("images"):
                 vid = fb_photos(x)
             else:
-                vid = live_fb_reel(x) if done.get("fb_reel_fails") else None  # never post the Reel twice
+                # Never post the Reel twice: check every time, not only after a failure. 18 and 20 Dec 2026 each got a
+                # second Facebook copy when the run that posted lost its record push and the next run posted again.
+                vid = live_fb_reel(x)
                 if vid:
                     print("facebook reel already live, not posting again:", x["id"], vid, flush=True)
+                    done["fb"] = vid
+                    fbc = x.get("fb_first_comment") or x.get("first_comment")
+                    if fbc:
+                        comment_once(vid, fbc, "message")
+                    changed = True
+                    continue
                 else:
                     try:
                         vid = fb_reel(x)

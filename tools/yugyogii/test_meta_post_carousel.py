@@ -9,7 +9,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SCRIPT = os.path.join(HERE, "meta_post.py")
 
 
-def run(entry, reel_fails=False, live=None):
+def run(entry, reel_fails=False, live=None, ig_live=None, comments=None):
     calls = []
 
     def fake(req, timeout=0):
@@ -19,7 +19,9 @@ def run(entry, reel_fails=False, live=None):
         if u == "/1500039859851414":
             r = {"name": "YugYogi", "instagram_business_account": {"id": "IG"}}
         elif u == "/IG/media" and req.get_method() == "GET":
-            r = {"data": []}
+            r = {"data": ig_live or []}
+        elif u.endswith("/comments") and req.get_method() == "GET":
+            r = {"data": comments or []}
         elif u == "/IG/media":
             r = {"id": f"C{len(calls)}"}
         elif "status_code" in req.full_url:
@@ -136,5 +138,39 @@ def test_reel_retry_finds_live_reel():
     assert done["fb"] == "LIVE" and not any("video_reels" in c[1] or "rupload" in c[1] for c in posts)
 
 
+def test_lost_record_rerun_posts_nothing():
+    """18/20 Dec 2026: the posting run lost its record push, the next run posted the Facebook Reel and the
+    first comments again. A rerun with an empty record must find both posts and their comments and post nothing."""
+    now = dt.datetime.now(dt.timezone.utc)
+    e = {"id": "h", "at": slot(), "video": "https://x/v.mp4", "cover": "https://x/c.png", "title": "t",
+         "caption": "cap", "first_comment": "fc", "done": {}}
+    ig = [{"id": "IGLIVE", "caption": "cap", "timestamp": now.strftime("%Y-%m-%dT%H:%M:%S+0000")}]
+    fb = [{"id": "FBLIVE", "description": "cap", "created_time": now.strftime("%Y-%m-%dT%H:%M:%S+0000")}]
+    calls, done = run(e, live=fb, ig_live=ig, comments=[{"text": "fc", "message": "fc"}])
+    assert not any(c[0] == "POST" for c in calls), [c for c in calls if c[0] == "POST"]
+    assert done == {"ig": "IGLIVE", "ig_comment": True, "fb": "FBLIVE"}
+
+
+def test_live_fb_reel_checked_without_a_failure():
+    now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S+0000")
+    e = {"id": "k", "at": slot(), "video": "https://x/v.mp4", "cover": "https://x/c.png", "title": "t",
+         "caption": "cap", "first_comment": "fc", "done": {"ig": "IGPOST", "ig_comment": True}}
+    calls, done = run(e, live=[{"id": "FBLIVE", "description": "cap", "created_time": now}])
+    posts = [c for c in calls if c[0] == "POST"]
+    assert done["fb"] == "FBLIVE" and not any("video_reels" in c[1] or "rupload" in c[1] for c in posts)
+    assert posts == [("POST", "/FBLIVE/comments", {"message": "fc"})]  # comment was missing, so it is added once
+
+
+def test_other_captions_do_not_block():
+    old = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=3)).strftime("%Y-%m-%dT%H:%M:%S+0000")
+    e = {"id": "m", "at": slot(), "video": "https://x/v.mp4", "cover": "https://x/c.png", "title": "t",
+         "caption": "cap", "first_comment": "fc", "done": {}}
+    calls, done = run(e, live=[{"id": "OTHER", "description": "other", "created_time": old},
+                               {"id": "OLD", "description": "cap", "created_time": old}])
+    assert done["fb"] == "REEL" and done["ig"] == "IGPOST"
+
+
 if __name__ == "__main__":
-    test_carousel(); test_reel_unchanged(); test_reel_fail_retries_then_skips_and_alerts(); test_reel_retry_finds_live_reel(); print("meta_post carousel tests: OK")
+    test_carousel(); test_reel_unchanged(); test_reel_fail_retries_then_skips_and_alerts(); test_reel_retry_finds_live_reel()
+    test_lost_record_rerun_posts_nothing(); test_live_fb_reel_checked_without_a_failure(); test_other_captions_do_not_block()
+    print("meta_post carousel tests: OK")
