@@ -519,11 +519,11 @@ const scenes = [
   ({t, k}) => <g><g transform={`translate(540 ${FLOOR})`} opacity={0.35}><Door open={1} /></g><Trio s={0.6} arms={0.6} /></g>,
   ({t, k}) => <g><Aura cx={540} cy={1150} r={420} o={0.7} /><g transform={`translate(540 ${FLOOR}) scale(1.3)`}><JFace c="#1c1a22" arms={0.6} t={t} /></g></g>,
   ({t, k}) => <g><At x={540} s={0.6}><Lady folded={1} /></At><Tears x={560} y={870} t={t} o={k(0.4, 1)} /></g>,
-  ({t, k}) => <g><At x={330} s={0.58}><King c="#2a5aa8" folded={1} /></At><Tears x={340} y={870} t={t} o={k(0.4, 1)} /><g transform="translate(560 0)"><Trio s={0.5} /></g></g>,
+  ({t, k}) => <g><At x={300} s={0.58}><King c="#2a5aa8" folded={1} /></At><Tears x={310} y={870} t={t} o={k(0.4, 1)} /><g transform={`translate(560 ${FLOOR * 0.45}) scale(0.55)`}><Trio s={0.9} /></g></g>,
   ({t, k}) => <g><Aura cx={540} cy={800} r={300} o={0.8} /><Cloud x={540} y={520} s={1} t={t} /><Trio s={0.6} /><Bub x={540} y={720} text="इसी रूप में" s={0.8} o={k(0.6, 1.1)} /></g>,
   ({t, k}) => <g><Aura cx={540} cy={800} r={300} o={0.8} /><g transform={`translate(540 ${760 - 120 * k(0, 1.6)})`} opacity={1 - k(1, 2)}><g transform="scale(0.45)"><Rishi /></g></g><Trio s={0.6} /></g>,
   ({t, k}) => <g><g transform="translate(540 1440) scale(1.1)"><Temple t={t} /></g><At x={200} s={0.4}><Devotee folded={1} /></At><At x={880} s={0.4} flip><Devotee folded={1} /></At></g>,
-  ({t, k}) => <g><g transform={`translate(${300 + 240 * k(0, 3)} 0)`}><Chariot t={t} /></g>{[160, 380, 820].map((x) => <At key={x} x={x} s={0.34}><Devotee folded={1} /></At>)}</g>,
+  ({t, k}) => <g><g transform={`translate(${380 + 200 * k(0, 3)} ${FLOOR}) scale(1.2)`}><Chariot t={t} /></g>{[130, 950].map((x) => <At key={x} x={x} s={0.34}><Devotee folded={1} /></At>)}</g>,
   ({t, k}) => <g><Aura cx={540} cy={1150} r={500} o={0.9} /><Trio s={0.68} /><Lbl y={600} text="अधूरे में भी पूरे" s={0.9} c="#f5c542" o={k(0.2, 0.7)} /></g>,
   ({t, k}) => <g><g transform="translate(540 1440) scale(1.1)"><Temple t={t} /></g></g>,
 ];
