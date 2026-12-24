@@ -1,0 +1,30 @@
+name: YugYogii Facebook Page profile (one-off, on Sid's yes)
+
+# Sid, 21 Dec "Both" (texts) and 24 Dec "Do it yourself". Sets the Page fields in teams/yugyogii/meta_profile.json once;
+# does nothing when that file says done.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["teams/yugyogii/meta_profile.json", "tools/yugyogii/meta_profile.py"]
+
+permissions:
+  contents: write
+
+concurrency: {group: yugyogii-meta-profile, cancel-in-progress: false}
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u tools/yugyogii/test_meta_profile.py
+      - run: pip install --quiet requests && python -u tools/yugyogii/meta_profile.py
+        env:
+          META_PUBLISH_TOKEN_YUGYOGI: ${{ secrets.META_PUBLISH_TOKEN_YUGYOGI }}
+      - name: Record done
+        run: |
+          git diff --quiet teams/yugyogii/meta_profile.json && exit 0
+          git config user.name hanuman && git config user.email hanuman@users.noreply.github.com
+          git commit -am "yugyogii: facebook page profile result" && for i in 1 2 3 4 5 6; do git pull -q --rebase && git push && break; [ $i = 6 ] && exit 1; sleep $((i * 4)); done
