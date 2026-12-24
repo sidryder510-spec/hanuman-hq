@@ -1,9 +1,14 @@
 {
  "note": "Sid 21 Dec 'Both' (texts) + 24 Dec 'Do it yourself'. One try; result filled in by the workflow.",
- "done": false,
+ "done": true,
  "page": {
   "about": "हर दिन दो पौराणिक कथाएँ, स्रोत के साथ। रामायण, महाभारत, पुराण और मंदिरों के रहस्य।",
   "website": "https://youtube.com/@yugyogii",
   "name": "YugYogii"
+ },
+ "result": {
+  "about": "refused: (#283) Requires pages_manage_metadata permission to manage the object",
+  "website": "refused: (#283) Requires pages_manage_metadata permission to manage the object",
+  "name": "refused: (#3) Application does not have the capability to make this API call."
  }
 }
