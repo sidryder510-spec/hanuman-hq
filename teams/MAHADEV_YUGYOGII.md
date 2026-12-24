@@ -242,7 +242,7 @@ refills, then the first render. Lasting fix: Kaggle free GPU (30 h/week) needs S
 ## YouTube agent skill (Sid, 24 Dec 2026: "Install this skill for all channels")
 Skills in `.claude/skills/yt-*` (notes in `.claude/skills/README.md`).
 - **Not on the 20 recipe uploads (27 Dec to ~5 Jan, batch 1 queued and batch 2 still to write):** the recipe freeze (growth fix 3)
-  holds, so their scripts, titles and format stay as the recipe says. Proposed start: the first YouTube pack written after the ~12 Jan read (waits for Sid's yes).
+  holds, so their scripts, titles and format stay as the recipe says. Starts with the first YouTube pack written after the ~12 Jan read (Sid, 24 Dec 2026: "Start after 12 Jan").
 - **From then, as advice to the maker, never as a score:** `yt-package` rules (subject inside the first 40 characters for the mobile feed,
   cover words differ from title words), `yt-script` first-15-seconds shape, `yt-shorts` picking rules when a long cut is clipped.
   The 9/10 Reviewer gate still decides.
