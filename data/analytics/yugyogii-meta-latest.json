@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "window": "last 7 days to today 00:00",
  "facebook": {
   "page": {
@@ -13,10 +13,6 @@
   },
   "last_7d": {
    "page_post_engagements": [
-    [
-     "2026-12-17",
-     8
-    ],
     [
      "2026-12-18",
      15
@@ -40,13 +36,13 @@
     [
      "2026-12-23",
      4
+    ],
+    [
+     "2026-12-24",
+     2
     ]
    ],
    "page_video_views": [
-    [
-     "2026-12-17",
-     60
-    ],
     [
      "2026-12-18",
      103
@@ -70,13 +66,13 @@
     [
      "2026-12-23",
      67
+    ],
+    [
+     "2026-12-24",
+     15
     ]
    ],
    "page_follows": [
-    [
-     "2026-12-17",
-     139
-    ],
     [
      "2026-12-18",
      139
@@ -100,13 +96,13 @@
     [
      "2026-12-23",
      140
+    ],
+    [
+     "2026-12-24",
+     140
     ]
    ],
    "page_daily_follows_unique": [
-    [
-     "2026-12-17",
-     0
-    ],
     [
      "2026-12-18",
      0
@@ -130,10 +126,94 @@
     [
      "2026-12-23",
      1
+    ],
+    [
+     "2026-12-24",
+     0
     ]
    ]
   },
   "recent_videos": [
+   {
+    "id": "1200944912541109",
+    "created_time": "2026-12-24T02:02:33+0000",
+    "length": 52.2,
+    "permalink_url": "/reel/1200944912541109/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       0
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
+   {
+    "id": "1772395494301493",
+    "created_time": "2026-12-23T14:02:16+0000",
+    "length": 67.2,
+    "permalink_url": "/reel/1772395494301493/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       14
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       15
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       4299
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
    {
     "id": "1886988972323075",
     "created_time": "2026-12-23T02:02:05+0000",
@@ -143,19 +223,19 @@
      "blue_reels_play_count": [
       [
        "",
-       65
+       108
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       66
+       111
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       4485
+       4530
       ]
      ],
      "post_video_followers": [
@@ -453,86 +533,6 @@
       ]
      ]
     }
-   },
-   {
-    "id": "2372925640211344",
-    "created_time": "2026-12-19T02:02:07+0000",
-    "length": 59.9,
-    "permalink_url": "/reel/2372925640211344/",
-    "insights": {
-     "blue_reels_play_count": [
-      [
-       "",
-       15
-      ]
-     ],
-     "fb_reels_total_plays": [
-      [
-       "",
-       17
-      ]
-     ],
-     "post_video_avg_time_watched": [
-      [
-       "",
-       10018
-      ]
-     ],
-     "post_video_followers": [
-      [
-       "",
-       0
-      ]
-     ],
-     "post_video_social_actions": [
-      [
-       "",
-       {
-        "COMMENT": 1
-       }
-      ]
-     ]
-    }
-   },
-   {
-    "id": "1546347724222901",
-    "created_time": "2026-12-18T14:16:26+0000",
-    "length": 44.3,
-    "permalink_url": "/reel/1546347724222901/",
-    "insights": {
-     "blue_reels_play_count": [
-      [
-       "",
-       235
-      ]
-     ],
-     "fb_reels_total_plays": [
-      [
-       "",
-       247
-      ]
-     ],
-     "post_video_avg_time_watched": [
-      [
-       "",
-       2076
-      ]
-     ],
-     "post_video_followers": [
-      [
-       "",
-       0
-      ]
-     ],
-     "post_video_social_actions": [
-      [
-       "",
-       {
-        "COMMENT": 1
-       }
-      ]
-     ]
-    }
    }
   ]
  },
@@ -540,23 +540,131 @@
   "account": {
    "id": "17841465964250799",
    "followers_count": 6,
-   "media_count": 42,
+   "media_count": 44,
    "username": "yug.yogii"
   },
   "last_7d": {
-   "reach": 1862,
-   "views": 2043,
-   "accounts_engaged": 98,
-   "total_interactions": 158,
+   "reach": 1877,
+   "views": 2159,
+   "accounts_engaged": 102,
+   "total_interactions": 161,
    "likes": 115,
    "comments": 15,
-   "shares": 15,
-   "saves": 7,
+   "shares": 17,
+   "saves": 8,
    "follows_and_unfollows": null,
-   "profile_views": 4,
+   "profile_views": 5,
    "follower_count_daily": null
   },
   "recent_media": [
+   {
+    "id": "18134570723511061",
+    "caption": "जो खाने में नुक्स निकालता है, उसे भेजिए 🚩 तैत्तिरीय उपनिषद के अन्न के 4 नियम, और",
+    "comments_count": 1,
+    "like_count": 8,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhUFRNOSBUL/",
+    "timestamp": "2026-12-24T02:02:23+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       319
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       113
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       3
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       2
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       14
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       11081
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       1263331
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18124433819108603",
+    "caption": "जिसके घर में कुत्ता है, उसे ज़रूर भेजिए 🚩 स्वर्ग के द्वार पर युधिष्ठिर ने अपने स",
+    "comments_count": 1,
+    "like_count": 5,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhSy1CbyJod/",
+    "timestamp": "2026-12-23T14:02:02+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       184
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       158
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       6
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       17676
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       2775146
+      ]
+     ]
+    }
+   },
    {
     "id": "17984027909914862",
     "caption": "जिससे आपने सबसे ज़्यादा सीखा, उसे भेजिए 🚩 दत्तात्रेय के 24 गुरु, कबूतर से मकड़ी ",
@@ -570,13 +678,13 @@
      "views": [
       [
        "",
-       113
+       123
       ]
      ],
      "reach": [
       [
        "",
-       103
+       113
       ]
      ],
      "saved": [
@@ -600,13 +708,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       10158
+       11299
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1076808
+       1310767
       ]
      ]
     }
@@ -624,13 +732,13 @@
      "views": [
       [
        "",
-       120
+       122
       ]
      ],
      "reach": [
       [
        "",
-       111
+       113
       ]
      ],
      "saved": [
@@ -654,13 +762,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       11642
+       11483
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1257386
+       1263155
       ]
      ]
     }
@@ -732,13 +840,13 @@
      "views": [
       [
        "",
-       479
+       480
       ]
      ],
      "reach": [
       [
        "",
-       428
+       429
       ]
      ],
      "saved": [
@@ -762,13 +870,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       13436
+       13406
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       5629982
+       5630544
       ]
      ]
     }
@@ -924,13 +1032,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       6620
+       6586
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       767947
+       770660
       ]
      ]
     }
@@ -1245,114 +1353,6 @@
       [
        "",
        859938
-      ]
-     ]
-    }
-   },
-   {
-    "id": "18122971025077369",
-    "caption": "इंटरव्यू या पहली मुलाकात से पहले ये कथा सेव कर लीजिए 🚩 श्रीराम ने हनुमान जी को प",
-    "comments_count": 1,
-    "like_count": 6,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/DhCDr_RTXu-/",
-    "timestamp": "2026-12-17T02:02:09+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       141
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       125
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       1
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       0
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       8
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       15515
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       1986026
-      ]
-     ]
-    }
-   },
-   {
-    "id": "17891634300624969",
-    "caption": "हनुमान जी ब्रह्मचारी थे, फिर पुत्र कैसे? 🚩 पसीने की एक बूँद, एक मकर, और पाताल के",
-    "comments_count": 1,
-    "like_count": 6,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/DhAxNBFilS8/",
-    "timestamp": "2026-12-16T14:01:27+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       131
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       122
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       0
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       0
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       7
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       9888
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       1216287
       ]
      ]
     }
