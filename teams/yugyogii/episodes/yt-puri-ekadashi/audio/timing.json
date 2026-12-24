@@ -126,18 +126,18 @@
   {
    "i": 13,
    "start": 55.4,
-   "end": 59.431,
+   "end": 58.093,
    "words": 10,
-   "wps": 2.48,
+   "wps": 3.71,
    "text": "ज़मीन पर, बस चावल के कुछ दाने गिरे पड़े थे।",
    "tempo": 1.105
   },
   {
    "i": 14,
-   "start": 59.881,
+   "start": 58.49,
    "end": 65.568,
    "words": 18,
-   "wps": 3.17,
+   "wps": 2.54,
    "text": "ब्रह्मा जी ने सोचा, ये भी तो प्रभु का प्रसाद है। और प्रेम से, वही दाने उठाने लगे।",
    "tempo": 0.805
   },
@@ -269,5 +269,6 @@
   }
  ],
  "speed_outliers": [],
- "even_paced": true
+ "even_paced": true,
+ "fix_note": "24 Dec: listen check heard 'ब्रह्मा जी ने सोचा' inside line 13; boundary moved to the pause at 58.09-58.49"
 }
