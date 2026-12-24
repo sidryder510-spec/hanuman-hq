@@ -84,7 +84,8 @@ Sid, 14 Dec 17:40Z: "U r right first let's focus on yugyogii". Until after the F
 ## YugYogii automated journey (built 11 Dec; Sid's only step: approve the part)
 - 07:40 IST GitHub `yugyogii-meta-insights.yml`: IG + FB insights -> data/analytics/yugyogii-meta-latest.json, then
   `video_report.py` -> teams/yugyogii/video-reports/<date>.md (every recent video on YT/IG/FB, 48 h and 7 d flags, part vs
-  part, last 26 h comments without names). Gap: YouTube Analytics per-video avg % viewed comes back empty; live counts used.
+  part, last 26 h viewer comments without names or our own first comments). YT/IG/FB rows join by queue id; YT stay%,
+  avg s and % viewed come from Analytics (fixed 24 Dec: the report read the wrong key and always fell back to live counts).
 - 08:13 IST huddle (scheduled task "Hanuman morning huddle"), CHECKPOINT 6: lessons -> ledgers/yugyogii.md, comment-reply
   drafts, next part's script (teams/yugyogii/HANUMAN_SERIES_RULES.md), voice workflow, h<NN>p.jsx scene, GitHub render
   (`yugyogii-puppet.yml`, commit puppet.txt), then the MP4 + thumbnail sent to Sid with "Reply approve Part NN".

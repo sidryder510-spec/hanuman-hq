@@ -78,6 +78,12 @@ what is already scheduled keeps posting.
 Prompts are private; images are made by Sid.
 
 ## Last sessions
+- **24 Dec ~09:30 IST (Claude Duet thread, video report):** Sid "Ok do as suggested" on the audit's report fix, rebuilt here (the other tool's
+  commit never reached GitHub). `tools/yugyogii/video_report.py`: YT/IG/FB join by queue id (yt_done -> meta_queue done.ig/fb, "-v2" re-cut =
+  its original), time + 2 shared words only for uploads no queue recorded, nothing claimed twice, unclaimed IG/FB posts get their own rows,
+  scheduled/private uploads in a footer, new YT stay% (engagedViews/views), our own first comments out of YT cmts and the digest. Also fixed:
+  Analytics columns were read under the wrong key, so avg s / % viewed / subs were always "-". Offline test: `tools/yugyogii/test_video_report.py`.
+  Read-only; nothing posts. Next report run shows it.
 - **24 Dec ~09:00 IST (Claude Duet thread, batch 1 comments):** verified the audit's claim (13 days of digests: 0 replies to our first comments;
   viewers write chants or one word). New first comments for the six 27-29 Dec YouTube videos (reviewer 9/10 each) in yt_queue.json, thumbs.json
   and episodes/*/yt.json; titles, videos, slots unchanged. Issue #11 closed (Gotra-v2 public). Log: teams/yugyogii/ROLE_LOG_yt-batch1-comments-2026-12-24.md.
