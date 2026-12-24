@@ -516,7 +516,7 @@ const scenes = [
   ({t, k}) => <g><At x={540} s={0.6}><Brahma5 five={0} folded={1} /></At><g transform="translate(300 900) scale(0.6)"><Cal top="नियम" num="11" /></g><g transform="translate(780 900) scale(0.5)"><PlateRice /></g></g>,
   ({t, k}) => <g><Aura cx={540} cy={1250} r={420} o={0.9} /><g transform={`translate(0 ${100 * (1 - k(0, 0.8))})`}><Trio s={0.75} /></g></g>,
   ({t, k}) => <g><Aura cx={540} cy={1250} r={420} o={0.9} /><Trio s={0.75} /><Lbl y={640} text="कोई नियम नहीं" c="#f5c542" o={k(0.4, 0.9)} /></g>,
-  ({t, k}) => <g><Trio s={0.6} /><At x={180} s={0.44}><Brahma5 five={0} folded={1} /></At></g>,
+  ({t, k}) => <g><g transform="translate(110 0)"><Trio s={0.6} /></g><At x={120} s={0.44}><Brahma5 five={0} folded={1} /></At></g>,
   ({t, k}) => <g><g transform="translate(540 1440) scale(0.9)"><Temple t={t} /></g><At x={540} y={1000} s={0.46}><Ekadashi flipped={k(0, 1.2)} /></At></g>,
   ({t, k}) => <g><At x={540} s={0.58}><Brahma5 five={0} folded={1} /></At><Aura cx={540} cy={1050} r={300} o={k(0.3, 1)} /></g>,
   ({t, k}) => <g><Trio s={0.6} /><g transform="translate(540 820)"><Plate s={1} /></g></g>,
