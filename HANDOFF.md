@@ -78,6 +78,9 @@ what is already scheduled keeps posting.
 Prompts are private; images are made by Sid.
 
 ## Last sessions
+- **24 Dec ~09:00 IST (Claude Duet thread, batch 1 comments):** verified the audit's claim (13 days of digests: 0 replies to our first comments;
+  viewers write chants or one word). New first comments for the six 27-29 Dec YouTube videos (reviewer 9/10 each) in yt_queue.json, thumbs.json
+  and episodes/*/yt.json; titles, videos, slots unchanged. Issue #11 closed (Gotra-v2 public). Log: teams/yugyogii/ROLE_LOG_yt-batch1-comments-2026-12-24.md.
 - **24 Dec ~08:25 IST (Claude Duet, fixes 5-10 thread):** Sid "Do it yourself" on the FB Page name/intro + IG bio. One-off `yugyogii-meta-profile.yml` (df7a491) ran once: Meta refused all three FB fields (about/website need `pages_manage_metadata`, which `META_PUBLISH_TOKEN_YUGYOGI` lacks; name has no API). IG bio has no API. Browser try: Instagram sign-in went in, then reCAPTCHA; not passed after 3 rounds, window closed. Nothing changed on the profiles. Waiting on Sid: his Chrome, another sign-in try, or he pastes. Do not add the scope without his yes.
 <!-- Newest first. One entry per session: date/time IST, who (Claude Duet or Claude Code), done, in flight, next, waiting on Sid. -->
 - **24 Dec 2026, ~07:30 IST (Claude Duet thread, YouTube agent skill):** Sid "Install this skill for all channels" (github.com/Jakeschincariol/youtube-agent-skill, MIT). All files read: stdlib Python only, no network, keys, installs or posting. Copied unchanged as `.claude/skills/yt-*` with licence; notes in `.claude/skills/README.md`; per-team use in the "YouTube agent skill" section of each team file. AMM: from the first new video after the pause. Mira: only once a YouTube mirror exists. YugYogii: not on the 20 recipe uploads; starts after the ~12 Jan read (Sid: "Start after 12 Jan"); hookscore.py/title.py never on Hindi (wrong scores). AMM repo CLAUDE.md not changed (out of this repo).
