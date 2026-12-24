@@ -84,7 +84,7 @@ Where an older line in this file differs for a new reel, this section wins. Ever
 2. **Hook: the story starts in second 1.** The first spoken line and the frame-0 text name a known figure and the surprising fact
    ("क्या आप जानते हैं कि हनुमान जी का एक पुत्र भी था?"), with no greeting, channel intro or context first. Stand-out hook kinds (a)-(c) stay.
 3. **One recipe for 20 YouTube uploads.** The recipe = fix 1 + fix 2 + fix 4, one look (the look the 27 Dec evening remake review keeps), one
-   title pattern (Hindi question or claim + English keyword tail + #shorts) and an 800-1,500 character description that retells the story.
+   title pattern (Hindi question or claim + English keyword tail; no #shorts, see growth fix 9) and an 800-1,500 character description that retells the story.
    - It starts with the first new reels after the queue ends: **slots from Sun 27 Dec**, so the 27 Dec remake review picks the look first
      and that test is read on clean data. 20 uploads at 2 a day run to about 5 Jan; the Reviewer reads them 7 days after the 20th (about 12 Jan).
    - While the 20 run, **no new test changes the YouTube reels**: not the debate-hook test proposed for 28-29 Dec (it waits until after the 20,
@@ -134,10 +134,15 @@ Live channel changes (names, bios, descriptions, a new test) still wait for Sid'
    name check. The Reviewer audits profiles from it. Highlights, pinned posts and YouTube links are not in any official
    API, so those stay unchecked unless Sid looks.
 9. **YouTube text (in force for new packs).** Every YouTube pack written from 21 Dec: title = Hindi question or claim + 🚩 +
-   English keyword tail + #shorts; description 800-1,500 characters that retells the story, with the source and AI lines;
+   English keyword tail; description 800-1,500 characters that retells the story, with the source and AI lines;
    **9-12 hashtags** (Hindi and English, the story's figures first). This finishes the recipe's own title and description line
    (growth fix 3), so it is not a new test: only 2 of the 20 recipe uploads are out. Already live or scheduled videos are
    not edited.
+   - **#shorts (24 Dec 2026):** the shipped packs (Rudra, Ketaki, Ram naam, Udupi and batch 1) carry no #shorts, and YouTube files a vertical
+     video under 3 min as a Short anyway, so the title pattern no longer asks for it. Batch 2 matches batch 1.
+   - **Story's name in English (Sid, 24 Dec 2026: "Batch 2 only"):** from YouTube recipe batch 2 (30 Dec slots on), the English keyword tail
+     names the story's main figure in Roman letters, the way people search ("Sampati Jatayu Story", "Shishupal Vadh, Mahabharata",
+     "Shanta, Ram's Sister"), title 100 characters at most. Batch 1 (27-29 Dec) and anything already uploaded keep their titles (freeze to ~12 Jan).
 10. **The Facebook bars are dropped as targets (in force).** 265 (19 Dec) was missed, and the Page was still at 139 on 21 Dec
     with 0-1 follows a day, so 390 and 500 are out of reach and Stars cannot open in January. At this pace it does not open in
     February either. The 26 Dec "tell Sid" rule is met: the 18 and 21 Dec huddle reports said so, and the 21 Dec fixes report says it again. Reports keep the Page follower count

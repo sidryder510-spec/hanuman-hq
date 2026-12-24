@@ -78,6 +78,9 @@ what is already scheduled keeps posting.
 Prompts are private; images are made by Sid.
 
 ## Last sessions
+- **24 Dec ~18:30 IST (Claude Duet, YouTube metadata check):** read-only check of all queued YugYogii YouTube videos with the yt-* skill
+  (role log teams/yugyogii/ROLE_LOG_yt-metadata-check-2026-12-24.md). Sid "Batch 2 only": from batch 2 (30 Dec on) the English title tail names
+  the story's figure (growth fix 9); #shorts dropped from the written title pattern to match what shipped. Batch 1 and uploaded titles unchanged.
 - **24 Dec ~13:20 IST (Claude Duet, fixes 5-10 thread):** Sid pasted the profile copy himself on his phone. Read back by the profile pull (run 51538916404): FB Page name `YugYogii`, new intro, website = YouTube link; IG bio new (no "60 सेकंड में"). IG name field `YugYogii | पौराणिक कथाएँ` kept on purpose. Fixes 5-10 fully closed. Still open elsewhere: 5 IG test reels 3-7 Jan 13:00 (read 14 Jan); re-cut only if the 2 Jan length decision picks 80-120 s.
 - **24 Dec ~09:30 IST (Claude Duet thread, video report):** Sid "Ok do as suggested" on the audit's report fix, rebuilt here (the other tool's
   commit never reached GitHub). `tools/yugyogii/video_report.py`: YT/IG/FB join by queue id (yt_done -> meta_queue done.ig/fb, "-v2" re-cut =
