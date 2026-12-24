@@ -78,6 +78,12 @@ what is already scheduled keeps posting.
 Prompts are private; images are made by Sid.
 
 ## Last sessions
+- **24 Dec ~22:30 IST (Claude Duet, YouTube queue thread):** recipe batch 2 built, 8 YouTube long cuts for 30 Dec-2 Jan (7:30 AM/PM IST):
+  Ganesh-Shani, Lakshman Rekha, Vidur, Govardhan, Kalawa, Jagannath, Puri Ekadashi, Hanuman Seena (2:00-2:25 each). Comps
+  tools/yugyogii/puppet/y{ganesh,lrekha,vidur,govardh,kalawa,jagann,puriek,yseena}.jsx; packs episodes/yt-*/yt.json (titles name the figure in
+  English per "Batch 2 only"; first comments in the 24 Dec style); ROLE_LOGs 9/10. Voices 8 Charon requests 24 Dec; all listen checks PASS.
+  Scene fixes re-rendered: Ganesh (2), Lakshman (1), Jagannath (2), Puri (1). NOT queued: waits on Sid's posting OK. On his yes:
+  `python3 tools/yugyogii/queue_long.py <ep> <slot_proposed> "<Sid words>"` per video, then push_records.py. Remaining 6 of the 20 (3-5 Jan) not written.
 - **24 Dec ~18:30 IST (Claude Duet, YouTube metadata check):** read-only check of all queued YugYogii YouTube videos with the yt-* skill
   (role log teams/yugyogii/ROLE_LOG_yt-metadata-check-2026-12-24.md). Sid "Batch 2 only": from batch 2 (30 Dec on) the English title tail names
   the story's figure (growth fix 9); #shorts dropped from the written title pattern to match what shipped. Batch 1 and uploaded titles unchanged.
