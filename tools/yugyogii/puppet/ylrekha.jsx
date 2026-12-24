@@ -500,7 +500,7 @@ const scenes = [
   ({t, k}) => <g><g transform="translate(860 1440)"><Hut s={0.8} /></g><At x={300} s={0.56}><Sita arm={0.8} /></At><g transform={`translate(${620 + 40 * Math.sin(t)} ${FLOOR})`}><Deer t={t} s={1} /></g></g>,
   ({t, k}) => <g><At x={330} s={0.58}><Lakshman arm={0.7} /></At><At x={760} s={0.58} flip><Ram /></At><Bub x={360} y={560} text="ये मारीच है!" tail={1} s={0.8} o={k(0.2, 0.7)} /></g>,
   ({t, k}) => <g><At x={360} s={0.58}><Sita arm={0.6} /></At><g transform={`translate(780 ${FLOOR})`}><Deer t={t} s={0.9} /></g><Aura cx={780} cy={1300} r={200} o={0.7} /></g>,
-  ({t, k}) => <g><At x={300} s={0.56}><Lakshman folded={1} /></At><At x={540 + 300 * k(1.2, 3)} s={0.58}><Ram arm={0.4} /></At><g transform="translate(860 1440)"><Hut s={0.7} /></g></g>,
+  ({t, k}) => <g><g transform="translate(190 1440)"><Hut s={0.7} /></g><At x={420} s={0.56}><Lakshman folded={1} /></At><At x={680 + 420 * k(1.2, 3)} s={0.58}><Ram arm={0.4} /></At></g>,
   ({t, k}) => <g><g transform={`translate(${620 + 120 * k(0, 2)} ${FLOOR})`}><Deer t={t} s={1.1} /></g><At x={240 + 160 * k(0, 2)} s={0.56}><Ram arm={0.4} /></At></g>,
   ({t, k}) => <g><Peak x={540} y={FLOOR} s={1} c="#3a3448" /><Bub x={540} y={720} text="हा सीते! हा लक्ष्मण!" spiky s={0.8} o={k(0, 0.5)} /></g>,
   ({t, k}) => <g><g transform="translate(860 1440)"><Hut s={0.8} /></g><At x={340} s={0.58}><Sita arm={0.8} /></At><At x={640} s={0.56} flip><Lakshman /></At><Bub x={360} y={560} text="जाओ!" spiky tail={1} s={0.8} o={k(0.2, 0.6)} /></g>,
