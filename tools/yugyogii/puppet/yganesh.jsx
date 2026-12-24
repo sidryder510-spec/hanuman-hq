@@ -517,7 +517,7 @@ const scenes = [
   // 9 wife's curse
   ({t, k}) => <g><At x={540} s={0.62}><Shani t={t} down={1} folded={1} staff={0} /></At><Bub x={560} y={560} text="श्राप" s={0.85} o={k(0.3, 0.8)} /></g>,
   // 10 meditation, she came
-  ({t, k}) => <g><At x={330} s={0.58}><Shani t={t} folded={1} staff={0} down={1} /></At><Aura cx={330} cy={1050} r={240} o={0.6} /><At x={240 + 520 * (1 - k(0, 1.4))} s={0.56} flip><Lady arm={0.6} /></At></g>,
+  ({t, k}) => <g><At x={330} s={0.58}><Shani t={t} folded={1} staff={0} down={1} /></At><Aura cx={330} cy={1050} r={240} o={0.6} /><At x={700 + 260 * (1 - k(0, 1.4))} s={0.56} flip><Lady arm={0.6} /></At></g>,
   // 11 the curse
   ({t, k}) => <g><At x={330} s={0.58}><Shani t={t} staff={0} /></At><At x={760} s={0.56} flip><Lady arm={0.9} /></At><Bub x={720} y={560} text="श्राप!" spiky s={0.8} o={k(0.3, 0.8)} /></g>,
   // 12 no direct look
@@ -535,7 +535,7 @@ const scenes = [
   // 18 Shani grieves
   ({t, k}) => <g><At x={540} s={0.62}><Shani t={t} down={1} folded={1} staff={0} /></At><Tears x={560} y={870} t={t} o={k(0.4, 1)} /><Bub x={560} y={560} text="ये क्या हो गया?" s={0.75} o={k(0.8, 1.3)} /></g>,
   // 19 Vishnu on Garuda to the river
-  ({t, k}) => <g><River t={t} y={1340} /><g transform={`translate(${-200 + 900 * k(0, 2.4)} ${700})`}><Garuda t={t} s={0.9} /><g transform="translate(20 -140) scale(0.5)"><Vishnu t={t} chakra={0} /></g></g></g>,
+  ({t, k}) => <g><River t={t} y={1340} /><g transform={`translate(${-200 + 900 * k(0, 2.4)} ${700})`}><Garuda t={t} s={0.9} /><g transform="translate(10 -30) scale(0.42)"><Vishnu t={t} chakra={0} /></g></g></g>,
   // 20 elephant sleeping, head north
   ({t, k}) => <g><River t={t} y={1360} o={0.8} /><g transform="translate(560 1420) rotate(-6)"><Elephant s={1.1} /></g><Tag y={700} text="उत्तर की ओर" bg="#3a2a6a" o={k(0.6, 1.1)} /></g>,
   // 21 head joined
