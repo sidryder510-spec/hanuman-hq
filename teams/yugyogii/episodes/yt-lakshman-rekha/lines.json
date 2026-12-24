@@ -1,0 +1,146 @@
+{
+ "id": "yt-lakshman-rekha",
+ "title": "वाल्मीकि रामायण में लक्ष्मण रेखा क्यों नहीं? 🚩 Lakshman Rekha, Ramayana",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 175.0,
+ "length_arm": "YouTube recipe upload (growth fix 1 + 3): 120-170 s long cut, same story as the FB/IG reel evening-lakshman-rekha",
+ "slot_proposed": "2026-12-30T19:30:00+05:30",
+ "platforms": "YouTube only (recipe upload 8 of 20, batch 2)",
+ "comp": "ylrekha",
+ "proof_1m": "'Sita Haran: What Does Valmiki Actually Say?' 5,959,545 views, 75 s (research/2026-12-05-visual-10x.md); 6.5M in research/2026-12-10-small-channel-outliers.md",
+ "idea_kind": "(b) hidden fact about a scene everyone knows (Lakshman Rekha)",
+ "sources": "Valmiki Ramayana, Aranya Kanda sargas 44-45: Maricha cries 'हा सीते, हा लक्ष्मण' in Rama's voice; Sita urges Lakshmana to go; he refuses, saying no one can defeat Rama; she speaks harsh words; he leaves her in the care of the forest deities; no line is drawn. Ramcharitmanas, Lanka Kanda (doha 35, chaupai): Mandodari taunts Ravana, 'रामानुज लघु रेख खचाई। सोउ नहिं नाघेहु असि मनुसाई॥'. The reel claims only these two facts, not where the line first appears. Lesson line is the channel's own. Long cut adds: the golden deer with silver spots and Lakshmana's warning that it is Maricha (Aranya 42-43); Rama leaving Sita in Lakshmana's care (43); Ravana in an ascetic's guise (46). Ramcharitmanas Aranya Kanda doha 28 ('बन दिसि देव सौंपि सब काहू'): Lakshmana entrusts Sita to the forest deities there too. Claims only these, not where the line first appears.",
+ "label": "",
+ "cover_text": [
+  "लक्ष्मण रेखा?",
+  "वाल्मीकि क्या कहते हैं"
+ ],
+ "options": [
+  "टीवी रामायण",
+  "घर के बड़े",
+  "रामचरितमानस"
+ ],
+ "first_comment_question": "आपने ये रेखा कहाँ सुनी? 1 टीवी रामायण 2 घर के बड़े 3 रामचरितमानस। नंबर लिखिए 🚩",
+ "recipe": "YouTube recipe (fixes 1-4 + 21 Dec additions): fact in line 1 and on screen at frame 0, mid-story share ask at the high point (see share line), one-line lesson joined to the share ask over the final picture, comment question; about 10 s after the last story beat.",
+ "status": "SCRIPT (Writer). Waits for the Reviewer, then one Charon request.",
+ "est_words": 355,
+ "lines": [
+  {
+   "src": "-",
+   "text": "वाल्मीकि रामायण में, लक्ष्मण रेखा है ही नहीं।"
+  },
+  {
+   "src": "-",
+   "text": "तो फिर ये रेखा, आई कहाँ से?"
+  },
+  {
+   "src": "-",
+   "text": "वाल्मीकि रामायण का अरण्य कांड, सर्ग पैंतालीस, यही बताता है।"
+  },
+  {
+   "src": "-",
+   "text": "पंचवटी में, सीता जी ने एक सोने का हिरण देखा, चाँदी जैसे धब्बों वाला।"
+  },
+  {
+   "src": "-",
+   "text": "लक्ष्मण बोले, भैया, ये मायावी मारीच है। ऐसा हिरण कहीं नहीं होता।"
+  },
+  {
+   "src": "-",
+   "text": "पर सीता जी का मन, उस हिरण पर आ गया।"
+  },
+  {
+   "src": "-",
+   "text": "श्रीराम ने लक्ष्मण से कहा, सीता की रक्षा करना, और धनुष लेकर निकल पड़े।"
+  },
+  {
+   "src": "-",
+   "text": "हिरण उन्हें दूर, और दूर ले गया। आखिर श्रीराम का बाण लगा।"
+  },
+  {
+   "src": "-",
+   "text": "मरते मरते मारीच, राम की आवाज़ में चिल्लाया, हा सीते, हा लक्ष्मण!"
+  },
+  {
+   "src": "-",
+   "text": "सीता जी घबरा गईं। बोलीं, लक्ष्मण, जाओ, भैया संकट में हैं।"
+  },
+  {
+   "src": "-",
+   "text": "लक्ष्मण बोले, देव हो या दानव, कोई राम को नहीं हरा सकता। ये राक्षस की माया है।"
+  },
+  {
+   "src": "-",
+   "text": "पर सीता जी डर में, उन पर कठोर आरोप लगाने लगीं।"
+  },
+  {
+   "src": "-",
+   "text": "उनके शब्द इतने कठोर थे, कि लक्ष्मण काँप उठे।"
+  },
+  {
+   "src": "-",
+   "text": "लक्ष्मण का मन टूट गया। हाथ जोड़कर बोले, आपकी ये बात, मैं सह नहीं सकता।"
+  },
+  {
+   "src": "-",
+   "text": "लक्ष्मण बोले, मुझे अपशकुन दिख रहे हैं। पता नहीं, लौटकर आपको देख पाऊँगा या नहीं।"
+  },
+  {
+   "src": "-",
+   "text": "ये कथा उसे भेजिए, जिसने किसी अपने के कड़वे बोल सहे हैं।"
+  },
+  {
+   "src": "-",
+   "text": "जाते जाते लक्ष्मण ने, वन के देवताओं से कहा, आप सीता जी की रक्षा करना।"
+  },
+  {
+   "src": "-",
+   "text": "बस इतना। वाल्मीकि जी यहाँ, कोई रेखा नहीं लिखते।"
+  },
+  {
+   "src": "-",
+   "text": "फिर रावण, एक साधु के वेश में आया, और सीता जी का हरण हुआ।"
+  },
+  {
+   "src": "-",
+   "text": "जटायु ने रोकना चाहा, पर रावण, सीता जी को आकाश मार्ग से ले उड़ा।"
+  },
+  {
+   "src": "-",
+   "text": "तो रेखा कहाँ है? तुलसीदास जी के रामचरितमानस में।"
+  },
+  {
+   "src": "-",
+   "text": "पर वहाँ भी अरण्य कांड में, लक्ष्मण, वन देवताओं को ही रक्षा सौंपते हैं।"
+  },
+  {
+   "src": "-",
+   "text": "रेखा की बात आती है, लंका कांड में, मंदोदरी के ताने में।"
+  },
+  {
+   "src": "-",
+   "text": "वो रावण से कहती हैं, तुम राम के छोटे भाई की खींची, एक छोटी सी रेखा भी, नहीं लाँघ सके।"
+  },
+  {
+   "src": "-",
+   "text": "यानी मानस में, ये रेखा मंदोदरी के मुँह से याद की जाती है।"
+  },
+  {
+   "src": "-",
+   "text": "दोनों ग्रंथ, अपनी जगह पूज्य हैं। बस कहने का ढंग अलग है।"
+  },
+  {
+   "src": "-",
+   "text": "कथा एक, कहने वाले अनेक। ये बात हर राम भक्त को भेजिए।"
+  },
+  {
+   "src": "-",
+   "text": "आपने ये रेखा कहाँ सुनी? 1 टीवी रामायण, 2 घर के बड़े, या 3 रामचरितमानस? कमेंट कीजिए, और YugYogii को सब्सक्राइब कीजिए।"
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "id": "yt-hanuman-seena",
+ "title": "हनुमान जी ने सीना क्यों चीरा? 🚩 Hanuman Chest Ram Sita Story",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 175.0,
+ "length_arm": "YouTube recipe upload (growth fix 1 + 3): 120-170 s long cut, same story as the FB/IG reel evening-hanuman-seena",
+ "slot_proposed": "2027-01-02T19:30:00+05:30",
+ "platforms": "YouTube only (recipe upload 14 of 20, batch 2)",
+ "comp": "yseena",
+ "proof_1m": "'Hanuman opening his chest' reel 1.0M plays, 86 s (research/2026-12-12-niche-50-accounts.md, Hanuman row)",
+ "idea_kind": "(b) famous image, its source (Hanuman's chest)",
+ "sources": "Valmiki Ramayana, Yuddha Kanda sarga 128 (Gita Press, after the coronation): Sita gives Hanuman a pearl necklace. Breaking the pearls to look for Rama and opening his chest to show Rama and Sita is a later devotional tradition (लोक कथा), said on line 3. Lesson line is the channel's own. Long cut adds: Valmiki Yuddha Kanda 128: at the coronation Rama gives gifts; Sita takes off a pearl necklace, looks at Rama, and Rama tells her to give it to the one she is most pleased with; she gives it to Hanuman. Breaking the pearls, the taunt, opening the chest and Rama embracing him are the later devotional tradition (लोक कथा), said on line 3.",
+ "label": "",
+ "cover_text": [
+  "सीने में कौन?",
+  "मोतियों की माला"
+ ],
+ "options": [
+  "हाँ",
+  "नहीं",
+  "आज पता चला"
+ ],
+ "first_comment_question": "आप ये कथा जानते थे? 1 हाँ 2 नहीं 3 आज पता चला। नंबर लिखिए 🚩",
+ "recipe": "YouTube recipe (fixes 1-4 + 21 Dec additions): fact in line 1 and on screen at frame 0, mid-story share ask at the high point (see share line), one-line lesson joined to the share ask over the final picture, comment question; about 10 s after the last story beat.",
+ "status": "SCRIPT (Writer). Waits for the Reviewer, then one Charon request.",
+ "est_words": 323,
+ "lines": [
+  {
+   "src": "-",
+   "text": "हनुमान जी ने भरी सभा में, अपना सीना चीर दिया था।"
+  },
+  {
+   "src": "-",
+   "text": "और इसकी शुरुआत, एक मोतियों की माला से हुई।"
+  },
+  {
+   "src": "-",
+   "text": "माला की बात वाल्मीकि रामायण में है। सीना चीरना, बाद की भक्ति परंपरा की कथा है।"
+  },
+  {
+   "src": "-",
+   "text": "लंका विजय के बाद, अयोध्या में, श्रीराम का राज्याभिषेक हुआ।"
+  },
+  {
+   "src": "-",
+   "text": "सारी सभा सजी थी। राजा, ऋषि, वानर, सब उपस्थित थे।"
+  },
+  {
+   "src": "-",
+   "text": "श्रीराम ने, सबको प्रेम से भेंट दी।"
+  },
+  {
+   "src": "-",
+   "text": "सुग्रीव को, विभीषण को, अंगद को, सबको।"
+  },
+  {
+   "src": "-",
+   "text": "फिर सीता जी ने, अपने गले से, मोतियों की एक सुंदर माला उतारी।"
+  },
+  {
+   "src": "-",
+   "text": "उन्होंने श्रीराम की ओर देखा। श्रीराम बोले, जिससे तुम सबसे प्रसन्न हो, उसे दे दो।"
+  },
+  {
+   "src": "-",
+   "text": "सीता जी ने वो माला, हनुमान जी को दे दी।"
+  },
+  {
+   "src": "-",
+   "text": "हनुमान जी ने माला ली, और एक तरफ जाकर बैठ गए।"
+  },
+  {
+   "src": "-",
+   "text": "फिर एक एक मोती तोड़कर, दाँत से परखने लगे।"
+  },
+  {
+   "src": "-",
+   "text": "सभा हँस पड़ी। किसी ने कहा, वानर को मोतियों की क्या कदर?"
+  },
+  {
+   "src": "-",
+   "text": "कुछ लोग बोले, इतनी कीमती माला, और ये उसे तोड़ रहे हैं।"
+  },
+  {
+   "src": "-",
+   "text": "ये कथा उसे भेजिए, जिसके दिल में राम बसते हैं।"
+  },
+  {
+   "src": "-",
+   "text": "हनुमान जी बोले, मैं देख रहा हूँ, इनमें मेरे राम हैं या नहीं।"
+  },
+  {
+   "src": "-",
+   "text": "जिसमें राम नहीं, वो मोती हो या हीरा, मेरे किस काम का?"
+  },
+  {
+   "src": "-",
+   "text": "मेरे लिए तो, हर चीज़ की कीमत, बस राम नाम है।"
+  },
+  {
+   "src": "-",
+   "text": "सभा में सन्नाटा छा गया।"
+  },
+  {
+   "src": "-",
+   "text": "तब किसी ने ताना मारा, तो क्या तुम्हारे शरीर में राम हैं?"
+  },
+  {
+   "src": "-",
+   "text": "हनुमान जी कुछ नहीं बोले।"
+  },
+  {
+   "src": "-",
+   "text": "उन्होंने अपने नाखूनों से, अपना सीना चीर दिया।"
+  },
+  {
+   "src": "-",
+   "text": "और सबने देखा, उनके हृदय में, श्रीराम और सीता जी विराजमान थे।"
+  },
+  {
+   "src": "-",
+   "text": "सबकी आँखें भर आईं। ऐसी भक्ति, किसी ने पहले नहीं देखी थी।"
+  },
+  {
+   "src": "-",
+   "text": "सारी सभा, सिर झुकाकर खड़ी रह गई।"
+  },
+  {
+   "src": "-",
+   "text": "सीता जी की आँखों में भी, आँसू थे।"
+  },
+  {
+   "src": "-",
+   "text": "श्रीराम उठे, और हनुमान जी को, गले से लगा लिया।"
+  },
+  {
+   "src": "-",
+   "text": "उनका घाव भर गया, और सभा, जय श्री राम से गूँज उठी।"
+  },
+  {
+   "src": "-",
+   "text": "जहाँ राम हैं, वही असली मोती है। ये कथा हर भक्त को भेजिए।"
+  },
+  {
+   "src": "-",
+   "text": "आप ये कथा जानते थे? 1 हाँ, 2 नहीं, या 3 आज पता चला? कमेंट कीजिए, और YugYogii को सब्सक्राइब कीजिए।"
+  }
+ ]
+}

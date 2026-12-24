@@ -1,0 +1,153 @@
+{
+ "id": "yt-jagannath",
+ "title": "जगन्नाथ जी की मूर्ति अधूरी क्यों है? 🚩 Jagannath Puri Story",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 175.0,
+ "length_arm": "YouTube recipe upload (growth fix 1 + 3): 120-170 s long cut, same story as the FB/IG reel evening-jagannath",
+ "slot_proposed": "2027-01-01T19:30:00+05:30",
+ "platforms": "YouTube only (recipe upload 12 of 20, batch 2)",
+ "comp": "yjagann",
+ "proof_1m": "Jagannath reels: 32M, 22M (Jagannath stories, 130 s) (research/2026-12-12-niche-50-accounts.md, temple secret row)",
+ "idea_kind": "(a) temple secret everyone has seen (Jagannath's form)",
+ "sources": "Skanda Purana, Vaishnava Khanda, Purushottama-kshetra Mahatmya: King Indradyumna and the making of the wooden images of Jagannath, Balabhadra and Subhadra from the sacred log. The old carpenter (Vishwakarma or Vishnu in disguise), the 21-day closed door, the queen Gundicha opening it early and the images left without full hands and feet is the popular temple belief (मान्यता), said on line 3. Lesson line is the channel's own. Long cut adds: Indradyumna, king of Malava (Avanti), devotee of Vishnu; the dream of the sacred log on the shore; the log reaching the shore (Skanda Purana, Purushottama-kshetra Mahatmya). The craftsman, the 21-day door, Queen Gundicha opening it, the voice from the sky and Vishwakarma are the temple belief (मान्यता), said on lines 3 and 22.",
+ "label": "",
+ "cover_text": [
+  "मूर्ति अधूरी क्यों?",
+  "पुरी का रहस्य"
+ ],
+ "options": [
+  "हाँ",
+  "अभी नहीं"
+ ],
+ "first_comment_question": "आप पुरी जा चुके हैं? 1 हाँ 2 अभी नहीं। नंबर लिखिए 🚩",
+ "recipe": "YouTube recipe (fixes 1-4 + 21 Dec additions): fact in line 1 and on screen at frame 0, mid-story share ask at the high point (see share line), one-line lesson joined to the share ask over the final picture, comment question; about 10 s after the last story beat.",
+ "status": "SCRIPT (Writer). Waits for the Reviewer, then one Charon request.",
+ "est_words": 338,
+ "lines": [
+  {
+   "src": "-",
+   "text": "जगन्नाथ जी के न हाथ पूरे हैं, न पैर।"
+  },
+  {
+   "src": "-",
+   "text": "तो दुनिया के इतने बड़े मंदिर में, मूर्ति अधूरी क्यों?"
+  },
+  {
+   "src": "-",
+   "text": "मूर्ति की कथा स्कंद पुराण में है। बंद दरवाज़े वाली बात, मंदिर की मान्यता है।"
+  },
+  {
+   "src": "-",
+   "text": "मालव देश के राजा इंद्रद्युम्न, भगवान विष्णु के बड़े भक्त थे।"
+  },
+  {
+   "src": "-",
+   "text": "उनका मन था, भगवान का ऐसा मंदिर बने, जैसा कहीं न हो।"
+  },
+  {
+   "src": "-",
+   "text": "वे दिन रात, बस यही प्रार्थना करते थे।"
+  },
+  {
+   "src": "-",
+   "text": "एक रात सपना आया, समुद्र तट पर, बहकर एक पवित्र लकड़ी आएगी। उसी से मेरा रूप बनाना।"
+  },
+  {
+   "src": "-",
+   "text": "सुबह राजा तट पर पहुँचे। सच में, एक विशाल लकड़ी, लहरों पर बहती आई।"
+  },
+  {
+   "src": "-",
+   "text": "पर कोई कारीगर, उसे छू भी न सका। औज़ार टूट जाते।"
+  },
+  {
+   "src": "-",
+   "text": "राजा उदास हो गए। भगवान ने सपना दिया, पर रूप कौन बनाएगा?"
+  },
+  {
+   "src": "-",
+   "text": "तब एक बूढ़ा कारीगर आया। बोला, मूर्ति मैं बनाऊँगा।"
+  },
+  {
+   "src": "-",
+   "text": "पर एक शर्त है। इक्कीस दिन, दरवाज़ा बंद रहेगा। कोई नहीं खोलेगा।"
+  },
+  {
+   "src": "-",
+   "text": "राजा मान गए। कारीगर भीतर गया, और दरवाज़ा बंद हो गया।"
+  },
+  {
+   "src": "-",
+   "text": "दिन बीतते गए। भीतर से, छेनी और हथौड़ी की आवाज़ आती रही।"
+  },
+  {
+   "src": "-",
+   "text": "राजा, रानी, और सारी प्रजा, बाहर प्रतीक्षा करती रही।"
+  },
+  {
+   "src": "-",
+   "text": "ये कथा उसे भेजिए, जो जगन्नाथ जी का भक्त है।"
+  },
+  {
+   "src": "-",
+   "text": "फिर एक दिन, आवाज़ आनी बंद हो गई।"
+  },
+  {
+   "src": "-",
+   "text": "रानी गुंडिचा घबरा गईं। कहीं बूढ़ा कारीगर, भूखा प्यासा मर तो नहीं गया?"
+  },
+  {
+   "src": "-",
+   "text": "राजा ने रोका, शर्त है। पर रानी नहीं मानीं, और दरवाज़ा खुलवा दिया।"
+  },
+  {
+   "src": "-",
+   "text": "भीतर, कारीगर गायब था।"
+  },
+  {
+   "src": "-",
+   "text": "और वहाँ तीन मूर्तियाँ थीं। जगन्नाथ जी, बलभद्र जी, और सुभद्रा जी।"
+  },
+  {
+   "src": "-",
+   "text": "बड़ी बड़ी गोल आँखें, पर न पूरे हाथ, न पैर।"
+  },
+  {
+   "src": "-",
+   "text": "रानी के आँसू नहीं रुक रहे थे।"
+  },
+  {
+   "src": "-",
+   "text": "राजा रो पड़े। मुझसे भूल हो गई, भगवान अधूरे रह गए।"
+  },
+  {
+   "src": "-",
+   "text": "तभी आकाशवाणी हुई, दुखी मत हो राजन। मैं इसी रूप में रहूँगा।"
+  },
+  {
+   "src": "-",
+   "text": "मान्यता है, वो बूढ़ा कारीगर, स्वयं विश्वकर्मा थे।"
+  },
+  {
+   "src": "-",
+   "text": "और आज भी पुरी में, भगवान उसी रूप में, भक्तों को दर्शन देते हैं।"
+  },
+  {
+   "src": "-",
+   "text": "और रथ यात्रा में, यही रूप, लाखों भक्तों के बीच, बाहर निकलता है।"
+  },
+  {
+   "src": "-",
+   "text": "भगवान अधूरे रूप में भी, पूरे हैं। ये कथा हर भक्त को भेजिए।"
+  },
+  {
+   "src": "-",
+   "text": "आप पुरी जा चुके हैं? 1 हाँ, या 2 अभी नहीं? कमेंट कीजिए, और YugYogii को सब्सक्राइब कीजिए।"
+  }
+ ]
+}

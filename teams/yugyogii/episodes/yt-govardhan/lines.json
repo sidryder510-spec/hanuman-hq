@@ -1,0 +1,153 @@
+{
+ "id": "yt-govardhan",
+ "title": "गोवर्धन पर्वत पहले हनुमान जी के पास था? 🚩 Govardhan Hanuman Story",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 175.0,
+ "length_arm": "YouTube recipe upload (growth fix 1 + 3): 120-170 s long cut, same story as the FB/IG reel evening-govardhan",
+ "slot_proposed": "2026-12-31T19:30:00+05:30",
+ "platforms": "YouTube only (recipe upload 10 of 20, batch 2)",
+ "comp": "ygovardh",
+ "proof_1m": "'Hanuman's body turns to stone while lifting Govardhan' 1.8M plays, 158 s (research/2026-12-12-niche-50-accounts.md, Hanuman row); kind match: Hanuman and Govardhan",
+ "idea_kind": "(b) hidden link between two figures everyone knows (Hanuman, Krishna)",
+ "sources": "Folk story of Braj (लोक कथा): Hanuman carries a mountain for the Setu, puts it down in Braj when the Setu is finished, and Rama promises to lift it in his next birth; said on line 3. Krishna lifting Govardhan for seven days against Indra's rain: Bhagavata Purana 10.25. Lesson line is the channel's own. Long cut adds: the vanaras bringing rocks and hills for the Setu (Valmiki Yuddha Kanda 22); Krishna turns Braj from Indra's worship to Govardhan's (Bhagavata 10.24); Indra's rain, the hill held up on one hand for seven days, Indra's surrender (Bhagavata 10.25-27). The Hanuman part is the Braj folk story (लोक कथा), said on line 3.",
+ "label": "",
+ "cover_text": [
+  "गोवर्धन किसका?",
+  "हनुमान जी से कृष्ण तक"
+ ],
+ "options": [
+  "हाँ",
+  "अभी नहीं"
+ ],
+ "first_comment_question": "आप गोवर्धन परिक्रमा कर चुके हैं? 1 हाँ 2 अभी नहीं। नंबर लिखिए 🚩",
+ "recipe": "YouTube recipe (fixes 1-4 + 21 Dec additions): fact in line 1 and on screen at frame 0, mid-story share ask at the high point (see share line), one-line lesson joined to the share ask over the final picture, comment question; about 10 s after the last story beat.",
+ "status": "SCRIPT (Writer). Waits for the Reviewer, then one Charon request.",
+ "est_words": 362,
+ "lines": [
+  {
+   "src": "-",
+   "text": "गोवर्धन पर्वत, पहले हनुमान जी के हाथों में था।"
+  },
+  {
+   "src": "-",
+   "text": "फिर कृष्ण ने उसे, उँगली पर क्यों उठाया?"
+  },
+  {
+   "src": "-",
+   "text": "हनुमान जी वाली बात ब्रज की लोक कथा है। इंद्र की बारिश की कथा भागवत पुराण में है।"
+  },
+  {
+   "src": "-",
+   "text": "लंका जाने के लिए, समुद्र पर राम सेतु बन रहा था।"
+  },
+  {
+   "src": "-",
+   "text": "वानर सेना, बड़े बड़े पत्थर और पहाड़ ला रही थी।"
+  },
+  {
+   "src": "-",
+   "text": "हनुमान जी, हिमालय से एक विशाल पर्वत उठा लाए।"
+  },
+  {
+   "src": "-",
+   "text": "उनके हाथ में पूरा पर्वत, जैसे कोई फूल हो।"
+  },
+  {
+   "src": "-",
+   "text": "वे ब्रज के ऊपर ही थे, कि खबर आई, सेतु पूरा हो गया। अब और पत्थर नहीं चाहिए।"
+  },
+  {
+   "src": "-",
+   "text": "हनुमान जी ने पर्वत, वहीं ब्रज में, धीरे से नीचे रख दिया।"
+  },
+  {
+   "src": "-",
+   "text": "पर्वत रो पड़ा। बोला, पवनपुत्र, मुझे प्रभु के काम आना था।"
+  },
+  {
+   "src": "-",
+   "text": "न मैं सेतु बना, न प्रभु के चरण मुझ पर पड़े। मैं यहीं छूट गया।"
+  },
+  {
+   "src": "-",
+   "text": "ये कथा उसे भेजिए, जिसे लगता है, उसकी मेहनत बेकार गई।"
+  },
+  {
+   "src": "-",
+   "text": "हनुमान जी का मन भर आया। उन्होंने ये बात, श्रीराम को बताई।"
+  },
+  {
+   "src": "-",
+   "text": "श्रीराम मुस्कुराए। बोले, उससे कहना, उसका इंतज़ार व्यर्थ नहीं जाएगा।"
+  },
+  {
+   "src": "-",
+   "text": "अगले अवतार में, मैं स्वयं, उसे अपने हाथ पर उठाऊँगा।"
+  },
+  {
+   "src": "-",
+   "text": "हनुमान जी ने ये संदेश, पर्वत तक पहुँचाया। और पर्वत, वहीं ब्रज में, प्रतीक्षा करने लगा।"
+  },
+  {
+   "src": "-",
+   "text": "युग बीत गए। त्रेता गया, और द्वापर आया।"
+  },
+  {
+   "src": "-",
+   "text": "ब्रज में हर साल, इंद्र की पूजा होती थी।"
+  },
+  {
+   "src": "-",
+   "text": "बालक कृष्ण बोले, हमारी गायें, हमारा चारा, सब गोवर्धन देता है। पूजा उसकी करो।"
+  },
+  {
+   "src": "-",
+   "text": "ब्रजवासियों ने गोवर्धन की पूजा की, और इंद्र क्रोध से भर गए।"
+  },
+  {
+   "src": "-",
+   "text": "उन्होंने ब्रज पर, मूसलधार बारिश बरसा दी।"
+  },
+  {
+   "src": "-",
+   "text": "गायें काँपने लगीं, गाँव डूबने लगे। सब कृष्ण के पास दौड़े।"
+  },
+  {
+   "src": "-",
+   "text": "तब कृष्ण ने, उसी गोवर्धन को, खेल खेल में, एक हाथ की उँगली पर उठा लिया।"
+  },
+  {
+   "src": "-",
+   "text": "सात दिन, सात रात, पूरा ब्रज, उसकी छाया में सुरक्षित रहा।"
+  },
+  {
+   "src": "-",
+   "text": "ग्वाल बाल भी, अपनी अपनी लाठियाँ लगाकर, पर्वत को सहारा देने लगे।"
+  },
+  {
+   "src": "-",
+   "text": "आखिर इंद्र ने हार मानी, और कृष्ण के चरणों में झुक गए।"
+  },
+  {
+   "src": "-",
+   "text": "तभी से ब्रज में, गोवर्धन पूजा होती है, और भक्त उसकी परिक्रमा करते हैं।"
+  },
+  {
+   "src": "-",
+   "text": "और जो पर्वत कभी छूट गया था, वो प्रभु के हाथ पर था।"
+  },
+  {
+   "src": "-",
+   "text": "प्रभु का वचन, युग बदलकर भी पूरा होता है। ये कथा हर भक्त को भेजिए।"
+  },
+  {
+   "src": "-",
+   "text": "आप गोवर्धन परिक्रमा कर चुके हैं? 1 हाँ, या 2 अभी नहीं? कमेंट कीजिए, और YugYogii को सब्सक्राइब कीजिए।"
+  }
+ ]
+}

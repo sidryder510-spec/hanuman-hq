@@ -1,0 +1,155 @@
+{
+ "id": "yt-vidur",
+ "title": "श्रीकृष्ण ने केले के छिलके क्यों खाए? 🚩 Vidur Krishna Story, Mahabharata",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 175.0,
+ "length_arm": "YouTube recipe upload (growth fix 1 + 3): 120-170 s long cut, same story as the FB/IG reel morning-vidur",
+ "slot_proposed": "2026-12-31T07:30:00+05:30",
+ "platforms": "YouTube only (recipe upload 9 of 20, batch 2)",
+ "comp": "yvidur",
+ "proof_1m": "'Does God eat prasad?' 1.9M (Granthvani, research/2026-12-12-niche-50-accounts.md, viewer's own life row); same question (does God eat bhog), our own story",
+ "idea_kind": "(c) viewer's own life (bhog) + a figure everyone knows (Krishna)",
+ "sources": "Mahabharata, Udyoga Parva ch. 91 (BORI / Ganguli): as peace envoy Krishna declines Duryodhana's feast, saying food is eaten either out of love or in distress, and he goes to Vidura's house and eats there. The banana-peel moment with Vidura's wife is a folk story (लोक कथा), said on line 3. Lesson line is the channel's own. Long cut adds: Krishna goes as peace envoy before the war (Udyoga Parva 83-91); Duryodhana's plan to win Krishna over (Udyoga 85-89); Krishna asks five villages for the Pandavas is the widely told form of the peace offer. The peel moment with Vidura's wife and Vidura's return are the folk story (लोक कथा), said on line 3.",
+ "label": "",
+ "cover_text": [
+  "छिलके क्यों खाए?",
+  "विदुर के घर"
+ ],
+ "options": [
+  "मिठाई",
+  "फल",
+  "तुलसी",
+  "जो घर में बने"
+ ],
+ "first_comment_question": "आप भगवान को क्या भोग लगाते हैं? 1 मिठाई 2 फल 3 तुलसी 4 जो घर में बने। नंबर लिखिए 🚩",
+ "recipe": "YouTube recipe (fixes 1-4 + 21 Dec additions): fact in line 1 and on screen at frame 0, mid-story share ask at the high point (see share line), one-line lesson joined to the share ask over the final picture, comment question; about 10 s after the last story beat.",
+ "status": "SCRIPT (Writer). Waits for the Reviewer, then one Charon request.",
+ "est_words": 350,
+ "lines": [
+  {
+   "src": "-",
+   "text": "श्रीकृष्ण ने केले फेंक दिए, और छिलके खा लिए।"
+  },
+  {
+   "src": "-",
+   "text": "और उससे पहले, दुर्योधन के छप्पन भोग ठुकरा दिए। क्यों?"
+  },
+  {
+   "src": "-",
+   "text": "विदुर जी के घर भोजन, महाभारत के उद्योग पर्व में है। छिलकों वाली बात लोक कथा है।"
+  },
+  {
+   "src": "-",
+   "text": "युद्ध से पहले, कृष्ण शांति दूत बनकर, हस्तिनापुर पहुँचे।"
+  },
+  {
+   "src": "-",
+   "text": "पांडवों के लिए, बस पाँच गाँव माँगने।"
+  },
+  {
+   "src": "-",
+   "text": "दुर्योधन ने सोचा, कृष्ण को खुश कर लूँ, तो पांडव अकेले पड़ जाएँगे।"
+  },
+  {
+   "src": "-",
+   "text": "उसने महल में, सोने की थालियों में, छप्पन भोग सजाए।"
+  },
+  {
+   "src": "-",
+   "text": "हर पकवान, हर मिठाई, जो सोचो, वो सब।"
+  },
+  {
+   "src": "-",
+   "text": "कृष्ण बोले, भोजन दो ही कारण से होता है। या तो प्रेम से, या संकट में।"
+  },
+  {
+   "src": "-",
+   "text": "तुम्हारे मन में प्रेम नहीं, और मुझ पर कोई संकट नहीं।"
+  },
+  {
+   "src": "-",
+   "text": "और वे महल छोड़कर, सीधे विदुर जी की कुटिया में चले गए।"
+  },
+  {
+   "src": "-",
+   "text": "वही विदुर, जो सदा धर्म की बात कहते थे, और दुर्योधन को नहीं भाते थे।"
+  },
+  {
+   "src": "-",
+   "text": "विदुर जी घर पर नहीं थे। उनकी पत्नी अकेली थीं।"
+  },
+  {
+   "src": "-",
+   "text": "द्वार पर कृष्ण को देखकर, वे सुध बुध खो बैठीं।"
+  },
+  {
+   "src": "-",
+   "text": "घर में बस कुछ केले थे। उन्होंने कृष्ण को पास बिठाया, और केले छीलने लगीं।"
+  },
+  {
+   "src": "-",
+   "text": "न कोई पकवान, न सोने की थाली। बस प्रेम।"
+  },
+  {
+   "src": "-",
+   "text": "ये कथा उसे भेजिए, जो रोज़ भगवान को भोग लगाता है।"
+  },
+  {
+   "src": "-",
+   "text": "पर मन तो कृष्ण में खोया था। केला फेंक देतीं, और छिलका कृष्ण के हाथ में रख देतीं।"
+  },
+  {
+   "src": "-",
+   "text": "कृष्ण मुस्कुराते रहे, और प्रेम से छिलके खाते रहे।"
+  },
+  {
+   "src": "-",
+   "text": "तभी विदुर जी लौटे। ये देखा, तो घबरा गए।"
+  },
+  {
+   "src": "-",
+   "text": "बोले, ये क्या कर रही हो? प्रभु को छिलके खिला रही हो?"
+  },
+  {
+   "src": "-",
+   "text": "विदुरानी को होश आया, और उनकी आँखें भर आईं।"
+  },
+  {
+   "src": "-",
+   "text": "वे बोलीं, प्रभु, मुझसे बड़ा अपराध हो गया।"
+  },
+  {
+   "src": "-",
+   "text": "विदुर जी ने खुद केले छीलकर, कृष्ण को फल दिए।"
+  },
+  {
+   "src": "-",
+   "text": "कृष्ण ने एक कौर खाया, और बोले, विदुर जी, वो स्वाद इसमें नहीं।"
+  },
+  {
+   "src": "-",
+   "text": "जो छिलकों में था, वो किसी महल के भोग में नहीं था।"
+  },
+  {
+   "src": "-",
+   "text": "विदुरानी ने प्रेम दिया था, और प्रभु को, बस वही चाहिए था।"
+  },
+  {
+   "src": "-",
+   "text": "उस दिन, छप्पन भोग हार गए, और छिलके जीत गए।"
+  },
+  {
+   "src": "-",
+   "text": "भगवान थाली नहीं, भाव देखते हैं। ये कथा हर भक्त को भेजिए।"
+  },
+  {
+   "src": "-",
+   "text": "आप क्या भोग लगाते हैं? 1 मिठाई, 2 फल, 3 तुलसी, या 4 जो घर में बने? कमेंट कीजिए, और YugYogii को सब्सक्राइब कीजिए।"
+  }
+ ]
+}

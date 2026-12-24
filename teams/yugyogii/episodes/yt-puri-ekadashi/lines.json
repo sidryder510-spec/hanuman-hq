@@ -1,0 +1,150 @@
+{
+ "id": "yt-puri-ekadashi",
+ "title": "एकादशी पर चावल मना, पर पुरी में क्यों नहीं? 🚩 Jagannath Puri Ekadashi Story",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 175.0,
+ "length_arm": "YouTube recipe upload (growth fix 1 + 3): 120-170 s long cut, same story as the FB/IG reel morning-puri-ekadashi",
+ "slot_proposed": "2027-01-02T07:30:00+05:30",
+ "platforms": "YouTube only (recipe upload 13 of 20, batch 2)",
+ "comp": "ypuriek",
+ "proof_1m": "'why rice on Ekadashi in Puri' reel 9.7M plays, 65 s (research/2026-12-12-niche-50-accounts.md, temple secret row)",
+ "idea_kind": "(a) temple secret + the viewer's own fast (Saphala Ekadashi, Sun 3 Jan 2027)",
+ "sources": "Ekadashi rule: no grain (anna), above all rice, on Ekadashi (Padma Purana, Uttara Khanda, Ekadashi mahatmya). Puri: Jagannath's Mahaprasad is taken on Ekadashi too, a temple custom; the story of Brahma, the fallen grains and Ekadashi hung upside down is a temple belief of Puri (मान्यता), told as such on line 3. Saphala Ekadashi falls on Sun 3 Jan 2027 (hindu-blog.com January 2027 list, read 21 Dec 2026). Lesson line is the channel's own. The whole Brahma and Ekadashi story is a temple belief of Puri (मान्यता), said on lines 3, 5 and 8. The share ask names Saphala Ekadashi with no 'tomorrow', so the video stays true after 3 Jan; the date goes in the description only.",
+ "label": "",
+ "cover_text": [
+  "एकादशी पर चावल?",
+  "पुरी का नियम"
+ ],
+ "options": [
+  "हाँ",
+  "नहीं",
+  "पहली बार रखूँगा"
+ ],
+ "first_comment_question": "आप सफला एकादशी का व्रत रखेंगे? 1 हाँ 2 नहीं 3 पहली बार रखूँगा। नंबर लिखिए 🚩",
+ "recipe": "YouTube recipe (fixes 1-4 + 21 Dec additions): fact in line 1 and on screen at frame 0, mid-story share ask at the high point (see share line), one-line lesson joined to the share ask over the final picture, comment question; about 10 s after the last story beat.",
+ "status": "SCRIPT (Writer). Waits for the Reviewer, then one Charon request.",
+ "est_words": 339,
+ "lines": [
+  {
+   "src": "-",
+   "text": "एकादशी पर चावल मना है, पर जगन्नाथ पुरी में नहीं।"
+  },
+  {
+   "src": "-",
+   "text": "वहाँ तो एकादशी को ही, उल्टा लटका दिया गया था। क्यों?"
+  },
+  {
+   "src": "-",
+   "text": "ये पुरी मंदिर की मान्यता है, किसी पुराण का कथन नहीं।"
+  },
+  {
+   "src": "-",
+   "text": "एकादशी के व्रत में, अन्न, और खासकर चावल, नहीं खाया जाता।"
+  },
+  {
+   "src": "-",
+   "text": "भक्त इस दिन, फल, दूध और उपवास से, भगवान को याद करते हैं।"
+  },
+  {
+   "src": "-",
+   "text": "मान्यता है, उस दिन अन्न में, पाप का वास होता है।"
+  },
+  {
+   "src": "-",
+   "text": "पर पुरी में, जगन्नाथ जी का महाप्रसाद, एकादशी को भी, श्रद्धा से खाया जाता है।"
+  },
+  {
+   "src": "-",
+   "text": "जहाँ बाकी जगह चावल मना है, वहाँ महाप्रसाद में, चावल ही मुख्य है।"
+  },
+  {
+   "src": "-",
+   "text": "और इसके पीछे, एक कथा है।"
+  },
+  {
+   "src": "-",
+   "text": "मान्यता है, एक एकादशी को, ब्रह्मा जी, जगन्नाथ जी का महाप्रसाद पाने, पुरी आए।"
+  },
+  {
+   "src": "-",
+   "text": "वे बड़ी दूर से, बड़ी आस लेकर आए थे।"
+  },
+  {
+   "src": "-",
+   "text": "बोले, आज प्रभु का प्रसाद पाकर ही, मैं लौटूँगा।"
+  },
+  {
+   "src": "-",
+   "text": "पर तब तक भोग बँट चुका था। थालियाँ खाली थीं।"
+  },
+  {
+   "src": "-",
+   "text": "ज़मीन पर, बस चावल के कुछ दाने गिरे पड़े थे।"
+  },
+  {
+   "src": "-",
+   "text": "ब्रह्मा जी ने सोचा, ये भी तो प्रभु का प्रसाद है। और प्रेम से, वही दाने उठाने लगे।"
+  },
+  {
+   "src": "-",
+   "text": "ये कथा उसे भेजिए, जो सफला एकादशी का व्रत रख रहा है।"
+  },
+  {
+   "src": "-",
+   "text": "तभी एकादशी देवी प्रकट हुईं। बोलीं, ब्रह्मा जी, आज एकादशी है। चावल? व्रत टूट जाएगा।"
+  },
+  {
+   "src": "-",
+   "text": "ब्रह्मा जी के हाथ, वहीं रुक गए।"
+  },
+  {
+   "src": "-",
+   "text": "वे दुविधा में पड़ गए। एक तरफ व्रत का नियम, दूसरी तरफ प्रभु का प्रसाद।"
+  },
+  {
+   "src": "-",
+   "text": "ये देखकर, जगन्नाथ जी स्वयं प्रकट हुए।"
+  },
+  {
+   "src": "-",
+   "text": "बोले, मेरा महाप्रसाद, किसी तिथि, किसी नियम से नहीं बँधा।"
+  },
+  {
+   "src": "-",
+   "text": "जो मेरे प्रसाद को रोके, वो मेरे भक्त का मन दुखाता है।"
+  },
+  {
+   "src": "-",
+   "text": "और उन्होंने, एकादशी को, मंदिर में उल्टा लटका दिया।"
+  },
+  {
+   "src": "-",
+   "text": "और ब्रह्मा जी ने, प्रेम से, वो दाने ग्रहण किए।"
+  },
+  {
+   "src": "-",
+   "text": "तभी से पुरी में, महाप्रसाद, एकादशी पर भी खाया जाता है।"
+  },
+  {
+   "src": "-",
+   "text": "आज भी, पुरी के आनंद बाज़ार में, महाप्रसाद हर दिन मिलता है, एकादशी पर भी।"
+  },
+  {
+   "src": "-",
+   "text": "क्योंकि वहाँ प्रसाद, बस अन्न नहीं, प्रभु की कृपा है।"
+  },
+  {
+   "src": "-",
+   "text": "प्रसाद, हर नियम से ऊपर है। ये कथा हर जगन्नाथ भक्त को भेजिए।"
+  },
+  {
+   "src": "-",
+   "text": "आप सफला एकादशी का व्रत रखेंगे? 1 हाँ, 2 नहीं, या 3 पहली बार रखूँगा? कमेंट कीजिए, और YugYogii को सब्सक्राइब कीजिए।"
+  }
+ ]
+}
