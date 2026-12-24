@@ -63,3 +63,7 @@ Instagram: 1 follower, 13 posts, about 450 summed daily reach. Facebook: 3 follo
 
 ## Pre-upload performance check (Sid, 10 Dec 2026)
 - Before every post/upload: read all earlier results, diagnose, change upcoming title/hook/description/tags/cover/time on that evidence, backed by official platform guidance read in the run. Details: teams/mira-noir/PRE_POST_CHECK.md. Published or scheduled posts are never touched.
+
+## YouTube agent skill (Sid, 24 Dec 2026: "Install this skill for all channels")
+Mira has no YouTube channel, so nothing changes now. Once Sid creates the Shorts mirror, its uploads use the same steps as AMM
+(see "YouTube agent skill" in `teams/BRAHMA_AMM.md`): `hookscore.py` on English hooks, `title.py` on title + cover, `yt-seo` description.

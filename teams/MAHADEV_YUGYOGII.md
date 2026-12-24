@@ -238,3 +238,15 @@ refills, then the first render. Lasting fix: Kaggle free GPU (30 h/week) needs S
 ## Daily cadence and pre-upload check (Sid, 10 Dec 2026)
 - Hanuman series posts DAILY at 19:30 IST (superseded 12 and 14 Dec: 2 reels a day, see Traction plan in force; gates in teams/yugyogii/PRE_UPLOAD_CHECK.md). Series plan: teams/yugyogii/SERIES_hanuman.md.
 - Before every upload Mahadev runs teams/yugyogii/PRE_UPLOAD_CHECK.md: read all previous episodes' results, diagnose, change title/hook/description/tags/hashtags/caption/time for UPCOMING uploads on that basis, backed by official platform guidance (YouTube, Meta) linked in the ledger. Published or scheduled posts are never touched.
+
+## YouTube agent skill (Sid, 24 Dec 2026: "Install this skill for all channels")
+Skills in `.claude/skills/yt-*` (notes in `.claude/skills/README.md`).
+- **Not on the 20 recipe uploads (27 Dec to ~5 Jan, batch 1 queued and batch 2 still to write):** the recipe freeze (growth fix 3)
+  holds, so their scripts, titles and format stay as the recipe says. Proposed start: the first YouTube pack written after the ~12 Jan read (waits for Sid's yes).
+- **From then, as advice to the maker, never as a score:** `yt-package` rules (subject inside the first 40 characters for the mobile feed,
+  cover words differ from title words), `yt-script` first-15-seconds shape, `yt-shorts` picking rules when a long cut is clipped.
+  The 9/10 Reviewer gate still decides.
+- **Never** `hookscore.py` or `title.py` on Hindi text: they read English only and give wrong scores.
+- **Analyst and Reviewer, now (read-only):** `yt-retention` reading (hook leak, cliffs, slide) on YouTube retention data, and the
+  `yt-audit` "one fix" format for the Friday review. These don't change any test video.
+- Not used: `yt-plan` (2 a day stays), `yt-chapters` (Shorts don't show chapters), `yt-edit` (Charon voice, no dead air).

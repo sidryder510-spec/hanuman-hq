@@ -79,3 +79,15 @@ YPP (4,000 h by 1 Feb 2027) is not realistic at this pace. Treat it as a long-te
 
 ## Pre-upload performance check (Sid, 10 Dec 2026)
 - Before every post/upload: read all earlier results, diagnose, change upcoming title/hook/description/tags/cover/time on that evidence, backed by official platform guidance read in the run. Details: teams/amm/PRE_UPLOAD_CHECK.md. Published or scheduled posts are never touched.
+
+## YouTube agent skill (Sid, 24 Dec 2026: "Install this skill for all channels")
+Skills in `.claude/skills/yt-*` (notes in `.claude/skills/README.md`). Starts with the **first new AMM video made after the pause ends**;
+nothing already scheduled is changed. Per role:
+- **Hook & Script Writer:** `yt-script`. Score the 3 hook variants with `yt-script/hookscore.py`, show the scores in the role log, recommend
+  the top one. Long videos: follow its first-15-seconds shape (confirm the click, open a question, prove the payoff; no channel intro).
+- **Publisher:** `yt-package`. Run the kit's 3 title options with the cover text through `yt-package/title.py` (`--title ... --thumb ...`);
+  fix any "duplicate" or "front-load" issue before the kit goes to Sid. `yt-seo` query test on the description's first two lines.
+  Long videos: `yt-chapters/chapters.py` on the render's caption file, retitle every chapter, and only paste a list the tool calls valid.
+- **Editor:** `yt-shorts` picking rules for the long-video Short cutter (Sid, 16 Dec: "Build it after Friday").
+- **Data Miner & Analyst:** `yt-retention` when a retention export exists (none is pulled yet; never ask Sid for one). `yt-audit` "one fix" format for the weekly review.
+- Not used: `yt-plan` cadence (the traction plan sets it), `yt-edit` (TTS voices leave no dead air to cut).
