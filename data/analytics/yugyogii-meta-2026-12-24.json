@@ -3,7 +3,7 @@
  "window": "last 7 days to today 00:00",
  "facebook": {
   "page": {
-   "name": "YugYogi",
+   "name": "YugYogii",
    "followers_count": 140,
    "fan_count": 140,
    "instagram_business_account": {
@@ -69,7 +69,7 @@
     ],
     [
      "2026-12-24",
-     15
+     17
     ]
    ],
    "page_follows": [
@@ -135,6 +135,19 @@
   },
   "recent_videos": [
    {
+    "id": "1056414764158580",
+    "created_time": "2026-12-24T06:22:33+0000",
+    "length": 15.018,
+    "permalink_url": "/122116272753561434/videos/1056414764158580",
+    "insights": {
+     "blue_reels_play_count": null,
+     "fb_reels_total_plays": null,
+     "post_video_avg_time_watched": null,
+     "post_video_followers": null,
+     "post_video_social_actions": null
+    }
+   },
+   {
     "id": "1200944912541109",
     "created_time": "2026-12-24T02:02:33+0000",
     "length": 52.2,
@@ -143,19 +156,19 @@
      "blue_reels_play_count": [
       [
        "",
-       0
+       9
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       0
+       9
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       0
+       4201
       ]
      ],
      "post_video_followers": [
@@ -493,46 +506,6 @@
       ]
      ]
     }
-   },
-   {
-    "id": "1180158047741529",
-    "created_time": "2026-12-19T14:02:02+0000",
-    "length": 82.1,
-    "permalink_url": "/reel/1180158047741529/",
-    "insights": {
-     "blue_reels_play_count": [
-      [
-       "",
-       19
-      ]
-     ],
-     "fb_reels_total_plays": [
-      [
-       "",
-       20
-      ]
-     ],
-     "post_video_avg_time_watched": [
-      [
-       "",
-       4308
-      ]
-     ],
-     "post_video_followers": [
-      [
-       "",
-       0
-      ]
-     ],
-     "post_video_social_actions": [
-      [
-       "",
-       {
-        "COMMENT": 1
-       }
-      ]
-     ]
-    }
    }
   ]
  },
@@ -544,14 +517,14 @@
    "username": "yug.yogii"
   },
   "last_7d": {
-   "reach": 1877,
-   "views": 2159,
-   "accounts_engaged": 102,
-   "total_interactions": 161,
-   "likes": 115,
+   "reach": 2843,
+   "views": 3150,
+   "accounts_engaged": 145,
+   "total_interactions": 213,
+   "likes": 137,
    "comments": 15,
-   "shares": 17,
-   "saves": 8,
+   "shares": 36,
+   "saves": 17,
    "follows_and_unfollows": null,
    "profile_views": 5,
    "follower_count_daily": null
@@ -561,7 +534,7 @@
     "id": "18134570723511061",
     "caption": "जो खाने में नुक्स निकालता है, उसे भेजिए 🚩 तैत्तिरीय उपनिषद के अन्न के 4 नियम, और",
     "comments_count": 1,
-    "like_count": 8,
+    "like_count": 27,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/DhUFRNOSBUL/",
@@ -570,43 +543,43 @@
      "views": [
       [
        "",
-       319
+       1186
       ]
      ],
      "reach": [
       [
        "",
-       113
+       1079
       ]
      ],
      "saved": [
       [
        "",
-       3
+       11
       ]
      ],
      "shares": [
       [
        "",
-       2
+       21
       ]
      ],
      "total_interactions": [
       [
        "",
-       14
+       61
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       11081
+       10421
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1263331
+       11140399
       ]
      ]
     }
@@ -615,7 +588,7 @@
     "id": "18124433819108603",
     "caption": "जिसके घर में कुत्ता है, उसे ज़रूर भेजिए 🚩 स्वर्ग के द्वार पर युधिष्ठिर ने अपने स",
     "comments_count": 1,
-    "like_count": 5,
+    "like_count": 6,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/DhSy1CbyJod/",
@@ -624,13 +597,13 @@
      "views": [
       [
        "",
-       184
+       194
       ]
      ],
      "reach": [
       [
        "",
-       158
+       167
       ]
      ],
      "saved": [
@@ -648,19 +621,19 @@
      "total_interactions": [
       [
        "",
-       6
+       7
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       17676
+       17994
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       2775146
+       3041076
       ]
      ]
     }
