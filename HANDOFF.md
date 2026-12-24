@@ -61,6 +61,9 @@ what is already scheduled keeps posting.
 - **Gita Jayanti YouTube Short:** on Sid's pick the same 7 slides also go to YouTube as a 28 s Short, **Fri 18 Dec 12:30 IST**.
   Sid asked for music on 16 Dec: it has an own-made tanpura/bansuri bed with a bell at 0 s.
 - Running tests: Instagram-only caption (from Part 5), 80-120 s vs 42-46 s length (decide 2 Jan), morning vs evening slot.
+- **Question-chain script rule (Sid, 24 Dec: "After the read"):** from the first pack after the ~12 Jan recipe read, every
+  script line answers the last question and opens the next, scored in the 9/10 gate's Pacing item (teams/MAHADEV_YUGYOGII.md).
+  The 27 Dec-~5 Jan recipe scripts stay as they are.
 - **Evening remake test (Sid, 16 Dec: "Start Sun 20 Dec"):** the 19:30 IST slot of **20-26 Dec** carries our own takes on
   the niche's top outlier reels from the daily scout (rules in teams/MAHADEV_YUGYOGII.md; first 4 candidates in
   teams/yugyogii/research/2026-12-16-evening-remake-test.md). Review Sun 27 Dec. Scripts need Sid's OK by Sat 19 Dec.

@@ -174,6 +174,10 @@ Nothing is finalized, and nothing goes to Sid for his posting OK, until the scri
   1. Hook: the story's strangest fact in the first 3 s, with no intro and no filler line anywhere in the first 15 s (e.g. "पूरी कथा सुनिए").
      For YouTube recipe uploads (from 27 Dec): the fact is shown as a picture and on-screen words in the first 2 s.
   2. Pacing: every line moves the story; no sermon or explanation stretch in the middle.
+     From the first pack after the ~12 Jan recipe read (Sid, 24 Dec: "After the read"): also a **question chain**. Every line answers
+     the viewer's last question and opens a new one (e.g. "ब्रह्मचारी हनुमान जी का पुत्र कैसे?" > पसीने की बूँद > मकर > पाताल का द्वार),
+     with stakes (who could lose what, by when) and one detail that flips what the viewer expects. Scored inside this item. Not applied to
+     the 27 Dec-~5 Jan recipe uploads. Source: reels Sid shared 20 Dec (@addictive.storytelling) and 24 Dec (@seo.bros).
   3. Shlokas: one at most, unless the story is the shloka; quoted only with its source.
   4. Visuals: the first frame grabs on its own, images match the line spoken, characters look the same in every shot, no repeats.
   5. Voice and sound: Gemini Charon, steady pace, -14 LUFS, clean pronunciation.
