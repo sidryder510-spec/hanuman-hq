@@ -207,40 +207,41 @@
   {
    "i": 22,
    "start": 108.975,
-   "end": 113.455,
+   "end": 114.751,
    "words": 13,
-   "wps": 2.9,
+   "wps": 2.25,
    "text": "श्रीराम रो पड़े। बोले, ये मेरे पिता के मित्र थे। मेरे पिता समान।",
    "tempo": 1.0
   },
   {
    "i": 23,
-   "start": 113.905,
+   "start": 115.286,
    "end": 120.551,
    "words": 16,
-   "wps": 2.41,
+   "wps": 3.04,
    "text": "और श्रीराम ने, अपने हाथों से, जटायु का अंतिम संस्कार किया, जैसे एक पुत्र करता है।",
    "tempo": 1.143
   },
   {
    "i": 24,
    "start": 121.001,
-   "end": 128.066,
+   "end": 126.32,
    "words": 17,
-   "wps": 2.41,
+   "wps": 3.2,
    "text": "जो अधर्म के आगे नहीं झुका, उसे स्वयं राम ने पिता माना। ये कथा अपनों को भेजिए।",
    "tempo": 1.116
   },
   {
    "i": 25,
-   "start": 128.516,
+   "start": 126.665,
    "end": 136.145,
    "words": 22,
-   "wps": 2.88,
+   "wps": 2.32,
    "text": "आप जटायु को जानते थे? 1 हाँ, 2 नहीं, या 3 बस नाम सुना था? कमेंट कीजिए, और YugYogii को सब्सक्राइब कीजिए।",
    "tempo": 1.0
   }
  ],
  "speed_outliers": [],
- "even_paced": true
+ "even_paced": true,
+ "fix_note": "25 Dec: listen check heard line 23's last words and line 26's question inside the next segments; boundaries moved to the real pauses (silencedetect -35 dB): 22 end 114.751 / 23 start 115.286; 24 end 126.32 / 25 start 126.665."
 }
