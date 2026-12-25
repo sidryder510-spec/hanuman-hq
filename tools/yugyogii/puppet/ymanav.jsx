@@ -513,8 +513,8 @@ const Flood = ({t, y = 1100, o = 1}) => <Sea t={t} y={y} o={o} />;
 const BrahmaLotus = ({x = 540, s = 0.6}) => <g><g transform={`translate(${x} ${FLOOR - 10}) scale(${s * 2})`}><Lotus s={1} /></g><At x={x} y={FLOOR - 60} s={s}><Brahma4 folded={1} /></At></g>;
 const Kumars = ({s = 0.34}) => <g>{['#e0892f', '#c8a050', '#d8573a', '#e8b04a'].map((c, i) => <At key={c} x={180 + i * 240} s={s}><Kumar c={c} folded={1} /></At>)}</g>;
 const scenes = [
-  ({t, k}) => <g><Flood t={t} y={1050} /><Earth y={1550} r={160} t={t} o={0.6} /><At x={540} y={1060} s={0.5}><Manu folded={1} /></At></g>,
-  ({t, k}) => <g><Flood t={t} y={900} /><Earth y={1450 + 40 * k(0, 2)} r={180} t={t} o={0.65} /><g transform="translate(540 640)"><Q t={t} s={0.5} /></g></g>,
+  ({t, k}) => <g><Flood t={t} y={1050} /><Earth y={1330} r={170} t={t} o={0.55} /><At x={540} y={1060} s={0.5}><Manu folded={1} /></At></g>,
+  ({t, k}) => <g><Flood t={t} y={900} /><Earth y={1260 + 40 * k(0, 2)} r={190} t={t} o={0.6} /><g transform="translate(540 640)"><Q t={t} s={0.5} /></g></g>,
   ({t, k}) => <g><Scroll y={900} a="भागवत पुराण" b="तीसरा स्कंध" o={k(0, 0.5)} /></g>,
   ({t, k}) => <g><Aura cx={540} cy={900} r={400} o={0.7} /><g transform="translate(0 -420)"><BrahmaLotus s={0.42} /></g><Kumars /></g>,
   ({t, k}) => <g><Kumars s={0.38} /><Bub x={540} y={720} text="बस ध्यान" s={0.8} o={k(0.3, 0.8)} /></g>,
@@ -546,7 +546,7 @@ const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ymanav', bu
 
 const Thumb = () => (
   <Cover sky={SEA} title="पहला इंसान" pill="धरती कहाँ थी?">
-    <g><Flood t={0.3} y={1050} /><Earth y={1550} r={160} t={0.3} o={0.6} /><At x={540} y={1060} s={0.5}><Manu folded={1} /></At></g>
+    <g><Flood t={0.3} y={1050} /><Earth y={1330} r={170} t={0.3} o={0.55} /><At x={540} y={1060} s={0.5}><Manu folded={1} /></At></g>
   </Cover>
 );
 
