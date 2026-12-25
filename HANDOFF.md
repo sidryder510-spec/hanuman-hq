@@ -78,6 +78,7 @@ what is already scheduled keeps posting.
 Prompts are private; images are made by Sid.
 
 ## Last sessions
+- **26 Dec ~04:40 IST (Claude Duet, YouTube queue thread):** batch 3 (3-5 Jan) made and reviewed 9/10: Anusuya 2:28, Jatayu 2:18, Bhishma 2:11, Jagannath heart 2:08, Makardhwaj 2:13 (two lines added, re-voiced), Manu+Varaha 2:10. Listen checks PASS (Jatayu after a timing fix). Scene fixes re-rendered in 5. NOT queued: waits on Sid's posting OK (3 Jan AM uploads 1 Jan). On yes: queue_long.py per ep with slot_proposed, then push_records.py.
 - **25 Dec ~07:20 IST (Claude Duet, YouTube queue thread):** batch 3 (last 6 of the 20, 3-5 Jan) scripted: Anusuya, Jatayu, Bhishma five arrows, Jagannath heart, Makardhwaj, Manu+Varaha; packs (d92f92e) and comps y{anusuya,jatayu,bhishma,jhriday,makar,manav}.jsx (eb6822c). Not voiced: waits for the Charon quota reset (~13:30 IST). Then listen check, render, review, Sid's OK (3 Jan AM uploads 1 Jan).
 - **25 Dec ~07:10 IST (Claude Duet, YouTube queue thread):** Sid "Queue all 8": YouTube recipe batch 2 queued (c07ff21), 30 Dec-2 Jan 7:30 AM/PM IST. YouTube now set through 2 Jan. Next: the last 6 of the 20 (3-5 Jan), each needs his OK.
 - **24 Dec ~22:30 IST (Claude Duet, YouTube queue thread):** recipe batch 2 built, 8 YouTube long cuts for 30 Dec-2 Jan (7:30 AM/PM IST):
