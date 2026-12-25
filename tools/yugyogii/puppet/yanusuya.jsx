@@ -496,7 +496,7 @@ const Anusuya = (p) => <Royal skin="#e6b98f" robe="#e0892f" dhoti="#c0602d" trim
 const Sadhu = ({c = '#e0892f', ...p}) => <Royal skin="#d9a77a" robe={c} dhoti={c} trim="#c0602d" beard jata {...p} />;
 const Drops = ({x, y, t, o = 1}) => <g opacity={o}>{Array.from({length: 7}, (_, i) => { const k = (t * 1.4 + i / 7) % 1; return <ellipse key={i} cx={x + (i - 3) * 40} cy={y + 160 * k} rx="7" ry="11" fill="#9fd8f4" opacity={1 - k} />; })}</g>;
 const Kamandal = ({s = 1}) => <g transform={`scale(${s})`}><path d="M-50 -40 Q -60 40 0 50 Q 60 40 50 -40Z" fill="#8a5a2a" stroke="#5a3a1a" strokeWidth="5" /><path d="M-30 -40 Q 0 -90 30 -40" stroke="#5a3a1a" strokeWidth="8" fill="none" /><path d="M50 -20 Q 90 -30 100 -60" stroke="#8a5a2a" strokeWidth="12" fill="none" strokeLinecap="round" /></g>;
-const Babies = ({x = 540, s = 0.55, glow = 0.6, o = 1}) => <g opacity={o}>{[-1, 0, 1].map((i) => <g key={i} transform={`translate(${x + i * 300} ${FLOOR}) scale(${s})`}><Baby glow={glow} /></g>)}</g>;
+const Babies = ({x = 540, s = 0.55, glow = 0.6, o = 1}) => <g opacity={o}>{[-1, 0, 1].map((i) => <g key={i} transform={`translate(${x + i * 310 * s / 0.55} ${FLOOR - 30}) scale(${s * 1.55})`}><Baby glow={glow} /></g>)}</g>;
 const Gods = ({s = 0.46, o = 1, t = 0}) => <g opacity={o}><At x={240} s={s}><Brahma4 /></At><At x={540} s={s}><Vishnu t={t} /></At><At x={840} s={s} flip><Shiva t={t} /></At></g>;
 const Devis = ({s = 0.46, o = 1, t = 0, folded = 0}) => <g opacity={o}><At x={240} s={s}><Sarasvati folded={folded} /></At><At x={540} s={s}><Lakshmi t={t} coins={0} folded={folded} /></At><At x={840} s={s} flip><Parvati folded={folded} /></At></g>;
 const Sadhus = ({s = 0.46, x0 = 560, t = 0}) => <g>{['#e0892f', '#c8a050', '#8a5a32'].map((c, i) => <At key={c} x={x0 + i * 180} s={s}><Sadhu c={c} folded={1} /></At>)}</g>;
@@ -509,7 +509,7 @@ const scenes = [
   ({t, k}) => <g><River t={t} o={k(0, 1.2)} /><At x={540} s={0.58}><Anusuya folded={1} /></At><Aura cx={540} cy={1000} r={340} o={0.7} /></g>,
   ({t, k}) => <g><At x={200} s={0.5}><Rishi arm={0.8} /></At><g transform="translate(140 0)"><Devis s={0.42} t={t} /></g></g>,
   ({t, k}) => <g><Devis t={t} /><Bub x={540} y={620} text="हमसे बढ़कर?" s={0.85} o={k(0.3, 0.8)} /></g>,
-  ({t, k}) => <g><g transform={`translate(0 ${-FLOOR * 0.06})`}><Devis s={0.36} t={t} /></g><g opacity={k(0.5, 1.2)}><g transform="translate(0 0)"><Gods s={0.4} t={t} /></g></g></g>,
+  ({t, k}) => <g><At x={110} s={0.36}><Sarasvati arm={0.7} /></At><At x={260} s={0.36}><Lakshmi coins={0} /></At><At x={410} s={0.36}><Parvati /></At><g opacity={k(0.5, 1.2)}><At x={650} s={0.38} flip><Brahma4 /></At><At x={810} s={0.38} flip><Vishnu t={t} /></At><At x={970} s={0.38} flip><Shiva t={t} /></At></g></g>,
   ({t, k}) => <g><Ashram /><g transform={`translate(${300 - 300 * k(0, 2)} 0)`}><Sadhus x0={500} /></g></g>,
   ({t, k}) => <g><Ashram /><At x={380} s={0.58}><Anusuya folded={1} /></At><Sadhus x0={600} s={0.42} /></g>,
   ({t, k}) => <g><At x={300} s={0.58}><Anusuya /></At><Sadhus x0={560} s={0.44} /><Bub x={740} y={600} text="एक शर्त" s={0.8} o={k(0.3, 0.8)} /></g>,
