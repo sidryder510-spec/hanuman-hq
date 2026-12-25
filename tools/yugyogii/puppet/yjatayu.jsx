@@ -495,7 +495,7 @@ const Jatayu = ({t, flap = 1, s = 1, wings = 1}) => wings ? <Vulture t={t} flap=
   <g transform={`scale(${s})`}><ellipse rx="70" ry="44" fill={OLD} /><path d="M40 -20 Q 70 -70 96 -76" stroke="#e8a08a" strokeWidth="18" fill="none" strokeLinecap="round" /><circle cx="100" cy="-80" r="24" fill="#e8a08a" /><circle cx="106" cy="-86" r="5" fill="#2b1a10" /><path d="M120 -82 L 146 -70 L 120 -66Z" fill="#f4d35e" /><path d="M-60 -10 l -30 -20 M60 -10 l 30 -20" stroke="#a3241a" strokeWidth="8" strokeLinecap="round" /></g>
 );
 const Fly = ({x, y, t, s = 0.6, flap = 1}) => <g transform={`translate(${x} ${y + 10 * Math.sin(t * 3)})`}><Jatayu t={t} s={s} flap={flap} /></g>;
-const Sit = ({x = 540, s = 0.55, t, wings = 1}) => <g transform={`translate(${x} ${FLOOR - 40})`}><Jatayu t={t} s={s} flap={0} wings={wings} /></g>;
+const Sit = ({x = 540, s = 0.55, t, wings = 1}) => <g transform={`translate(${x} ${FLOOR - 120})`}><Jatayu t={t} s={s * 1.3} flap={0} wings={wings} /></g>;
 const Car = ({x, y, s = 0.8, t, sita = 1, broken = 0}) => (
   <g transform={`translate(${x} ${y}) scale(${s})`} opacity={1 - 0.6 * broken}>
     <g transform={`rotate(${-12 * broken})`}><Chariot t={t} /></g>
