@@ -11,3 +11,5 @@ Rendered: media/yugyogi/yt-ganesh-shani-puppet.mp4 (1080x1920). QA sheet checked
 
 **9. Independent Reviewer.** 1 Hook 9 · 2 Pacing 9 · 3 Sources 9 · 4 Visuals 9 · 5 Voice 9 · 6 Cover 9 · 7 Title/description 9 · 8 CTA 9.
 **Score: 9/10.**
+
+**Publisher (queued).** Sid 25 Dec 07:04 IST "Queue all 8": added to yt_queue.json and thumbs.json (commit c07ff21); uploads private with its publish time about 48 h ahead, AI label on, first comment posted after.

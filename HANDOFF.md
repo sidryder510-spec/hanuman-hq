@@ -78,6 +78,7 @@ what is already scheduled keeps posting.
 Prompts are private; images are made by Sid.
 
 ## Last sessions
+- **25 Dec ~07:10 IST (Claude Duet, YouTube queue thread):** Sid "Queue all 8": YouTube recipe batch 2 queued (c07ff21), 30 Dec-2 Jan 7:30 AM/PM IST. YouTube now set through 2 Jan. Next: the last 6 of the 20 (3-5 Jan), each needs his OK.
 - **24 Dec ~22:30 IST (Claude Duet, YouTube queue thread):** recipe batch 2 built, 8 YouTube long cuts for 30 Dec-2 Jan (7:30 AM/PM IST):
   Ganesh-Shani, Lakshman Rekha, Vidur, Govardhan, Kalawa, Jagannath, Puri Ekadashi, Hanuman Seena (2:00-2:25 each). Comps
   tools/yugyogii/puppet/y{ganesh,lrekha,vidur,govardh,kalawa,jagann,puriek,yseena}.jsx; packs episodes/yt-*/yt.json (titles name the figure in
