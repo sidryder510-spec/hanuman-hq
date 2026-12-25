@@ -532,26 +532,29 @@ const BEATS = (L, DUR) => {
     B(6, P(6, "मकरध्वज"), ["From it a mighty boy was born: ", {k: "Makardhwaj"}, "."]),
     B(7, P(7, "पाताल का द्वार"), ["Ahiravan, king of Patala, raised him and ", {k: "made him guard his gate"}, "."]),
     B(8, P(8, "राम लक्ष्मण उठाए"), ["One night in the war, Ahiravan ", {k: "carried off Rama and Lakshmana"}, " as they slept."]),
-    B(9, P(9, "बलि की तैयारी"), ["It is said he meant to ", {k: "offer them to the Devi"}, "."]),
-    B(10, P(10, "पाताल तक"), ["Hanuman ", {k: "followed them down to Patala"}, "."]),
-    B(11, P(11, "द्वार पर योद्धा"), ["But at the gate ", {k: "stood a mighty warrior"}, "."]),
-    B(12, P(12, "हनुमान का पुत्र"), ["He called out: ", {k: "I am Makardhwaj, son of Hanuman"}, ". Stop."]),
-    B(13, P(13, "ये उसे भेजिए", "हर मंगलवार", 1.8), [{k: "Send this"}, " to a Hanuman devotee who remembers Bajrangbali every Tuesday."]),
-    B(14, P(14, "मैं तो ब्रह्मचारी"), ["Hanuman was stunned: I am Hanuman, ", {k: "but I am a brahmachari"}, "."]),
-    B(15, P(15, "ध्यान में दिखा"), ["In meditation he saw ", {k: "the whole story of that drop"}, "."]),
-    B(16, P(16, "चरण छुए"), ["Makardhwaj ", {k: "touched his father's feet"}, "."]),
-    B(17, P(17, "स्वामी का द्वार"), ["But said: my master gave me ", {k: "this gate to guard"}, "."]),
-    B(18, P(18, "युद्ध के बिना नहीं"), ["Father or anyone, ", {k: "no one enters without a fight"}, "."]),
-    B(19, P(19, "पिता प्रसन्न"), ["Hanuman was ", {k: "quietly pleased by his son's loyalty"}, "."]),
-    B(20, P(20, "पिता पुत्र युद्ध"), ["Then father and son ", {k: "fought fiercely"}, "."]),
-    B(21, P(21, "पूँछ में बाँधा"), ["At last Hanuman ", {k: "bound Makardhwaj in his tail"}, "."]),
-    B(22, P(22, "अहिरावण का अंत"), ["He ended Ahiravan and ", {k: "freed Rama and Lakshmana"}, "."]),
-    B(23, P(23, "राम का आशीर्वाद"), ["Rama saw the bound Makardhwaj, ", {k: "had him freed and blessed him"}, "."]),
-    B(24, P(24, "कर्तव्य", "हर भक्त को भेजिए", 1.6), ["Before duty, ", {k: "even a father makes way"}, ". Send this to every devotee."]),
-    {t: L[25], e: DUR + 1, pills: [["कमेंट कीजिए", L[25] + 0.2], ["सब्सक्राइब कीजिए", L[25] + 4.4]], cap: ["Was Makardhwaj right? ", {k: "Comment 1 or 2"}, " and subscribe."]},
+    B(9, P(9, "विभीषण का रूप"), ["It is said he entered the camp ", {k: "in Vibhishana's form"}, "."]),
+    B(10, P(10, "बलि की तैयारी"), ["It is said he meant to ", {k: "offer them to the Devi"}, "."]),
+    B(11, P(11, "पाताल तक"), ["Hanuman ", {k: "followed them down to Patala"}, "."]),
+    B(12, P(12, "द्वार पर योद्धा"), ["But at the gate ", {k: "stood a mighty warrior"}, "."]),
+    B(13, P(13, "हनुमान का पुत्र"), ["He called out: ", {k: "I am Makardhwaj, son of Hanuman"}, ". Stop."]),
+    B(14, P(14, "ये उसे भेजिए", "हर मंगलवार", 1.8), [{k: "Send this"}, " to a Hanuman devotee who remembers Bajrangbali every Tuesday."]),
+    B(15, P(15, "मैं तो ब्रह्मचारी"), ["Hanuman was stunned: I am Hanuman, ", {k: "but I am a brahmachari"}, "."]),
+    B(16, P(16, "ध्यान में दिखा"), ["In meditation he saw ", {k: "the whole story of that drop"}, "."]),
+    B(17, P(17, "अपना पुत्र"), ["The warrior before him ", {k: "was truly his own son"}, ", never seen before."]),
+    B(18, P(18, "चरण छुए"), ["Makardhwaj ", {k: "touched his father's feet"}, "."]),
+    B(19, P(19, "स्वामी का द्वार"), ["But said: my master gave me ", {k: "this gate to guard"}, "."]),
+    B(20, P(20, "युद्ध के बिना नहीं"), ["Father or anyone, ", {k: "no one enters without a fight"}, "."]),
+    B(21, P(21, "पिता प्रसन्न"), ["Hanuman was ", {k: "quietly pleased by his son's loyalty"}, "."]),
+    B(22, P(22, "पिता पुत्र युद्ध"), ["Then father and son ", {k: "fought fiercely"}, "."]),
+    B(23, P(23, "पूँछ में बाँधा"), ["At last Hanuman ", {k: "bound Makardhwaj in his tail"}, "."]),
+    B(24, P(24, "अहिरावण का अंत"), ["He ended Ahiravan and ", {k: "freed Rama and Lakshmana"}, "."]),
+    B(25, P(25, "राम का आशीर्वाद"), ["Rama saw the bound Makardhwaj, ", {k: "had him freed and blessed him"}, "."]),
+    B(26, P(26, "कर्तव्य", "हर भक्त को भेजिए", 1.6), ["Before duty, ", {k: "even a father makes way"}, ". Send this to every devotee."]),
+    {t: L[27], e: DUR + 1, pills: [["कमेंट कीजिए", L[27] + 0.2], ["सब्सक्राइब कीजिए", L[27] + 4.4]], cap: ["Was Makardhwaj right? ", {k: "Comment 1 or 2"}, " and subscribe."]},
   ];
 };
-const SKY = (L) => [[0, ...GOLD], [L[2], ...DAWN], [L[3], ...FIRE], [L[4], ...SEA], [L[7], ...GLOOM], [L[8], ...NIGHT], [L[10], ...GLOOM], [L[13], ...GOLD], [L[14], ...GLOOM], [L[15], ...GOLD], [L[16], ...GLOOM], [L[20], ...FIRE], [L[22], ...GLOOM], [L[23], ...GOLD], [L[25], ...CTA]];
+const SKY = (L) => [[0, ...GOLD], [L[2], ...DAWN], [L[3], ...FIRE], [L[4], ...SEA], [L[7], ...GLOOM], [L[8], ...NIGHT], [L[11], ...GLOOM], [L[14], ...GOLD], [L[15], ...GLOOM], [L[16], ...GOLD], [L[18], ...GLOOM], [L[22], ...FIRE], [L[24], ...GLOOM], [L[25], ...GOLD], [L[27], ...CTA]];
+const Tent = () => <g><path d="M-260 0 L 0 -380 L 260 0Z" fill="#c8a878" stroke="#7a5a3a" strokeWidth="8" /><path d="M-60 0 L 0 -130 L 60 0Z" fill="#3a2a1a" /></g>;
 const MK = ({x, s = 0.75, flip, t, ...p}) => <g transform={`translate(${x} ${FLOOR}) scale(${flip ? -s : s} ${s})`}><Makardhwaj t={t} {...p} /></g>;
 const PGate = ({x = 540, s = 1.3, k = 0}) => <g transform={`translate(${x} ${FLOOR}) scale(${s})`}><Gate k={k} /></g>;
 const Bind = ({x, t, o = 1}) => <g opacity={o}><path d={`M${x - 120} 1340 Q ${x} ${1300 + 10 * Math.sin(t * 3)} ${x + 120} 1340 M${x - 120} 1460 Q ${x} ${1420 + 10 * Math.sin(t * 3)} ${x + 120} 1460`} stroke="#c0502d" strokeWidth="22" fill="none" strokeLinecap="round" /></g>;
@@ -565,6 +568,7 @@ const scenes = [
   ({t, k}) => <g><Sea t={t} y={FLOOR - 40} /><Aura cx={540} cy={1200} r={400} o={k(0, 0.8)} /><MK x={540} s={0.4 + 0.35 * k(0, 1.5)} t={t} folded={1} spear={0} /></g>,
   ({t, k}) => <g><PGate x={560} s={1.4} /><At x={220} s={0.56}><Ahiravan arm={0.6} /></At><MK x={820} s={0.62} t={t} flip /></g>,
   ({t, k}) => <g><Moon x={860} y={440} r={44} /><At x={300 + 200 * k(0, 3)} s={0.6}><Ahiravan /></At><g opacity={0.8}><At x={620 + 200 * k(0, 3)} s={0.4} rot={-80}><Ram /></At><At x={760 + 200 * k(0, 3)} s={0.4} rot={-80}><Lakshman /></At></g></g>,
+  ({t, k}) => <g><Moon x={860} y={440} r={44} /><g transform={`translate(760 ${FLOOR}) scale(0.9)`}><Tent /></g><At x={300} s={0.58}><Ahiravan /></At><g opacity={k(0.4, 1.4)}><At x={300} s={0.58}><King c="#2f6a2a" /></At></g></g>,
   ({t, k}) => <g><g transform={`translate(760 ${FLOOR - 20}) scale(1.0)`}><Agni t={t} /></g><At x={300} s={0.6}><Ahiravan arm={0.8} /></At></g>,
   ({t, k}) => <g><g transform={`translate(540 ${600 + 760 * k(0, 2.4)})`}><g transform="scale(0.5)"><Hanuman t={t} folded={1} /></g></g><Dark x={540} y={1500} o={0.4} t={t} /></g>,
   ({t, k}) => <g><PGate x={600} s={1.4} /><MK x={600} s={0.7} t={t} /><At x={200} s={0.52}><Hanuman t={t} /></At></g>,
@@ -572,6 +576,7 @@ const scenes = [
   ({t, k}) => <g><Aura cx={540} cy={1000} r={460} o={0.9} /><At x={540} s={0.62}><Hanuman t={t} folded={1} /></At></g>,
   ({t, k}) => <g><MK x={760} s={0.72} t={t} flip /><At x={300} s={0.58}><Hanuman t={t} /></At><Bub x={300} y={560} text="मैं तो ब्रह्मचारी!" s={0.75} o={k(0.2, 0.7)} /></g>,
   ({t, k}) => <g><Aura cx={540} cy={1050} r={420} o={0.8} /><At x={540} s={0.6}><Hanuman t={t} folded={1} /></At><g transform="translate(540 620)"><Drop s={0.9} o={k(0.4, 1)} /></g></g>,
+  ({t, k}) => <g><Aura cx={720} cy={1050} r={380} o={0.8} /><At x={300} s={0.56}><Hanuman t={t} folded={1} /></At><MK x={720} s={0.72} t={t} flip /></g>,
   ({t, k}) => <g><At x={360} s={0.58}><Hanuman t={t} folded={1} /></At><MK x={680} s={0.62} t={t} folded={1} spear={0} flip /></g>,
   ({t, k}) => <g><PGate x={700} s={1.3} /><MK x={700} s={0.7} t={t} flip /><At x={260} s={0.56}><Hanuman t={t} folded={1} /></At><Bub x={700} y={560} text="स्वामी का द्वार" s={0.75} o={k(0.3, 0.8)} /></g>,
   ({t, k}) => <g><MK x={720} s={0.75} t={t} flip /><At x={280} s={0.56}><Hanuman t={t} /></At><Bub x={720} y={560} text="युद्ध के बिना नहीं" spiky s={0.75} o={k(0.3, 0.8)} /></g>,
@@ -583,9 +588,9 @@ const scenes = [
   ({t, k}) => <g><Aura cx={540} cy={1100} r={500} o={0.9} /><At x={340} s={0.58}><Hanuman t={t} folded={1} /></At><MK x={720} s={0.68} t={t} flip /><Lbl y={600} text="कर्तव्य" c="#f5c542" o={k(0.2, 0.7)} /></g>,
   ({t, k}) => <g><MK x={540} s={0.7} t={t} /></g>,
 ];
-const OPTS = ["सही किया", "गलत किया"]; const SHARE = 13;
+const OPTS = ["सही किया", "गलत किया"]; const SHARE = 14;
 
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ymakar', bubble: {line: 13, text: 'ये उसे भेजिए', y: 400}, options: ["सही किया", "गलत किया"]});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ymakar', bubble: {line: 14, text: 'ये उसे भेजिए', y: 400}, options: ["सही किया", "गलत किया"]});
 
 const Thumb = () => (
   <Cover sky={GOLD} title="हनुमान जी का पुत्र?" pill="मकरध्वज">
