@@ -501,10 +501,10 @@ const Guard = ({x, s = 0.42, flip}) => <At x={x} s={s} flip={flip}><Common c="#3
 const Dim = ({o = 0.55}) => <rect x="0" y="0" width={W} height={H} fill="#05050c" opacity={o} />;
 const Hunter = (p) => <Royal skin="#8a5a3a" robe="#4a3a2a" dhoti="#6a5a3a" trim="#8a6a4a" {...p} />;
 const scenes = [
-  ({t, k}) => <g><Aura cx={540} cy={1150} r={440} o={0.8} /><g transform={`translate(540 ${FLOOR}) scale(1.1)`}><JFace c="#1c1a22" arms={0.6} t={t} /></g><Heart x={540} y={1180} s={0.45} t={t} o={k(0.3, 1)} /></g>,
+  ({t, k}) => <g><Aura cx={540} cy={1150} r={440} o={0.8} /><g transform={`translate(540 ${FLOOR}) scale(1.1)`}><JFace c="#1c1a22" arms={0.6} t={t} /></g><Heart x={540} y={880} s={0.45} t={t} o={k(0.3, 1)} /></g>,
   ({t, k}) => <g><Heart y={940} s={1.1} t={t} /><g transform="translate(830 700)"><Q t={t} s={0.45} /></g></g>,
   ({t, k}) => <g><Scroll y={900} a="देह त्याग: महाभारत" b="हृदय: पुरी की मान्यता" o={k(0, 0.5)} /></g>,
-  ({t, k}) => <g><At x={720} s={0.6} flip><Krishna t={t} /></At><At x={240} s={0.52}><Hunter arm={0.8} /></At><g transform="translate(320 1250) scale(0.5)"><Bow /></g><Arrow x1={340} y1={1500} x2={300 + 360 * k(0, 0.8)} y2={1620} o={k(0, 0.3)} /></g>,
+  ({t, k}) => <g><At x={720} s={0.6} flip><Krishna t={t} /></At><At x={240} s={0.52}><Hunter arm={0.8} /><Bow /></At><Arrow x1={330} y1={1150} x2={330 + 350 * k(0, 0.8)} y2={1150 + 250 * k(0, 0.8)} o={k(0, 0.3)} /></g>,
   ({t, k}) => <g><Aura cx={540} cy={1000} r={420} o={1 - 0.5 * k(0, 2)} /><g opacity={1 - k(0.5, 2.5)}><At x={540} s={0.62}><Krishna t={t} folded={1} /></At></g></g>,
   ({t, k}) => <g><g transform={`translate(640 ${FLOOR - 20}) scale(1.1)`}><Agni t={t} /></g><At x={300} s={0.6}><Arjuna folded={1} /></At></g>,
   ({t, k}) => <g><g transform={`translate(540 ${FLOOR - 20}) scale(1.3)`}><Agni t={t} /></g><Heart y={1180} s={0.5} t={t} o={k(0.4, 1.2)} /></g>,
@@ -512,7 +512,7 @@ const scenes = [
   ({t, k}) => <g><Sea t={t} y={1300} /><Heart x={540 + 120 * k(0, 3)} y={1260} s={0.4} t={t} /></g>,
   ({t, k}) => <g><Sea t={t} y={1340} /><g transform={`translate(${-200 + 300 * k(0, 2.5)} 0)`}><Log t={t} glow={0.8} /></g><g transform={`translate(880 ${FLOOR}) scale(0.7)`}><Temple t={t} /></g></g>,
   ({t, k}) => <g><At x={300} s={0.58}><King c="#2a5aa8" folded={1} /></At><Log t={t} x={640} y={1500} glow={0.8} /><g opacity={k(1, 2)}><g transform={`translate(800 ${FLOOR}) scale(0.8)`}><JFace c="#1c1a22" arms={0.6} t={t} /></g></g></g>,
-  ({t, k}) => <g><Aura cx={540} cy={1150} r={460} o={0.9} /><g transform={`translate(540 ${FLOOR}) scale(1.1)`}><JFace c="#1c1a22" arms={0.6} t={t} /></g><Heart y={1180} s={0.4} t={t} /><Lbl y={600} text="ब्रह्म पदार्थ" c="#f5c542" o={k(0.3, 0.8)} /></g>,
+  ({t, k}) => <g><Aura cx={540} cy={1150} r={460} o={0.9} /><g transform={`translate(540 ${FLOOR}) scale(1.1)`}><JFace c="#1c1a22" arms={0.6} t={t} /></g><Heart y={880} s={0.4} t={t} /><Lbl y={600} text="ब्रह्म पदार्थ" c="#f5c542" o={k(0.3, 0.8)} /></g>,
   ({t, k}) => <g><Trio s={0.6} /><Lbl y={600} text="नवकलेवर" c="#f5c542" o={k(0.3, 0.8)} /></g>,
   ({t, k}) => <g><Aura cx={540} cy={1150} r={500} o={0.9} /><Trio s={0.62} /></g>,
   ({t, k}) => <g><g transform={`translate(540 ${FLOOR}) scale(1.0)`}><Temple t={t} /></g><Dim o={0.2 + 0.45 * k(0, 1.6)} /></g>,
@@ -534,7 +534,7 @@ const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'yjhriday', 
 
 const Thumb = () => (
   <Cover sky={NIGHT} title="मूर्ति में हृदय?" pill="ब्रह्म पदार्थ">
-    <g><Aura cx={540} cy={1150} r={440} o={0.8} /><g transform={`translate(540 ${FLOOR}) scale(1.1)`}><JFace c="#1c1a22" arms={0.6} t={0.3} /></g><Heart x={540} y={1180} s={0.45} t={0.3} /></g>
+    <g><Aura cx={540} cy={1150} r={440} o={0.8} /><g transform={`translate(540 ${FLOOR}) scale(1.1)`}><JFace c="#1c1a22" arms={0.6} t={0.3} /></g><Heart x={540} y={880} s={0.45} t={0.3} /></g>
   </Cover>
 );
 
