@@ -1,0 +1,137 @@
+{
+ "id": "yt-jagannath-hriday",
+ "title": "जगन्नाथ जी की मूर्ति में किसका हृदय है? 🚩 Jagannath Brahma Padartha, Krishna Heart",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 175.0,
+ "length_arm": "YouTube recipe upload (growth fix 1 + 3): 120-170 s long cut, own story (not a reel that week)",
+ "slot_proposed": "2027-01-04T19:30:00+05:30",
+ "platforms": "YouTube only (recipe upload 18 of 20, batch 3)",
+ "comp": "yjhriday",
+ "proof_1m": "Krishna's living heart in Puri 1.17M (priyanshshukla_07, research/2026-12-12-niche-50-accounts.md, temple secret row; Jagannath in 5 separate 1M+ hits)",
+ "idea_kind": "(a) temple secret of a temple everyone knows (Jagannath Puri)",
+ "sources": "Mahabharata, Mausala Parva: the hunter Jara's arrow strikes Krishna's foot and he leaves his body; Arjuna performs the last rites for the Yadavas. Krishna's heart not burning, floating to Puri and becoming the log of the image, and the Brahma Padartha placed inside, are Puri temple belief (मान्यता), said on line 3. Nabakalebara (new images, last in 2015): the Brahma Padartha is moved at night with Puri's lights off, by a blindfolded priest with wrapped hands (widely reported in 2015, e.g. Times of India and Odisha government material). 'It feels like something leaping' and 'whoever sees it will not live' are said as कहते हैं / मान्यता. Lesson line is the channel's own.",
+ "label": "",
+ "cover_text": [
+  "मूर्ति में हृदय?",
+  "ब्रह्म पदार्थ"
+ ],
+ "options": [
+  "पुरी में",
+  "टीवी पर",
+  "अभी नहीं"
+ ],
+ "recipe": "YouTube recipe (fixes 1-4 + 21 Dec additions): fact in line 1 and on screen at frame 0, mid-story share ask at the high point (see share line), one-line lesson joined to the share ask over the final picture, comment question; about 10 s after the last story beat.",
+ "status": "SCRIPT (Writer). Reviewer 9/10, then one Charon request.",
+ "est_words": 326,
+ "lines": [
+  {
+   "src": "-",
+   "text": "पुरी में जगन्नाथ जी की मूर्ति के भीतर, आज भी, एक रहस्य छिपा है।"
+  },
+  {
+   "src": "-",
+   "text": "मान्यता है, वो श्रीकृष्ण का हृदय है। पर वो वहाँ पहुँचा कैसे?"
+  },
+  {
+   "src": "-",
+   "text": "श्रीकृष्ण के देह त्याग की बात महाभारत में है। हृदय की बात, पुरी की मान्यता है।"
+  },
+  {
+   "src": "-",
+   "text": "द्वारका के वन में, जरा नाम के एक शिकारी का बाण, श्रीकृष्ण के पैर में लगा।"
+  },
+  {
+   "src": "-",
+   "text": "और श्रीकृष्ण ने, अपनी देह छोड़ दी।"
+  },
+  {
+   "src": "-",
+   "text": "अर्जुन आए, और उनका अंतिम संस्कार किया।"
+  },
+  {
+   "src": "-",
+   "text": "मान्यता है, सारी देह अग्नि में समा गई, पर हृदय नहीं जला।"
+  },
+  {
+   "src": "-",
+   "text": "अग्नि जलती रही, पर वो हृदय, भस्म नहीं हुआ।"
+  },
+  {
+   "src": "-",
+   "text": "तब उसे, समुद्र में बहा दिया गया।"
+  },
+  {
+   "src": "-",
+   "text": "वो बहते बहते, पूर्व के तट पर पहुँचा, और एक लकड़ी बनकर, पुरी के किनारे आ लगा।"
+  },
+  {
+   "src": "-",
+   "text": "वही लकड़ी, राजा इंद्रद्युम्न को मिली, जिससे जगन्नाथ जी का रूप बना।"
+  },
+  {
+   "src": "-",
+   "text": "और वो दिव्य अंश, मूर्ति के भीतर रखा गया। इसे कहते हैं, ब्रह्म पदार्थ।"
+  },
+  {
+   "src": "-",
+   "text": "कुछ बरसों में, जगन्नाथ जी की नई मूर्तियाँ बनती हैं। इसे कहते हैं, नवकलेवर।"
+  },
+  {
+   "src": "-",
+   "text": "ये कथा उस भक्त को भेजिए, जो रथ यात्रा की राह देखता है।"
+  },
+  {
+   "src": "-",
+   "text": "नवकलेवर की उस रात, पूरे पुरी की बत्तियाँ, बुझा दी जाती हैं।"
+  },
+  {
+   "src": "-",
+   "text": "मंदिर के चारों ओर कड़ा पहरा होता है, और सिर्फ एक पुजारी भीतर जाता है।"
+  },
+  {
+   "src": "-",
+   "text": "उसकी आँखों पर पट्टी, और हाथों पर कपड़ा बँधा होता है।"
+  },
+  {
+   "src": "-",
+   "text": "वो पुरानी मूर्ति से ब्रह्म पदार्थ निकालकर, नई मूर्ति में रखता है।"
+  },
+  {
+   "src": "-",
+   "text": "कहते हैं, वो चीज़ हाथ में, किसी छोटे जीव की तरह, फुदकती महसूस होती है।"
+  },
+  {
+   "src": "-",
+   "text": "आज तक, किसी ने उसे देखा नहीं।"
+  },
+  {
+   "src": "-",
+   "text": "मान्यता है, जो उसे देख लेगा, वो जीवित नहीं बचेगा।"
+  },
+  {
+   "src": "-",
+   "text": "2015 के नवकलेवर में भी, उस रात पुरी अंधेरे में डूबा रहा।"
+  },
+  {
+   "src": "-",
+   "text": "मूर्तियाँ लकड़ी की हैं, और बदलती रहती हैं। पर भीतर का रहस्य, वही रहता है।"
+  },
+  {
+   "src": "-",
+   "text": "इसीलिए भक्त कहते हैं, जगन्नाथ जी, जीवित भगवान हैं।"
+  },
+  {
+   "src": "-",
+   "text": "देह बदलती है, पर प्रभु का हृदय नहीं। ये कथा हर जगन्नाथ भक्त को भेजिए।"
+  },
+  {
+   "src": "-",
+   "text": "आप रथ यात्रा देख चुके हैं? 1 पुरी में, 2 टीवी पर, या 3 अभी नहीं? कमेंट कीजिए, और YugYogii को सब्सक्राइब कीजिए।"
+  }
+ ]
+}

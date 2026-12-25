@@ -1,0 +1,137 @@
+{
+ "id": "yt-jatayu",
+ "title": "रावण से सबसे पहले कौन लड़ा था? 🚩 Jatayu Ravana Fight, Ramayana",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 175.0,
+ "length_arm": "YouTube recipe upload (growth fix 1 + 3): 120-170 s long cut, own story (not a reel that week)",
+ "slot_proposed": "2027-01-03T19:30:00+05:30",
+ "platforms": "YouTube only (recipe upload 16 of 20, batch 3)",
+ "comp": "yjatayu",
+ "proof_1m": "Jatayu's last flight 17.8M (kanavukadha, research/2026-12-12-niche-50-accounts.md, unknown character row)",
+ "idea_kind": "(b) hidden hero in a story everyone knows (Sita haran)",
+ "sources": "Valmiki Ramayana, Aranya Kanda: 14 (Jatayu meets Rama at Panchavati, Dasharatha's friend, offers to guard Sita); 50-51 (Jatayu, very old, rebukes Ravana, breaks his bow and chariot, kills the charioteer and the animals that drew it, Ravana cuts off his wings with his sword); 67-68 (Jatayu tells Rama that Ravana went south and dies; Rama performs his last rites as for his father). Sampati as elder brother: Kishkindha Kanda 56-58. Lesson line is the channel's own.",
+ "label": "",
+ "cover_text": [
+  "रावण से पहली लड़ाई",
+  "जटायु"
+ ],
+ "options": [
+  "हाँ",
+  "नहीं",
+  "बस नाम सुना था"
+ ],
+ "recipe": "YouTube recipe (fixes 1-4 + 21 Dec additions): fact in line 1 and on screen at frame 0, mid-story share ask at the high point (see share line), one-line lesson joined to the share ask over the final picture, comment question; about 10 s after the last story beat.",
+ "status": "SCRIPT (Writer). Reviewer 9/10, then one Charon request.",
+ "est_words": 337,
+ "lines": [
+  {
+   "src": "-",
+   "text": "सीता जी को बचाने, रावण से सबसे पहले, एक बूढ़ा गिद्ध लड़ा था।"
+  },
+  {
+   "src": "-",
+   "text": "नाम था जटायु। और इस लड़ाई में, उन्होंने अपने पंख खो दिए।"
+  },
+  {
+   "src": "-",
+   "text": "ये कथा वाल्मीकि रामायण के अरण्य कांड में है।"
+  },
+  {
+   "src": "-",
+   "text": "जटायु गिद्धों के राजा थे। राजा दशरथ के मित्र, और संपाती के छोटे भाई।"
+  },
+  {
+   "src": "-",
+   "text": "पंचवटी में वे श्रीराम से मिले, और बोले, वन में मैं सीता की रक्षा करूँगा।"
+  },
+  {
+   "src": "-",
+   "text": "फिर एक दिन, आकाश से, सीता जी की पुकार आई।"
+  },
+  {
+   "src": "-",
+   "text": "रावण उन्हें, अपने रथ में बैठाकर, लंका की ओर ले जा रहा था।"
+  },
+  {
+   "src": "-",
+   "text": "जटायु एक पेड़ पर बैठे थे। बहुत बूढ़े, पर पुकार सुनते ही जाग उठे।"
+  },
+  {
+   "src": "-",
+   "text": "उन्होंने रावण को ललकारा। पराई स्त्री को ले जाना, राजा का धर्म नहीं।"
+  },
+  {
+   "src": "-",
+   "text": "मैं बूढ़ा हूँ, तुम्हारे पास रथ और धनुष है। फिर भी, जीते जी सीता को नहीं ले जाने दूँगा।"
+  },
+  {
+   "src": "-",
+   "text": "और जटायु, रावण पर टूट पड़े।"
+  },
+  {
+   "src": "-",
+   "text": "पंजों से उसका धनुष तोड़ा, और रथ खींचने वाले पशुओं को मार गिराया।"
+  },
+  {
+   "src": "-",
+   "text": "फिर सारथी को गिराया, और रावण का रथ, टुकड़े टुकड़े हो गया।"
+  },
+  {
+   "src": "-",
+   "text": "ये कथा उसे भेजिए, जो सही के लिए, अकेला भी खड़ा हो जाता है।"
+  },
+  {
+   "src": "-",
+   "text": "रावण, सीता जी को लेकर, धरती पर आ गिरा।"
+  },
+  {
+   "src": "-",
+   "text": "पर जटायु बूढ़े थे। लड़ते लड़ते थक गए।"
+  },
+  {
+   "src": "-",
+   "text": "मौका देखकर रावण ने तलवार उठाई, और जटायु के पंख काट दिए।"
+  },
+  {
+   "src": "-",
+   "text": "जटायु धरती पर गिर पड़े, और रावण, सीता जी को लेकर, आकाश में उड़ गया।"
+  },
+  {
+   "src": "-",
+   "text": "घायल जटायु, बस श्रीराम की राह देखते रहे।"
+  },
+  {
+   "src": "-",
+   "text": "श्रीराम और लक्ष्मण, सीता जी को खोजते हुए आए, और लहूलुहान जटायु को देखा।"
+  },
+  {
+   "src": "-",
+   "text": "जटायु बोले, प्रभु, रावण सीता जी को, दक्षिण की ओर ले गया है।"
+  },
+  {
+   "src": "-",
+   "text": "मैंने रोका, पर बचा न सका। इतना कहकर, जटायु ने प्राण छोड़ दिए।"
+  },
+  {
+   "src": "-",
+   "text": "श्रीराम रो पड़े। बोले, ये मेरे पिता के मित्र थे। मेरे पिता समान।"
+  },
+  {
+   "src": "-",
+   "text": "और श्रीराम ने, अपने हाथों से, जटायु का अंतिम संस्कार किया, जैसे एक पुत्र करता है।"
+  },
+  {
+   "src": "-",
+   "text": "जो अधर्म के आगे नहीं झुका, उसे स्वयं राम ने पिता माना। ये कथा अपनों को भेजिए।"
+  },
+  {
+   "src": "-",
+   "text": "आप जटायु को जानते थे? 1 हाँ, 2 नहीं, या 3 बस नाम सुना था? कमेंट कीजिए, और YugYogii को सब्सक्राइब कीजिए।"
+  }
+ ]
+}

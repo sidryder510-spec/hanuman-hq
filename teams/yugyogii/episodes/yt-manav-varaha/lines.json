@@ -1,0 +1,137 @@
+{
+ "id": "yt-manav-varaha",
+ "title": "पहले इंसान के लिए धरती कहाँ से आई? 🚩 Manu Shatarupa Varaha Story, Bhagavata Purana",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 175.0,
+ "length_arm": "YouTube recipe upload (growth fix 1 + 3): 120-170 s long cut, own story (not a reel that week)",
+ "slot_proposed": "2027-01-05T19:30:00+05:30",
+ "platforms": "YouTube only (recipe upload 20 of 20, batch 3)",
+ "comp": "ymanav",
+ "proof_1m": "'Aakhir Bhagwan Ne Insaan Ko Kaise Banaya?' 17.5M (BhaktiRas11) and 'इंसान की रचना का रहस्य' 14.0M (BuildMystery2D), research/2026-12-05-visual-10x.md",
+ "idea_kind": "(c) viewer's own life (where humans come from) + figures everyone knows (Brahma, Vishnu's Varaha)",
+ "sources": "Bhagavata Purana, Canto 3: 3.12.4-19 Brahma first creates the four Kumaras, who refuse to beget children; his anger becomes Rudra; 3.12.52-54 two forms appear from his body: Svayambhuva Manu and Shatarupa; 3.13.11-17 Brahma asks Manu to beget children; Manu asks where they will live, since the earth has sunk into the waters; 3.13.18-31 while Brahma thinks, a tiny boar the size of a thumb comes out of his nostril, grows as big as an elephant and more, roars, dives into the water and lifts the earth on his tusks; 3.13.33 (Hiranyaksha fight is 3.18, left out). Manava = born of Manu (Sanskrit). Lesson line is the channel's own.",
+ "label": "",
+ "cover_text": [
+  "पहला इंसान",
+  "धरती कहाँ थी?"
+ ],
+ "options": [
+  "हाँ",
+  "नहीं",
+  "आज पता चला"
+ ],
+ "recipe": "YouTube recipe (fixes 1-4 + 21 Dec additions): fact in line 1 and on screen at frame 0, mid-story share ask at the high point (see share line), one-line lesson joined to the share ask over the final picture, comment question; about 10 s after the last story beat.",
+ "status": "SCRIPT (Writer). Reviewer 9/10, then one Charon request.",
+ "est_words": 322,
+ "lines": [
+  {
+   "src": "-",
+   "text": "धरती पर पहला इंसान आया, तो रहने के लिए धरती ही नहीं थी।"
+  },
+  {
+   "src": "-",
+   "text": "वो डूबी हुई थी, पानी के नीचे। फिर वो ऊपर कैसे आई?"
+  },
+  {
+   "src": "-",
+   "text": "ये कथा भागवत पुराण के तीसरे स्कंध में है।"
+  },
+  {
+   "src": "-",
+   "text": "सृष्टि की शुरुआत में, ब्रह्मा जी ने, सबसे पहले, चार कुमारों को रचा।"
+  },
+  {
+   "src": "-",
+   "text": "पर चारों कुमार बोले, हम संसार नहीं बसाएँगे, बस भगवान का ध्यान करेंगे।"
+  },
+  {
+   "src": "-",
+   "text": "ब्रह्मा जी को क्रोध आया। उनकी भौंहों के बीच से, रुद्र प्रकट हुए।"
+  },
+  {
+   "src": "-",
+   "text": "फिर ब्रह्मा जी ध्यान में बैठे, और उनके शरीर से, दो रूप प्रकट हुए।"
+  },
+  {
+   "src": "-",
+   "text": "पुरुष का नाम, स्वायंभुव मनु। और स्त्री का नाम, शतरूपा।"
+  },
+  {
+   "src": "-",
+   "text": "ब्रह्मा जी बोले, अपनी संतान से, इस संसार को बसाओ।"
+  },
+  {
+   "src": "-",
+   "text": "संस्कृत में, मनु की संतान को ही, मानव कहते हैं। यानी हम सब।"
+  },
+  {
+   "src": "-",
+   "text": "पर मनु ने, हाथ जोड़कर, एक प्रश्न पूछा।"
+  },
+  {
+   "src": "-",
+   "text": "पिताजी, मेरी संतान रहेगी कहाँ? धरती तो, प्रलय के जल में डूबी है।"
+  },
+  {
+   "src": "-",
+   "text": "ब्रह्मा जी भी सोच में पड़ गए। इतनी बड़ी धरती, पानी से निकलेगी कैसे?"
+  },
+  {
+   "src": "-",
+   "text": "ये कथा उसे भेजिए, जो पूछता है कि इंसान आया कहाँ से।"
+  },
+  {
+   "src": "-",
+   "text": "तभी, ब्रह्मा जी की नासिका से, एक नन्हा सा वराह, यानी सूअर, निकला।"
+  },
+  {
+   "src": "-",
+   "text": "अंगूठे जितना छोटा।"
+  },
+  {
+   "src": "-",
+   "text": "पर देखते ही देखते, वो हाथी जितना बड़ा हो गया, और फिर, पर्वत जितना।"
+  },
+  {
+   "src": "-",
+   "text": "ब्रह्मा जी समझ गए, ये स्वयं भगवान विष्णु हैं, वराह रूप में।"
+  },
+  {
+   "src": "-",
+   "text": "वराह भगवान ने, ज़ोर से गर्जना की, और प्रलय के जल में, छलाँग लगा दी।"
+  },
+  {
+   "src": "-",
+   "text": "गहरे, बहुत गहरे जाकर, उन्होंने डूबी हुई धरती को खोज लिया।"
+  },
+  {
+   "src": "-",
+   "text": "और अपने दाँतों पर उठाकर, धरती को, जल के ऊपर ले आए।"
+  },
+  {
+   "src": "-",
+   "text": "ऋषियों ने, उनकी स्तुति गाई।"
+  },
+  {
+   "src": "-",
+   "text": "धरती फिर से अपनी जगह पर टिकी, और मनु शतरूपा ने, उस पर संसार बसाया।"
+  },
+  {
+   "src": "-",
+   "text": "यानी जिस धरती पर हम खड़े हैं, उसे स्वयं भगवान ने, अपने दाँतों पर उठाया था।"
+  },
+  {
+   "src": "-",
+   "text": "हम सब मनु की संतान हैं, एक ही परिवार। ये कथा अपनों को भेजिए।"
+  },
+  {
+   "src": "-",
+   "text": "आपको पता था, मानव शब्द मनु से बना है? 1 हाँ, 2 नहीं, या 3 आज पता चला? कमेंट कीजिए, और YugYogii को सब्सक्राइब कीजिए।"
+  }
+ ]
+}
