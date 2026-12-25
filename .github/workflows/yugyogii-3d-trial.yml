@@ -1,0 +1,77 @@
+name: YugYogii 3D detailing trial (private, branch only)
+# Renders 10 s of the dog-story long cut twice: the live look (tools/yugyogii/puppet/lkutta.jsx) and the trial
+# with 3D detailing (teams/yugyogii/drafts/2026-12-25-3d-trial). Output is an artifact only, kept 3 days:
+# nothing is hosted, posted or queued. mode.txt: "stills" for 3 test frames, "full" for the two clips.
+on:
+  push:
+    branches: [claude/project-thread-6mxsxv]
+    paths: ["teams/yugyogii/drafts/2026-12-25-3d-trial/**", ".github/workflows/yugyogii-3d-trial.yml"]
+
+permissions:
+  contents: read
+
+env:
+  NOTO_URL: https://raw.githubusercontent.com/notofonts/notofonts.github.io/1849072fd17c2f59a818adde39331cddbbf77bec/fonts/NotoSansDevanagari/hinted/ttf/NotoSansDevanagari-Black.ttf
+  NOTO_SHA256: 87c9bca2725d469878a724e74bb03cf61e8613358cb515b0236d52fa9d0ab284
+  POPPINS_BOLD_SHA256: 983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c
+  POPPINS_XBOLD_SHA256: f2ab17c1a63a0ecc12c2461848fc8a469395e3cd2d641803e889c643d9f958e1
+  F0: "2067"
+  F1: "2366"
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: "22"}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: ffmpeg, numpy, fonts (OFL, hashes checked)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fontconfig >/dev/null
+          pip install --quiet numpy
+          mkdir -p ~/.fonts && cd ~/.fonts
+          curl -sSfL -o NotoSansDevanagari-Black.ttf "$NOTO_URL"
+          curl -sSfL -o Poppins-Bold.ttf https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/Poppins-Bold.ttf
+          curl -sSfL -o Poppins-ExtraBold.ttf https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/Poppins-ExtraBold.ttf
+          printf '%s  %s\n' "$NOTO_SHA256" NotoSansDevanagari-Black.ttf "$POPPINS_BOLD_SHA256" Poppins-Bold.ttf "$POPPINS_XBOLD_SHA256" Poppins-ExtraBold.ttf | sha256sum -c
+          fc-cache -f >/dev/null
+      - name: Stage
+        run: |
+          r="$RUNNER_TEMP/r"; mkdir -p "$r/public/lkutta" "$r/out"
+          T=teams/yugyogii/drafts/2026-12-25-3d-trial
+          cp tools/yugyogii/puppet/kit.jsx tools/yugyogii/puppet/lkutta.jsx $T/kit3d.jsx $T/detail.jsx $T/lkutta3d.jsx "$r/"
+          cp teams/yugyogii/episodes/long-kutta-dharma/audio/timing.json "$r/lkutta.timing.json"
+          cp teams/yugyogii/episodes/long-kutta-dharma/audio/voice.wav "$r/public/lkutta/voice.wav"
+          python tools/yugyogii/puppet/music.py "$r/public/lkutta/music.wav" 148.7
+          cd "$r" && npm init -y >/dev/null && npm i --no-audit --no-fund --silent remotion@4.0.551 @remotion/cli@4.0.551 @remotion/three@4.0.551 react@18 react-dom@18 three@0.170 @react-three/fiber@8.18
+          echo "R=$r" >> "$GITHUB_ENV"
+      - name: Render
+        working-directory: ${{ env.R }}
+        run: |
+          mode=$(head -1 "$GITHUB_WORKSPACE/teams/yugyogii/drafts/2026-12-25-3d-trial/mode.txt" | tr -d '[:space:]')
+          if [ "$mode" = stills ]; then
+            for f in 2070 2220 2340; do
+              npx remotion still lkutta3d.jsx LKUTTA3D "out/detail-$f.png" --frame=$f --gl=swangle --log=error
+              npx remotion still lkutta.jsx LKUTTA "out/now-$f.png" --frame=$f --log=error
+            done
+            exit 0
+          fi
+          s=$(date +%s); npx remotion render lkutta.jsx LKUTTA now.mp4 --frames=$F0-$F1 --log=error; e1=$(( $(date +%s) - s ))
+          s=$(date +%s); npx remotion render lkutta3d.jsx LKUTTA3D detail.mp4 --frames=$F0-$F1 --gl=swangle --log=error; e2=$(( $(date +%s) - s ))
+          echo "render seconds: now $e1, detail $e2 (300 frames each)" | tee out/timing.txt >> "$GITHUB_STEP_SUMMARY"
+          enc="-c:v libx264 -preset slow -crf 19 -pix_fmt yuv420p -c:a aac -b:a 192k -ar 48000 -movflags +faststart"
+          ffmpeg -loglevel error -y -i detail.mp4 -af loudnorm=I=-15:TP=-1 $enc out/yy-3d-trial-detail.mp4
+          ffmpeg -loglevel error -y -i now.mp4 -i detail.mp4 -filter_complex \
+            "[0:v]scale=720:1280,pad=720:1360:0:80:color=0x14081c,drawtext=fontfile=$HOME/.fonts/Poppins-Bold.ttf:text='Now':fontcolor=white:fontsize=44:x=(w-tw)/2:y=18[a];\
+             [1:v]scale=720:1280,pad=720:1360:0:80:color=0x14081c,drawtext=fontfile=$HOME/.fonts/Poppins-Bold.ttf:text='With 3D detailing':fontcolor=0xf5c542:fontsize=44:x=(w-tw)/2:y=18[b];\
+             [a][b]hstack=inputs=2[v];[0:a]loudnorm=I=-15:TP=-1[au]" -map "[v]" -map "[au]" $enc out/yy-3d-trial-side-by-side.mp4
+          ffmpeg -loglevel error -y -i now.mp4 -i detail.mp4 -filter_complex "[0:v][0:a][1:v][1:a]concat=n=2:v=1:a=1[v][a0];[a0]loudnorm=I=-15:TP=-1[a]" -map "[v]" -map "[a]" $enc out/yy-3d-trial-before-after.mp4
+          for s in 0.5 3 5 7 9.5; do ffmpeg -loglevel error -y -ss $s -i out/yy-3d-trial-side-by-side.mp4 -frames:v 1 -vf scale=720:-1 "out/sheet-$s.png"; done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: yy-3d-trial
+          path: ${{ env.R }}/out/
+          retention-days: 3
