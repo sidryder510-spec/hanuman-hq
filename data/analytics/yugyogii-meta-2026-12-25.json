@@ -1,0 +1,1339 @@
+{
+ "date": "2026-12-25",
+ "window": "last 7 days to today 00:00",
+ "facebook": {
+  "page": {
+   "name": "YugYogii",
+   "followers_count": 140,
+   "fan_count": 140,
+   "instagram_business_account": {
+    "id": "17841465964250799"
+   },
+   "id": "1500039859851414"
+  },
+  "last_7d": {
+   "page_post_engagements": [
+    [
+     "2026-12-19",
+     4
+    ],
+    [
+     "2026-12-20",
+     7
+    ],
+    [
+     "2026-12-21",
+     5
+    ],
+    [
+     "2026-12-22",
+     3
+    ],
+    [
+     "2026-12-23",
+     4
+    ],
+    [
+     "2026-12-24",
+     2
+    ],
+    [
+     "2026-12-25",
+     3
+    ]
+   ],
+   "page_video_views": [
+    [
+     "2026-12-19",
+     41
+    ],
+    [
+     "2026-12-20",
+     25
+    ],
+    [
+     "2026-12-21",
+     55
+    ],
+    [
+     "2026-12-22",
+     76
+    ],
+    [
+     "2026-12-23",
+     67
+    ],
+    [
+     "2026-12-24",
+     17
+    ],
+    [
+     "2026-12-25",
+     37
+    ]
+   ],
+   "page_follows": [
+    [
+     "2026-12-19",
+     139
+    ],
+    [
+     "2026-12-20",
+     139
+    ],
+    [
+     "2026-12-21",
+     139
+    ],
+    [
+     "2026-12-22",
+     139
+    ],
+    [
+     "2026-12-23",
+     140
+    ],
+    [
+     "2026-12-24",
+     140
+    ],
+    [
+     "2026-12-25",
+     140
+    ]
+   ],
+   "page_daily_follows_unique": [
+    [
+     "2026-12-19",
+     0
+    ],
+    [
+     "2026-12-20",
+     0
+    ],
+    [
+     "2026-12-21",
+     0
+    ],
+    [
+     "2026-12-22",
+     0
+    ],
+    [
+     "2026-12-23",
+     1
+    ],
+    [
+     "2026-12-24",
+     0
+    ],
+    [
+     "2026-12-25",
+     0
+    ]
+   ]
+  },
+  "recent_videos": [
+   {
+    "id": "1042048232281347",
+    "created_time": "2026-12-25T02:02:53+0000",
+    "length": 66.4,
+    "permalink_url": "/reel/1042048232281347/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       117
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       120
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       5001
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
+   {
+    "id": "1840286707090335",
+    "created_time": "2026-12-24T14:02:16+0000",
+    "length": 59.1,
+    "permalink_url": "/reel/1840286707090335/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       20
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       20
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       4136
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
+   {
+    "id": "1056414764158580",
+    "created_time": "2026-12-24T06:22:33+0000",
+    "length": 15.018,
+    "permalink_url": "/122116272753561434/videos/1056414764158580",
+    "insights": {
+     "blue_reels_play_count": null,
+     "fb_reels_total_plays": null,
+     "post_video_avg_time_watched": null,
+     "post_video_followers": null,
+     "post_video_social_actions": null
+    }
+   },
+   {
+    "id": "1200944912541109",
+    "created_time": "2026-12-24T02:02:33+0000",
+    "length": 52.2,
+    "permalink_url": "/reel/1200944912541109/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       10
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       10
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       3847
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
+   {
+    "id": "1772395494301493",
+    "created_time": "2026-12-23T14:02:16+0000",
+    "length": 67.2,
+    "permalink_url": "/reel/1772395494301493/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       14
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       15
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       4299
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
+   {
+    "id": "1886988972323075",
+    "created_time": "2026-12-23T02:02:05+0000",
+    "length": 74.2,
+    "permalink_url": "/reel/1886988972323075/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       108
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       111
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       4530
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
+   {
+    "id": "1771240774615071",
+    "created_time": "2026-12-22T14:02:10+0000",
+    "length": 76.8,
+    "permalink_url": "/reel/1771240774615071/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       103
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       107
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       6956
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       1
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
+   {
+    "id": "4604790999742372",
+    "created_time": "2026-12-22T02:01:41+0000",
+    "length": 58.3,
+    "permalink_url": "/reel/4604790999742372/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       92
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       96
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       5496
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
+   {
+    "id": "2616885182109147",
+    "created_time": "2026-12-21T14:01:59+0000",
+    "length": 59.8,
+    "permalink_url": "/reel/2616885182109147/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       202
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       220
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       5556
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
+   {
+    "id": "2393904854764757",
+    "created_time": "2026-12-21T02:01:41+0000",
+    "length": 49.8,
+    "permalink_url": "/reel/2393904854764757/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       186
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       198
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       4078
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "instagram": {
+  "account": {
+   "id": "17841465964250799",
+   "followers_count": 6,
+   "media_count": 46,
+   "username": "yug.yogii"
+  },
+  "last_7d": {
+   "reach": 2711,
+   "views": 3117,
+   "accounts_engaged": 136,
+   "total_interactions": 203,
+   "likes": 129,
+   "comments": 14,
+   "shares": 35,
+   "saves": 16,
+   "follows_and_unfollows": null,
+   "profile_views": 5,
+   "follower_count_daily": null
+  },
+  "recent_media": [
+   {
+    "id": "18408799555163947",
+    "caption": "अपने परिवार को भेजिए 🚩 लक्ष्मी जी ने खुद बताया था, वे किस घर में नहीं रहतीं। महा",
+    "comments_count": 1,
+    "like_count": 1,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhWqG2Yzfav/",
+    "timestamp": "2026-12-25T02:02:41+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       12
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       10
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       2
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       11413
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       114133
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18134644969828976",
+    "caption": "जो द्वारका जाना चाहता है, उसे भेजिए 🚩 समुद्र ने पूरी नगरी डुबोई, पर श्रीकृष्ण का",
+    "comments_count": 1,
+    "like_count": 7,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhVXoNrNSyW/",
+    "timestamp": "2026-12-24T14:02:04+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       131
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       122
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       8
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       13287
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       1581193
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18134570723511061",
+    "caption": "जो खाने में नुक्स निकालता है, उसे भेजिए 🚩 तैत्तिरीय उपनिषद के अन्न के 4 नियम, और",
+    "comments_count": 1,
+    "like_count": 29,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhUFRNOSBUL/",
+    "timestamp": "2026-12-24T02:02:23+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       1207
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       1101
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       10
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       21
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       62
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       10408
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       11334632
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18124433819108603",
+    "caption": "जिसके घर में कुत्ता है, उसे ज़रूर भेजिए 🚩 स्वर्ग के द्वार पर युधिष्ठिर ने अपने स",
+    "comments_count": 1,
+    "like_count": 7,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhSy1CbyJod/",
+    "timestamp": "2026-12-23T14:02:02+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       208
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       180
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       8
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       17529
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       3190314
+      ]
+     ]
+    }
+   },
+   {
+    "id": "17984027909914862",
+    "caption": "जिससे आपने सबसे ज़्यादा सीखा, उसे भेजिए 🚩 दत्तात्रेय के 24 गुरु, कबूतर से मकड़ी ",
+    "comments_count": 1,
+    "like_count": 5,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhRga4wyZtl/",
+    "timestamp": "2026-12-23T02:01:53+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       123
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       113
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       1
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       7
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       11299
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       1310767
+      ]
+     ]
+    }
+   },
+   {
+    "id": "17922722865518101",
+    "caption": "इनमें से कौन-सा दरवाज़ा आपको सबसे ज़्यादा खींचता है? 🚩 गीता 16.21: काम, क्रोध, ल",
+    "comments_count": 1,
+    "like_count": 8,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhQOCNuC6b3/",
+    "timestamp": "2026-12-22T14:01:58+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       122
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       113
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       1
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       10
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       11483
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       1263155
+      ]
+     ]
+    }
+   },
+   {
+    "id": "17924273322538206",
+    "caption": "दत्त भक्तों को भेजिए 🚩 एक बुलाया, तीन आए: ब्रह्मा, विष्णु, महेश। अत्रि ऋषि की यह",
+    "comments_count": 1,
+    "like_count": 3,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhO7l_jJcOC/",
+    "timestamp": "2026-12-22T02:01:31+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       116
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       106
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       4
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       12020
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       1262125
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18137962213689816",
+    "caption": "जिसकी शादी की बात चल रही है, उसे भेजिए 🚩 आपका गोत्र किस ऋषि का नाम है, पता है? म",
+    "comments_count": 1,
+    "like_count": 11,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhNpN11qX-Y/",
+    "timestamp": "2026-12-21T14:01:49+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       487
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       434
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       4
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       11
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       27
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       13561
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       5763502
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18130415581927872",
+    "caption": "महादेव के भक्तों को भेजिए 🚩 नीलकंठ का नीला निशान, भागवत उसे गहना कहता है। क्यों?",
+    "comments_count": 1,
+    "like_count": 15,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhMW0owSPyw/",
+    "timestamp": "2026-12-21T02:01:31+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       139
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       125
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       16
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       7499
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       989886
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18088951511345012",
+    "caption": "ये उस दोस्त को भेजिए जो आज अकेला महसूस कर रहा है 🚩 पहला क़दम आपका, और साथ भगवान ",
+    "comments_count": 1,
+    "like_count": 13,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhLEbY1BX12/",
+    "timestamp": "2026-12-20T14:01:44+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       124
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       105
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       2
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       16
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       10008
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       1130997
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18144326500538173",
+    "caption": "एकादशी का व्रत रखने वालों को भेजिए 🚩 राजा अंबरीष ने बस एक घूँट जल पिया, और दुर्व",
+    "comments_count": 1,
+    "like_count": 3,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhJyCnQqJ-A/",
+    "timestamp": "2026-12-20T02:01:37+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       128
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       115
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       4
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       6586
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       770660
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18096491099215883",
+    "caption": "उस भाई या बहन को भेजिए जिससे आज बात करनी है 🚩 एक बंद गुफा और एक गलतफहमी ने बाली ",
+    "comments_count": 1,
+    "like_count": 3,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhIfpP2JAj1/",
+    "timestamp": "2026-12-19T14:01:51+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       13
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       11
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       4
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       22277
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       289601
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18129783379941935",
+    "caption": "गीता जयंती पर ये उस को भेजिए जो रोज़ गीता पढ़ता है 🙏 गीता सबसे पहले सूर्य देव को",
+    "comments_count": 1,
+    "like_count": 16,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhHNQoYtix-/",
+    "timestamp": "2026-12-19T02:01:56+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       185
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       166
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       1
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       18
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       11490
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       1941908
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18104435435093649",
+    "caption": "उस दोस्त को भेजिए जो दुख में भी साथ रहा 🚩 राम और सुग्रीव की दोस्ती अग्नि के सामन",
+    "comments_count": 1,
+    "like_count": 4,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhF64prB8d4/",
+    "timestamp": "2026-12-18T14:01:58+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       120
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       117
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       5
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       10786
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       1229672
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18141246238645515",
+    "caption": "परीक्षा का डर, गुस्सा, बेचैन मन... गीता में हर दिन के लिए एक श्लोक है। 20 दिसंबर",
+    "comments_count": 1,
+    "like_count": 2,
+    "media_product_type": "FEED",
+    "media_type": "CAROUSEL_ALBUM",
+    "permalink": "https://www.instagram.com/p/DhFK3CIJPAT/",
+    "timestamp": "2026-12-18T07:01:53+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       3
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       2
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       3
+      ]
+     ],
+     "ig_reels_avg_watch_time": null,
+     "ig_reels_video_view_total_time": null
+    }
+   }
+  ]
+ },
+ "errors": [
+  "18141246238645515/insights ig_reels_avg_watch_time: {\"error\":{\"message\":\"(#100) The Media Insights API does not support the ig_reels_avg_watch_time metric for this media product type.\",\"code\":100,\"type\":\"OAuthExc",
+  "18141246238645515/insights ig_reels_video_view_total_time: {\"error\":{\"message\":\"(#100) The Media Insights API does not support the ig_reels_video_view_total_time metric for this media product type.\",\"code\":100,\"type\":\"O"
+ ]
+}

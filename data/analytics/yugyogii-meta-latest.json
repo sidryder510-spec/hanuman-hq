@@ -1,5 +1,5 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "window": "last 7 days to today 00:00",
  "facebook": {
   "page": {
@@ -13,10 +13,6 @@
   },
   "last_7d": {
    "page_post_engagements": [
-    [
-     "2026-12-18",
-     15
-    ],
     [
      "2026-12-19",
      4
@@ -40,13 +36,13 @@
     [
      "2026-12-24",
      2
+    ],
+    [
+     "2026-12-25",
+     3
     ]
    ],
    "page_video_views": [
-    [
-     "2026-12-18",
-     103
-    ],
     [
      "2026-12-19",
      41
@@ -70,13 +66,13 @@
     [
      "2026-12-24",
      17
+    ],
+    [
+     "2026-12-25",
+     37
     ]
    ],
    "page_follows": [
-    [
-     "2026-12-18",
-     139
-    ],
     [
      "2026-12-19",
      139
@@ -100,13 +96,13 @@
     [
      "2026-12-24",
      140
+    ],
+    [
+     "2026-12-25",
+     140
     ]
    ],
    "page_daily_follows_unique": [
-    [
-     "2026-12-18",
-     0
-    ],
     [
      "2026-12-19",
      0
@@ -130,10 +126,94 @@
     [
      "2026-12-24",
      0
+    ],
+    [
+     "2026-12-25",
+     0
     ]
    ]
   },
   "recent_videos": [
+   {
+    "id": "1042048232281347",
+    "created_time": "2026-12-25T02:02:53+0000",
+    "length": 66.4,
+    "permalink_url": "/reel/1042048232281347/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       117
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       120
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       5001
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
+   {
+    "id": "1840286707090335",
+    "created_time": "2026-12-24T14:02:16+0000",
+    "length": 59.1,
+    "permalink_url": "/reel/1840286707090335/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       20
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       20
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       4136
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
    {
     "id": "1056414764158580",
     "created_time": "2026-12-24T06:22:33+0000",
@@ -156,19 +236,19 @@
      "blue_reels_play_count": [
       [
        "",
-       9
+       10
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       9
+       10
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       4201
+       3847
       ]
      ],
      "post_video_followers": [
@@ -426,86 +506,6 @@
       ]
      ]
     }
-   },
-   {
-    "id": "1484168460494369",
-    "created_time": "2026-12-20T14:01:54+0000",
-    "length": 69.7,
-    "permalink_url": "/reel/1484168460494369/",
-    "insights": {
-     "blue_reels_play_count": [
-      [
-       "",
-       57
-      ]
-     ],
-     "fb_reels_total_plays": [
-      [
-       "",
-       62
-      ]
-     ],
-     "post_video_avg_time_watched": [
-      [
-       "",
-       3730
-      ]
-     ],
-     "post_video_followers": [
-      [
-       "",
-       0
-      ]
-     ],
-     "post_video_social_actions": [
-      [
-       "",
-       {
-        "COMMENT": 1
-       }
-      ]
-     ]
-    }
-   },
-   {
-    "id": "1807718740332724",
-    "created_time": "2026-12-20T02:01:47+0000",
-    "length": 57.4,
-    "permalink_url": "/reel/1807718740332724/",
-    "insights": {
-     "blue_reels_play_count": [
-      [
-       "",
-       49
-      ]
-     ],
-     "fb_reels_total_plays": [
-      [
-       "",
-       50
-      ]
-     ],
-     "post_video_avg_time_watched": [
-      [
-       "",
-       6069
-      ]
-     ],
-     "post_video_followers": [
-      [
-       "",
-       0
-      ]
-     ],
-     "post_video_social_actions": [
-      [
-       "",
-       {
-        "COMMENT": 1
-       }
-      ]
-     ]
-    }
    }
   ]
  },
@@ -513,28 +513,136 @@
   "account": {
    "id": "17841465964250799",
    "followers_count": 6,
-   "media_count": 44,
+   "media_count": 46,
    "username": "yug.yogii"
   },
   "last_7d": {
-   "reach": 2847,
-   "views": 3156,
-   "accounts_engaged": 145,
-   "total_interactions": 213,
-   "likes": 137,
-   "comments": 15,
-   "shares": 36,
-   "saves": 17,
+   "reach": 2711,
+   "views": 3117,
+   "accounts_engaged": 136,
+   "total_interactions": 203,
+   "likes": 129,
+   "comments": 14,
+   "shares": 35,
+   "saves": 16,
    "follows_and_unfollows": null,
    "profile_views": 5,
    "follower_count_daily": null
   },
   "recent_media": [
    {
+    "id": "18408799555163947",
+    "caption": "अपने परिवार को भेजिए 🚩 लक्ष्मी जी ने खुद बताया था, वे किस घर में नहीं रहतीं। महा",
+    "comments_count": 1,
+    "like_count": 1,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhWqG2Yzfav/",
+    "timestamp": "2026-12-25T02:02:41+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       12
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       10
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       2
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       11413
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       114133
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18134644969828976",
+    "caption": "जो द्वारका जाना चाहता है, उसे भेजिए 🚩 समुद्र ने पूरी नगरी डुबोई, पर श्रीकृष्ण का",
+    "comments_count": 1,
+    "like_count": 7,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhVXoNrNSyW/",
+    "timestamp": "2026-12-24T14:02:04+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       131
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       122
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       8
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       13287
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       1581193
+      ]
+     ]
+    }
+   },
+   {
     "id": "18134570723511061",
     "caption": "जो खाने में नुक्स निकालता है, उसे भेजिए 🚩 तैत्तिरीय उपनिषद के अन्न के 4 नियम, और",
     "comments_count": 1,
-    "like_count": 27,
+    "like_count": 29,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/DhUFRNOSBUL/",
@@ -543,19 +651,19 @@
      "views": [
       [
        "",
-       1192
+       1207
       ]
      ],
      "reach": [
       [
        "",
-       1087
+       1101
       ]
      ],
      "saved": [
       [
        "",
-       11
+       10
       ]
      ],
      "shares": [
@@ -567,19 +675,19 @@
      "total_interactions": [
       [
        "",
-       61
+       62
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       10397
+       10408
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       11198547
+       11334632
       ]
      ]
     }
@@ -588,7 +696,7 @@
     "id": "18124433819108603",
     "caption": "जिसके घर में कुत्ता है, उसे ज़रूर भेजिए 🚩 स्वर्ग के द्वार पर युधिष्ठिर ने अपने स",
     "comments_count": 1,
-    "like_count": 6,
+    "like_count": 7,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/DhSy1CbyJod/",
@@ -597,13 +705,13 @@
      "views": [
       [
        "",
-       196
+       208
       ]
      ],
      "reach": [
       [
        "",
-       168
+       180
       ]
      ],
      "saved": [
@@ -621,19 +729,19 @@
      "total_interactions": [
       [
        "",
-       7
+       8
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       17917
+       17529
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       3045924
+       3190314
       ]
      ]
     }
@@ -813,13 +921,13 @@
      "views": [
       [
        "",
-       482
+       487
       ]
      ],
      "reach": [
       [
        "",
-       430
+       434
       ]
      ],
      "saved": [
@@ -843,13 +951,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       13535
+       13561
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       5698593
+       5763502
       ]
      ]
     }
@@ -1137,13 +1245,13 @@
      "views": [
       [
        "",
-       119
+       120
       ]
      ],
      "reach": [
       [
        "",
-       116
+       117
       ]
      ],
      "saved": [
@@ -1167,13 +1275,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       10872
+       10786
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1228614
+       1229672
       ]
      ]
     }
@@ -1220,114 +1328,6 @@
      ],
      "ig_reels_avg_watch_time": null,
      "ig_reels_video_view_total_time": null
-    }
-   },
-   {
-    "id": "17918680488490589",
-    "caption": "अगली बार हनुमान चालीसा पढ़ें, तो ये कथा याद रखिए 🚩 हनुमान जी ने अमरता नहीं, राम ",
-    "comments_count": 1,
-    "like_count": 11,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/DhEocseiNts/",
-    "timestamp": "2026-12-18T02:01:36+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       108
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       140
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       0
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       0
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       12
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       16482
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       1516376
-      ]
-     ]
-    }
-   },
-   {
-    "id": "18083522519404859",
-    "caption": "पंचमुखी हनुमान जी के पाँचों मुख कौन से हैं? 🚩 पूर्व हनुमान, दक्षिण नरसिंह, पश्चि",
-    "comments_count": 1,
-    "like_count": 8,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/DhDWIWphOV1/",
-    "timestamp": "2026-12-17T14:02:35+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       123
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       114
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       0
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       1
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       10
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       7413
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       859938
-      ]
-     ]
     }
    }
   ]
