@@ -370,5 +370,61 @@
   "first_comment": "श्रीराम की बड़ी बहन शांता का नाम बहुत कम लोग जानते हैं। क्या आप जानते थे? 1 हाँ 2 नहीं 3 आज पता चला। जो जानते थे, लिखिए कहाँ सुना: दादी-नानी से, कथा में या किताब में। जिन्होंने आज जाना, बस जय सिया राम लिखिए 🚩\nरोज़ नई कथा के लिए चैनल सब्सक्राइब कीजिए 🔔",
   "done": false,
   "note": "yt-shanta: YouTube long cut, 2026-12-29T19:30:00+05:30; Sid approved (Sid 23 Dec 07:58 IST: \"Queue all 6\"); reviewer 9/10; YouTube direct upload"
+ },
+ {
+  "match": "गणेश जी का सिर शनि देव",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-ganesh-shani-puppet-thumb.png",
+  "first_comment": "ब्रह्मवैवर्त पुराण में गणेश जी का सिर शनि देव की नज़र से गया। आपने कौन सी कथा सुनी थी? 1 शिव जी वाली, 2 शनि देव वाली, या 3 दोनों नई थीं? जवाब के साथ जय गणेश लिखिए 🚩\nरोज़ नई कथा के लिए चैनल सब्सक्राइब कीजिए 🔔",
+  "done": false,
+  "note": "yt-ganesh-shani: YouTube long cut, 2026-12-30T07:30:00+05:30; Sid approved (Sid 25 Dec 07:04 IST: Queue all 8); reviewer 9/10; YouTube direct upload"
+ },
+ {
+  "match": "रामायण में लक्ष्मण रेखा क्यों नहीं",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-lakshman-rekha-puppet-thumb.png",
+  "first_comment": "वाल्मीकि रामायण में लक्ष्मण रेखा नहीं है। आपने ये रेखा कहाँ सुनी? 1 टीवी रामायण, 2 घर के बड़े, या 3 रामचरितमानस? जवाब के साथ जय सिया राम लिखिए 🚩\nरोज़ नई कथा के लिए चैनल सब्सक्राइब कीजिए 🔔",
+  "done": false,
+  "note": "yt-lakshman-rekha: YouTube long cut, 2026-12-30T19:30:00+05:30; Sid approved (Sid 25 Dec 07:04 IST: Queue all 8); reviewer 9/10; YouTube direct upload"
+ },
+ {
+  "match": "श्रीकृष्ण ने केले के छिलके",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-vidur-puppet-thumb.png",
+  "first_comment": "भाव से दिए छिलके छप्पन भोग से बड़े निकले। आप क्या भोग लगाते हैं? 1 मिठाई, 2 फल, 3 तुलसी, या 4 जो घर में बने? बस उस भोग का नाम लिखिए 🚩\nरोज़ नई कथा के लिए चैनल सब्सक्राइब कीजिए 🔔",
+  "done": false,
+  "note": "yt-vidur: YouTube long cut, 2026-12-31T07:30:00+05:30; Sid approved (Sid 25 Dec 07:04 IST: Queue all 8); reviewer 9/10; YouTube direct upload"
+ },
+ {
+  "match": "गोवर्धन पर्वत पहले हनुमान",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-govardhan-puppet-thumb.png",
+  "first_comment": "हनुमान जी का छूटा पर्वत कृष्ण की उँगली पर चढ़ा। आप गोवर्धन परिक्रमा कर चुके हैं? 1 हाँ, या 2 अभी नहीं? जवाब के साथ अपने शहर का नाम लिखिए 🚩\nरोज़ नई कथा के लिए चैनल सब्सक्राइब कीजिए 🔔",
+  "done": false,
+  "note": "yt-govardhan: YouTube long cut, 2026-12-31T19:30:00+05:30; Sid approved (Sid 25 Dec 07:04 IST: Queue all 8); reviewer 9/10; YouTube direct upload"
+ },
+ {
+  "match": "कलावा बाँधते समय राजा बलि",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-kalawa-puppet-thumb.png",
+  "first_comment": "कलावे के मंत्र में राजा बलि का नाम आता है। आप कलावा किस हाथ में बाँधते हैं? 1 दाएँ हाथ, 2 बाएँ हाथ, या 3 नहीं बाँधते? जवाब के साथ येन बद्धो लिखिए 🚩\nरोज़ नई कथा के लिए चैनल सब्सक्राइब कीजिए 🔔",
+  "done": false,
+  "note": "yt-kalawa: YouTube long cut, 2027-01-01T07:30:00+05:30; Sid approved (Sid 25 Dec 07:04 IST: Queue all 8); reviewer 9/10; YouTube direct upload"
+ },
+ {
+  "match": "जगन्नाथ जी की मूर्ति अधूरी",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-jagannath-puppet-thumb.png",
+  "first_comment": "दरवाज़ा जल्दी खुला, और प्रभु इसी रूप में रह गए। आप पुरी जा चुके हैं? 1 हाँ, या 2 अभी नहीं? जवाब के साथ जय जगन्नाथ लिखिए 🚩\nरोज़ नई कथा के लिए चैनल सब्सक्राइब कीजिए 🔔",
+  "done": false,
+  "note": "yt-jagannath: YouTube long cut, 2027-01-01T19:30:00+05:30; Sid approved (Sid 25 Dec 07:04 IST: Queue all 8); reviewer 9/10; YouTube direct upload"
+ },
+ {
+  "match": "एकादशी पर चावल मना, पर पुरी",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-puri-ekadashi-puppet-thumb.png",
+  "first_comment": "पुरी में महाप्रसाद एकादशी पर भी खाया जाता है। आप सफला एकादशी का व्रत रखेंगे? 1 हाँ, 2 नहीं, या 3 पहली बार रखूँगा? जवाब के साथ जय जगन्नाथ लिखिए 🚩\nरोज़ नई कथा के लिए चैनल सब्सक्राइब कीजिए 🔔",
+  "done": false,
+  "note": "yt-puri-ekadashi: YouTube long cut, 2027-01-02T07:30:00+05:30; Sid approved (Sid 25 Dec 07:04 IST: Queue all 8); reviewer 9/10; YouTube direct upload"
+ },
+ {
+  "match": "हनुमान जी ने सीना क्यों चीरा",
+  "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-hanuman-seena-puppet-thumb.png",
+  "first_comment": "मोती तोड़े, फिर सीना चीरकर राम सीता दिखाए। आप ये कथा जानते थे? 1 हाँ, 2 नहीं, या 3 आज पता चला? जवाब के साथ जय श्री राम लिखिए 🚩\nरोज़ नई कथा के लिए चैनल सब्सक्राइब कीजिए 🔔",
+  "done": false,
+  "note": "yt-hanuman-seena: YouTube long cut, 2027-01-02T19:30:00+05:30; Sid approved (Sid 25 Dec 07:04 IST: Queue all 8); reviewer 9/10; YouTube direct upload"
  }
 ]
