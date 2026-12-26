@@ -1,4 +1,24 @@
- the diffusion model
+els 147456
+[INFO ] stable-diffusion.cpp:310  - loading t5xxl from '/home/runner/m/t5.gguf'
+[INFO ] model.cpp:229  - load /home/runner/m/t5.gguf using gguf format
+[DEBUG] model.cpp:278  - init from '/home/runner/m/t5.gguf'
+[INFO ] stable-diffusion.cpp:331  - loading vae from '/home/runner/m/vae.safetensors'
+[INFO ] model.cpp:232  - load /home/runner/m/vae.safetensors using safetensors format
+[DEBUG] model.cpp:307  - init from '/home/runner/m/vae.safetensors', prefix = 'vae.'
+[DEBUG] model.cpp:533  - patch_embedding_channels 147456
+[DEBUG] model.cpp:533  - patch_embedding_channels 147456
+[INFO ] stable-diffusion.cpp:356  - Version: Wan 2.2 TI2V 
+[INFO ] stable-diffusion.cpp:384  - Weight type stat:                      f32: 415  |     f16: 196  |    q4_K: 144  |    q6_K: 508  
+[INFO ] stable-diffusion.cpp:385  - Conditioner weight type stat:          f32: 73   |    q4_K: 144  |    q6_K: 25   
+[INFO ] stable-diffusion.cpp:386  - Diffusion model weight type stat:      f32: 342  |    q6_K: 483  
+[INFO ] stable-diffusion.cpp:387  - VAE weight type stat:                  f16: 196  
+[DEBUG] stable-diffusion.cpp:389  - ggml tensor size = 400 bytes
+[INFO ] wan.hpp:2178 - Wan2.2-TI2V-5B
+[DEBUG] ggml_extend.hpp:2046 - t5 params backend buffer size =  6664.20 MB(RAM) (242 tensors)
+[DEBUG] ggml_extend.hpp:2046 - Wan2.2-TI2V-5B params backend buffer size =  4017.12 MB(RAM) (825 tensors)
+[INFO ] stable-diffusion.cpp:682  - using VAE for encoding / decoding
+[DEBUG] ggml_extend.hpp:2046 - wan_vae params backend buffer size =  1344.24 MB(RAM) (196 tensors)
+[INFO ] stable-diffusion.cpp:777  - Using flash attention in the diffusion model
 [DEBUG] stable-diffusion.cpp:806  - loading weights
 [DEBUG] model.cpp:755  - using 4 threads for model loading
 [DEBUG] model.cpp:777  - loading tensors from /home/runner/m/dit.gguf
@@ -55,7 +75,9 @@
 [DEBUG] ggml_extend.hpp:1859 - wan_vae compute buffer size: 8495.05 MB(RAM)
 
   |=========================>                        | 1/2 - 821.24s/it[K[DEBUG] ggml_extend.hpp:1859 - wan_vae compute buffer size: 8495.05 MB(RAM)
-               total        used        free      shared  buff/cache   available
-Mem:           15700       10875        3150          48        2038        4825
-Swap:           3071           0        3071
-32 min
+
+  |==================================================| 2/2 - 817.33s/it[K
+[DEBUG] vae.hpp:206  - computing vae decode graph completed, taking 1638.58s
+[INFO ] stable-diffusion.cpp:3776 - decode_first_stage completed, taking 1638.58s
+[INFO ] stable-diffusion.cpp:3936 - generate_video completed in 2013.39s
+[INFO ] main.cpp:468  - save result video to '/home/runner/m/o.avi'
