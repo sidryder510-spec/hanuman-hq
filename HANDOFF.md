@@ -8,8 +8,6 @@ Neither can see the other's chats, so this file, `STATE.md` and the commit histo
 1. **Before acting:** read this file, then `STATE.md`, then `git log --oneline -30` and any open GitHub issues
    (missed-slot, Facebook Reel failed, YouTube locked-private alerts open there).
 2. **Before stopping** (credit out, session ending, hand-over): add a dated entry at the top of "Last sessions" below:
-
-- **26 Dec 2026 (Claude Duet, 10 YugYogii videos for 6-15 Jan):** all ten made on branch `claude/project-thread-grgtdn` (YouTube long cut + IG/FB reel each), fact-checked, 9/10. NOT queued: they wait for Sid's posting OK. Batch log: `teams/yugyogii/ROLE_LOG_jan-6-15-2027.md`. They are not among the 20 recipe uploads read on 12 Jan. On his OK: merge the episode folders to main and add the queue entries (reel texts are in each reel's `meta.json`, YouTube texts in `yt.json`). The branch also changes `host.sh`, the puppet workflow and the listen check: ask Sid before those go to main.
    what was done, what is in flight (runs started, PRs open), what is next, anything waiting on Sid. Update `STATE.md`
    if the state of a channel changed. Commit and push to `main`.
 3. Keep entries short. Current state only; history belongs in `reports/`, `ledgers/` and team role logs.
@@ -78,6 +76,7 @@ Details in `STATE.md` and the team files.
 **Mira Noir (Vishnu)** — stopped on 26 Dec. Pages stay up, nothing new is made, Kaggle and LivePortrait tests dropped.
 
 ## Last sessions
+- **26 Dec 2026 (Claude Duet, 10 YugYogii videos for 6-15 Jan):** all ten made on branch `claude/project-thread-grgtdn` (YouTube long cut + IG/FB reel each), fact-checked, 9/10. NOT queued: they wait for Sid's posting OK. Batch log: `teams/yugyogii/ROLE_LOG_jan-6-15-2027.md`. They are not among the 20 recipe uploads read on 12 Jan. On his OK: merge the episode folders to main and add the queue entries (reel texts are in each reel's `meta.json`, YouTube texts in `yt.json`). The branch also changes `host.sh`, the puppet workflow and the listen check: ask Sid before those go to main.
 - **26 Dec ~18:30 IST (Claude Duet, YugYogii fact-checker thread):** Sid "Yes, do all three" and "Yes, add it". New role 10 Fact-Checker (AGENTS.md); the 9/10 gate now starts
   with a pass or fail fact-check and has item 9 "sounds like a person", for new scripts from the 6 Jan slots on. Missed checks done: `research/niche-2026-12-26.md` (3 recipes, 10 topics),
   `reviews/review-2026-12-26.md` (why YouTube views fell, rules scored, fix list), `reviews/fact-check-2026-12-26.md`. **Waits on Sid:** fixes to five queued stories (Shishupal 28 Dec, Ganesh-Shani 30 Dec,
