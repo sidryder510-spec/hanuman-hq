@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Word times for a take, for when the Gemini listen check is out of free quota or a line boundary looks wrong.
 
-    python tools/yugyogii/word_times.py <episode-id> [...]      (on a GitHub runner; no key, no cost)
+    python tools/yugyogii/word_times.py [--take] <episode-id> [...]      (on a GitHub runner; no key, no cost)
 
 Writes teams/yugyogii/reviews/asr/<episode-id>.words.json: [[start, end, word], ...] as heard, without showing the
-model the script. Reads only.
+model the script. Reads only. --take reads the raw take (audio/take.wav) into <episode-id>.take-words.json instead: use it
+to set split.cuts_s in lines.json, then run voice.py again (no new request).
 """
 import json
 import pathlib
@@ -38,8 +39,9 @@ def chunks(x, least=10.0, pause=0.3):
 def main():
     from faster_whisper import WhisperModel
     model = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8")
-    for ep in sys.argv[1:]:
-        pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(ROOT / "teams/yugyogii/episodes" / ep / "audio/voice.wav"),
+    take = "--take" in sys.argv
+    for ep in [a for a in sys.argv[1:] if a != "--take"]:
+        pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(ROOT / "teams/yugyogii/episodes" / ep / "audio" / ("take.wav" if take else "voice.wav")),
                               "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], check=True, capture_output=True).stdout
         x = np.frombuffer(pcm, np.float32)
         words = []
@@ -47,7 +49,7 @@ def main():
             segs, _ = model.transcribe(x[a:b], language="hi", word_timestamps=True, condition_on_previous_text=False)
             words += [[round(w.start + a / SR, 2), round(w.end + a / SR, 2), w.word.strip()] for s in segs for w in s.words]
         assert words, f"{ep}: nothing heard"
-        out = ROOT / "teams/yugyogii/reviews/asr" / f"{ep}.words.json"
+        out = ROOT / "teams/yugyogii/reviews/asr" / f"{ep}.{'take-' if take else ''}words.json"
         out.write_text("[" + ",\n".join(json.dumps(w, ensure_ascii=False) for w in words) + "]\n")
         print(ep, len(words), "words, last ends", words[-1][1], flush=True)
 
