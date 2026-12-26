@@ -1,5 +1,4 @@
-B
-[DEBUG] ggml_extend.hpp:2046 - t5 params backend buffer size =  6664.20 MB(RAM) (242 tensors)
+B(RAM) (242 tensors)
 [DEBUG] ggml_extend.hpp:2046 - Wan2.2-TI2V-5B params backend buffer size =  4017.12 MB(RAM) (825 tensors)
 [INFO ] stable-diffusion.cpp:677  - using TAE for encoding / decoding
 [DEBUG] ggml_extend.hpp:2046 - taehv params backend buffer size =  21.79 MB(RAM) (128 tensors)
@@ -52,7 +51,8 @@ B
 [DEBUG] stable-diffusion.cpp:3885 - sample 36x64x9
 [DEBUG] ggml_extend.hpp:1859 - Wan2.2-TI2V-5B compute buffer size: 488.61 MB(RAM)
 
-  |============>                                     | 1/4 - 630.09s/it[K               total        used        free      shared  buff/cache   available
-Mem:           15700        5885        7073          47        3119        9815
+  |============>                                     | 1/4 - 630.09s/it[K
+  |=========================>                        | 2/4 - 629.90s/it[K               total        used        free      shared  buff/cache   available
+Mem:           15700        5880        7076          47        3121        9820
 Swap:           3071           0        3071
-20 min
+24 min
