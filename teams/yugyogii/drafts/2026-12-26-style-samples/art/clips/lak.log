@@ -1,5 +1,4 @@
-pp:389  - ggml tensor size = 400 bytes
-[INFO ] wan.hpp:2178 - Wan2.2-TI2V-5B
+B
 [DEBUG] ggml_extend.hpp:2046 - t5 params backend buffer size =  6664.20 MB(RAM) (242 tensors)
 [DEBUG] ggml_extend.hpp:2046 - Wan2.2-TI2V-5B params backend buffer size =  4017.12 MB(RAM) (825 tensors)
 [INFO ] stable-diffusion.cpp:677  - using TAE for encoding / decoding
@@ -52,7 +51,8 @@ pp:389  - ggml tensor size = 400 bytes
 [INFO ] stable-diffusion.cpp:3825 - generate_video 576x1024x33
 [DEBUG] stable-diffusion.cpp:3885 - sample 36x64x9
 [DEBUG] ggml_extend.hpp:1859 - Wan2.2-TI2V-5B compute buffer size: 488.61 MB(RAM)
-               total        used        free      shared  buff/cache   available
-Mem:           15700        5861        7105          46        3110        9839
+
+  |============>                                     | 1/4 - 630.09s/it[K               total        used        free      shared  buff/cache   available
+Mem:           15700        5864        7100          46        3111        9836
 Swap:           3071           0        3071
-8 min
+12 min
