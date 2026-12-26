@@ -1,24 +1,27 @@
 [
  {
-  "name": "hit",
+  "name": "d_vae",
   "image": "fx/hit.jpg",
   "size": [
-   576,
-   1024
+   320,
+   576
   ],
-  "frames": 33,
+  "frames": 17,
+  "steps": 3,
   "seed": 21,
-  "prompt": "3D animated film. A golden arrow is stuck in the chest of the ten-headed king. He roars in pain, his jaw opens wider and shakes, he staggers back, his chest heaves, his hair flies, his eyes squeeze. The arrow moves with his chest. Sparks and embers blow past, fire and smoke behind him. The other heads grimace. The camera is steady."
+  "prompt": "3D animated film. A golden arrow is stuck in the chest of the ten-headed king. He roars in pain, his jaw opens wider and shakes, he staggers back, his chest heaves, his hair flies. Sparks and smoke blow past. The camera is steady."
  },
  {
-  "name": "rav",
-  "image": "fx/rav.jpg",
+  "name": "d_tae",
+  "image": "fx/hit.jpg",
   "size": [
-   576,
-   1024
+   320,
+   576
   ],
-  "frames": 49,
-  "seed": 22,
-  "prompt": "3D animated film. The proud ten-headed king narrows his eyes, lifts his chin and laughs with a cruel open mouth, showing his teeth, moustache and beard moving, shoulders shaking, hair blowing in hot wind. The other heads turn their eyes and blink. Fire and smoke move behind him. The camera is steady."
+  "frames": 17,
+  "steps": 3,
+  "seed": 21,
+  "tae": 1,
+  "prompt": "3D animated film. A golden arrow is stuck in the chest of the ten-headed king. He roars in pain, his jaw opens wider and shakes, he staggers back, his chest heaves, his hair flies. Sparks and smoke blow past. The camera is steady."
  }
 ]

@@ -17,6 +17,7 @@ env:
   FAST: https://huggingface.co/Green-Sky/FastWan2.2-TI2V-5B-FullAttn-GGUF/resolve/main/FastWan2.2-TI2V-5B-q6_k.gguf
   BASE: https://huggingface.co/QuantStack/Wan2.2-TI2V-5B-GGUF/resolve/main/Wan2.2-TI2V-5B-Q5_K_M.gguf
   T5: https://huggingface.co/city96/umt5-xxl-encoder-gguf/resolve/main/umt5-xxl-encoder-Q4_K_M.gguf
+  TAE: https://huggingface.co/Runware/taew22/resolve/main/taew2_2.pth
   VAE: https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/vae/wan2.2_vae.safetensors
 
 jobs:
@@ -58,12 +59,24 @@ jobs:
           get("sd.zip", os.environ["SD_ZIP"]); subprocess.run(["unzip", "-q", "-o", str(h / "sd.zip"), "-d", str(h / "bin")], check=True)
           sd = next(p for p in (h / "bin/sd-cli", h / "bin/sd") if p.exists()); sd.chmod(0o755)
           get("dit.gguf", os.environ[j.get("model", "FAST")]); get("t5.gguf", os.environ["T5"]); get("vae.safetensors", os.environ["VAE"])
+          tae = []
+          if j.get("tae"): get("tae.pth", os.environ["TAE"]); tae = ["--tae", str(h / "tae.pth")]
           W, H = j.get("size", [704, 1280]); t = time.time()
           subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(d / j["image"]), "-vf", j.get("crop", "null") + f",scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H}", str(h / "i.png")], check=True)
-          subprocess.run([str(sd), "-M", "vid_gen", "--diffusion-model", str(h / "dit.gguf"), "--t5xxl", str(h / "t5.gguf"), "--vae", str(h / "vae.safetensors"), "-i", str(h / "i.png"),
+          lg = d / "clips" / f"{j['name']}.log"; lg.parent.mkdir(exist_ok=True)
+          p = subprocess.Popen([str(sd), "-M", "vid_gen", "--diffusion-model", str(h / "dit.gguf"), "--t5xxl", str(h / "t5.gguf"), "--vae", str(h / "vae.safetensors"), *tae, "-i", str(h / "i.png"),
                           "-p", j["prompt"], "-n", j.get("negative", ""), "-W", str(W), "-H", str(H), "--video-frames", str(j.get("frames", 49)), "--fps", "24", "--steps", str(j.get("steps", 4)),
                           "--cfg-scale", str(j.get("cfg", 1.0)), "--sampling-method", j.get("sampler", "euler"), "--flow-shift", str(j.get("shift", 5)), "--seed", str(j["seed"]),
-                          "--diffusion-fa", "--vae-tiling", "-t", "4", "-o", str(h / "o.avi")], check=True, env={**os.environ, "LD_LIBRARY_PATH": str(h / "bin")})
+                          "--diffusion-fa", "--vae-tiling", "-t", "4", "-v", "-o", str(h / "o.avi")], stdout=open(h / "log", "w"), stderr=subprocess.STDOUT, env={**os.environ, "LD_LIBRARY_PATH": str(h / "bin")})
+          k = 0
+          while p.poll() is None:
+              time.sleep(15); k += 1
+              if k % 16 == 0:  # every four minutes: put the log on the branch, so progress can be read
+                  mem = subprocess.run("free -m | head -3", shell=True, capture_output=True, text=True).stdout
+                  lg.write_text((h / "log").read_text(errors="ignore").replace("\r", "\n")[-5000:] + mem + f"{round((time.time() - t) / 60)} min\n")
+                  subprocess.run(f"git config user.name hanuman-bot; git config user.email hanuman-bot@users.noreply.github.com; git add {lg}; git commit -qm 'clip log {j['name']}'; git pull -q --rebase origin $GITHUB_REF_NAME && git push -q origin HEAD:$GITHUB_REF_NAME", shell=True)
+          lg.write_text((h / "log").read_text(errors="ignore").replace("\r", "\n")[-7000:])
+          assert p.returncode == 0, lg.read_text()[-1500:]
           (d / "clips").mkdir(exist_ok=True)
           subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(h / "o.avi"), "-c:v", "libx264", "-crf", "12", "-preset", "slow", "-pix_fmt", "yuv420p", str(d / "clips" / f"{j['name']}.mp4")], check=True)
           print("made", j["name"], round((time.time() - t) / 60), "min", flush=True)
