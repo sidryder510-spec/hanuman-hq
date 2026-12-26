@@ -51,6 +51,6 @@ arams backend buffer size =  4017.12 MB(RAM) (825 tensors)
 [DEBUG] stable-diffusion.cpp:3885 - sample 36x64x13
 [DEBUG] ggml_extend.hpp:1859 - Wan2.2-TI2V-5B compute buffer size: 768.31 MB(RAM)
                total        used        free      shared  buff/cache   available
-Mem:           15983        6265        6799          45        3305        9717
+Mem:           15983        6260        6751          45        3358        9722
 Swap:           3071           0        3071
-4 min
+8 min
