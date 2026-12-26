@@ -56,6 +56,6 @@
 
   |=========================>                        | 1/2 - 821.24s/it[K[DEBUG] ggml_extend.hpp:1859 - wan_vae compute buffer size: 8495.05 MB(RAM)
                total        used        free      shared  buff/cache   available
-Mem:           15700        2593       11448          47        2022       13107
+Mem:           15700       10176        3852          47        2035        5524
 Swap:           3071           0        3071
-20 min
+24 min
