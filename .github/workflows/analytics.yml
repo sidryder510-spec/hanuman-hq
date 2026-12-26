@@ -33,7 +33,7 @@ jobs:
           YT_REFRESH_TOKEN_YUGYOGII: ${{ secrets.YT_REFRESH_TOKEN_YUGYOGII }}
           META_PAGE_TOKEN_MIRA: ${{ secrets.META_PAGE_TOKEN_MIRA }}
           META_PAGE_TOKEN_YUGYOGI: ${{ secrets.META_PAGE_TOKEN_YUGYOGI }}
-        run: python tools/analytics/backfill_once.py 2026-12-25
+        run: python tools/analytics/pull.py
       - name: Commit results
         run: |
           git config user.name "hanuman-analytics"
