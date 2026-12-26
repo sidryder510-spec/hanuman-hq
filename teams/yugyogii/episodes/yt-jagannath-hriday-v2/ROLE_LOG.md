@@ -9,3 +9,5 @@ Source: four Badagrahis (Odisha government annual reference 2017); in 2015 all l
 **10. Fact-Checker (corrected cut).** Spoken line, on-screen words, English captions, title, description, cover and first comment read again: PASS.
 **9. Independent Reviewer.** 1 Hook 9 · 2 Pacing 9 · 3 Shlokas 9 · 4 Visuals 9 · 5 Voice 9 · 6 Cover 9 · 7 Title/description 9 · 8 CTA 9. **Score: 9/10.** Item 9 (sounds like a person) starts with the 6 Jan scripts. Four blindfolded priests are drawn where there was one.
 **6. Publisher.** Same queue id and slot; the queue now points at this cut. The earlier cut stays on the media branch and was never uploaded.
+
+**First comment, 26 Dec evening.** "नवकलेवर की रात पूरा पुरी अंधेरे में रहता है" now opens with "कहते हैं,": only a blog was found for a town-wide blackout. **10. Fact-Checker:** PASS as a marked belief. Nothing else changed.
