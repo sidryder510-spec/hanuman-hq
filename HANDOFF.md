@@ -76,6 +76,10 @@ Details in `STATE.md` and the team files.
 **Mira Noir (Vishnu)** — stopped on 26 Dec. Pages stay up, nothing new is made, Kaggle and LivePortrait tests dropped.
 
 ## Last sessions
+- **26 Dec ~18:30 IST (Claude Duet, YugYogii fact-checker thread):** Sid "Yes, do all three" and "Yes, add it". New role 10 Fact-Checker (AGENTS.md); the 9/10 gate now starts
+  with a pass or fail fact-check and has item 9 "sounds like a person", for new scripts from the 6 Jan slots on. Missed checks done: `research/niche-2026-12-26.md` (3 recipes, 10 topics),
+  `reviews/review-2026-12-26.md` (why YouTube views fell, rules scored, fix list), `reviews/fact-check-2026-12-26.md`. **Waits on Sid:** fixes to five queued stories (Shishupal 28 Dec, Ganesh-Shani 30 Dec,
+  Vidur 31 Dec, Jatayu 3 Jan, Jagannath heart 4 Jan). Nothing queued was changed. Weekly runs are Claude Duet scheduled tasks: niche Mon, review Fri.
 - **26 Dec ~15:10 IST (Claude Duet, AMM five Shorts thread):** all five gift and tax Shorts are made and scored 9/9/9 (video, script, kit) by a separate reviewer.
   AMM repo PR #462 (merged 26 Dec), role log `docs/proposals/money_math/gift_five/ROLE_LOG.md` (bundles, file hashes, skills used). Files in the project folder amm/gift-five/.
   Slots 06:00 IST: 1 Wed 30 Dec, 2 Fri 1 Jan, 3 Sun 3 Jan, 4 Tue 5 Jan, 5 Thu 7 Jan; YouTube plus Instagram through Buffer, no Facebook. **NOT uploaded or scheduled: waits on Sid's posting OK.**

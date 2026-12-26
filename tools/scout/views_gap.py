@@ -26,6 +26,10 @@ YT_SAMPLES = {
     "Untold Katha TV": "xGBxTKnmBGE", "Bhagwat Vandan": "huoUeCZx1sU", "Dharam Vani": "JEtL5MK7OJI",
     "Rahasyaverse": "pYvG7DZXg5E", "Sanatan Spark": "1c1CCsYL4Is", "Vanshakcity": "P37vIpLLX98",
     "Story of the gods": "_h8LjHANzGo", "Katha Sangram": "-howTVDfqaI",
+    # added 26 Dec 2026 (research/niche-2026-12-26.md)
+    "InstaBhakti TV": "I9e724N-8H0", "Param Rahasya": "kG0aWIPCKCI", "Dharma Kyun?": "1wkEgsTb6OM",
+    "Sanatan Rahasya": "4LdMS7anxHc", "Bhakti Sancharan": "0qNhvtACCXc", "Factrox": "rUppD8kqLMM",
+    "Blessings555": "n0Vcpz4fJp8", "Only Faith": "ac-QInlqeOM", "KATHAINK": "FDQI2oknXiY",
 }
 IG_USERS = ["granthvani", "kyugatha", "animo_effect", "thekathakosh", "sootjiboley", "storiesnchants",
             "mahabharatwithdivyansh", "devvani_ai", "ai_rahasya_kahaniyan", "theeternalepics", "yug.yogii"]

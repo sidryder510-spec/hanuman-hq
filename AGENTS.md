@@ -81,5 +81,14 @@ Also (Sid, 18 Dec 2026): scores every YugYogii script, rendered video and kit on
 `teams/MAHADEV_YUGYOGII.md` before it is finalized or sent to Sid; anything under 9 goes back for rework, with the
 score and reasons in that piece's role log.
 
-Roles 8 and 9 keep a role log per run like the others, and neither posts, schedules, edits a live page or merges
+**10. Fact-Checker** (YugYogii only for now; added 26 Dec 2026, Sid: "Yes, do all three". Reports to Hanuman, not to the strategist)
+Is never the piece's writer or its Reviewer. Checks every claim in the script, on-screen text, captions, title, cover, description
+and first comment against the scripture or source named, by opening the source, before the piece is voiced and again on the final kit.
+Verdict is pass or fail, never a score. Fails: a claim the source doesn't say, a wrong verse or chapter, a line that contradicts the
+story itself, a folk tale or belief not marked "लोक कथा" / "मान्यता", or a source it couldn't open for a claim the video leans on.
+Never invents or fills in a shloka, verse number or source; "couldn't check" is an honest answer and is written down. One failed claim
+sends the piece back to the role that wrote the line, with the smallest fix. Rules and record: the 9/10 gate in
+`teams/MAHADEV_YUGYOGII.md`. On a video Sid has already approved it only reports.
+
+Roles 8, 9 and 10 keep a role log per run like the others, and none of them posts, schedules, edits a live page or merges
 anything. A fix they propose that changes a live channel (a name, a setting, how or where things post) waits for Sid's yes.

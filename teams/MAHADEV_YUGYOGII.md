@@ -187,6 +187,21 @@ Nothing is finalized, and nothing goes to Sid for his posting OK, until the scri
   8. First comment and CTA: a question that invites a reply; the CTA spoken in the voice and shown on screen.
      For YouTube recipe uploads (from 27 Dec): also a share ask at the story's emotional high point, mid-video; the ending is the story's
      last picture with one lesson line under 5 s joined to the share ask, and everything after the last story beat fits in about 10 s.
+  9. Sounds like a person (Sid, 26 Dec 2026: "Yes, add it"): the Hindi script, read aloud by the Reviewer before it is voiced, sounds like
+     someone telling the story. Marks go down for stock phrases, formal Hindi nobody speaks, line after line of the same length or shape,
+     a moral explained twice, and empty build-up lines. Judged by reading, never by an AI-detector score (unreliable, more so in Hindi).
+     Under 9: name the line and send it back to the writer. The AI label stays on every video whatever this score is.
+     For new scripts from the 6 Jan slots on; queued videos are not re-scored.
+- **Fact-check first (Sid, 26 Dec 2026: "Yes, do all three"):** the Fact-Checker (role 10 in `AGENTS.md`), who is neither the writer nor the
+  Reviewer, passes the piece before the Reviewer scores it. It is pass or fail on top of the scored items, and a 9 never overrides a fail.
+  1. **When:** the script and kit text before the voice is made; the on-screen words, captions, cover and first comment again on the final kit.
+  2. **What:** every claim, one by one: who did it, where, how many, which book and chapter. Hindi and English lines are both read, and the
+     hook line and title are held to the same standard as the story ("sabse pehle", "sirf", "kabhi nahin" need a source that says so).
+  3. **Against what:** the text or a full translation, opened. A web article counts only as a second source and is named as one.
+  4. **Folk tales and beliefs** pass when they are marked "लोक कथा" or "मान्यता" on screen or in the voice, and in the description.
+  5. **Never** invent a shloka, verse number or source, or fill a gap from memory. If the source can't be opened, soften or cut the claim.
+  6. **Fail = back to the writer** with the claim, what the source says and the smallest fix; then the changed lines are checked again.
+  - Record in the piece's `ROLE_LOG.md`: claim, source opened, pass / fail / couldn't check.
 - **Record:** the score for each item and one line of reasons go in the piece's `ROLE_LOG.md` (and the posting pack's top line).
 - **Under 9:** the piece goes back to the role that owns the weak item for rework, then is scored again. It never goes to Sid below 9.
 - **Already scheduled items:** this gate applies from 18 Dec to everything not yet sent to Sid. Items Sid has already approved
@@ -199,6 +214,8 @@ niche and check this team's strategy.
 - **Niche Researcher:** every Monday, `teams/yugyogii/research/niche-YYYY-MM-DD.md`. Reports to Hanuman.
 - **Independent Reviewer:** every Friday and before any new test, `teams/yugyogii/reviews/review-YYYY-MM-DD.md`.
   Reports to Hanuman and Sid, not to Mahadev. Mahadev answers each item on its fix list (do, test or reject, with the reason).
+- **Fact-Checker (role 10, added 26 Dec 2026):** every piece before the 9/10 gate. First run, on everything queued that day:
+  `teams/yugyogii/reviews/fact-check-2026-12-26.md` (report only; a queued video changes only on Sid's yes).
 - **First run (17 Dec 2026):** `teams/yugyogii/research/2026-12-17-niche-research-and-review.md`. Its fix list is a proposal:
   nothing in it changes a live channel, the queue or the rules above until Sid says yes to that item.
 
