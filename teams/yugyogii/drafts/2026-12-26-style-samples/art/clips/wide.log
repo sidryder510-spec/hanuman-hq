@@ -52,6 +52,6 @@
 [DEBUG] ggml_extend.hpp:1859 - Wan2.2-TI2V-5B compute buffer size: 488.61 MB(RAM)
 
   |============>                                     | 1/4 - 420.97s/it[K               total        used        free      shared  buff/cache   available
-Mem:           15983        5929        7134          47        3307       10053
+Mem:           15983        5929        7133          47        3308       10053
 Swap:           3071           0        3071
-8 min
+12 min
