@@ -7,4 +7,4 @@ Ask: Sid 26 Dec 2026 "Make the 10". Posting still needs his OK. NOT one of the 2
 **4. Voice.** Gemini Charon, one take, 130.92 s. Every word and line boundary checked against heard word times (reviews/asr/).
 **5. Editor.** ydhwaj.jsx on kit.jsx, one scene per line, big figures, the strange fact in picture and words at 0 s, options on screen (not spoken). Reel reel-hanuman-dhwaj: 83.63 s, cut from the same take (recut.json; change "seq" after the 2 Jan length decision).
 **6. Publisher.** "अर्जुन का रथ अपने आप क्यों जल गया? 🚩 Hanuman on Arjuna Flag Story, Mahabharata" (78 characters, no #shorts), description 1214 characters, 11 hashtags, source and AI line, first comment ready. Reel captions in reel-hanuman-dhwaj/PUBLISH_PACK.md. Nothing queued.
-**9. Independent Reviewer.** Round 1: 8 (one line too fast), fixed. Round 2: 8 (Arjuna's bow left the frame), every other item 9. Shot re-framed as the Reviewer named and re-rendered; the changed shot checked.
+**9. Independent Reviewer.** Round 1: 8 (one line too fast), fixed. Round 2: 8 (Arjuna's bow left the frame), fixed. Round 3, that shot re-scored: **9/10** both cuts. The Reviewer can't hear audio.
