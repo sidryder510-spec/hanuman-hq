@@ -1,0 +1,75 @@
+name: YugYogii style sample clips (branch only, free CPU)
+
+# Makes a still act: FastWan 2.2 TI2V 5B (Apache-2.0) image to video on free runners, for the winners' style sample. Never posts.
+# The faster "Turbo" 5B is CC BY-NC-SA, so it is not used: the channel earns.
+
+on:
+  push:
+    branches: ["style-samples-2026-12-26"]
+    paths: ["teams/yugyogii/drafts/2026-12-26-style-samples/art/clips.json"]
+
+permissions:
+  contents: write
+
+env:
+  D: teams/yugyogii/drafts/2026-12-26-style-samples/art
+  SD_ZIP: https://github.com/leejet/stable-diffusion.cpp/releases/download/master-586-c97702e/sd-master-c97702e-bin-Linux-Ubuntu-24.04-x86_64.zip
+  FAST: https://huggingface.co/Green-Sky/FastWan2.2-TI2V-5B-FullAttn-GGUF/resolve/main/FastWan2.2-TI2V-5B-q6_k.gguf
+  BASE: https://huggingface.co/QuantStack/Wan2.2-TI2V-5B-GGUF/resolve/main/Wan2.2-TI2V-5B-Q5_K_M.gguf
+  T5: https://huggingface.co/city96/umt5-xxl-encoder-gguf/resolve/main/umt5-xxl-encoder-Q4_K_M.gguf
+  VAE: https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/vae/wan2.2_vae.safetensors
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      names: ${{ steps.p.outputs.names }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          python3 - >> "$GITHUB_OUTPUT" <<'EOF'
+          import json, os, pathlib
+          d = pathlib.Path(os.environ["D"])
+          print("names=" + json.dumps([j["name"] for j in json.loads((d / "clips.json").read_text()) if not (d / "clips" / f"{j['name']}.mp4").exists()]))
+          EOF
+  clip:
+    needs: plan
+    if: needs.plan.outputs.names != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 8   # leaves free machines for the channels' own scheduled jobs
+      matrix:
+        name: ${{ fromJson(needs.plan.outputs.names) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make
+        env:
+          NAME: ${{ matrix.name }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          python3 - <<'EOF'
+          import json, os, pathlib, subprocess, time
+          d = pathlib.Path(os.environ["D"]); h = pathlib.Path.home() / "m"; h.mkdir(exist_ok=True)
+          j = next(x for x in json.loads((d / "clips.json").read_text()) if x["name"] == os.environ["NAME"])
+          def get(n, u): subprocess.run(["curl", "-sSfL", "--retry", "3", "-o", str(h / n), u], check=True)
+          get("sd.zip", os.environ["SD_ZIP"]); subprocess.run(["unzip", "-q", "-o", str(h / "sd.zip"), "-d", str(h / "bin")], check=True)
+          sd = next(p for p in (h / "bin/sd-cli", h / "bin/sd") if p.exists()); sd.chmod(0o755)
+          get("dit.gguf", os.environ[j.get("model", "FAST")]); get("t5.gguf", os.environ["T5"]); get("vae.safetensors", os.environ["VAE"])
+          W, H = j.get("size", [704, 1280]); t = time.time()
+          subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(d / j["image"]), "-vf", j.get("crop", "null") + f",scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H}", str(h / "i.png")], check=True)
+          subprocess.run([str(sd), "-M", "vid_gen", "--diffusion-model", str(h / "dit.gguf"), "--t5xxl", str(h / "t5.gguf"), "--vae", str(h / "vae.safetensors"), "-i", str(h / "i.png"),
+                          "-p", j["prompt"], "-n", j.get("negative", ""), "-W", str(W), "-H", str(H), "--video-frames", str(j.get("frames", 49)), "--fps", "24", "--steps", str(j.get("steps", 4)),
+                          "--cfg-scale", str(j.get("cfg", 1.0)), "--sampling-method", j.get("sampler", "euler"), "--flow-shift", str(j.get("shift", 5)), "--seed", str(j["seed"]),
+                          "--diffusion-fa", "--vae-tiling", "-t", "4", "-o", str(h / "o.avi")], check=True, env={**os.environ, "LD_LIBRARY_PATH": str(h / "bin")})
+          (d / "clips").mkdir(exist_ok=True)
+          subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(h / "o.avi"), "-c:v", "libx264", "-crf", "12", "-preset", "slow", "-pix_fmt", "yuv420p", str(d / "clips" / f"{j['name']}.mp4")], check=True)
+          print("made", j["name"], round((time.time() - t) / 60), "min", flush=True)
+          EOF
+      - name: Commit to this branch
+        run: |
+          git config user.name hanuman-bot; git config user.email hanuman-bot@users.noreply.github.com
+          git add "$D/clips"; git commit -qm "style sample clip: ${{ matrix.name }} (FastWan 5B, free CPU)"
+          for i in $(seq 12); do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && break; sleep $((RANDOM % 10 + 3)); done
