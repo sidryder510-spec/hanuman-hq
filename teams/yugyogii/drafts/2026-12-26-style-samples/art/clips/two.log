@@ -1,5 +1,4 @@
-) (825 tensors)
-[INFO ] stable-diffusion.cpp:677  - using TAE for encoding / decoding
+/ decoding
 [DEBUG] ggml_extend.hpp:2046 - taehv params backend buffer size =  21.79 MB(RAM) (128 tensors)
 [INFO ] stable-diffusion.cpp:777  - Using flash attention in the diffusion model
 [DEBUG] stable-diffusion.cpp:806  - loading weights
@@ -49,7 +48,8 @@
 [INFO ] stable-diffusion.cpp:3825 - generate_video 576x1024x41
 [DEBUG] stable-diffusion.cpp:3885 - sample 36x64x11
 [DEBUG] ggml_extend.hpp:1859 - Wan2.2-TI2V-5B compute buffer size: 594.08 MB(RAM)
-               total        used        free      shared  buff/cache   available
-Mem:           15983        6063        7055          45        3248        9919
+
+  |============>                                     | 1/4 - 572.31s/it[K               total        used        free      shared  buff/cache   available
+Mem:           15983        6061        7057          45        3249        9921
 Swap:           3071           0        3071
-8 min
+12 min
