@@ -1,48 +1,24 @@
 [
  {
-  "name": "t_lak_small",
-  "image": "out/lakshman_ref_up.jpg",
+  "name": "lie",
+  "image": "fx/lie.jpg",
   "size": [
-   480,
-   832
+   576,
+   1024
   ],
   "frames": 49,
-  "seed": 1,
-  "prompt": "3D animated film. The young warrior looks down slowly with sadness, blinks, then lifts his eyes and speaks a few quiet words, his lips and jaw moving. His long hair and orange cloth move in the wind, embers float past, fire flickers behind him. Slow camera push in."
+  "seed": 11,
+  "prompt": "3D animated film, seen from above. The dying king lying on the ground slowly opens his eyes wide, looks straight up into the camera and speaks with effort, his jaw, lips and moustache moving, his brow tense with pain. His chest rises and falls with heavy breath. The glow of the arrow pulses, small fires flicker, smoke drifts. The other heads stay still. The camera is steady."
  },
  {
-  "name": "t_lak_small_lcm",
-  "image": "out/lakshman_ref_up.jpg",
+  "name": "two",
+  "image": "fx/two.jpg",
   "size": [
-   480,
-   832
+   576,
+   1024
   ],
   "frames": 49,
-  "seed": 1,
-  "sampler": "lcm",
-  "prompt": "3D animated film. The young warrior looks down slowly with sadness, blinks, then lifts his eyes and speaks a few quiet words, his lips and jaw moving. His long hair and orange cloth move in the wind, embers float past, fire flickers behind him. Slow camera push in."
- },
- {
-  "name": "t_ram_big",
-  "image": "out/ram_bow_up.jpg",
-  "frames": 49,
-  "seed": 2,
-  "steps": 5,
-  "prompt": "3D animated film. The blue-skinned prince pulls the bowstring back to his ear, his arm and shoulder tense, his eyes narrow in focus, then he lets the arrow fly and the string snaps forward. His hair and yellow cloth whip in the wind. The arrow tip glows with bright light."
- },
- {
-  "name": "t_lak_base",
-  "image": "out/lakshman_ref_up.jpg",
-  "model": "BASE",
-  "size": [
-   480,
-   832
-  ],
-  "frames": 33,
-  "seed": 1,
-  "steps": 16,
-  "cfg": 4.0,
-  "negative": "static, still picture, blurry, deformed face, extra fingers, text, subtitles, low quality, overexposed",
-  "prompt": "3D animated film. The young warrior looks down slowly with sadness, blinks, then lifts his eyes and speaks a few quiet words, his lips and jaw moving. His long hair and orange cloth move in the wind, embers float past, fire flickers behind him. Slow camera push in."
+  "seed": 12,
+  "prompt": "3D animated film. The young warrior in orange bends lower over the dying king and turns his head, blinks and looks at him with sorrow, his shoulders moving with his breath, his hair and orange cloth moving in the wind. The king's chest rises and falls. Fires flicker behind, embers float up. The camera is steady."
  }
 ]
