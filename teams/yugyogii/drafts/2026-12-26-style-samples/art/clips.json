@@ -1,27 +1,86 @@
 [
  {
-  "name": "d_vae",
-  "image": "fx/hit.jpg",
+  "name": "lie",
+  "image": "fx/lie.jpg",
   "size": [
-   320,
-   576
+   576,
+   1024
   ],
-  "frames": 17,
-  "steps": 3,
-  "seed": 21,
-  "prompt": "3D animated film. A golden arrow is stuck in the chest of the ten-headed king. He roars in pain, his jaw opens wider and shakes, he staggers back, his chest heaves, his hair flies. Sparks and smoke blow past. The camera is steady."
+  "frames": 49,
+  "seed": 11,
+  "tae": 1,
+  "prompt": "3D animated film, seen from above. The dying king lying on the ground slowly opens his eyes wide, looks straight up into the camera and speaks with effort, his jaw, lips and moustache moving, his brow tense with pain. His chest rises and falls with heavy breath. The glow of the arrow pulses, small fires flicker, smoke drifts. The other heads stay asleep. The camera is steady."
  },
  {
-  "name": "d_tae",
+  "name": "two",
+  "image": "fx/two.jpg",
+  "size": [
+   576,
+   1024
+  ],
+  "frames": 41,
+  "seed": 12,
+  "tae": 1,
+  "prompt": "3D animated film. The young warrior in orange bends lower over the dying king, turns his head, blinks and looks at him with sorrow, his shoulders moving with his breath, his hair and orange cloth moving in the wind. The king's chest rises and falls. Fires flicker behind, embers float up. The camera is steady."
+ },
+ {
+  "name": "rav",
+  "image": "fx/rav.jpg",
+  "size": [
+   576,
+   1024
+  ],
+  "frames": 49,
+  "seed": 22,
+  "tae": 1,
+  "prompt": "3D animated film. The proud ten-headed king narrows his eyes, lifts his chin and laughs with a cruel open mouth, showing his teeth, moustache and beard moving, shoulders shaking, hair blowing in hot wind. The other heads turn their eyes and blink. Fire and smoke move behind him. The camera is steady."
+ },
+ {
+  "name": "hit",
   "image": "fx/hit.jpg",
   "size": [
-   320,
-   576
+   576,
+   1024
   ],
-  "frames": 17,
-  "steps": 3,
+  "frames": 33,
   "seed": 21,
   "tae": 1,
-  "prompt": "3D animated film. A golden arrow is stuck in the chest of the ten-headed king. He roars in pain, his jaw opens wider and shakes, he staggers back, his chest heaves, his hair flies. Sparks and smoke blow past. The camera is steady."
+  "prompt": "3D animated film. A glowing arrow is stuck in the chest of the ten-headed king. He roars in pain, his jaw opens wider and shakes, he staggers back, his chest heaves, his hair flies, his eyes squeeze. Sparks burst from the arrow and blow past, fire and smoke behind him. The other heads grimace. The camera is steady."
+ },
+ {
+  "name": "lak",
+  "image": "fx/lak.jpg",
+  "size": [
+   576,
+   1024
+  ],
+  "frames": 33,
+  "seed": 31,
+  "tae": 1,
+  "prompt": "3D animated film. The young warrior looks down with sadness, blinks, then lifts his eyes and speaks a few quiet words, his lips and jaw moving. His long hair and orange cloth move in the wind, embers float past, fire flickers behind him. The camera is steady."
+ },
+ {
+  "name": "ram",
+  "image": "fx/ram.jpg",
+  "size": [
+   576,
+   1024
+  ],
+  "frames": 41,
+  "seed": 32,
+  "tae": 1,
+  "prompt": "3D animated film. The blue-skinned prince pulls the bowstring back, his arm and shoulder tense, his eyes narrow in focus, then he lets the arrow fly, the string snaps forward and his right hand opens beside his ear. His hair and yellow cloth whip in the wind. The arrow tip glows with bright light. The camera is steady."
+ },
+ {
+  "name": "wide",
+  "image": "fx/wide.jpg",
+  "size": [
+   576,
+   1024
+  ],
+  "frames": 33,
+  "seed": 33,
+  "tae": 1,
+  "prompt": "3D animated film, seen from above. The fallen king lies on the ground, his chest rises and falls slowly, his fingers twitch and close, his head turns a little to the side. The arrow glows and pulses, the fire flickers, smoke drifts over the ground. The camera is steady."
  }
 ]
