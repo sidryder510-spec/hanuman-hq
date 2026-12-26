@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "window": "last 7 days to today 00:00",
  "facebook": {
   "page": {
@@ -13,10 +13,6 @@
   },
   "last_7d": {
    "page_post_engagements": [
-    [
-     "2026-12-19",
-     4
-    ],
     [
      "2026-12-20",
      7
@@ -40,13 +36,13 @@
     [
      "2026-12-25",
      3
+    ],
+    [
+     "2026-12-26",
+     6
     ]
    ],
    "page_video_views": [
-    [
-     "2026-12-19",
-     41
-    ],
     [
      "2026-12-20",
      25
@@ -70,13 +66,13 @@
     [
      "2026-12-25",
      37
+    ],
+    [
+     "2026-12-26",
+     61
     ]
    ],
    "page_follows": [
-    [
-     "2026-12-19",
-     139
-    ],
     [
      "2026-12-20",
      139
@@ -100,13 +96,13 @@
     [
      "2026-12-25",
      140
+    ],
+    [
+     "2026-12-26",
+     140
     ]
    ],
    "page_daily_follows_unique": [
-    [
-     "2026-12-19",
-     0
-    ],
     [
      "2026-12-20",
      0
@@ -130,10 +126,94 @@
     [
      "2026-12-25",
      0
+    ],
+    [
+     "2026-12-26",
+     0
     ]
    ]
   },
   "recent_videos": [
+   {
+    "id": "28806556709019856",
+    "created_time": "2026-12-26T02:01:54+0000",
+    "length": 56.5,
+    "permalink_url": "/reel/28806556709019856/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       102
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       117
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       5268
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
+   {
+    "id": "2665463643971825",
+    "created_time": "2026-12-25T14:02:23+0000",
+    "length": 62,
+    "permalink_url": "/reel/2665463643971825/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       122
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       126
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       3701
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
    {
     "id": "1042048232281347",
     "created_time": "2026-12-25T02:02:53+0000",
@@ -143,19 +223,19 @@
      "blue_reels_play_count": [
       [
        "",
-       117
+       133
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       120
+       136
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       5001
+       5667
       ]
      ],
      "post_video_followers": [
@@ -426,86 +506,6 @@
       ]
      ]
     }
-   },
-   {
-    "id": "2616885182109147",
-    "created_time": "2026-12-21T14:01:59+0000",
-    "length": 59.8,
-    "permalink_url": "/reel/2616885182109147/",
-    "insights": {
-     "blue_reels_play_count": [
-      [
-       "",
-       202
-      ]
-     ],
-     "fb_reels_total_plays": [
-      [
-       "",
-       220
-      ]
-     ],
-     "post_video_avg_time_watched": [
-      [
-       "",
-       5556
-      ]
-     ],
-     "post_video_followers": [
-      [
-       "",
-       0
-      ]
-     ],
-     "post_video_social_actions": [
-      [
-       "",
-       {
-        "COMMENT": 1
-       }
-      ]
-     ]
-    }
-   },
-   {
-    "id": "2393904854764757",
-    "created_time": "2026-12-21T02:01:41+0000",
-    "length": 49.8,
-    "permalink_url": "/reel/2393904854764757/",
-    "insights": {
-     "blue_reels_play_count": [
-      [
-       "",
-       186
-      ]
-     ],
-     "fb_reels_total_plays": [
-      [
-       "",
-       198
-      ]
-     ],
-     "post_video_avg_time_watched": [
-      [
-       "",
-       4078
-      ]
-     ],
-     "post_video_followers": [
-      [
-       "",
-       0
-      ]
-     ],
-     "post_video_social_actions": [
-      [
-       "",
-       {
-        "COMMENT": 1
-       }
-      ]
-     ]
-    }
    }
   ]
  },
@@ -513,49 +513,49 @@
   "account": {
    "id": "17841465964250799",
    "followers_count": 6,
-   "media_count": 46,
+   "media_count": 48,
    "username": "yug.yogii"
   },
   "last_7d": {
-   "reach": 2711,
-   "views": 3117,
-   "accounts_engaged": 136,
-   "total_interactions": 203,
-   "likes": 129,
+   "reach": 2667,
+   "views": 3156,
+   "accounts_engaged": 138,
+   "total_interactions": 201,
+   "likes": 124,
    "comments": 14,
-   "shares": 35,
-   "saves": 16,
+   "shares": 37,
+   "saves": 20,
    "follows_and_unfollows": null,
-   "profile_views": 5,
+   "profile_views": 4,
    "follower_count_daily": null
   },
   "recent_media": [
    {
-    "id": "18408799555163947",
-    "caption": "अपने परिवार को भेजिए 🚩 लक्ष्मी जी ने खुद बताया था, वे किस घर में नहीं रहतीं। महा",
+    "id": "18407993617204753",
+    "caption": "संकष्टी का व्रत रखने वालों को भेजिए 🚩 चाँद पर ही व्रत क्यों खुलता है? शिव पुराण ",
     "comments_count": 1,
-    "like_count": 1,
+    "like_count": 7,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/DhWqG2Yzfav/",
-    "timestamp": "2026-12-25T02:02:41+0000",
+    "permalink": "https://www.instagram.com/reel/DhZQlFXIJoj/",
+    "timestamp": "2026-12-26T02:17:14+0000",
     "insights": {
      "views": [
       [
        "",
-       12
+       126
       ]
      ],
      "reach": [
       [
        "",
-       10
+       122
       ]
      ],
      "saved": [
       [
        "",
-       0
+       1
       ]
      ],
      "shares": [
@@ -567,19 +567,127 @@
      "total_interactions": [
       [
        "",
-       2
+       9
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       11413
+       8992
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       114133
+       1061079
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18039505772857553",
+    "caption": "ये उस इंसान को भेजिए जो सबको बराबर मानता है 🚩 हम सब मनु की संतान हैं, इसलिए मानव",
+    "comments_count": 1,
+    "like_count": 4,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhX8cERMrcq/",
+    "timestamp": "2026-12-25T14:02:12+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       160
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       134
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       2
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       2
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       9
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       10961
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       1545611
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18408799555163947",
+    "caption": "अपने परिवार को भेजिए 🚩 लक्ष्मी जी ने खुद बताया था, वे किस घर में नहीं रहतीं। महा",
+    "comments_count": 1,
+    "like_count": 5,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhWqG2Yzfav/",
+    "timestamp": "2026-12-25T02:02:41+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       39
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       34
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       1
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       7
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       6024
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       216873
       ]
      ]
     }
@@ -597,13 +705,13 @@
      "views": [
       [
        "",
-       131
+       132
       ]
      ],
      "reach": [
       [
        "",
-       122
+       123
       ]
      ],
      "saved": [
@@ -627,13 +735,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       13287
+       13016
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1581193
+       1587993
       ]
      ]
     }
@@ -651,13 +759,13 @@
      "views": [
       [
        "",
-       1207
+       1209
       ]
      ],
      "reach": [
       [
        "",
-       1101
+       1103
       ]
      ],
      "saved": [
@@ -681,13 +789,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       10408
+       10398
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       11334632
+       11376152
       ]
      ]
     }
@@ -705,13 +813,13 @@
      "views": [
       [
        "",
-       208
+       209
       ]
      ],
      "reach": [
       [
        "",
-       180
+       181
       ]
      ],
      "saved": [
@@ -735,13 +843,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       17529
+       17437
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       3190314
+       3191132
       ]
      ]
     }
@@ -927,7 +1035,7 @@
      "reach": [
       [
        "",
-       434
+       435
       ]
      ],
      "saved": [
@@ -1231,109 +1339,8 @@
       ]
      ]
     }
-   },
-   {
-    "id": "18104435435093649",
-    "caption": "उस दोस्त को भेजिए जो दुख में भी साथ रहा 🚩 राम और सुग्रीव की दोस्ती अग्नि के सामन",
-    "comments_count": 1,
-    "like_count": 4,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/DhF64prB8d4/",
-    "timestamp": "2026-12-18T14:01:58+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       120
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       117
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       0
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       0
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       5
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       10786
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       1229672
-      ]
-     ]
-    }
-   },
-   {
-    "id": "18141246238645515",
-    "caption": "परीक्षा का डर, गुस्सा, बेचैन मन... गीता में हर दिन के लिए एक श्लोक है। 20 दिसंबर",
-    "comments_count": 1,
-    "like_count": 2,
-    "media_product_type": "FEED",
-    "media_type": "CAROUSEL_ALBUM",
-    "permalink": "https://www.instagram.com/p/DhFK3CIJPAT/",
-    "timestamp": "2026-12-18T07:01:53+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       3
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       2
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       0
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       0
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       3
-      ]
-     ],
-     "ig_reels_avg_watch_time": null,
-     "ig_reels_video_view_total_time": null
-    }
    }
   ]
  },
- "errors": [
-  "18141246238645515/insights ig_reels_avg_watch_time: {\"error\":{\"message\":\"(#100) The Media Insights API does not support the ig_reels_avg_watch_time metric for this media product type.\",\"code\":100,\"type\":\"OAuthExc",
-  "18141246238645515/insights ig_reels_video_view_total_time: {\"error\":{\"message\":\"(#100) The Media Insights API does not support the ig_reels_video_view_total_time metric for this media product type.\",\"code\":100,\"type\":\"O"
- ]
+ "errors": []
 }
