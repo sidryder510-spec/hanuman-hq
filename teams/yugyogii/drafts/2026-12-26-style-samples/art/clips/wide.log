@@ -1,4 +1,13 @@
-ml_extend.hpp:2046 - taehv params backend buffer size =  21.79 MB(RAM) (128 tensors)
+4  - Weight type stat:                      f32: 415  |     f16: 324  |    q4_K: 144  |    q6_K: 508  
+[INFO ] stable-diffusion.cpp:385  - Conditioner weight type stat:          f32: 73   |    q4_K: 144  |    q6_K: 25   
+[INFO ] stable-diffusion.cpp:386  - Diffusion model weight type stat:      f32: 342  |    q6_K: 483  
+[INFO ] stable-diffusion.cpp:387  - VAE weight type stat:                  f16: 196  
+[DEBUG] stable-diffusion.cpp:389  - ggml tensor size = 400 bytes
+[INFO ] wan.hpp:2178 - Wan2.2-TI2V-5B
+[DEBUG] ggml_extend.hpp:2046 - t5 params backend buffer size =  6664.20 MB(RAM) (242 tensors)
+[DEBUG] ggml_extend.hpp:2046 - Wan2.2-TI2V-5B params backend buffer size =  4017.12 MB(RAM) (825 tensors)
+[INFO ] stable-diffusion.cpp:677  - using TAE for encoding / decoding
+[DEBUG] ggml_extend.hpp:2046 - taehv params backend buffer size =  21.79 MB(RAM) (128 tensors)
 [INFO ] stable-diffusion.cpp:777  - Using flash attention in the diffusion model
 [DEBUG] stable-diffusion.cpp:806  - loading weights
 [DEBUG] model.cpp:755  - using 4 threads for model loading
@@ -51,7 +60,22 @@ ml_extend.hpp:2046 - taehv params backend buffer size =  21.79 MB(RAM) (128 tens
 
   |============>                                     | 1/4 - 420.97s/it[K
   |=========================>                        | 2/4 - 420.70s/it[K
-  |=====================================>            | 3/4 - 420.56s/it[K               total        used        free      shared  buff/cache   available
-Mem:           15983        5948        7094          48        3329       10034
-Swap:           3071           0        3071
-28 min
+  |=====================================>            | 3/4 - 420.56s/it[K
+  |==================================================| 4/4 - 420.49s/it[K
+[INFO ] stable-diffusion.cpp:3919 - sampling completed, taking 1682.01s
+[INFO ] stable-diffusion.cpp:3926 - generating latent video completed, taking 1682.45s
+[DEBUG] vae.hpp:176  - VAE Tile size: 32x32
+[DEBUG] ggml_extend.hpp:929  - num tiles : 2, 3 
+[DEBUG] ggml_extend.hpp:930  - optimal overlap : 0.875000, 0.500000 (targeting 0.500000)
+[DEBUG] ggml_extend.hpp:931  - processing 6 tiles
+
+  |========>                                         | 1/6 - 14.98s/it[K
+  |================>                                 | 2/6 - 13.98s/it[K
+  |=========================>                        | 3/6 - 14.00s/it[K
+  |=================================>                | 4/6 - 13.86s/it[K
+  |=========================================>        | 5/6 - 13.96s/it[K
+  |==================================================| 6/6 - 13.98s/it[K
+[DEBUG] vae.hpp:206  - computing vae decode graph completed, taking 85.04s
+[INFO ] stable-diffusion.cpp:3776 - decode_first_stage completed, taking 85.04s
+[INFO ] stable-diffusion.cpp:3936 - generate_video completed in 1797.58s
+[INFO ] main.cpp:468  - save result video to '/home/runner/m/o.avi'
