@@ -11,3 +11,4 @@ Source: four Badagrahis (Odisha government annual reference 2017); in 2015 all l
 **6. Publisher.** Same queue id and slot; the queue now points at this cut. The earlier cut stays on the media branch and was never uploaded.
 
 **First comment, 26 Dec evening.** "नवकलेवर की रात पूरा पुरी अंधेरे में रहता है" now opens with "कहते हैं,": only a blog was found for a town-wide blackout. **10. Fact-Checker:** PASS as a marked belief. Nothing else changed.
+Same "कहते हैं," added to that sentence in the description; fact-check PASS. The spoken line stays as it is.
