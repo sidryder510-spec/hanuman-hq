@@ -15,7 +15,10 @@ on:
 permissions:
   contents: write
 
-concurrency: {group: yugyogii-asr, cancel-in-progress: false}
+# whisper runs need no shared key, so they may run side by side
+concurrency:
+  group: ${{ github.event.inputs.engine == 'whisper' && format('yugyogii-asr-{0}', github.run_id) || 'yugyogii-asr' }}
+  cancel-in-progress: false
 
 jobs:
   check:
