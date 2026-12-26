@@ -8,6 +8,8 @@ Neither can see the other's chats, so this file, `STATE.md` and the commit histo
 1. **Before acting:** read this file, then `STATE.md`, then `git log --oneline -30` and any open GitHub issues
    (missed-slot, Facebook Reel failed, YouTube locked-private alerts open there).
 2. **Before stopping** (credit out, session ending, hand-over): add a dated entry at the top of "Last sessions" below:
+
+- **26 Dec 2026 (Claude Duet, 10 YugYogii videos for 6-15 Jan):** all ten made on branch `claude/project-thread-grgtdn` (YouTube long cut + IG/FB reel each), fact-checked, 9/10. NOT queued: they wait for Sid's posting OK. Batch log: `teams/yugyogii/ROLE_LOG_jan-6-15-2027.md`. They are not among the 20 recipe uploads read on 12 Jan. On his OK: merge the episode folders to main and add the queue entries (reel texts are in each reel's `meta.json`, YouTube texts in `yt.json`). The branch also changes `host.sh`, the puppet workflow and the listen check: ask Sid before those go to main.
    what was done, what is in flight (runs started, PRs open), what is next, anything waiting on Sid. Update `STATE.md`
    if the state of a channel changed. Commit and push to `main`.
 3. Keep entries short. Current state only; history belongs in `reports/`, `ledgers/` and team role logs.
