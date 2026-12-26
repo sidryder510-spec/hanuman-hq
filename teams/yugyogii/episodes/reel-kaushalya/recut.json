@@ -1,0 +1,66 @@
+{
+ "base": "yt-kaushalya",
+ "gap_s": 0.35,
+ "seq": [
+  {
+   "line": 0
+  },
+  {
+   "line": 2
+  },
+  {
+   "line": 3
+  },
+  {
+   "line": 5
+  },
+  {
+   "line": 6
+  },
+  {
+   "line": 7
+  },
+  {
+   "line": 8
+  },
+  {
+   "line": 9
+  },
+  {
+   "line": 10
+  },
+  {
+   "line": 12
+  },
+  {
+   "line": 14
+  },
+  {
+   "line": 15
+  },
+  {
+   "line": 17
+  },
+  {
+   "line": 19
+  },
+  {
+   "line": 21
+  },
+  {
+   "line": 22
+  }
+ ],
+ "comp": {
+  "base": "ykaush",
+  "new": "rkaush",
+  "replace": []
+ },
+ "lines_json": {
+  "platforms": "Instagram + Facebook",
+  "comp": "rkaush",
+  "slot_proposed": "2027-01-14T19:30:00+05:30",
+  "length_arm": "about 1 minute, cut from the YouTube take; length to follow the 2 Jan 2027 decision (change seq in recut.json, run reel_cut.py)",
+  "status": "REEL CUT"
+ }
+}
