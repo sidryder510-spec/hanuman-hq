@@ -1,5 +1,4 @@
-ggml_extend.hpp:2046 - wan_vae params backend buffer size =  1344.24 MB(RAM) (196 tensors)
-[INFO ] stable-diffusion.cpp:777  - Using flash attention in the diffusion model
+ the diffusion model
 [DEBUG] stable-diffusion.cpp:806  - loading weights
 [DEBUG] model.cpp:755  - using 4 threads for model loading
 [DEBUG] model.cpp:777  - loading tensors from /home/runner/m/dit.gguf
@@ -54,7 +53,9 @@ ggml_extend.hpp:2046 - wan_vae params backend buffer size =  1344.24 MB(RAM) (19
 [DEBUG] ggml_extend.hpp:930  - optimal overlap : 0.000000, 0.875000 (targeting 0.500000)
 [DEBUG] ggml_extend.hpp:931  - processing 2 tiles
 [DEBUG] ggml_extend.hpp:1859 - wan_vae compute buffer size: 8495.05 MB(RAM)
+
+  |=========================>                        | 1/2 - 821.24s/it[K[DEBUG] ggml_extend.hpp:1859 - wan_vae compute buffer size: 8495.05 MB(RAM)
                total        used        free      shared  buff/cache   available
-Mem:           15700       10831        3212          47        2019        4869
+Mem:           15700        2593       11448          47        2022       13107
 Swap:           3071           0        3071
-16 min
+20 min
