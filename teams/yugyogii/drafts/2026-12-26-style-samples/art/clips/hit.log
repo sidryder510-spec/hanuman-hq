@@ -49,6 +49,6 @@ ams backend buffer size =  21.79 MB(RAM) (128 tensors)
 [DEBUG] ggml_extend.hpp:1859 - Wan2.2-TI2V-5B compute buffer size: 488.61 MB(RAM)
 
   |============>                                     | 1/4 - 653.56s/it[K               total        used        free      shared  buff/cache   available
-Mem:           15700        5867        7189          47        3020        9833
+Mem:           15700        5878        7166          47        3031        9822
 Swap:           3071           0        3071
-16 min
+20 min
