@@ -1,0 +1,103 @@
+name: YugYogii style sample stills (branch only, free CPU)
+
+# Sample art for Sid to compare (26 Dec 2026: "make one more sample with the winners style"). Lives only on the
+# style-samples branch; main's pipeline is unchanged. FLUX.2 Klein 4B (Apache-2.0) with a reference picture, so each
+# character keeps the same face, run by the same stable-diffusion.cpp build as yugyogii-stills-cpu.yml. Never posts.
+
+on:
+  push:
+    branches: ["style-samples-2026-12-26"]
+    paths: ["teams/yugyogii/drafts/2026-12-26-style-samples/art/jobs.json"]
+
+permissions:
+  contents: write
+
+env:
+  D: teams/yugyogii/drafts/2026-12-26-style-samples/art
+  SD_ZIP: https://github.com/leejet/stable-diffusion.cpp/releases/download/master-586-c97702e/sd-master-c97702e-bin-Linux-Ubuntu-24.04-x86_64.zip
+  DIT: https://huggingface.co/leejet/FLUX.2-klein-4B-GGUF/resolve/main/flux-2-klein-4b-Q4_0.gguf
+  LLM: https://huggingface.co/unsloth/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf
+  VAE: https://huggingface.co/Comfy-Org/flux2-klein-4B/resolve/main/split_files/vae/flux2-vae.safetensors
+  UPS: https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.2.4/RealESRGAN_x4plus_anime_6B.pth
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      names: ${{ steps.p.outputs.names }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          python3 - >> "$GITHUB_OUTPUT" <<'EOF'
+          import json, os, pathlib
+          d = pathlib.Path(os.environ["D"])
+          js = json.loads((d / "jobs.json").read_text())
+          def todo(j):
+              outs = [s["out"] for s in j.get("steps", [])] + [u + "_up" for u in j.get("upscale", [])]
+              return any(not (d / "out" / f"{o}.jpg").exists() for o in outs)
+          print("names=" + json.dumps([j["name"] for j in js if todo(j)]))
+          EOF
+  still:
+    needs: plan
+    if: needs.plan.outputs.names != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        name: ${{ fromJson(needs.plan.outputs.names) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: ~/m
+          key: klein4b-q4-qwen3-4b-sd586-esrgan
+      - name: Fetch engine and models
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          mkdir -p ~/m && cd ~/m
+          for p in "sd.zip $SD_ZIP" "dit.gguf $DIT" "llm.gguf $LLM" "vae.safetensors $VAE" "ups.pth $UPS"; do
+            set -- $p; [ -f "$1" ] || { curl -sSfL --retry 3 -o "$1.part" "$2" && mv "$1.part" "$1"; }
+          done
+          rm -rf ~/bin && mkdir ~/bin && unzip -q -o sd.zip -d ~/bin && chmod +x ~/bin/* || true
+      - name: Make
+        env:
+          NAME: ${{ matrix.name }}
+        run: |
+          python3 - <<'EOF'
+          import json, os, pathlib, subprocess, time
+          d = pathlib.Path(os.environ["D"]); h = pathlib.Path.home()
+          j = next(x for x in json.loads((d / "jobs.json").read_text()) if x["name"] == os.environ["NAME"])
+          sd = next(p for p in (h/"bin/sd-cli", h/"bin/sd") if p.exists())
+          env = {**os.environ, "LD_LIBRARY_PATH": str(h/"bin")}
+          (d/"out").mkdir(exist_ok=True)
+          def png(src, dst, size=None):
+              vf = ["-vf", f"scale={size}:flags=lanczos"] if size else []
+              subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(src), *vf, "-q:v", "2", str(dst)], check=True)
+          def up(src, out):
+              subprocess.run([str(sd), "-M", "upscale", "--upscale-model", str(h/"m/ups.pth"), "-i", str(src), "-o", str(h/"u.png"), "-t", "4"], check=True, env=env)
+              png(h/"u.png", d/"out"/f"{out}.jpg", "1440:-2")
+          for u in j.get("upscale", []):
+              png(d/"refs"/f"{u}.webp", h/"s.png"); up(h/"s.png", u + "_up")
+          W, H = 576, 1024
+          for s in j.get("steps", []):
+              t = time.time(); r = []
+              for i, x in enumerate(s["refs"]):
+                  png(d/x, h/f"r{i}.png", f"{W}:{H}"); r += ["-r", str(h/f"r{i}.png")]
+              o = d/"out"/f"{s['out']}.png"
+              subprocess.run([str(sd), "--diffusion-model", str(h/"m/dit.gguf"), "--llm", str(h/"m/llm.gguf"), "--vae", str(h/"m/vae.safetensors"),
+                              *r, "-p", s["prompt"], "-W", str(W), "-H", str(H), "--steps", "4", "--cfg-scale", "1.0", "--sampling-method", "euler",
+                              "--seed", str(s["seed"]), "--diffusion-fa", "--vae-tiling", "-t", "4", "-o", str(o)], check=True, env=env)
+              print("made", s["out"], round(time.time() - t), "s", flush=True)
+              up(o, s["out"])
+          EOF
+      - name: Commit to this branch
+        if: always()
+        run: |
+          rm -f "$D"/out/*.png
+          git config user.name hanuman-bot; git config user.email hanuman-bot@users.noreply.github.com
+          git add "$D/out"; git diff --cached --quiet && exit 0
+          git commit -qm "style sample: ${{ matrix.name }} (Klein 4B, free CPU)"
+          for i in $(seq 12); do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && break; sleep $((RANDOM % 10 + 3)); done
