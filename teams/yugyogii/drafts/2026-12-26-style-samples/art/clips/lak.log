@@ -53,6 +53,6 @@ pp:389  - ggml tensor size = 400 bytes
 [DEBUG] stable-diffusion.cpp:3885 - sample 36x64x9
 [DEBUG] ggml_extend.hpp:1859 - Wan2.2-TI2V-5B compute buffer size: 488.61 MB(RAM)
                total        used        free      shared  buff/cache   available
-Mem:           15700        5868        7155          46        3052        9832
+Mem:           15700        5861        7105          46        3110        9839
 Swap:           3071           0        3071
-4 min
+8 min
