@@ -1,27 +1,150 @@
 [
  {
-  "name": "lanka_a",
+  "name": "lie_a",
   "steps": [
    {
-    "out": "lanka_a",
-    "seed": 7,
+    "out": "lie_a",
+    "seed": 201,
     "refs": [
-     "refs/lanka.webp"
+     "refs/col_lie.jpg"
     ],
-    "prompt": "Same city, same camera view and same colours, but the war is over: remove every flame from the buildings and domes. The golden city stands dark and silent with no fire on it, only thin grey smoke rising in a few places. Broken chariots, flags and shields stay on the battlefield in front, a few small embers on the ground. Dusk sky."
+    "prompt": "This is a rough collage. Turn it into one finished, natural 3D animated film picture and keep the layout, the faces and the count exactly: the dying ten-headed king lies on his back on cracked dark ground, seen from above. exactly ten crowned heads, the big main face in the centre with three white ash stripes on his forehead and nine smaller heads around it, every head growing from his own neck and shoulders with dark hair and shadow between them, no cut edges, no floating heads. All ten heads have their eyes closed. One golden arrow with white feathers stands deep in his chest, its glow lighting his skin. Bare chest, gold necklace, no strap, no sword. Broken chariot wheels and small fires near him. Night battlefield, warm orange rim light, sad, still."
    }
   ]
  },
  {
-  "name": "lanka_b",
+  "name": "lie_b",
   "steps": [
    {
-    "out": "lanka_b",
-    "seed": 19,
+    "out": "lie_b",
+    "seed": 202,
     "refs": [
-     "refs/lanka.webp"
+     "refs/col_lie.jpg"
     ],
-    "prompt": "Same city, same camera view and same colours, but the war is over: remove every flame from the buildings and domes. The golden city stands dark and silent with no fire on it, only thin grey smoke rising in a few places. Broken chariots, flags and shields stay on the battlefield in front, a few small embers on the ground. Dusk sky."
+    "prompt": "This is a rough collage. Turn it into one finished, natural 3D animated film picture and keep the layout, the faces and the count exactly: the dying ten-headed king lies on his back on cracked dark ground, seen from above. exactly ten crowned heads, the big main face in the centre with three white ash stripes on his forehead and nine smaller heads around it, every head growing from his own neck and shoulders with dark hair and shadow between them, no cut edges, no floating heads. All ten heads have their eyes closed. One golden arrow with white feathers stands deep in his chest, its glow lighting his skin. Bare chest, gold necklace, no strap, no sword. Broken chariot wheels and small fires near him. Night battlefield, warm orange rim light, sad, still."
+   }
+  ]
+ },
+ {
+  "name": "twoh_a",
+  "steps": [
+   {
+    "out": "twoh_a",
+    "seed": 211,
+    "refs": [
+     "refs/col_two.jpg"
+    ],
+    "prompt": "This is a rough collage. Turn it into one finished, natural 3D animated film picture and keep the layout, the faces and the count exactly: a young warrior in an orange cloth stands behind the heads of the dying ten-headed king and bends down to look at him. exactly ten crowned heads, the big main face in the centre with three white ash stripes on his forehead and nine smaller heads around it, every head growing from his own neck and shoulders with dark hair and shadow between them, no cut edges, no floating heads. All ten heads have their eyes closed. One golden arrow with white feathers stands deep in the king's chest. The warrior has a white and red U shaped mark on his forehead, a serious young man's face. Purple dusk sky, broken wheels, small fires, embers. The king fills the lower half of the picture."
+   }
+  ]
+ },
+ {
+  "name": "twoh_b",
+  "steps": [
+   {
+    "out": "twoh_b",
+    "seed": 212,
+    "refs": [
+     "refs/col_two.jpg"
+    ],
+    "prompt": "This is a rough collage. Turn it into one finished, natural 3D animated film picture and keep the layout, the faces and the count exactly: a young warrior in an orange cloth stands behind the heads of the dying ten-headed king and bends down to look at him. exactly ten crowned heads, the big main face in the centre with three white ash stripes on his forehead and nine smaller heads around it, every head growing from his own neck and shoulders with dark hair and shadow between them, no cut edges, no floating heads. All ten heads have their eyes closed. One golden arrow with white feathers stands deep in the king's chest. The warrior has a white and red U shaped mark on his forehead, a serious young man's face. Purple dusk sky, broken wheels, small fires, embers. The king fills the lower half of the picture."
+   }
+  ]
+ },
+ {
+  "name": "wideh_a",
+  "steps": [
+   {
+    "out": "wideh_a",
+    "seed": 221,
+    "refs": [
+     "refs/col_wide.jpg"
+    ],
+    "prompt": "This is a rough collage. Turn it into one finished, natural 3D animated film picture and keep the layout, the faces and the count exactly: the fallen ten-headed king lies on his back on a dark battlefield, seen from straight above. exactly ten crowned heads, the big main face in the centre with three white ash stripes on his forehead and nine smaller heads around it, every head growing from his own neck and shoulders with dark hair and shadow between them, no cut edges, no floating heads. He has twenty arms: ten strong arms on each side with golden bracelets, spread out on the ground like a fan, open hands. Remove the sword and the diagonal strap; one golden arrow with white feathers stands in his chest. Broken wheels, shields, small fires. Sad, still, night."
+   }
+  ]
+ },
+ {
+  "name": "wideh_b",
+  "steps": [
+   {
+    "out": "wideh_b",
+    "seed": 222,
+    "refs": [
+     "refs/col_wide.jpg",
+     "out/glory_b.jpg"
+    ],
+    "prompt": "This is a rough collage. Turn it into one finished, natural 3D animated film picture and keep the layout, the faces and the count exactly: the fallen ten-headed king lies on his back on a dark battlefield, seen from straight above. exactly ten crowned heads, the big main face in the centre with three white ash stripes on his forehead and nine smaller heads around it, every head growing from his own neck and shoulders with dark hair and shadow between them, no cut edges, no floating heads. He has twenty arms: ten strong arms on each side with golden bracelets, spread out on the ground like a fan, open hands. Remove the sword and the diagonal strap; one golden arrow with white feathers stands in his chest. Broken wheels, shields, small fires. Sad, still, night."
+   }
+  ]
+ },
+ {
+  "name": "rav_a",
+  "steps": [
+   {
+    "out": "rav_a",
+    "seed": 231,
+    "refs": [
+     "refs/ten_c.jpg"
+    ],
+    "prompt": "The ten-headed king stands on a battlefield at orange dusk with smoke and fires behind him. Keep exactly ten crowned heads, the big main face in the centre with three white ash stripes on his forehead and nine smaller heads around it, every head growing from his own neck and shoulders with dark hair and shadow between them, no cut edges, no floating heads. Same main face, moustache, crown and gold necklace, big angry eyes, mouth shut. Broad bare chest, no diagonal strap, no sword, no arrow. Waist up, he fills the frame."
+   },
+   {
+    "out": "hit_a",
+    "seed": 232,
+    "refs": [
+     "out/rav_a.jpg"
+    ],
+    "prompt": "The same ten-headed king at the same place one moment later: one golden arrow with white feathers has struck deep into the middle of his chest with a bright flash of golden light and sparks. His main face roars in pain, mouth wide open, eyes wide, head thrown a little back. The other heads cry out too. Keep the ten heads, the crown, the three white stripes on the forehead, the necklace and the background."
+   }
+  ]
+ },
+ {
+  "name": "rav_b",
+  "steps": [
+   {
+    "out": "rav_b",
+    "seed": 233,
+    "refs": [
+     "refs/ten_a.jpg"
+    ],
+    "prompt": "The ten-headed king stands on a battlefield at orange dusk with smoke and fires behind him. Keep exactly ten crowned heads, the big main face in the centre with three white ash stripes on his forehead and nine smaller heads around it, every head growing from his own neck and shoulders with dark hair and shadow between them, no cut edges, no floating heads. Same main face, moustache, crown and gold necklace, big angry eyes, mouth shut. Broad bare chest, no diagonal strap, no sword, no arrow. Waist up, he fills the frame."
+   },
+   {
+    "out": "hit_b",
+    "seed": 234,
+    "refs": [
+     "out/rav_b.jpg"
+    ],
+    "prompt": "The same ten-headed king at the same place one moment later: one golden arrow with white feathers has struck deep into the middle of his chest with a bright flash of golden light and sparks. His main face roars in pain, mouth wide open, eyes wide, head thrown a little back. The other heads cry out too. Keep the ten heads, the crown, the three white stripes on the forehead, the necklace and the background."
+   }
+  ]
+ },
+ {
+  "name": "gloryt_a",
+  "steps": [
+   {
+    "out": "gloryt_a",
+    "seed": 241,
+    "refs": [
+     "refs/ten_c.jpg",
+     "out/glory_b.jpg"
+    ],
+    "prompt": "The ten-headed king in all his power, with twenty strong arms spread like a fan on both sides, ten on each side, golden bracelets, hands holding swords, maces and tridents. Keep exactly ten crowned heads, the big main face in the centre with three white ash stripes on his forehead and nine smaller heads around it, every head growing from his own neck and shoulders with dark hair and shadow between them, no cut edges, no floating heads. Same main face, crown, moustache and necklace as in the first picture, no diagonal strap. Dark red storm sky with lightning, gold palace behind him, low angle, he fills the frame from the waist up."
+   }
+  ]
+ },
+ {
+  "name": "gloryt_b",
+  "steps": [
+   {
+    "out": "gloryt_b",
+    "seed": 242,
+    "refs": [
+     "refs/ten_a.jpg",
+     "out/glory_b.jpg"
+    ],
+    "prompt": "The ten-headed king in all his power, with twenty strong arms spread like a fan on both sides, ten on each side, golden bracelets, hands holding swords, maces and tridents. Keep exactly ten crowned heads, the big main face in the centre with three white ash stripes on his forehead and nine smaller heads around it, every head growing from his own neck and shoulders with dark hair and shadow between them, no cut edges, no floating heads. Same main face, crown, moustache and necklace as in the first picture, no diagonal strap. Dark red storm sky with lightning, gold palace behind him, low angle, he fills the frame from the waist up."
    }
   ]
  }

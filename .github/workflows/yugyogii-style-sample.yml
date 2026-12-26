@@ -42,10 +42,10 @@ jobs:
     needs: plan
     if: needs.plan.outputs.names != '[]'
     runs-on: ubuntu-latest
-    timeout-minutes: 170
+    timeout-minutes: 240
     strategy:
       fail-fast: false
-      max-parallel: 12
+      max-parallel: 10
       matrix:
         name: ${{ fromJson(needs.plan.outputs.names) }}
     steps:
