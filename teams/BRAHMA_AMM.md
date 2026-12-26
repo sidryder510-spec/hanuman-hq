@@ -6,10 +6,17 @@
 - Positioning: explaining the financial and economic systems behind everyday American life. Faceless, English (US).
 
 
-## PAUSED (Sid, 14 Dec 2026: "Amm schedule all that is made till now and then pause")
-Until after the Fri 18 Dec follower check: no new scripts, renders, packs or huddle builds for this channel. Items already scheduled keep posting
-as set; published and scheduled items are not touched. Huddle line for this team: "paused". Sid decides after 18 Dec whether it restarts.
-Scheduled: YouTube Shorts through 20 Dec, L1 17 Dec, L2 19 Dec. Batch 3 (21-23 Dec) and M11 are not built while paused.
+## LAST TEST: five gift and tax Shorts, nothing else (Sid, 26 Dec 2026: "Yes, do both")
+Sid said yes to Hanuman's plan of 26 Dec. This section wins over every older line below.
+- **The pause is lifted for these five Shorts only**: native Shorts on gifts and US taxes that repeat the 19 Dec gift tax Short's
+  recipe, one every other day from about 30 Dec, YouTube first, Instagram as a mirror, no Facebook.
+- **No new long videos. The cutter that makes Shorts from long videos (16 Dec) is dropped.** The one-Short-a-day plan, batch 3 and M11 are off.
+- **Bar:** one of the five passes 1,000 views with 30% staying past the opening. If none does, Hanuman recommends stopping AMM.
+  Verdict read: Sun 17 Jan 2027 (the main chat's routine reports it to Sid). Money by February isn't realistic either way.
+- Script, video and kit each score 9/10 or better from an independent reviewer before Sid sees them. **Each Short still needs Sid's posting OK.**
+- Huddle line for this team: where the five Shorts stand. No other scripts, renders, packs or huddle builds.
+- Read "stayed %" only from reports fetched on or after 26 Dec: until then the report left out the first hours of every 6:00 AM IST upload
+  (fix in the AMM repo, `scripts/fetch_analytics.py`).
 
 ## Traction plan in force (Sid, 14 Dec 2026: "Follow all the recommendation")
 Source: Claude Doc "Traction plan: YugYogii, AMM and Mira Noir" (13 Dec). Where an older line below differs, this section wins.
@@ -88,6 +95,6 @@ nothing already scheduled is changed. Per role:
 - **Publisher:** `yt-package`. Run the kit's 3 title options with the cover text through `yt-package/title.py` (`--title ... --thumb ...`);
   fix any "duplicate" or "front-load" issue before the kit goes to Sid. `yt-seo` query test on the description's first two lines.
   Long videos: `yt-chapters/chapters.py` on the render's caption file, retitle every chapter, and only paste a list the tool calls valid.
-- **Editor:** `yt-shorts` picking rules for the long-video Short cutter (Sid, 16 Dec: "Build it after Friday").
+- **Editor:** `yt-shorts` picking rules were for the long-video Short cutter, dropped 26 Dec: not used now.
 - **Data Miner & Analyst:** `yt-retention` when a retention export exists (none is pulled yet; never ask Sid for one). `yt-audit` "one fix" format for the weekly review.
 - Not used: `yt-plan` cadence (the traction plan sets it), `yt-edit` (TTS voices leave no dead air to cut).

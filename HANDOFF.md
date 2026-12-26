@@ -32,8 +32,8 @@ Neither can see the other's chats, so this file, `STATE.md` and the commit histo
 - Talk to Sid with decisions, escalations and short daytime updates; daily huddle minutes end with his actionables per channel.
 
 ## Where each channel stands (15 Dec 2026, ~20:30 IST)
-**Focus is YugYogii.** AMM and Mira Noir: no new scripts, renders or packs until after Sid's **Fri 18 Dec follower check**;
-what is already scheduled keeps posting.
+**Focus is YugYogii.** Since 26 Dec (Sid: "Yes, do both"): **Mira Noir is stopped** and **AMM runs one last test of five gift and tax Shorts**.
+Details in `STATE.md` and the team files.
 
 **YugYogii (Mahadev)** — `teams/yugyogii/`
 - 2 Shorts a day, **07:30 and 19:30 IST**, on YouTube, Instagram and Facebook. Every slot to **Sat 19 Dec 19:30** is
@@ -67,17 +67,18 @@ what is already scheduled keeps posting.
 - Goal: Facebook Stars (500 Page followers held 30 days) — pace bars FB Page 265 by 19 Dec, 390 by 26 Dec, 500 by 29 Dec.
 
 **AMM (Brahma)** — repo `sidryder510-spec/american-money-mechanics` (its own strict `CLAUDE.md`)
-- Paused for new work. Scheduled YouTube posts run to 20 Dec (incl. long L1 17 Dec, L2 19 Dec) via the repo's
-  `youtube-upload.yml`; first comments by `youtube-comments.yml`.
+- **Last test (26 Dec):** five gift and tax Shorts, one every other day from about 30 Dec; each needs Sid's posting OK. Verdict Sun 17 Jan. No long videos.
+  Uploads go by the repo's `youtube-upload.yml`; first comments by `youtube-comments.yml`.
 - **Instagram:** 9 Shorts mirrored via Buffer, 06:00 IST **16-24 Dec** (no Facebook for AMM). First comments by
   `instagram-comments.yml` at 06:15 and 08:45 IST; first live run Wed 16 Dec 06:15 IST — check it posted.
-- **AMM cutter (approved, not built):** Sid said "Build it after Friday" to a cutter that makes Shorts from each long
-  video. Start after the Fri 18 Dec follower check; each Short still needs his posting OK.
+- **AMM cutter:** dropped on 26 Dec (was approved 16 Dec, never built).
 
-**Mira Noir (Vishnu)** — paused for new work; reels already scheduled (15, 17, 19 Dec, 2 PM IST) post as set.
-Prompts are private; images are made by Sid.
+**Mira Noir (Vishnu)** — stopped on 26 Dec. Pages stay up, nothing new is made, Kaggle and LivePortrait tests dropped.
 
 ## Last sessions
+- **26 Dec ~12:45 IST (Claude Duet, AMM five Shorts thread):** Sid "Yes, do both" (12:09 IST): Mira stopped, AMM gets one last test of five gift
+  and tax Shorts. Recorded in STATE.md and both team files. In flight in the AMM repo, branch claude/gift-tax-five: analytics fix (06:00 IST uploads
+  were counted from the wrong day, so "stayed %" missed their first hours), then the five Shorts. Nothing uploaded or scheduled yet.
 - **26 Dec ~08:35 IST (Claude Duet, YouTube queue thread):** Sid "Queue all 6": batch 3 queued (092f809), YT 3-5 Jan 7:30 AM/PM. All 20 recipe uploads now queued 27 Dec-5 Jan. Nothing scheduled on YouTube after 5 Jan yet.
 - **26 Dec ~04:40 IST (Claude Duet, YouTube queue thread):** batch 3 (3-5 Jan) made and reviewed 9/10: Anusuya 2:28, Jatayu 2:18, Bhishma 2:11, Jagannath heart 2:08, Makardhwaj 2:13 (two lines added, re-voiced), Manu+Varaha 2:10. Listen checks PASS (Jatayu after a timing fix). Scene fixes re-rendered in 5. NOT queued: waits on Sid's posting OK (3 Jan AM uploads 1 Jan). On yes: queue_long.py per ep with slot_proposed, then push_records.py.
 - **25 Dec ~07:20 IST (Claude Duet, YouTube queue thread):** batch 3 (last 6 of the 20, 3-5 Jan) scripted: Anusuya, Jatayu, Bhishma five arrows, Jagannath heart, Makardhwaj, Manu+Varaha; packs (d92f92e) and comps y{anusuya,jatayu,bhishma,jhriday,makar,manav}.jsx (eb6822c). Not voiced: waits for the Charon quota reset (~13:30 IST). Then listen check, render, review, Sid's OK (3 Jan AM uploads 1 Jan).

@@ -6,10 +6,13 @@
 - A personality, not just photo shoots: into fashion, travels the world, shows her lifestyle and circle. Posts follow a story journey (current arc: Milan week). The "supermodel" name must be earned by the content.
 
 
-## PAUSED (Sid, 14 Dec 2026: "Amm schedule all that is made till now and then pause and socwith mira")
-Until after the Fri 18 Dec follower check: no new scripts, renders, packs or huddle builds for this channel. Items already scheduled keep posting
-as set; published and scheduled items are not touched. Huddle line for this team: "paused". Sid decides after 18 Dec whether it restarts.
-Scheduled in Metricool: Milan espresso Tue 15 Dec, Vienna 4 vs 5 pm Thu 17 Dec, mug deposit Sat 19 Dec, all 2 PM IST (IG + FB). No new week pack while paused.
+## STOPPED (Sid, 26 Dec 2026: "Yes, do both")
+Sid said yes to Hanuman's plan of 26 Dec: stop Mira now. This section wins over every line below, which stays as a record only.
+- **The Instagram and Facebook pages stay up.** Published posts are not touched.
+- **No new scripts, stills, packs, renders, comment drafts or reviews.** The Kaggle image test and the LivePortrait test are dropped.
+  The 15 Jan review is off: the decision is made.
+- Why: 1 Instagram follower and 3 on Facebook, unchanged since November; Facebook viewers leave after 1 to 3 seconds; every still costs Sid manual work.
+- Huddle line for this team: "stopped", nothing more. Only Sid's own word restarts it.
 
 ## Traction plan in force (Sid, 14 Dec 2026: "Follow all the recommendation")
 Source: Claude Doc "Traction plan: YugYogii, AMM and Mira Noir" (13 Dec). Where an older line below differs, this section wins.
