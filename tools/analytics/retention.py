@@ -32,7 +32,7 @@ for name, env in pull.YOUTUBE.items():
             if v["status"]["privacyStatus"] != "public": continue  # unpublished work stays out of this public repo
             row = {"id": v["id"], "title": v["snippet"]["title"], "published": v["snippet"]["publishedAt"], "duration": v["contentDetails"]["duration"],
                    "live": v["statistics"], "desc_chars": len(v["snippet"].get("description", ""))}
-            f = {"filters": f"video=={v['id']}"}; start = v["snippet"]["publishedAt"][:10]
+            f = {"filters": f"video=={v['id']}"}; start = (dt.date.fromisoformat(v["snippet"]["publishedAt"][:10]) - dt.timedelta(days=1)).isoformat()  # YouTube days are US Pacific
             try:
                 t = pull.yt_report(tok, start, end, M, **f)
                 row["a"] = dict(zip(t["columns"], t["rows"][0])) if t["rows"] else {}

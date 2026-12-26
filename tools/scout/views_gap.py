@@ -107,44 +107,27 @@ def uploads(pl, n=50):
         errors.append(str(e)[:160]); return []
 
 
-def search(q, cfg, **p):
-    try:
-        d = yt("search", cost=100, part="id", type="video", q=q, maxResults=50, regionCode=cfg["region"], relevanceLanguage=cfg["lang"], **p)
-        return [i["id"]["videoId"] for i in d.get("items", []) if i["id"].get("videoId")]
-    except Exception as e:
-        errors.append(f"search {q}: {e}"); return []
-
-
-def ts(days):
-    return (NOW - dt.timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
-
-
 def niche(name, cfg):
-    top, recent = {}, {}
-    for q in cfg["top"]:
-        for v in search(q, cfg, order="viewCount", videoDuration="short", publishedAfter=ts(183)):
-            top.setdefault(v, q)
-    for q in cfg["recent"]:  # uploaded 14 to 45 days ago: old enough to have had their run
-        for a, b in ((45, 30), (30, 14)):
-            for v in search(q, cfg, order="date", videoDuration="short", publishedAfter=ts(a), publishedBefore=ts(b)):
-                recent.setdefault(v, q)
-    d = details(set(top) | set(recent))
-    ch = channels({v["cid"] for v in d.values()})
-    for v in d.values():
-        v["query"] = top.get(v["id"]) or recent.get(v["id"])
-        v["set"] = "top" if v["id"] in top else "recent"
-    # small channels (under 50k subs) with a Short of 10k+ views: read their last 50 uploads
-    hits = {}
-    for v in d.values():
-        c = ch.get(v["cid"])
-        if c and v["seconds"] <= 183 and v["views"] >= 10000 and c["subs"] < 50000:
-            hits[v["cid"]] = max(hits.get(v["cid"], 0), v["views"])
+    """No search calls (100 units each, and the uploader shares this quota): start from seed videos and channels."""
+    seeds = json.loads((ROOT / "tools/scout/niche_seeds.json").read_text())[name]
+    d = details(seeds["ids"])
+    order = list(dict.fromkeys(seeds["cids"] + [d[i]["cid"] for i in seeds["ids"] if i in d]))
+    ch = {}
+    for h in seeds["handles"]:
+        try:
+            for c in yt("channels", part="id", forHandle="@" + h).get("items", []):
+                order.insert(0, c["id"])
+        except Exception as e:
+            errors.append(f"handle {h}: {str(e)[:80]}")
+    order = list(dict.fromkeys(order))[:95]
+    ch = channels(order)
     deep = {}
-    for cid in sorted(hits, key=lambda c: -hits[c])[:70]:
+    for cid in order:
+        if cid not in ch or units > 420:
+            continue
         rows = list(details(uploads(ch[cid]["uploads"])).values())
         sh = [r["views"] for r in rows if r["seconds"] <= 183]
-        deep[cid] = {**ch[cid], "median_short_views": statistics.median(sh) if sh else None, "shorts": len(sh),
-                     "uploads_last50": [{k: r[k] for k in ("id", "title", "published", "age_days", "seconds", "views", "likes", "comments", "vertical", "lang", "desc_chars")} for r in rows]}
+        deep[cid] = {**ch[cid], "median_short_views": statistics.median(sh) if sh else None, "shorts": len(sh), "uploads_last50": rows}
     return {"videos": list(d.values()), "channels": ch, "deep": deep}
 
 
