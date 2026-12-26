@@ -1,0 +1,23 @@
+[
+ {"name":"arrow","steps":[
+  {"out":"arrow","seed":3,"refs":["refs/ravana_lying1.webp"],"prompt":"Remove the round brooch, the sash and the small arrow from his chest. Instead one large golden arrow is stuck upright in the centre of his bare chest, golden feathers at the top end, a soft golden glow where it enters. No blood. The four side heads have their eyes closed. Keep the same camera view, face, moustache, beard, crowns, necklace and cracked ground."},
+  {"out":"arrow_open","seed":3,"refs":["out/arrow.png"],"prompt":"Only change his main face: his eyes are now wide open, looking straight at the camera with a sudden intense stare. Mouth closed. Everything else stays exactly the same."}]},
+ {"name":"arrow2","steps":[
+  {"out":"arrow_b","seed":14,"refs":["refs/ravana_lying1.webp"],"prompt":"Close-up of the same dying king lying on the cracked ground, seen from directly above. His large face and chest fill the frame. One big golden arrow is stuck upright in the centre of his bare chest, with a golden glow where it enters. No blood. His eyes are half closed. Same face, handlebar moustache, beard, golden crown, necklace."},
+  {"out":"arrow_b_open","seed":14,"refs":["out/arrow_b.png"],"prompt":"Only change his main face: his eyes are now wide open, looking straight at the camera with a sudden intense stare. Everything else stays exactly the same."}]},
+ {"name":"glory","steps":[
+  {"out":"glory","seed":5,"refs":["refs/ravana_ref.webp"],"prompt":"The same king in his days of power, standing tall, seen from a low angle, proud fierce smile, same face, moustache, beard, crown and jewellery. He has ten heads in one straight row: four crowned heads on the left side of the main head and five crowned heads on the right side. Many muscular arms with golden bracelets fan out behind him holding swords, maces and tridents. Dark red storm sky with lightning."}]},
+ {"name":"glory2","steps":[
+  {"out":"glory_b","seed":77,"refs":["refs/ravana_ref.webp"],"prompt":"Wide low-angle shot of the same ten-headed king standing on the steps of his golden palace, whole upper body visible, same face, moustache, beard, crown and jewellery, a row of crowned heads spreading to both sides, twenty muscular arms spread like a fan, each holding a weapon. Dark red storm sky with lightning behind him. Epic, powerful."}]},
+ {"name":"lakpov","steps":[
+  {"out":"lak_pov","seed":9,"refs":["refs/lakshman_ref.webp"],"prompt":"Seen from the ground looking up: the same young prince stands over the camera and looks down at us, doubtful and serious. Same face, same hair bun with golden tiara and blue stone, same orange shawl, necklace and armlets. Smoke and an orange-purple dusk sky behind his head, embers floating."}]},
+ {"name":"two","steps":[
+  {"out":"two","seed":8,"refs":["refs/lakshman_ref.webp","refs/ravana_lying1.webp"],"prompt":"One scene with both characters. The bearded king with the golden crown from image 2 lies on his back on the battlefield, very large in the lower half of the frame, seen from the side, an arrow in his chest, eyes half closed. The young prince in the orange shawl from image 1 stands behind him in the upper half and looks down at him. Burning battlefield, broken chariot wheel, purple dusk sky, embers. Keep both faces the same."}]},
+ {"name":"wide","steps":[
+  {"out":"wide","seed":6,"refs":["refs/ravana_lying1.webp"],"prompt":"Wider view from high above: the same king lies on his back on the scorched battlefield, his whole body visible from crown to feet, arms spread, a golden arrow in his chest, his crowned heads around his main head. Around him broken chariot wheels, fallen flags, shields and small fires. Same face, crown, jewellery and clothes. Dramatic light, long shadows."}]},
+ {"name":"crown","steps":[
+  {"out":"crown","seed":4,"refs":["refs/ravana_ref.webp"],"prompt":"Close-up of only the same golden crown with the red ruby lying tipped over in the dust on cracked scorched ground. No person, no face. Dust and glowing embers drift past, small fire and a broken chariot wheel blurred in the background, dusk light."}]},
+ {"name":"ramrel","steps":[
+  {"out":"ram_rel","seed":2,"refs":["refs/ram_bow.webp"],"prompt":"The arrow has just been released: his right hand is open beside his ear, the arrow is gone from the bow, a bright golden streak of light shoots to the right from the bow. His hair and yellow cloth blow back. Same blue-skinned prince, same face, crown, pearls, clothes, golden bow and background."}]},
+ {"name":"up","upscale":["ravana_ref","ravana_lying1","lakshman_ref","ram_bow","lanka"]}
+]
