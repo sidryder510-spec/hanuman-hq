@@ -1,0 +1,4 @@
+# Listen check (blind): yt-vastu (gemini-3-flash-preview)
+
+ERROR gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. 
+* Quota exceeded for metric: generativelanguage.goo
