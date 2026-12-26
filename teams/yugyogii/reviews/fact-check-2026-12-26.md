@@ -15,6 +15,8 @@ Times are IST. A YouTube video uploads as private about 48 hours before it goes 
 | 4 | **Jatayu:** YouTube Sun 3 Jan 7:30 PM | Title "रावण से सबसे पहले कौन लड़ा था?", cover and on-screen "रावण से पहली लड़ाई" | Ravana fought many before, Kubera among them. The voice and description correctly say "to save Sita" | Medium | "सीता जी को बचाने रावण से सबसे पहले कौन लड़ा?" and the same on the cover |
 | 5 | **Shishupal:** YouTube Mon 28 Dec 7:30 PM (uploads tonight, about 7:30 PM) | Krishna stops the Pandavas with a look | Bhishma holds Bhima back (Sabha Parva, Ganguli sec. 41). Also: the text has a hundred offences forgiven over the years, not 100 insults in one court | Medium, one line; the insults version is the popular telling | Give the line to Bhishma, or let it go as a retelling |
 
+**Done 26 Dec on Sid's "Yes to both":** 1 to 4 are corrected and swapped into their slots (episodes `yt-vidur-v2`, `morning-vidur-v2`, `yt-jatayu-v2`, `yt-jagannath-hriday-v2`; Ganesh-Shani is text only). 5 stays as a retelling.
+
 ## Small points, fine to leave
 - **Ravana's three lessons** (Sun 27 Dec 7:30 PM): description cites Uttara Kanda 10 for "didn't name man and monkey". There he calls humans grass (10.18); Bala Kanda 15 fits better.
 - **Kaal Bhairav** (Mon 28 Dec 7:30 AM): "ब्रह्मा के वध का पाप". Brahma isn't killed; it is the sin of harming a brahmin. Better: "ब्रह्महत्या का पाप".

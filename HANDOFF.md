@@ -78,8 +78,9 @@ Details in `STATE.md` and the team files.
 ## Last sessions
 - **26 Dec ~18:30 IST (Claude Duet, YugYogii fact-checker thread):** Sid "Yes, do all three" and "Yes, add it". New role 10 Fact-Checker (AGENTS.md); the 9/10 gate now starts
   with a pass or fail fact-check and has item 9 "sounds like a person", for new scripts from the 6 Jan slots on. Missed checks done: `research/niche-2026-12-26.md` (3 recipes, 10 topics),
-  `reviews/review-2026-12-26.md` (why YouTube views fell, rules scored, fix list), `reviews/fact-check-2026-12-26.md`. **Waits on Sid:** fixes to five queued stories (Shishupal 28 Dec, Ganesh-Shani 30 Dec,
-  Vidur 31 Dec, Jatayu 3 Jan, Jagannath heart 4 Jan). Nothing queued was changed. Weekly runs are Claude Duet scheduled tasks: niche Mon, review Fri.
+  `reviews/review-2026-12-26.md` (why YouTube views fell, rules scored, fix list), `reviews/fact-check-2026-12-26.md`. **Fixed and swapped in at the same slots (Sid 26 Dec 18:19 IST, "Yes to both"):**
+  Ganesh-Shani 30 Dec (description), Vidur 31 Dec (YouTube, Instagram, Facebook), Jatayu 3 Jan, Jagannath heart 4 Jan: corrected cuts are episodes/<id>-v2, queue ids unchanged. Shishupal 28 Dec stays as a retelling.
+  12 Jan pass mark is in growth fix 3: 0 or 1 of the 20 recipe videos over 600 views stops the recipe. Weekly runs are Claude Duet scheduled tasks: niche Mon, review Fri.
 - **26 Dec ~19:30 IST (Claude Duet, AMM five Shorts thread):** **Short 1 is scheduled** (Sid: "Yes, schedule Short 1"): YouTube video jC4g5KV9MuQ, private until Wed 30 Dec 06:00 IST; Instagram in Buffer, same time.
   Do not upload it again. Sid "Change the openings": Shorts 2 to 5 now open on a stated surprise, re-rendered and scored by separate reviewers (video, script, kit). AMM PR #464, merged.
   Slots, 06:00 IST: 2 Christmas cash Fri 1 Jan, 3 gift card Sun 3 Jan, 4 Venmo Tue 5 Jan, 5 free house Thu 7 Jan. **Waits on Sid:** posting OK for 2 to 5; none given yet.
