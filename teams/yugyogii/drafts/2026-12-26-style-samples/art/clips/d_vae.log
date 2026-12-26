@@ -55,6 +55,6 @@ ggml_extend.hpp:2046 - wan_vae params backend buffer size =  1344.24 MB(RAM) (19
 [DEBUG] ggml_extend.hpp:931  - processing 2 tiles
 [DEBUG] ggml_extend.hpp:1859 - wan_vae compute buffer size: 8495.05 MB(RAM)
                total        used        free      shared  buff/cache   available
-Mem:           15700       10094        3950          46        2017        5605
+Mem:           15700       10831        3212          47        2019        4869
 Swap:           3071           0        3071
-12 min
+16 min
