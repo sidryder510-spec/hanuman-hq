@@ -1,6 +1,6 @@
 # रावण राम की माँ को क्यों उठा ले गया था? — posting pack (IG + FB reel, 6-15 Jan batch). NOT QUEUED.
 Sid 26 Dec 2026: "Make the 10". Slot proposed: 2027-01-14 19:30 IST, Instagram Reel + Facebook Reel (cross-post). Nothing enters meta_queue.json before Sid's posting OK on this video.
-Cut from the YouTube take (yt-kaushalya) by tools/yugyogii/puppet/reel_cut.py: 84.71 s. If the 2 Jan 2027 length decision changes the length, change "seq" in recut.json and run it again.
+Cut from the YouTube take (yt-kaushalya) by tools/yugyogii/puppet/reel_cut.py: 85.9 s. If the 2 Jan 2027 length decision changes the length, change "seq" in recut.json and run it again.
 Video: https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/reel-kaushalya-puppet.mp4
 Cover: https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/reel-kaushalya-puppet-thumb.png
 Title: रावण राम की माँ को क्यों उठा ले गया था?

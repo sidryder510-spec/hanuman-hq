@@ -122,13 +122,15 @@ const BEATS = (L, DUR) => {
     B(8, P(8, 'आकाश तक फैला', 'धरती पर आ गिरा', 2.4), ['He grew up to the sky, then ', {k: 'crashed down over the whole earth'}, '.']),
     B(9, P(9, 'देवता और असुर एक साथ'), ['The gods panicked. So did the asuras. ', {k: 'Together they fell on him'}, '.']),
     B(10, P(10, 'जो हिस्सा मिला, वहीं बैठे'), ['Each one sat on the part he had caught: ', {k: 'head, shoulder, knee'}, '.']),
-    B(11, P(11, 'मैं जिऊँगा कैसे?'), ['A voice from below: you all sit on me, and ', {k: "I'm hungry. How will I live"}, '?']),
-    B(12, P(12, 'पूजा का भोग तुम्हारा'), ['The gods said: whoever builds a house, ', {k: "the puja offering will be yours"}, '.']),
-    B(13, P(13, 'एक थाली उनकी भी', 'घर में बताइए', 2.8), ['Build a house, and keep one plate ', {k: 'for the one it stands on'}, '. Tell your family.']),
-    {t: L[14], e: DUR + 1, pills: [['कमेंट कीजिए', L[14] + 0.2], ['फ़ॉलो कीजिए', L[14] + 3]], cap: ['Was a vastu puja done at your home? ', {k: 'Comment 1, 2 or 3'}, ', follow and subscribe.']},
+    B(11, P(11, 'बीच में ब्रह्मा जी'), ['Brahma himself sat in the middle. Now ', {k: "he couldn't even move"}, '.']),
+    B(12, P(12, 'मैं जिऊँगा कैसे?'), ['A voice from below: you all sit on me, and ', {k: "I'm hungry. How will I live"}, '?']),
+    B(13, P(13, 'पूजा का भोग तुम्हारा'), ['The gods said: whoever builds a house, ', {k: "the puja offering will be yours"}, '.']),
+    B(14, P(14, 'नाम पड़ा वास्तु', 'यानी वास करना', 2.4), ['The gods made their home on his body, so he was called ', {k: 'Vastu'}, '.']),
+    B(15, P(15, 'एक थाली उनकी भी', 'घर में बताइए', 2.8), ['Build a house, and keep one plate ', {k: 'for the one it stands on'}, '. Tell your family.']),
+    {t: L[16], e: DUR + 1, pills: [['कमेंट कीजिए', L[16] + 0.2], ['फ़ॉलो कीजिए', L[16] + 3]], cap: ['Was a vastu puja done at your home? ', {k: 'Comment 1, 2 or 3'}, ', follow and subscribe.']},
   ];
 };
-const SKY = (L) => [[0, ...DAY], [L[1], ...DAWN], [L[2], ...FIRE], [L[4], ...GLOOM], [L[5], ...DAWN], [L[6], ...STORM], [L[7], ...SEA], [L[8], ...STORM], [L[9], ...FIRE], [L[10], ...DUSK], [L[11], ...GLOOM], [L[12], ...SUN], [L[14], ...CTA]];
+const SKY = (L) => [[0, ...DAY], [L[1], ...DAWN], [L[2], ...FIRE], [L[4], ...GLOOM], [L[5], ...DAWN], [L[6], ...STORM], [L[7], ...SEA], [L[8], ...STORM], [L[9], ...FIRE], [L[10], ...DUSK], [L[12], ...GLOOM], [L[13], ...SUN], [L[14], ...DAWN], [L[15], ...SUN], [L[16], ...CTA]];
 const VS = '#8a5a3a';
 // the being: wild hair, wide hungry mouth
 const Jeev = ({open = 1, shut, eat = 0, ...p}) => <g><g transform="translate(0 -585)"><path d={Array.from({length: 15}, (_, i) => { const a = Math.PI * (0.92 + i * 0.0866); const r = i % 2 ? 70 : 128; return `${i ? 'L' : 'M'}${(Math.cos(a) * r).toFixed(0)} ${(Math.sin(a) * r).toFixed(0)}`; }).join(' ') + 'Z'} fill="#1c1218" /></g><Royal skin={VS} robe="#5a2a22" dhoti="#2e1a1a" trim="#c9862a" {...p} />{open > 0 && <g transform="translate(34 -560)"><path d={`M-26 -8 Q 2 ${30 * open} 30 -12 Q 4 -20 -26 -8Z`} fill="#7a1d12" stroke="#2b1a10" strokeWidth="4" /><path d="M-14 -8 l 6 10 l 6 -10 M8 -10 l 6 10 l 6 -11" fill="#fff" /></g>}<circle cx="29" cy="-595" r="9" fill="#e8582a" /></g>;
@@ -160,8 +162,10 @@ const scenes = [
   ({t, k}) => { const g = k(0, 1.8), f = k(2.6, 3.4); return <g><Ground y={1300} /><Shake t={t} a={12 * (f > 0 && f < 1 ? 1 : 0)}><g transform={`translate(${260 + 780 * f} ${1430 - 60 * f}) rotate(${-90 * f}) scale(${(0.8 + 0.75 * g) * (f > 0.5 ? -1 : 1)} ${0.8 + 0.75 * g})`}><Jeev open={1} /></g></Shake></g>; },
   ({t, k}) => <g><g transform={`translate(${-240 * (1 - k(0, 1.4))} 0)`}><At x={190} s={0.95}><Vishnu t={t} arm={0.9} /></At><At x={40} s={0.8}><Indra arm={0.9} /></At></g><g transform={`translate(${240 * (1 - k(1, 2.4))} 0)`}><At x={890} s={0.95} flip><Asura arm={0.9} /></At><At x={1040} s={0.8} flip><Asura c="#3a4a2a" arm={0.9} /></At></g><At x={540} s={1.15}><Jeev open={1} arm={0} /></At><FF x={420} y={530} t={t} s={1} /></g>,
   ({t, k}) => <g><SitClip /><Row xs={[190]} y={1175} s={0.85} k={k(1.8, 2.3)} from={0} /><Row xs={[430]} y={1175} s={0.85} k={k(2.8, 3.3)} from={2} /><Row xs={[900]} y={1175} s={0.85} k={k(3.8, 4.3)} from={6} /><Row xs={[665]} y={1175} s={0.85} k={k(0.2, 0.7)} from={1} /><Down y={1320} s={1.4} t={t} wig={1} /></g>,
+  ({t, k}) => <g><SitClip /><Row xs={[130, 290, 790, 950]} y={1175} s={0.68} /><g transform={`translate(540 ${1175 + 1.15 * 170 - 200 * (1 - k(0, 0.7))}) scale(1.15)`}><g clipPath="url(#sit)"><Brahma4 /></g></g><Down y={1320} s={1.4} t={t} wig={1 - k(1.6, 2.2)} /></g>,
   ({t, k}) => <g><SitClip /><Row xs={[620, 800, 980]} y={1010} s={0.6} /><g transform={`translate(1440 1230) rotate(-90) scale(-2.1 2.1)`}><Jeev open={0.7 + 0.5 * Math.abs(Math.sin(t * 6))} /></g><Bub x={400} y={560} text="मैं भूखा हूँ!" s={1.2} o={k(2.4, 2.8)} /></g>,
   ({t, k}) => <g><Glow r={600} /><BigHouse t={t} x={760} y={1230} s={2.0} /><Ground y={1230} /><At x={250} y={1230} s={1.05}><Brahma4 arm={0.6} /></At><g transform="translate(560 1330) scale(1.3)"><Plate /></g><g transform="translate(860 1370)"><Diya t={t} s={1.2} /></g></g>,
+  ({t, k}) => <g><SitClip /><Row xs={[150, 330, 510, 690, 870]} y={1180} s={0.72} from={1} /><Down y={1320} s={1.4} t={t} /><g opacity={k(2.0, 2.5)}><Tag x={540} y={600} text="वास्तु" s={2} /></g></g>,
   ({t, k}) => <g><Glow r={600} /><BigHouse t={t} y={980} s={2.0} /><Ground y={980} /><Down y={1300} s={1.35} t={t} /><g transform="translate(180 1130) scale(1.0)"><Plate /></g></g>,
   ({t, k}) => <g><g transform={`translate(540 ${FLOOR}) scale(1.35)`}><House w={250} h={150} t={t} /></g></g>,
 ];

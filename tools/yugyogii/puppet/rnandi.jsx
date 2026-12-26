@@ -82,7 +82,7 @@ const BEATS = (L, DUR) => {
     B(8, P(8, 'इतना अनाज कौन उगाएगा?'), ["Mahadev was upset. Now they'll all eat daily. ", {k: 'Who will grow all that grain'}, '?']),
     B(9, P(9, 'जाओ, हल खींचो'), ["Your mistake, so your labour. ", {k: "Go and pull the farmers' plough"}, '.']),
     B(10, P(10, 'तभी से बैल खेत में'), ['The tale says that since then ', {k: 'the bull has ploughed the fields'}, '.']),
-    B(11, P(11, 'मट्टू पोंगल', '16 जनवरी 2027', 2), ['So Tamil Nadu keeps Mattu Pongal the day after Pongal, ', {k: 'this time on 16 January'}, '. Mattu means cattle.']),
+    B(11, P(11, '16 जनवरी को मट्टू पोंगल'), ['So Tamil Nadu keeps Mattu Pongal the day after Pongal, ', {k: 'this time on 16 January'}, '. Mattu means cattle.']),
     B(12, P(12, 'पेट हमारा भरा', 'आज खाने पर सुनाइए', 2.4), ['The mistake was his, ', {k: 'the full stomachs are ours'}, '. Tell this over dinner.']),
     {t: L[13], e: DUR + 1, pills: [['कमेंट कीजिए', L[13] + 0.2], ['फ़ॉलो कीजिए', L[13] + 3]], cap: ['Did Nandi deserve a punishment? ', {k: 'Comment 1, 2 or 3'}, ', follow and subscribe.']},
   ];

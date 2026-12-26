@@ -1,6 +1,6 @@
 # नारद ने अपने पिता ब्रह्मा को श्राप क्यों दिया? — posting pack (IG + FB reel, 6-15 Jan batch). NOT QUEUED.
 Sid 26 Dec 2026: "Make the 10". Slot proposed: 2027-01-10 19:30 IST, Instagram Reel + Facebook Reel (cross-post). Nothing enters meta_queue.json before Sid's posting OK on this video.
-Cut from the YouTube take (yt-narad-shrap) by tools/yugyogii/puppet/reel_cut.py: 71.9 s. If the 2 Jan 2027 length decision changes the length, change "seq" in recut.json and run it again.
+Cut from the YouTube take (yt-narad-shrap) by tools/yugyogii/puppet/reel_cut.py: 72.74 s. If the 2 Jan 2027 length decision changes the length, change "seq" in recut.json and run it again.
 Video: https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/reel-narad-shrap-puppet.mp4
 Cover: https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/reel-narad-shrap-puppet-thumb.png
 Title: नारद ने अपने पिता ब्रह्मा को श्राप क्यों दिया?
