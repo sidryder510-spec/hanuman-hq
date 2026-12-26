@@ -53,6 +53,6 @@ B(RAM) (242 tensors)
 
   |============>                                     | 1/4 - 630.09s/it[K
   |=========================>                        | 2/4 - 629.90s/it[K               total        used        free      shared  buff/cache   available
-Mem:           15700        5880        7076          47        3121        9820
+Mem:           15700        5882        7073          48        3122        9818
 Swap:           3071           0        3071
-24 min
+28 min
