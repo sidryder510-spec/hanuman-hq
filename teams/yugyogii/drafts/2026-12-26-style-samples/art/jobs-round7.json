@@ -1,0 +1,168 @@
+[
+ {
+  "name": "pw",
+  "steps": [
+   {
+    "out": "pw0",
+    "seed": 401,
+    "refs": [
+     "out/power_b.jpg"
+    ],
+    "prompt": "The ten-headed king: replace the vertical mark on the forehead of the big main face with three thin horizontal white ash stripes and a small red dot. His golden crown is whole and unbroken. The other nine heads have plain clean foreheads and clean faces. Behind the heads there is only the golden palace dome and red storm sky, no grey slab. Change nothing else: same faces, same crowns, same light, same position, same background."
+   },
+   {
+    "out": "pw1",
+    "seed": 402,
+    "refs": [
+     "out/pw0.jpg"
+    ],
+    "prompt": "The king in the centre now shouts with a wide open mouth, teeth showing, brows down, eyes blazing. Change nothing else: same faces, same crowns, same light, same position, same background."
+   }
+  ]
+ },
+ {
+  "name": "wd_a",
+  "steps": [
+   {
+    "out": "wd_a",
+    "seed": 411,
+    "refs": [
+     "fx/wide.jpg"
+    ],
+    "prompt": "The fallen ten-headed king seen from straight above: he now wears a white and gold silk dhoti with folds, bare feet, instead of trousers. He wears a broad gold necklace. All ten heads have their eyes closed. One golden arrow with white feathers stands in his chest. The ground at the top of the picture is plain cracked earth with small stones. Change nothing else: same faces, same crowns, same light, same position, same background."
+   }
+  ]
+ },
+ {
+  "name": "wd_b",
+  "steps": [
+   {
+    "out": "wd_b",
+    "seed": 412,
+    "refs": [
+     "fx/wide.jpg"
+    ],
+    "prompt": "The fallen ten-headed king seen from straight above: he now wears a white and gold silk dhoti with folds, bare feet, instead of trousers. He wears a broad gold necklace. All ten heads have their eyes closed. One golden arrow with white feathers stands in his chest. The ground at the top of the picture is plain cracked earth with small stones. Change nothing else: same faces, same crowns, same light, same position, same background."
+   }
+  ]
+ },
+ {
+  "name": "ft_a",
+  "steps": [
+   {
+    "out": "ft_a",
+    "seed": 421,
+    "refs": [
+     "out/lak_pov.jpg",
+     "fx/lak.jpg"
+    ],
+    "prompt": "The young warrior of the second picture, same face, same hair bun with the blue jewel, same orange cloth, same white and red U mark on the forehead, stands on the battlefield at dusk and looks down, his two palms joined in front of his chest in respect. He is seen from low down, from the place of a man lying on the ground. At the bottom edge, close to the camera, the big bare feet of the lying king and the edge of his white dhoti. Waist and chest of the warrior fill the frame, his face is large and clear. Purple dusk sky, small fires, embers. 3D animated film."
+   },
+   {
+    "out": "ft_a1",
+    "seed": 423,
+    "refs": [
+     "out/ft_a.jpg"
+    ],
+    "prompt": "The young warrior has now bowed his head a little and closed his eyes, palms still joined. Change nothing else: same faces, same crowns, same light, same position, same background."
+   }
+  ]
+ },
+ {
+  "name": "ft_b",
+  "steps": [
+   {
+    "out": "ft_b",
+    "seed": 422,
+    "refs": [
+     "fx/lak.jpg"
+    ],
+    "prompt": "The same young warrior, same face, same hair bun with the blue jewel, same orange cloth, same white and red U mark on the forehead, stands on the battlefield at dusk and looks down, his two palms joined in front of his chest in respect. He is seen from low down, from the place of a man lying on the ground. At the bottom edge, close to the camera, the big bare feet of the lying king and the edge of his white dhoti. Waist and chest of the warrior fill the frame, his face is large and clear. Purple dusk sky, small fires, embers. 3D animated film."
+   },
+   {
+    "out": "ft_b1",
+    "seed": 424,
+    "refs": [
+     "out/ft_b.jpg"
+    ],
+    "prompt": "The young warrior has now bowed his head a little and closed his eyes, palms still joined. Change nothing else: same faces, same crowns, same light, same position, same background."
+   }
+  ]
+ },
+ {
+  "name": "gd",
+  "steps": [
+   {
+    "out": "gd1",
+    "seed": 431,
+    "refs": [
+     "fx/rav_e1.jpg"
+    ],
+    "prompt": "The same laughing ten-headed king now sits in his golden court in Lanka at night: tall golden pillars, burning lamps and deep red curtains behind him instead of the battlefield. Keep the same ten heads, same laughing face, same crown, three horizontal ash stripes on the main forehead, the other heads with plain foreheads. Gold armlets on his bare arms. Rich warm lamp light."
+   },
+   {
+    "out": "gd0",
+    "seed": 432,
+    "refs": [
+     "out/gd1.jpg"
+    ],
+    "prompt": "The king in the centre no longer laughs: his mouth is shut in a proud thin smile, his eyes open and look at the camera, one eyebrow raised. Change nothing else: same faces, same crowns, same light, same position, same background."
+   }
+  ]
+ },
+ {
+  "name": "rm",
+  "steps": [
+   {
+    "out": "rm1",
+    "seed": 441,
+    "refs": [
+     "out/ram_rel.jpg"
+    ],
+    "prompt": "The blue-skinned prince has just let the arrow go: the bowstring is straight, his right hand is open beside his ear, no arrow on the bow. His face is calm and serious, lips closed, no smile. Change nothing else: same faces, same crowns, same light, same position, same background."
+   },
+   {
+    "out": "rm0",
+    "seed": 442,
+    "refs": [
+     "fx/ram.jpg"
+    ],
+    "prompt": "The blue-skinned prince's face is calm and serious, lips closed, no smile, eyes fixed on the target. The arrow is on the bow and the string is drawn back. Change nothing else: same faces, same crowns, same light, same position, same background."
+   }
+  ]
+ },
+ {
+  "name": "dk",
+  "steps": [
+   {
+    "out": "dk0",
+    "seed": 451,
+    "refs": [
+     "fx/two.jpg"
+    ],
+    "prompt": "Remove the young warrior completely: behind the heads of the lying ten-headed king there is only the empty battlefield at purple dusk, broken chariot wheels, small fires and smoke. The king stays exactly the same. Change nothing else: same faces, same crowns, same light, same position, same background."
+   }
+  ]
+ },
+ {
+  "name": "lk",
+  "steps": [
+   {
+    "out": "lk2",
+    "seed": 461,
+    "refs": [
+     "fx/lak.jpg"
+    ],
+    "prompt": "The young warrior is speaking softly, his mouth a little open, his brows raised in sorrow, eyes looking down a little. His forehead is smooth, no creases, short eyelashes, a young man's face. Change nothing else: same faces, same crowns, same light, same position, same background."
+   },
+   {
+    "out": "lk1",
+    "seed": 462,
+    "refs": [
+     "fx/lak.jpg"
+    ],
+    "prompt": "The young warrior listens, mouth shut, brows raised in sorrow, eyes looking down a little. His forehead is smooth, no creases, short eyelashes, a young man's face. Change nothing else: same faces, same crowns, same light, same position, same background."
+   }
+  ]
+ }
+]
