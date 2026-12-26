@@ -77,7 +77,7 @@ Details in `STATE.md` and the team files.
 
 ## Last sessions
 - **26 Dec ~15:10 IST (Claude Duet, AMM five Shorts thread):** all five gift and tax Shorts are made and scored 9/9/9 (video, script, kit) by a separate reviewer.
-  AMM repo PR #462 (branch claude/gift-tax-five), role log `docs/proposals/money_math/gift_five/ROLE_LOG.md` (bundles, file hashes, skills used). Files in the project folder amm/gift-five/.
+  AMM repo PR #462 (merged 26 Dec), role log `docs/proposals/money_math/gift_five/ROLE_LOG.md` (bundles, file hashes, skills used). Files in the project folder amm/gift-five/.
   Slots 06:00 IST: 1 Wed 30 Dec, 2 Fri 1 Jan, 3 Sun 3 Jan, 4 Tue 5 Jan, 5 Thu 7 Jan; YouTube plus Instagram through Buffer, no Facebook. **NOT uploaded or scheduled: waits on Sid's posting OK.**
   On his yes, per video: `youtube-upload.yml` (dry run, then write), Buffer Instagram post with the kit's own Instagram caption, slot added to `tools/instagram/ig_schedule.json`.
   Test inside the five: Shorts 3 and 4 open with 3 words on screen, the others with the full question; read on 17 Jan.
