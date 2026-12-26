@@ -1,0 +1,94 @@
+{
+ "id": "reel-yaduvansh",
+ "title": "एक मज़ाक से श्रीकृष्ण का लगभग पूरा वंश कैसे मिटा? 🚩 Yaduvansh End Story, Samba Curse, Mahabharata",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 175.0,
+ "length_arm": "about 1 minute, cut from the YouTube take; length to follow the 2 Jan 2027 decision (change seq in recut.json, run reel_cut.py)",
+ "slot_proposed": "2027-01-13T19:30:00+05:30",
+ "platforms": "Instagram + Facebook",
+ "comp": "ryadu",
+ "proof_1m": "How Krishna's own clan ended 2.7M and 1.4M (Param Rahasya, 136-162 s; niche study 26 Dec 2026)",
+ "idea_kind": "hidden fact about a figure everyone knows",
+ "sources": "Mahabharata, Mausala Parva 1-4 (Ganguli): 36th year after the war; Samba dressed as a pregnant woman before Vishvamitra, Kanva and Narada; the curse of the iron bolt; it is born the next day; Ugrasena has it powdered and thrown in the sea, wine banned on pain of death; Krishna does not try to undo fate; rats gnaw sleepers' hair and nails; Prabhasa, drinking, Satyaki and Kritavarma quarrel over the war; the eraka grass turns into iron bolts; fathers and sons kill each other; Jara takes Krishna for a deer, Krishna comforts him. Bhagavata Purana 11.1.21-24 (the grass grew from the powder; a fish swallowed the last piece and Jara tipped his arrow with it). The quarrel, the swords and the grass once arrows ran out: Bhagavata 11.30.14-21; the hunter, the foot and the arrow tipped with the last piece: 11.30.33.",
+ "label": "",
+ "cover_text": [
+  "लगभग पूरा वंश मिटा?",
+  "कृष्ण और एक मज़ाक"
+ ],
+ "options": [
+  "हाँ, पूरी",
+  "थोड़ी-सी",
+  "बिल्कुल नहीं"
+ ],
+ "recipe": "YouTube recipe (growth fixes 1-4 + 21 Dec additions); source said inside the story, not as its own line (26 Dec 10k+ comparison).",
+ "status": "REEL CUT",
+ "est_words": 341,
+ "lines": [
+  {
+   "src": "yt-yaduvansh#0",
+   "text": "एक मज़ाक ने श्रीकृष्ण का लगभग पूरा वंश मिटा दिया।"
+  },
+  {
+   "src": "yt-yaduvansh#1",
+   "text": "वो आपस में ही लड़ मरे, और हथियार थी घास।"
+  },
+  {
+   "src": "yt-yaduvansh#2",
+   "text": "महाभारत का मौसल पर्व बताता है, युद्ध को छत्तीस साल हो चुके थे। एक दिन द्वारका में तीन बड़े ऋषि आए।"
+  },
+  {
+   "src": "yt-yaduvansh#3",
+   "text": "कुछ लड़कों को मस्ती सूझी। उन्होंने कृष्ण के बेटे साम्ब को औरत के कपड़े पहनाए, और ऋषियों के सामने ले गए।"
+  },
+  {
+   "src": "yt-yaduvansh#4",
+   "text": "बोले, ये माँ बनने वाली है। बताइए, क्या होगा?"
+  },
+  {
+   "src": "yt-yaduvansh#5",
+   "text": "ऋषि समझ गए। बोले, लोहे का मूसल होगा। और वही तुम्हारे पूरे वंश को ले डूबेगा।"
+  },
+  {
+   "src": "yt-yaduvansh#6",
+   "text": "अगले ही दिन, साम्ब के पेट से सच में लोहे का मूसल निकला।"
+  },
+  {
+   "src": "yt-yaduvansh#7",
+   "text": "राजा उग्रसेन ने उसका चूरा करवाया, और समुद्र में फिंकवा दिया।"
+  },
+  {
+   "src": "yt-yaduvansh#12",
+   "text": "कृष्ण सबको समुद्र किनारे, प्रभास तीर्थ ले गए। वहाँ सबने जमकर शराब पी।"
+  },
+  {
+   "src": "yt-yaduvansh#13",
+   "text": "नशे में पुरानी बात छिड़ गई कि युद्ध में किसने क्या पाप किया था। और तलवारें निकल आईं।"
+  },
+  {
+   "src": "yt-yaduvansh#14",
+   "text": "हथियार ख़त्म हुए, तो सबने किनारे की घास उखाड़ ली। हाथ में आते ही वो घास लोहे का मूसल बन गई।"
+  },
+  {
+   "src": "yt-yaduvansh#15",
+   "text": "बाप ने बेटे को मारा, बेटे ने बाप को। किसी को होश नहीं था।"
+  },
+  {
+   "src": "yt-yaduvansh#16",
+   "text": "भागवत पुराण कहता है, ये घास उसी चूरे से उगी थी।"
+  },
+  {
+   "src": "yt-yaduvansh#21",
+   "text": "मज़ाक एक मिनट का था, क़ीमत वंश ने चुकाई। दोस्तों को सुनाइए।"
+  },
+  {
+   "src": "yt-yaduvansh#22",
+   "text": "ये कथा आपको पता थी? नंबर लिखिए, और YugYogii को फ़ॉलो और सब्सक्राइब कीजिए।"
+  }
+ ],
+ "recut_of": "yt-yaduvansh"
+}

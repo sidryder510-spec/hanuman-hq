@@ -1,0 +1,90 @@
+{
+ "id": "reel-nandi",
+ "title": "नंदी की कौन सी ग़लती से हम रोज़ खाना खाते हैं? 🚩 Nandi Mistake Story, Mattu Pongal",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 175.0,
+ "length_arm": "about 1 minute, cut from the YouTube take; length to follow the 2 Jan 2027 decision (change seq in recut.json, run reel_cut.py)",
+ "slot_proposed": "2027-01-15T19:30:00+05:30",
+ "platforms": "Instagram + Facebook",
+ "comp": "rnandi",
+ "proof_1m": "Nandi's mistake, why we eat three times a day 2.8M (The Sacred Echoes, 49 s; niche study 26 Dec 2026)",
+ "idea_kind": "the viewer's own daily life + a date (Pongal 15 Jan, Mattu Pongal 16 Jan 2027)",
+ "sources": "लोक कथा of South India told at Mattu Pongal: Shiva sends his bull Basava (Nandi) to tell people to take an oil bath every day and eat once a month; he says eat every day and take an oil bath once a month; Shiva sends him to earth to pull the plough and grow the extra food. Mattu Pongal is the day after Pongal: cattle are bathed, horns painted, garlanded and fed pongal. 2027: Makar Sankranti and Pongal 15 Jan, Mattu Pongal 16 Jan (samvat.in, read 26 Dec 2026).",
+ "label": "लोक कथा",
+ "cover_text": [
+  "रोज़ खाना क्यों?",
+  "नंदी की ग़लती"
+ ],
+ "options": [
+  "हाँ",
+  "नहीं",
+  "पता नहीं"
+ ],
+ "recipe": "YouTube recipe (growth fixes 1-4 + 21 Dec additions); source said inside the story, not as its own line (26 Dec 10k+ comparison).",
+ "status": "REEL CUT",
+ "est_words": 319,
+ "lines": [
+  {
+   "src": "yt-nandi#0",
+   "text": "हम रोज़ खाना खाते हैं, क्योंकि नंदी से एक ग़लती हो गई थी।"
+  },
+  {
+   "src": "yt-nandi#1",
+   "text": "महादेव ने तो कहलवाया था, महीने में एक ही बार खाना।"
+  },
+  {
+   "src": "yt-nandi#2",
+   "text": "दक्षिण भारत में पोंगल पर ये लोक कथा सुनाई जाती है। महादेव ने एक दिन नंदी को बुलाया।"
+  },
+  {
+   "src": "yt-nandi#3",
+   "text": "बोले, धरती पर जाकर लोगों से कहो, रोज़ तेल लगाकर नहाएँ, और महीने में एक बार खाएँ।"
+  },
+  {
+   "src": "yt-nandi#6",
+   "text": "नंदी बोले, सुनो सब लोग। रोज़ खाओ, और महीने में एक बार तेल लगाकर नहाओ।"
+  },
+  {
+   "src": "yt-nandi#7",
+   "text": "बात उलट गई थी। पर लोगों को बहुत पसंद आई। किसी ने चूल्हा जलाया, किसी ने चावल चढ़ा दिए।"
+  },
+  {
+   "src": "yt-nandi#9",
+   "text": "नंदी ख़ुशी-ख़ुशी कैलाश लौटे। महादेव ने पूछा, क्या कह आए?"
+  },
+  {
+   "src": "yt-nandi#10",
+   "text": "नंदी ने जो कहा था, वो सुना दिया।"
+  },
+  {
+   "src": "yt-nandi#11",
+   "text": "महादेव नाराज़ हो गए। अब ये सब रोज़ खाएँगे। इतना अनाज उगाएगा कौन?"
+  },
+  {
+   "src": "yt-nandi#14",
+   "text": "महादेव ने कहा, ग़लती तुम्हारी है, तो मेहनत भी तुम करोगे। जाओ, और किसानों का हल खींचो।"
+  },
+  {
+   "src": "yt-nandi#15",
+   "text": "कथा कहती है, तभी से बैल खेत जोत रहा है।"
+  },
+  {
+   "src": "yt-nandi#18",
+   "text": "इसीलिए तमिलनाडु में पोंगल के अगले दिन मट्टू पोंगल मनाते हैं, इस बार सोलह जनवरी को। मट्टू यानी गाय-बैल।"
+  },
+  {
+   "src": "yt-nandi#22",
+   "text": "ग़लती नंदी की थी, पेट हमारा भरा। आज खाने पर घर में सुनाइए।"
+  },
+  {
+   "src": "yt-nandi#23",
+   "text": "नंदी को सज़ा मिलनी चाहिए थी? नंबर लिखिए, और YugYogii को फ़ॉलो और सब्सक्राइब कीजिए।"
+  }
+ ],
+ "recut_of": "yt-nandi"
+}
