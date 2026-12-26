@@ -1,5 +1,5 @@
 {
- "total_s": 126.2,
+ "total_s": 126.04,
  "median_wps": 2.85,
  "voice": "Charon",
  "rate": "",
@@ -216,7 +216,7 @@
   {
    "i": 23,
    "start": 120.566,
-   "end": 125.747,
+   "end": 125.58,
    "words": 13,
    "wps": 2.51,
    "text": "त्याग किसका बड़ा था? नंबर लिखिए, और YugYogii को फ़ॉलो और सब्सक्राइब कीजिए।",
@@ -224,5 +224,6 @@
   }
  ],
  "speed_outliers": [],
- "even_paced": true
+ "even_paced": true,
+ "spliced": "channel name re-used from the yt-kuber take (this take said \"yog guru\")"
 }

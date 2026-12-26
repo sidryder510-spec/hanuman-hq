@@ -1,0 +1,63 @@
+{
+ "base": "yt-hanuman-dhwaj",
+ "gap_s": 0.35,
+ "seq": [
+  {
+   "line": 0
+  },
+  {
+   "line": 1
+  },
+  {
+   "line": 5
+  },
+  {
+   "line": 7
+  },
+  {
+   "line": 8
+  },
+  {
+   "line": 9
+  },
+  {
+   "line": 10
+  },
+  {
+   "line": 12
+  },
+  {
+   "line": 14
+  },
+  {
+   "line": 15
+  },
+  {
+   "line": 16
+  },
+  {
+   "line": 17
+  },
+  {
+   "line": 19
+  },
+  {
+   "line": 22
+  },
+  {
+   "line": 23
+  }
+ ],
+ "comp": {
+  "base": "ydhwaj",
+  "new": "rdhwaj",
+  "replace": []
+ },
+ "lines_json": {
+  "platforms": "Instagram + Facebook",
+  "comp": "rdhwaj",
+  "slot_proposed": "2027-01-12T19:30:00+05:30",
+  "length_arm": "about 1 minute, cut from the YouTube take; length to follow the 2 Jan 2027 decision (change seq in recut.json, run reel_cut.py)",
+  "status": "REEL CUT"
+ }
+}

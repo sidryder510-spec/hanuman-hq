@@ -1,5 +1,5 @@
 {
- "total_s": 70.0,
+ "total_s": 69.83,
  "median_wps": 2.65,
  "voice": "Charon",
  "rate": "",
@@ -129,9 +129,9 @@
   {
    "i": 12,
    "start": 64.815,
-   "end": 69.996,
+   "end": 69.829,
    "words": 13,
-   "wps": 2.51,
+   "wps": 2.59,
    "text": "त्याग किसका बड़ा था? नंबर लिखिए, और YugYogii को फ़ॉलो और सब्सक्राइब कीजिए।",
    "tempo": 1.011,
    "from": "yt-lakshman-neend#23"

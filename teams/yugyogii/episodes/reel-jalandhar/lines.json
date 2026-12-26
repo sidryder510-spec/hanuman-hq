@@ -1,0 +1,94 @@
+{
+ "id": "reel-jalandhar",
+ "title": "विष्णु जी एक असुर के घर क्यों रहने लगे? 🚩 Jalandhar Lakshmi Brother Story, Shiva Purana",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 175.0,
+ "length_arm": "about 1 minute, cut from the YouTube take; length to follow the 2 Jan 2027 decision (change seq in recut.json, run reel_cut.py)",
+ "slot_proposed": "2027-01-11T19:30:00+05:30",
+ "platforms": "Instagram + Facebook",
+ "comp": "rjaland",
+ "proof_1m": "Jalandhar and why Vishnu held back 2.0M (Satyam AI studio, 176 s; niche study 26 Dec 2026)",
+ "idea_kind": "hidden fact about a figure everyone knows",
+ "sources": "Shiva Purana, Rudra Samhita, Yuddha Khanda: 13-14 (Shiva's brilliance from the forehead eye falls in the ocean and becomes a crying boy; he seizes Brahma's neck, tears come, so the name Jalandhara), 15 (he asks for his father the ocean's jewels; war with Indra), 16.25-28 (Lakshmi: how can my brother be killed by you; Vishnu: I will show my valour but not kill him), 17.13-50 (long duel, boon, 'stay in my house with my sister, brother-in-law', Vishnu goes with Lakshmi; he rules well, none sick or poor), 18-19 (asks for Parvati), 24 (killed by Shiva's discus, his brilliance merges in Shiva). The Vrinda episode is left out.",
+ "label": "",
+ "cover_text": [
+  "लक्ष्मी जी का भाई?",
+  "असुर जालंधर"
+ ],
+ "options": [
+  "हाँ, वचन दिया था",
+  "नहीं",
+  "पता नहीं"
+ ],
+ "recipe": "YouTube recipe (growth fixes 1-4 + 21 Dec additions); source said inside the story, not as its own line (26 Dec 10k+ comparison).",
+ "status": "REEL CUT",
+ "est_words": 334,
+ "lines": [
+  {
+   "src": "yt-jalandhar#0",
+   "text": "लक्ष्मी जी का एक भाई, असुरों का राजा था।"
+  },
+  {
+   "src": "yt-jalandhar#1",
+   "text": "विष्णु जी उससे लड़ने गए थे, और फिर उसी के घर रहने लगे।"
+  },
+  {
+   "src": "yt-jalandhar#2",
+   "text": "शिव पुराण में उसका नाम है जालंधर। महादेव को एक बार ग़ुस्सा आया, तो उनकी आँख का तेज समुद्र में जा गिरा।"
+  },
+  {
+   "src": "yt-jalandhar#6",
+   "text": "लक्ष्मी जी भी समुद्र से निकली थीं। तो दोनों हुए भाई-बहन।"
+  },
+  {
+   "src": "yt-jalandhar#7",
+   "text": "बड़े होकर उसे पता चला कि देवताओं ने समुद्र मथकर उसके पिता के रत्न ले लिए थे।"
+  },
+  {
+   "src": "yt-jalandhar#9",
+   "text": "लड़ाई में जालंधर ने देवताओं को हरा दिया। वो भागकर विष्णु जी के पास पहुँचे।"
+  },
+  {
+   "src": "yt-jalandhar#10",
+   "text": "विष्णु जी चलने लगे, तो लक्ष्मी जी बोलीं, वो मेरा भाई है। आप उसे मारेंगे?"
+  },
+  {
+   "src": "yt-jalandhar#11",
+   "text": "विष्णु जी ने कहा, लड़ूँगा ज़रूर, पर मारूँगा नहीं।"
+  },
+  {
+   "src": "yt-jalandhar#13",
+   "text": "आख़िर विष्णु जी रुक गए। बोले, क्या ख़ूब लड़ते हो! माँगो, क्या चाहिए?"
+  },
+  {
+   "src": "yt-jalandhar#14",
+   "text": "जालंधर बोला, जीजाजी, मेरी बहन को लेकर मेरे घर चलिए। वहीं रहिए।"
+  },
+  {
+   "src": "yt-jalandhar#15",
+   "text": "विष्णु जी मान गए। लक्ष्मी जी के साथ उसके शहर चले गए।"
+  },
+  {
+   "src": "yt-jalandhar#19",
+   "text": "फिर एक दिन उसके मन में लालच आया। उसने महादेव को संदेश भेजा, पार्वती मुझे दे दो।"
+  },
+  {
+   "src": "yt-jalandhar#20",
+   "text": "जिन महादेव के तेज से वो जन्मा था, उन्हीं के चक्र से मारा गया।"
+  },
+  {
+   "src": "yt-jalandhar#22",
+   "text": "रिश्ते से भगवान घर आए, लालच से सब गया। भाई-बहनों को सुनाइए।"
+  },
+  {
+   "src": "yt-jalandhar#23",
+   "text": "विष्णु जी का असुर के घर रहना सही था? नंबर लिखिए, और YugYogii को फ़ॉलो और सब्सक्राइब कीजिए।"
+  }
+ ],
+ "recut_of": "yt-jalandhar"
+}
