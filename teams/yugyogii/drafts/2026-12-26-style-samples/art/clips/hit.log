@@ -49,6 +49,6 @@ sion.cpp:777  - Using flash attention in the diffusion model
 
   |============>                                     | 1/4 - 653.56s/it[K
   |=========================>                        | 2/4 - 645.81s/it[K               total        used        free      shared  buff/cache   available
-Mem:           15700        5883        7158          47        3035        9817
+Mem:           15700        5887        7153          48        3036        9812
 Swap:           3071           0        3071
-24 min
+28 min
