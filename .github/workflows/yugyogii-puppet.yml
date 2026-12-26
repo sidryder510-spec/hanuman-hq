@@ -23,8 +23,10 @@ on:
 permissions:
   contents: write
 
+# main keeps one queue; a work branch renders each episode in its own lane, so it never cancels main's waiting render
+# (hosting is safe side by side: host.sh refuses to overwrite a changed media branch, and the host step retries)
 concurrency:
-  group: yugyogii-puppet
+  group: yugyogii-puppet${{ github.ref_name != 'main' && format('-{0}', inputs.episode) || '' }}
   cancel-in-progress: false
 
 env:
@@ -36,7 +38,7 @@ env:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
@@ -137,6 +139,9 @@ jobs:
           h=$(git config --includes --get http.https://github.com/.extraheader)
           git config --global http.https://github.com/.extraheader "$h"
           git config --local --unset-all http.https://github.com/.extraheader
-          for f in "$R/out/$EP-puppet.mp4" "$R/out/$EP-puppet-thumb.png" "$R/out/$EP-qa-sheet.png"; do
-            url=$(bash tools/media/host.sh add yugyogi "$f"); echo "$url" | tee -a "$GITHUB_STEP_SUMMARY"
+          for n in 1 2 3 4 5 6 7 8; do
+            urls=$(bash tools/media/host.sh add yugyogi "$R/out/$EP-puppet.mp4" "$R/out/$EP-puppet-thumb.png" "$R/out/$EP-qa-sheet.png") && break
+            [ "$n" = 8 ] && { echo "media branch busy, $EP not hosted (files are in the run's artifact)"; exit 1; }
+            sleep $((RANDOM % 40 + 10))
           done
+          echo "$urls" | tee -a "$GITHUB_STEP_SUMMARY"

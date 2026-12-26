@@ -8,14 +8,18 @@ model the script. Reads only.
 """
 import json
 import pathlib
+import subprocess
 import sys
 
+import numpy as np
 from faster_whisper import WhisperModel
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 model = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8")
 for ep in sys.argv[1:]:
-    segs, _ = model.transcribe(str(ROOT / "teams/yugyogii/episodes" / ep / "audio/voice.wav"), language="hi",
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(ROOT / "teams/yugyogii/episodes" / ep / "audio/voice.wav"),
+                          "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], check=True, capture_output=True).stdout
+    segs, _ = model.transcribe(np.frombuffer(pcm, np.float32), language="hi",
                                word_timestamps=True, condition_on_previous_text=False)
     words = [[round(w.start, 2), round(w.end, 2), w.word.strip()] for s in segs for w in s.words]
     assert words, f"{ep}: nothing heard"
