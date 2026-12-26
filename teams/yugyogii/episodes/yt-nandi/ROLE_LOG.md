@@ -1,0 +1,10 @@
+# yt-nandi (6-15 Jan 2027 batch, 2027-01-15 19:30 IST: YouTube long cut + reel-nandi on Instagram and Facebook)
+Ask: Sid 26 Dec 2026 "Make the 10". Posting still needs his OK. NOT one of the 20 recipe uploads read on 12 Jan.
+
+**1. Strategist.** Proof: Nandi's mistake, why we eat three times a day 2.8M (The Sacred Echoes, 49 s; niche study 26 Dec 2026). Kind: the viewer's own daily life + a date (Pongal 15 Jan, Mattu Pongal 16 Jan 2027). Our own words and drawings, nobody's footage.
+**2. Scriptwriter.** 24 lines, 319 words. Opens inside the story, source said in half a line, mid-story share ask, one-line lesson joined to the share ask, comment question, follow and subscribe. "Sounds like a person" check: 9/10.
+**3. Research and 10. Fact-checker.** Every line checked before voicing, all pass. Sources: लोक कथा of South India told at Mattu Pongal: Shiva sends his bull Basava (Nandi) to tell people to take an oil bath every day and eat once a month; he says eat every day and take an oil bath once a month; Shiva sends him to earth to pull the plough and grow the extra food. Mattu Pongal is the day after Pongal: cattle are bathed, horns painted, garlanded and fed pongal. 2027: Makar Sankranti and Pongal 15 Jan, Mattu Pongal 16 Jan (samvat.in, read 26 Dec 2026). Label: लोक कथा
+**4. Voice.** Gemini Charon, one take, 113.66 s. Line boundaries checked against heard word times (reviews/asr/).
+**5. Editor.** ynandi.jsx on kit.jsx, one scene per line, big figures, the strange fact in picture and words at 0 s, options on screen (not spoken). Reel reel-nandi: to be cut from the same take (recut.json; change "seq" after the 2 Jan length decision).
+**6. Publisher.** "नंदी की कौन सी ग़लती से हम रोज़ खाना खाते हैं? 🚩 Nandi Mistake Story, Mattu Pongal" (82 characters, no #shorts), description 1114 characters, 11 hashtags, source and AI line, first comment ready. Reel captions in reel-nandi/PUBLISH_PACK.md. Nothing queued.
+**9. Independent Reviewer.** Pending: scores the rendered video, cover and kit.

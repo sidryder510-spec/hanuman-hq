@@ -1,0 +1,10 @@
+# yt-hanuman-dhwaj (6-15 Jan 2027 batch, 2027-01-12 19:30 IST: YouTube long cut + reel-hanuman-dhwaj on Instagram and Facebook)
+Ask: Sid 26 Dec 2026 "Make the 10". Posting still needs his OK. NOT one of the 20 recipe uploads read on 12 Jan.
+
+**1. Strategist.** Proof: Hanuman's anger at Karna, from Arjun's flag 4.5M (Satyam AI studio, 119 s; niche study 26 Dec 2026). Kind: hidden fact in a story everyone knows. Our own words and drawings, nobody's footage.
+**2. Scriptwriter.** 24 lines, 327 words. Opens inside the story, source said in half a line, mid-story share ask, one-line lesson joined to the share ask, comment question, follow and subscribe. "Sounds like a person" check: 9/10.
+**3. Research and 10. Fact-checker.** Every line checked before voicing, all pass. Sources: Mahabharata: Vana Parva 150 (Ganguli; Hanuman tells Bhima he will sit on Arjuna's flag and roar), Shalya Parva 62 (after the war Krishna asks Arjuna to get down first, then gets down; the ape on the flag vanishes; the chariot burns to ashes; Krishna: it was already burnt by the weapons of Drona and Karna, it stood because I sat on it). Hanuman's anger at Karna and Krishna calming him: लोक कथा, not in Vyasa's text; said so in the voice. Retellings read: hindi.webdunia.com, newstrack.com. Drona and Karna are named as the source of the weapons by the narrator in Shalya 62. Label: लोक कथा
+**4. Voice.** Gemini Charon, one take, 127.67 s. Line boundaries checked against heard word times (reviews/asr/).
+**5. Editor.** ydhwaj.jsx on kit.jsx, one scene per line, big figures, the strange fact in picture and words at 0 s, options on screen (not spoken). Reel reel-hanuman-dhwaj: to be cut from the same take (recut.json; change "seq" after the 2 Jan length decision).
+**6. Publisher.** "अर्जुन का रथ अपने आप क्यों जल गया? 🚩 Hanuman on Arjuna Flag Story, Mahabharata" (78 characters, no #shorts), description 1190 characters, 11 hashtags, source and AI line, first comment ready. Reel captions in reel-hanuman-dhwaj/PUBLISH_PACK.md. Nothing queued.
+**9. Independent Reviewer.** Pending: scores the rendered video, cover and kit.
