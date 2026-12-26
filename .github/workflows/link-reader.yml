@@ -15,6 +15,7 @@ on:
       model: {description: "Whisper model: base (faster) or small (better Hindi)", required: false, default: "small"}
 
 permissions:
+  actions: read     # to pick up an earlier batch run
   contents: write   # only to push the encrypted linkreader/<tag> branch
 
 jobs:
@@ -42,6 +43,11 @@ jobs:
         with:
           path: ~/.cache/huggingface
           key: whisper-${{ inputs.model }}-v1
+      - name: Pick up an earlier batch run (url input = that run's page)
+        env: {GH_TOKEN: "${{ github.token }}", LINK_URL: "${{ inputs.url }}"}
+        run: |
+          id=${LINK_URL##*/}
+          [[ "$id" =~ ^[0-9]+$ ]] && gh run download "$id" -R "$GITHUB_REPOSITORY" -n "link-$TAG" -D out && ls out || echo "fresh start"
       - name: Read the link
         env:
           LINK_URL: ${{ inputs.url }}

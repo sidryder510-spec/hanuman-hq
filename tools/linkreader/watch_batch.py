@@ -3,9 +3,9 @@
   python watch_batch.py ids.txt out/     -> out/watch.json, out/frames/<id>_first.jpg, out/frames/<id>_cover.jpg
 Study only: the output is delivered encrypted, never committed readable.
 """
-import json, os, pathlib, re, sys, time
+import json, os, pathlib, re, sys, threading, time
+from concurrent.futures import ThreadPoolExecutor
 import requests
-from read_link import gemini_model
 
 KEY = os.environ["GEMINI_API_KEY"].strip()
 API = "https://generativelanguage.googleapis.com/v1beta/models"
@@ -37,40 +37,43 @@ def watch(vid, models):
             "generationConfig": {"temperature": 0, "responseMimeType": "application/json", "responseSchema": SCHEMA}}
     err = ""
     for m in models:
-        for attempt in range(2):
-            try:
-                r = requests.post(f"{API}/{m}:generateContent", headers={"x-goog-api-key": KEY}, json=body, timeout=240).json()
-                if "error" in r:
-                    err = f"{m}: {r['error'].get('code')} {r['error'].get('message', '')[:160]}"
-                    if r["error"].get("code") in (429, 503) and attempt == 0:
-                        time.sleep(25); continue
-                    break
-                return {"model": m, **json.loads("".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"]))}
-            except Exception as e:
-                err = f"{m}: {type(e).__name__} {str(e)[:100]}"
-                break
+        try:
+            r = requests.post(f"{API}/{m}:generateContent", headers={"x-goog-api-key": KEY}, json=body, timeout=100).json()
+            if "error" in r:
+                err += f"{m}: {r['error'].get('code')} {r['error'].get('message', '')[:60]} | "
+                continue
+            return {"model": m, **json.loads("".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"]))}
+        except Exception as e:
+            err += f"{m}: {type(e).__name__} | "
     return {"error": err}
 
 
 def main(idfile, out):
     out = pathlib.Path(out); (out / "frames").mkdir(parents=True, exist_ok=True)
     ids = [x.split()[0] for x in open(idfile) if x.strip() and not x.startswith("#")]
-    best = gemini_model(KEY)
     names = [m["name"].split("/", 1)[1] for m in requests.get(API, headers={"x-goog-api-key": KEY}, params={"pageSize": 200}, timeout=60).json().get("models", [])]
-    models = [m for m in dict.fromkeys([best, *sorted((n for n in names if re.fullmatch(r"gemini-\d(\.\d+)?-flash(-lite)?", n)), reverse=True)]) if m][:5]
+    models = sorted((n for n in names if re.fullmatch(r"gemini-\d(\.\d+)?-flash(-lite)?", n)), reverse=True)[:5]
     print("models", models)
-    res = {}
-    for i, v in enumerate(ids):
+    f = out / "watch.json"
+    res = json.loads(f.read_text()) if f.exists() else {}   # an earlier run's results: only the missing ones are watched
+    end, lock = time.time() + 14 * 60, threading.Lock()
+
+    def one(job):
+        i, v = job
         for tag, urls in {"first": ["frame0.jpg"], "cover": ["oardefault.jpg", "maxresdefault.jpg", "hqdefault.jpg"]}.items():
             for u in urls:
+                if (out / "frames" / f"{v}_{tag}.jpg").exists(): break
                 r = requests.get(f"https://i.ytimg.com/vi/{v}/{u}", timeout=30)
                 if r.status_code == 200 and len(r.content) > 2000:
                     (out / "frames" / f"{v}_{tag}.jpg").write_bytes(r.content); break
-        res[v] = watch(v, models)
-        print(i + 1, v, res[v].get("model") or res[v].get("error"), flush=True)
-        (out / "watch.json").write_text(json.dumps(res, ensure_ascii=False, indent=1))
-        time.sleep(6)
-    (out / "report.md").write_text(f"# watched {sum('error' not in r for r in res.values())} of {len(ids)}\n")
+        if "error" not in res.get(v, {"error": 1}) or time.time() > end: return
+        k = i % len(models)   # spread the calls over the free models
+        w = watch(v, models[k:] + models[:k])
+        with lock:
+            res[v] = w; print(i + 1, v, w.get("model") or w.get("error"), flush=True)
+            f.write_text(json.dumps(res, ensure_ascii=False, indent=1))
+    with ThreadPoolExecutor(4) as ex: list(ex.map(one, enumerate(ids)))
+    (out / "report.md").write_text(f"# watched {sum('error' not in res.get(v, {'error': 1}) for v in ids)} of {len(ids)}\n")
 
 
 main(sys.argv[1], sys.argv[2])
