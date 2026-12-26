@@ -80,6 +80,10 @@ Details in `STATE.md` and the team files.
   with a pass or fail fact-check and has item 9 "sounds like a person", for new scripts from the 6 Jan slots on. Missed checks done: `research/niche-2026-12-26.md` (3 recipes, 10 topics),
   `reviews/review-2026-12-26.md` (why YouTube views fell, rules scored, fix list), `reviews/fact-check-2026-12-26.md`. **Waits on Sid:** fixes to five queued stories (Shishupal 28 Dec, Ganesh-Shani 30 Dec,
   Vidur 31 Dec, Jatayu 3 Jan, Jagannath heart 4 Jan). Nothing queued was changed. Weekly runs are Claude Duet scheduled tasks: niche Mon, review Fri.
+- **26 Dec ~19:30 IST (Claude Duet, AMM five Shorts thread):** **Short 1 is scheduled** (Sid: "Yes, schedule Short 1"): YouTube video jC4g5KV9MuQ, private until Wed 30 Dec 06:00 IST; Instagram in Buffer, same time.
+  Do not upload it again. Sid "Change the openings": Shorts 2 to 5 now open on a stated surprise, re-rendered and scored by separate reviewers (video, script, kit). AMM PR #464, merged.
+  Slots, 06:00 IST: 2 Christmas cash Fri 1 Jan, 3 gift card Sun 3 Jan, 4 Venmo Tue 5 Jan, 5 free house Thu 7 Jan. **Waits on Sid:** posting OK for 2 to 5; none given yet.
+  Release file hashes: AMM repo drafts tracka-mm-g2-christmas-cash-1496a094, g3-gift-card-52ec6e74, g4-venmo-88475a50, g5-free-house-8e474e85. Older drafts of these four are superseded.
 - **26 Dec ~15:10 IST (Claude Duet, AMM five Shorts thread):** all five gift and tax Shorts are made and scored 9/9/9 (video, script, kit) by a separate reviewer.
   AMM repo PR #462 (merged 26 Dec), role log `docs/proposals/money_math/gift_five/ROLE_LOG.md` (bundles, file hashes, skills used). Files in the project folder amm/gift-five/.
   Slots 06:00 IST: 1 Wed 30 Dec, 2 Fri 1 Jan, 3 Sun 3 Jan, 4 Tue 5 Jan, 5 Thu 7 Jan; YouTube plus Instagram through Buffer, no Facebook. **NOT uploaded or scheduled: waits on Sid's posting OK.**
