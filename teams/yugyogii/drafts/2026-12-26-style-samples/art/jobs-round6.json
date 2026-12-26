@@ -1,0 +1,70 @@
+[
+ {
+  "name": "lie_e",
+  "steps": [
+   {
+    "out": "lie_e1",
+    "seed": 301,
+    "refs": [
+     "fx/lie.jpg"
+    ],
+    "prompt": "The king in the centre has now opened his eyes wide and looks straight at the camera, brows tense with pain. His mouth stays as it is. The other nine heads keep their eyes closed. Change nothing else: same face, same crown, same heads, same arrow, same light, same position, same background."
+   },
+   {
+    "out": "lie_e2",
+    "seed": 302,
+    "refs": [
+     "fx/lie.jpg"
+    ],
+    "prompt": "The king in the centre has now opened his eyes wide, looks straight at the camera and is speaking, his mouth open, teeth showing under the moustache, brows raised. The other nine heads keep their eyes closed. Change nothing else: same face, same crown, same heads, same arrow, same light, same position, same background."
+   }
+  ]
+ },
+ {
+  "name": "lak_e",
+  "steps": [
+   {
+    "out": "lak_e1",
+    "seed": 311,
+    "refs": [
+     "fx/lak.jpg"
+    ],
+    "prompt": "The young warrior now looks down, his eyelids lowered, his face sad. Change nothing else: same face, same crown, same heads, same arrow, same light, same position, same background."
+   },
+   {
+    "out": "lak_e2",
+    "seed": 312,
+    "refs": [
+     "fx/lak.jpg"
+    ],
+    "prompt": "The young warrior is now speaking, his mouth open in the middle of a word, his brows raised with sorrow, his eyes look down a little. Change nothing else: same face, same crown, same heads, same arrow, same light, same position, same background."
+   }
+  ]
+ },
+ {
+  "name": "rav_e",
+  "steps": [
+   {
+    "out": "rav_e1",
+    "seed": 321,
+    "refs": [
+     "fx/rav.jpg"
+    ],
+    "prompt": "The king in the centre now laughs cruelly with a wide open mouth, teeth showing, eyes narrowed, cheeks raised. Change nothing else: same face, same crown, same heads, same arrow, same light, same position, same background."
+   }
+  ]
+ },
+ {
+  "name": "two_e",
+  "steps": [
+   {
+    "out": "two_e1",
+    "seed": 331,
+    "refs": [
+     "fx/two.jpg"
+    ],
+    "prompt": "The young warrior now has his eyes open and looks down at the king's face, his mouth a little open as he speaks. The king in the centre has opened his eyes and looks up. Change nothing else: same face, same crown, same heads, same arrow, same light, same position, same background."
+   }
+  ]
+ }
+]
