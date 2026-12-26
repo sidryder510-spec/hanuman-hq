@@ -1,0 +1,55 @@
+) (825 tensors)
+[INFO ] stable-diffusion.cpp:677  - using TAE for encoding / decoding
+[DEBUG] ggml_extend.hpp:2046 - taehv params backend buffer size =  21.79 MB(RAM) (128 tensors)
+[INFO ] stable-diffusion.cpp:777  - Using flash attention in the diffusion model
+[DEBUG] stable-diffusion.cpp:806  - loading weights
+[DEBUG] model.cpp:755  - using 4 threads for model loading
+[DEBUG] model.cpp:777  - loading tensors from /home/runner/m/dit.gguf
+
+  |==========>                                       | 284/1391 - 5.98GB/s[K
+  |==================>                               | 511/1391 - 5.67GB/s[K
+  |==========================>                       | 729/1391 - 5.45GB/s[K
+  |=============================>                    | 825/1391 - 4.87GB/s[K
+[DEBUG] model.cpp:777  - loading tensors from /home/runner/m/t5.gguf
+
+  |=============================>                    | 828/1391 - 4.87GB/s[K
+  |=================================>                | 938/1391 - 5.03GB/s[K
+  |====================================>             | 1029/1391 - 5.00GB/s[K
+  |======================================>           | 1067/1391 - 2.07GB/s[K
+[DEBUG] model.cpp:777  - loading tensors from /home/runner/m/vae.safetensors
+
+  |=======================================>          | 1093/1391 - 2.07GB/s[K
+  |=============================================>    | 1263/1391 - 1.96GB/s[K
+[DEBUG] model.cpp:777  - loading tensors from /home/runner/m/tae.pth
+
+  |=============================================>    | 1263/1391 - 1.96GB/s[K
+  |==================================================| 1391/1391 - 1.86GB/s[K
+[INFO ] model.cpp:1006 - loading tensors completed, taking 3.94s (process: 0.00s, read: 4.82s, memcpy: 0.00s, convert: 1.88s, copy_to_backend: 0.00s)
+[DEBUG] stable-diffusion.cpp:846  - finished loaded file
+[INFO ] stable-diffusion.cpp:898  - total params memory size = 10703.12MB (VRAM 0.00MB, RAM 10703.12MB): text_encoders 6664.20MB(RAM), diffusion_model 4017.12MB(RAM), vae 21.79MB(RAM), controlnet 0.00MB(VRAM), pmid 0.00MB(RAM)
+[INFO ] stable-diffusion.cpp:982  - running in FLOW mode
+[INFO ] denoiser.hpp:499  - get_sigmas with discrete scheduler
+[INFO ] stable-diffusion.cpp:2835 - sampling using Euler method
+[INFO ] stable-diffusion.cpp:3633 - IMG2VID
+[DEBUG] vae.hpp:130  - VAE Tile size: 36x41
+[DEBUG] ggml_extend.hpp:929  - num tiles : 1, 2 
+[DEBUG] ggml_extend.hpp:930  - optimal overlap : 0.000000, 0.439024 (targeting 0.500000)
+[DEBUG] ggml_extend.hpp:931  - processing 2 tiles
+[DEBUG] ggml_extend.hpp:1859 - taehv compute buffer size: 209.00 MB(RAM)
+
+  |=========================>                        | 1/2 - 1.48s/it[K
+  |==================================================| 2/2 - 1.30s/it[K
+[DEBUG] vae.hpp:153  - computing vae encode graph completed, taking 2.79s
+[INFO ] stable-diffusion.cpp:3650 - encode_first_stage completed, taking 2787 ms
+[DEBUG] conditioner.hpp:1376 - parse '3D animated film. The young warrior in orange bends lower over the dying king, turns his head, blinks and looks at him with sorrow, his shoulders moving with his breath, his hair and orange cloth moving in the wind. The king's chest rises and falls. Fires flicker behind, embers float up. The camera is steady.' to [['3D animated film. The young warrior in orange bends lower over the dying king, turns his head, blinks and looks at him with sorrow, his shoulders moving with his breath, his hair and orange cloth moving in the wind. The king's chest rises and falls. Fires flicker behind, embers float up. The camera is steady.', 1], ]
+[DEBUG] t5_unigram_tokenizer.cpp:336  - split prompt "3D animated film. The young warrior in orange bends lower over the dying king, turns his head, blinks and looks at him with sorrow, his shoulders moving with his breath, his hair and orange cloth moving in the wind. The king's chest rises and falls. Fires flicker behind, embers float up. The camera is steady." to tokens ["▁", "3", "D", "▁", "animated", "▁film", ".", "▁The", "▁young", "▁w", "arrior", "▁in", "▁orange", "▁bend", "s", "▁lower", "▁over", "▁the", "▁dy", "ing", "▁king", ",", "▁turns", "▁his", "▁head", ",", "▁blink", "s", "▁and", "▁looks", "▁at", "▁him", "▁with", "▁s", "orrow", ",", "▁his", "▁shoulder", "s", "▁moving", "▁with", "▁his", "▁breath", ",", "▁his", "▁hair", "▁and", "▁orange", "▁cloth", "▁moving", "▁in", "▁the", "▁wind", ".", "▁The", "▁king", "'", "s", "▁chest", "▁", "rises", "▁and", "▁falls", ".", "▁Fire", "s", "▁flick", "er", "▁behind", ",", "▁ember", "s", "▁float", "▁up", ".", "▁The", "▁camera", "▁is", "▁", "stead", "y", ".", ]
+[DEBUG] ggml_extend.hpp:1859 - t5 compute buffer size: 297.00 MB(RAM)
+[DEBUG] conditioner.hpp:1468 - computing condition graph completed, taking 29643 ms
+[INFO ] stable-diffusion.cpp:3758 - get_learned_condition completed, taking 29.66s
+[INFO ] stable-diffusion.cpp:3825 - generate_video 576x1024x41
+[DEBUG] stable-diffusion.cpp:3885 - sample 36x64x11
+[DEBUG] ggml_extend.hpp:1859 - Wan2.2-TI2V-5B compute buffer size: 594.08 MB(RAM)
+               total        used        free      shared  buff/cache   available
+Mem:           15983        6075        7081          44        3210        9907
+Swap:           3071           0        3071
+4 min
