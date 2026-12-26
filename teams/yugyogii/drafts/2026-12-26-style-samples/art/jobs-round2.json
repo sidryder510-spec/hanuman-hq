@@ -1,0 +1,41 @@
+[
+ {
+  "name": "ten_a",
+  "steps": [
+   {
+    "out": "ten_a",
+    "seed": 101,
+    "refs": [
+     "refs/ten.jpg"
+    ],
+    "prompt": "This is a rough collage. Turn it into one finished, natural picture and keep the layout: the ten-headed king with exactly these ten crowned heads in one row, the big main face in the centre with four heads on the left and five on the right, all joined to his neck and shoulders by dark hair and shadow. Same faces, moustaches, crowns, necklace. His wide bare shoulders fill the lower part of the frame and many strong arms with golden bracelets rise behind him holding swords, maces and tridents. Dark red storm sky with lightning. Fierce, powerful."
+   }
+  ]
+ },
+ {
+  "name": "ten_b",
+  "steps": [
+   {
+    "out": "ten_b",
+    "seed": 102,
+    "refs": [
+     "refs/ten.jpg"
+    ],
+    "prompt": "This is a rough collage. Turn it into one finished, natural picture and keep the layout: the ten-headed king with exactly these ten crowned heads in one row, the big main face in the centre with four heads on the left and five on the right, all joined to his neck and shoulders by dark hair and shadow. Same faces, moustaches, crowns, necklace. Wide shoulders and chest fill the bottom. Behind him a fan of many raised arms with weapons. Black and red storm clouds, bright lightning, orange rim light on the heads. Low angle, epic."
+   }
+  ]
+ },
+ {
+  "name": "ten_c",
+  "steps": [
+   {
+    "out": "ten_c",
+    "seed": 103,
+    "refs": [
+     "refs/ten.jpg"
+    ],
+    "prompt": "This is a rough collage. Turn it into one finished, natural picture and keep the layout: the ten-headed king with exactly these ten crowned heads in one row, the big main face in the centre with four heads on the left and five on the right, all joined to his neck and shoulders by dark hair and shadow. Same faces, moustaches, crowns, necklace. Remove the pink background and the cut edges. Dark red storm sky with lightning behind him, broad shoulders below. No extra arms."
+   }
+  ]
+ }
+]
