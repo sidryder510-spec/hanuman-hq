@@ -540,7 +540,7 @@ const OPTS = ["हाँ", "नहीं", "बस नाम सुना था
 const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'yjatayu2', bubble: {line: 13, text: 'ये उसे भेजिए', y: 400}, options: ["हाँ", "नहीं", "बस नाम सुना था"]});
 
 const Thumb = () => (
-  <Cover sky={DUSK} title="सीता जी को बचाने कौन लड़ा?" pill="जटायु">
+  <Cover sky={DUSK} title="सीता जी के लिए लड़ा" pill="जटायु">
     <g><Car x={720} y={1250} s={0.75} t={0.3} /><Fly x={300} y={760} t={0.3} s={0.7} /></g>
   </Cover>
 );
