@@ -328,8 +328,10 @@
   "match": "महाभारत में दोनों सेनाओं का खाना",
   "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/long-udupi-mungfali-v2-puppet-thumb.png",
   "first_comment": "आपने उडुपी का खाना खाया है? 1 हाँ, उडुपी जाकर 2 हाँ, उडुपी होटल में 3 अभी नहीं। नंबर लिखिए 🚩\nरोज़ नई कथा के लिए चैनल सब्सक्राइब कीजिए 🔔",
-  "done": false,
-  "note": "long-udupi-mungfali-v2: YouTube long cut, 2026-12-26T19:30:00+05:30; Sid approved (Sid 22 Dec 06:26 IST: 'Swap all'); reviewer 9/10; YouTube direct upload"
+  "done": true,
+  "note": "long-udupi-mungfali-v2: YouTube long cut, 2026-12-26T19:30:00+05:30; Sid approved (Sid 22 Dec 06:26 IST: 'Swap all'); reviewer 9/10; YouTube direct upload",
+  "videoId": "Ph72FnMDIs0",
+  "commented": true
  },
  {
   "match": "जटायु के भाई के पंख",
