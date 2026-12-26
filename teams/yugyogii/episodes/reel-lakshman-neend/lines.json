@@ -1,0 +1,86 @@
+{
+ "id": "reel-lakshman-neend",
+ "title": "लक्ष्मण 14 साल तक सोए क्यों नहीं? 🚩 Lakshman Urmila Nidra Story, Ramayana",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 175.0,
+ "length_arm": "about 1 minute, cut from the YouTube take; length to follow the 2 Jan 2027 decision (change seq in recut.json, run reel_cut.py)",
+ "slot_proposed": "2027-01-06T19:30:00+05:30",
+ "platforms": "Instagram + Facebook",
+ "comp": "rlneend",
+ "proof_1m": "Lakshman's 14 years without sleep 7.22M (Dhruv Animates, 75 s; read 26 Dec 2026, doc 'AMM and YugYogii against 10k+ view Shorts')",
+ "idea_kind": "hidden fact about a figure everyone knows",
+ "sources": "लोक कथा (South Indian folk retellings, D. Pattanaik 'Lakshman's wife goes to sleep'; Telugu women's songs Lakshmana Devara Navvu, where he laughs when Sleep returns, and Urmila Devi Nidra); the 14-year condition on Meghnad's death is from later tellings (Bengali Krittivasi Ramayana: no food/sleep for 14 years), not Valmiki. Valmiki backs only the frame: first night of exile, Rama and Sita sleep on leaves while Lakshmana keeps watch (Ayodhya 46); Indrajit had bound Indra (Uttara 29-30); the last fight ran three days (Yuddha 91). Said on screen: लोक कथा, वाल्मीकि में नहीं.",
+ "label": "लोक कथा",
+ "cover_text": [
+  "14 साल नहीं सोए?",
+  "लक्ष्मण"
+ ],
+ "options": [
+  "लक्ष्मण",
+  "उर्मिला",
+  "दोनों"
+ ],
+ "recipe": "YouTube recipe (growth fixes 1-4 + 21 Dec additions); source said inside the story, not as its own line (26 Dec 10k+ comparison).",
+ "status": "REEL CUT",
+ "est_words": 324,
+ "lines": [
+  {
+   "src": "yt-lakshman-neend#0",
+   "text": "लक्ष्मण चौदह साल में एक रात भी नहीं सोए।"
+  },
+  {
+   "src": "yt-lakshman-neend#1",
+   "text": "उनके हिस्से की नींद, अयोध्या में किसी और ने पूरी की। उनकी पत्नी उर्मिला ने।"
+  },
+  {
+   "src": "yt-lakshman-neend#3",
+   "text": "लक्ष्मण धनुष लेकर जागते रहे। और लोक कथा कहती है, तभी उनके सामने निद्रा देवी आईं।"
+  },
+  {
+   "src": "yt-lakshman-neend#5",
+   "text": "लक्ष्मण ने हाथ जोड़े। माँ, चौदह साल मुझे छोड़ दीजिए। मैं सो गया, तो भैया-भाभी की रखवाली कौन करेगा?"
+  },
+  {
+   "src": "yt-lakshman-neend#6",
+   "text": "देवी मान गईं। पर बोलीं, तुम्हारी नींद किसी और को लेनी पड़ेगी।"
+  },
+  {
+   "src": "yt-lakshman-neend#8",
+   "text": "उसी रात निद्रा देवी अयोध्या पहुँचीं। उर्मिला भी जाग रही थीं।"
+  },
+  {
+   "src": "yt-lakshman-neend#9",
+   "text": "पूरी बात सुनकर उर्मिला बोलीं, तो उनकी नींद मुझे दे दीजिए।"
+  },
+  {
+   "src": "yt-lakshman-neend#17",
+   "text": "चौदह साल बाद, लंका जीतकर सब घर लौटे। राम के राजतिलक का दिन आया।"
+  },
+  {
+   "src": "yt-lakshman-neend#19",
+   "text": "लक्ष्मण के सामने निद्रा देवी खड़ी थीं। कह रही थीं, चौदह साल पूरे हुए। अब मेरी बारी।"
+  },
+  {
+   "src": "yt-lakshman-neend#20",
+   "text": "लक्ष्मण की आँखें बंद हुईं, और उसी पल उर्मिला की आँखें खुल गईं।"
+  },
+  {
+   "src": "yt-lakshman-neend#21",
+   "text": "जिस दिन का सबको इंतज़ार था, उसी दिन लक्ष्मण सो गए। राजतिलक उर्मिला ने देखा।"
+  },
+  {
+   "src": "yt-lakshman-neend#22",
+   "text": "राम के लिए लक्ष्मण जागे, लक्ष्मण के लिए उर्मिला सोईं। अपनों को सुनाइए।"
+  },
+  {
+   "src": "yt-lakshman-neend#23",
+   "text": "त्याग किसका बड़ा था? नंबर लिखिए, और YugYogii को फ़ॉलो और सब्सक्राइब कीजिए।"
+  }
+ ],
+ "recut_of": "yt-lakshman-neend"
+}

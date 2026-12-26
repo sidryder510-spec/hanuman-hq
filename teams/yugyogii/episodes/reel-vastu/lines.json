@@ -1,0 +1,94 @@
+{
+ "id": "reel-vastu",
+ "title": "हर घर के नीचे कौन लेटा है? 🚩 Vastu Purush Story, Matsya Purana",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 175.0,
+ "length_arm": "about 1 minute, cut from the YouTube take; length to follow the 2 Jan 2027 decision (change seq in recut.json, run reel_cut.py)",
+ "slot_proposed": "2027-01-09T19:30:00+05:30",
+ "platforms": "Instagram + Facebook",
+ "comp": "rvastu",
+ "proof_1m": "The Demon Under Every House, Vastu Purusha 3.80M (Mantra Moments, scout 2026-12-26)",
+ "idea_kind": "the viewer's own home",
+ "sources": "Matsya Purana 252 (origin of Vastu: Shiva fights Andhaka, sweat from his forehead falls, a terrible being rises, drinks the blood of the fallen Andhakas, still hungry does tapas, asks Shiva to let him eat the three worlds, Shiva agrees; he falls over the earth and gods, Brahma, Shiva, demons and rakshasas hold him down; he asks how he will live; the gods give him the bali of the vastu rite and at the end of Vaishvadeva, and those who build without his worship; 'because all the gods dwelt there he is called Vastu') and 253 (81-square plan, 45 deities, Brahma in the middle). Head to the north-east, feet to the south-west: the usual vastu mandala (Brihat Samhita 53).",
+ "label": "",
+ "cover_text": [
+  "घर के नीचे कौन?",
+  "वास्तु पुरुष"
+ ],
+ "options": [
+  "हाँ",
+  "नहीं",
+  "घर में पूछना पड़ेगा"
+ ],
+ "recipe": "YouTube recipe (growth fixes 1-4 + 21 Dec additions); source said inside the story, not as its own line (26 Dec 10k+ comparison).",
+ "status": "REEL CUT",
+ "est_words": 333,
+ "lines": [
+  {
+   "src": "yt-vastu#0",
+   "text": "आपके घर की ज़मीन के नीचे, कोई औंधे मुँह लेटा है।"
+  },
+  {
+   "src": "yt-vastu#1",
+   "text": "उसके ऊपर पैंतालीस देवता बैठे हैं, ताकि वो उठ न जाए।"
+  },
+  {
+   "src": "yt-vastu#2",
+   "text": "मत्स्य पुराण बताता है, बात तब की है जब महादेव और अंधकासुर लड़ रहे थे।"
+  },
+  {
+   "src": "yt-vastu#3",
+   "text": "महादेव के माथे से पसीने की एक बूँद टपकी, और ज़मीन पर गिरी।"
+  },
+  {
+   "src": "yt-vastu#4",
+   "text": "उसी बूँद से एक भयानक जीव उठ खड़ा हुआ। और उठते ही उसे भूख लगी।"
+  },
+  {
+   "src": "yt-vastu#6",
+   "text": "तो वो महादेव की तपस्या करने लगा। महादेव ने ख़ुश होकर पूछा, क्या चाहिए?"
+  },
+  {
+   "src": "yt-vastu#7",
+   "text": "बोला, मुझे तीनों लोक खाने हैं।"
+  },
+  {
+   "src": "yt-vastu#8",
+   "text": "और महादेव ने कह दिया, ठीक है।"
+  },
+  {
+   "src": "yt-vastu#10",
+   "text": "अब वो फैलने लगा। आकाश तक फैला, और फिर पूरी धरती पर आ गिरा।"
+  },
+  {
+   "src": "yt-vastu#11",
+   "text": "देवता घबरा गए। असुर भी घबरा गए। और दोनों एक साथ उस पर टूट पड़े।"
+  },
+  {
+   "src": "yt-vastu#12",
+   "text": "जिसके हाथ जो हिस्सा आया, वो उसी को दबाकर बैठ गया। कोई सिर पर, कोई कंधे पर, कोई घुटने पर।"
+  },
+  {
+   "src": "yt-vastu#14",
+   "text": "नीचे से आवाज़ आई, आप सब मेरे ऊपर बैठे हैं, और मैं भूखा हूँ। मैं जिऊँगा कैसे?"
+  },
+  {
+   "src": "yt-vastu#16",
+   "text": "देवताओं ने कहा, आज से जो भी घर बनाएगा, उसकी पूजा का भोग तुम्हें मिलेगा।"
+  },
+  {
+   "src": "yt-vastu#22",
+   "text": "घर बनाइए, तो एक थाली उनकी भी, जिन पर घर खड़ा है। घर में बताइए।"
+  },
+  {
+   "src": "yt-vastu#23",
+   "text": "आपके घर में वास्तु पूजा हुई थी? नंबर लिखिए, और YugYogii को फ़ॉलो और सब्सक्राइब कीजिए।"
+  }
+ ],
+ "recut_of": "yt-vastu"
+}

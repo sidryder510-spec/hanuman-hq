@@ -1,0 +1,94 @@
+{
+ "id": "reel-kuber",
+ "title": "धन के देवता कुबेर पहले चोर थे? 🚩 Kuber Gunanidhi Story, Shiva Purana",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 175.0,
+ "length_arm": "about 1 minute, cut from the YouTube take; length to follow the 2 Jan 2027 decision (change seq in recut.json, run reel_cut.py)",
+ "slot_proposed": "2027-01-07T19:30:00+05:30",
+ "platforms": "Instagram + Facebook",
+ "comp": "rkuber",
+ "proof_1m": "Kuber Dev ki divya katha: Deepdan 3.95M (InstaBhakti TV, scout 2026-12-05)",
+ "idea_kind": "hidden fact about a figure everyone knows",
+ "sources": "Shiva Purana, Rudra Samhita, Srishti Khanda 17-20: Gunanidhi, son of the learned Yajnadatta of Kampilya, gambles away household goods, his mother hides it, the father finds his own ring with a gambler; Shivaratri night, hungry, he enters a Shiva temple to steal the food offering, tears his cloth for a wick because the lamp is dim, steps on a sleeper, is killed by the guards; Shiva's ganas take him from Yama's men (fast, vigil, lamp); reborn as Dama, king of Kalinga, who has lamps lit in every Shiva temple; then, in the birth after, tapas at Kashi till skin and bone (19.3-10); Shiva comes with Uma, makes him lord of treasures and he is named Kubera (19.24-31); calls him friend and lives near Alaka on Kailash.",
+ "label": "",
+ "cover_text": [
+  "कुबेर पहले चोर थे?",
+  "एक दीया"
+ ],
+ "options": [
+  "सुबह",
+  "शाम",
+  "दोनों समय"
+ ],
+ "recipe": "YouTube recipe (growth fixes 1-4 + 21 Dec additions); source said inside the story, not as its own line (26 Dec 10k+ comparison).",
+ "status": "REEL CUT",
+ "est_words": 350,
+ "lines": [
+  {
+   "src": "yt-kuber#0",
+   "text": "धन के देवता कुबेर, कभी एक मंदिर में चोरी करने घुसे थे।"
+  },
+  {
+   "src": "yt-kuber#2",
+   "text": "तब नाम था गुणनिधि। शिव पुराण में लिखा है, पिता विद्वान थे, और बेटा पक्का जुआरी।"
+  },
+  {
+   "src": "yt-kuber#5",
+   "text": "पिता को सब पता चल गया, तो गुणनिधि घर छोड़कर भाग गया।"
+  },
+  {
+   "src": "yt-kuber#6",
+   "text": "दिन भर भटका, एक दाना नहीं मिला। शाम को कहीं से पकवान की ख़ुशबू आई।"
+  },
+  {
+   "src": "yt-kuber#7",
+   "text": "सामने शिव मंदिर था, और उस दिन शिवरात्रि थी। वो दरवाज़े पर बैठा पूजा देखता रहा, जब तक सब सो नहीं गए।"
+  },
+  {
+   "src": "yt-kuber#8",
+   "text": "गुणनिधि दबे पाँव अंदर गया। दीया बुझने को था। भोग कहाँ रखा है, दिख ही नहीं रहा था।"
+  },
+  {
+   "src": "yt-kuber#9",
+   "text": "तो उसने अपना कपड़ा फाड़कर बत्ती बनाई, और दीया फिर से जल उठा।"
+  },
+  {
+   "src": "yt-kuber#11",
+   "text": "भोग उठाकर भागा, तो एक सोते हुए आदमी पर पैर पड़ गया। शोर मचा, पकड़ो! पकड़ो!"
+  },
+  {
+   "src": "yt-kuber#12",
+   "text": "पहरेदारों ने पकड़ा, और वो वहीं मारा गया।"
+  },
+  {
+   "src": "yt-kuber#14",
+   "text": "तभी शिव के गण आ गए। बोले, इसे हम ले जाएँगे।"
+  },
+  {
+   "src": "yt-kuber#15",
+   "text": "आज ये दिन भर भूखा रहा, शिवरात्रि की पूजा देखी, और महादेव के सामने दीया जलाया।"
+  },
+  {
+   "src": "yt-kuber#20",
+   "text": "फिर एक और जन्म में, गुणनिधि ने काशी में ऐसा तप किया कि शरीर में बस हड्डी और चमड़ी रह गई।"
+  },
+  {
+   "src": "yt-kuber#21",
+   "text": "महादेव सामने आए, और सारे ख़ज़ाने उन्हें सौंप दिए। उस दिन से वो कुबेर कहलाए।"
+  },
+  {
+   "src": "yt-kuber#23",
+   "text": "भूखे चोर का एक दीया भी महादेव ने गिन लिया। शिव भक्तों को सुनाइए।"
+  },
+  {
+   "src": "yt-kuber#24",
+   "text": "आप दीया कब जलाते हैं? नंबर लिखिए, और YugYogii को फ़ॉलो और सब्सक्राइब कीजिए।"
+  }
+ ],
+ "recut_of": "yt-kuber"
+}

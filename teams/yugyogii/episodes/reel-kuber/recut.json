@@ -1,0 +1,63 @@
+{
+ "base": "yt-kuber",
+ "gap_s": 0.35,
+ "seq": [
+  {
+   "line": 0
+  },
+  {
+   "line": 2
+  },
+  {
+   "line": 5
+  },
+  {
+   "line": 6
+  },
+  {
+   "line": 7
+  },
+  {
+   "line": 8
+  },
+  {
+   "line": 9
+  },
+  {
+   "line": 11
+  },
+  {
+   "line": 12
+  },
+  {
+   "line": 14
+  },
+  {
+   "line": 15
+  },
+  {
+   "line": 20
+  },
+  {
+   "line": 21
+  },
+  {
+   "line": 23
+  },
+  {
+   "line": 24
+  }
+ ],
+ "comp": {
+  "base": "ykuber",
+  "new": "rkuber",
+  "replace": []
+ },
+ "lines_json": {
+  "platforms": "Instagram + Facebook",
+  "comp": "rkuber",
+  "slot_proposed": "2027-01-07T19:30:00+05:30",
+  "length_arm": "about 1 minute, cut from the YouTube take; length to follow the 2 Jan 2027 decision (change seq in recut.json, run reel_cut.py)",
+  "status": "REEL CUT"
+ }
+}

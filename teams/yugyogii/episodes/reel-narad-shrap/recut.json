@@ -1,0 +1,68 @@
+{
+ "base": "yt-narad-shrap",
+ "gap_s": 0.35,
+ "seq": [
+  {
+   "line": 0
+  },
+  {
+   "line": 1
+  },
+  {
+   "line": 2
+  },
+  {
+   "line": 4
+  },
+  {
+   "line": 5
+  },
+  {
+   "line": 7
+  },
+  {
+   "line": 10
+  },
+  {
+   "line": 11
+  },
+  {
+   "line": 12
+  },
+  {
+   "line": 16
+  },
+  {
+   "line": 17
+  },
+  {
+   "line": 20
+  },
+  {
+   "line": 22
+  },
+  {
+   "line": 23
+  },
+  {
+   "line": 24
+  }
+ ],
+ "comp": {
+  "base": "ynarad",
+  "new": "rnarad",
+  "replace": [
+   [
+    "'सारा ज्ञान चला जाएगा', '50 स्त्रियों का पति', 3.4",
+    "'ब्रह्मवैवर्त पुराण', '50 स्त्रियों का पति', 3.4"
+   ]
+  ]
+ },
+ "lines_json": {
+  "platforms": "Instagram + Facebook",
+  "comp": "rnarad",
+  "slot_proposed": "2027-01-10T19:30:00+05:30",
+  "length_arm": "about 1 minute, cut from the YouTube take; length to follow the 2 Jan 2027 decision (change seq in recut.json, run reel_cut.py)",
+  "status": "REEL CUT"
+ }
+}

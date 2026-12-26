@@ -1,0 +1,57 @@
+{
+ "base": "yt-lakshman-neend",
+ "gap_s": 0.35,
+ "seq": [
+  {
+   "line": 0
+  },
+  {
+   "line": 1
+  },
+  {
+   "line": 3
+  },
+  {
+   "line": 5
+  },
+  {
+   "line": 6
+  },
+  {
+   "line": 8
+  },
+  {
+   "line": 9
+  },
+  {
+   "line": 17
+  },
+  {
+   "line": 19
+  },
+  {
+   "line": 20
+  },
+  {
+   "line": 21
+  },
+  {
+   "line": 22
+  },
+  {
+   "line": 23
+  }
+ ],
+ "comp": {
+  "base": "ylneend",
+  "new": "rlneend",
+  "replace": []
+ },
+ "lines_json": {
+  "platforms": "Instagram + Facebook",
+  "comp": "rlneend",
+  "slot_proposed": "2027-01-06T19:30:00+05:30",
+  "length_arm": "about 1 minute, cut from the YouTube take; length to follow the 2 Jan 2027 decision (change seq in recut.json, run reel_cut.py)",
+  "status": "REEL CUT"
+ }
+}
