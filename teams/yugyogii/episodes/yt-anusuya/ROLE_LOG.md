@@ -11,3 +11,5 @@ Rendered: media/yugyogi/yt-anusuya-puppet.mp4 (1080x1920). QA sheet checked line
 
 **9. Independent Reviewer.** 1 Hook 9 · 2 Pacing 9 · 3 Sources 9 · 4 Visuals 9 · 5 Voice 9 · 6 Cover 9 · 7 Title/description 9 · 8 CTA 9.
 **Score: 9/10.**
+
+- Publisher (26 Dec 08:35 IST): queued on YouTube on Sid's "Queue all 6" (092f809); uploads about 48 h before its slot, first comment and cover set by the uploader.
