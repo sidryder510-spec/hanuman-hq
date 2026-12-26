@@ -103,6 +103,9 @@ Where an older line in this file differs for a new reel, this section wins. Ever
      subscribe sentence; everything after the story's last beat fits in about 10 seconds.
      The 20-upload count starts with the first 27 Dec slot; the 18-20 Dec long cuts are the pilot and the baseline. Already scheduled
      uploads are not changed.
+   - **Pass mark for the 12 Jan read (Sid, 26 Dec 2026: "Yes to both"), fixed before any number is in.** Count the 20 recipe videos over 600 views:
+     **0 or 1 = the recipe stops.** The Reviewer's own reading of the rest, not a rule from Sid: 2 to 7 = no clear difference from before (our Shorts since
+     26 Nov passed 600 views 7 times in 31, so 4 or 5 in 20 is our normal); 8 or more = it works. The 6 to 15 Jan videos don't count among the 20.
    - **Early warning check, Sat 2 Jan 2027 at 10 AM IST (Sid, 21 Dec: "Add the 2 Jan check").** A Claude Duet routine reads only the
      swipe-away share and average % viewed of the recipe uploads that are 48 h or older (about 10 by then) and compares them with the
      YouTube Shorts from before 27 Dec and the dog-story baseline. Only if most of the recipe uploads are clearly worse does the recipe stop for rework; otherwise
