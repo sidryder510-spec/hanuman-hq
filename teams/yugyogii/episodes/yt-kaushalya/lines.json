@@ -1,0 +1,143 @@
+{
+ "id": "yt-kaushalya",
+ "title": "रावण राम की माँ को क्यों उठा ले गया था? 🚩 Ravana Kaushalya Story, Ananda Ramayana",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 175.0,
+ "length_arm": "YouTube long cut 120-170 s; the FB/IG reel is cut from the same take (cut 60 = in both reel lengths, cut 85 = only in the 80-90 s one)",
+ "slot_proposed": "2027-01-14T19:30:00+05:30",
+ "platforms": "YouTube (this cut) + Instagram and Facebook (reel-kaushalya)",
+ "comp": "ykaush",
+ "proof_1m": "Ravana carried off Kaushalya before Ram was born 7.2M (Stack Bhakti, 179 s; niche study 26 Dec 2026)",
+ "idea_kind": "hidden fact in a story everyone knows",
+ "sources": "Ananda Ramayana, Sara Kanda 1 (not in Valmiki): Ravana asks Brahma who will kill him; the son of Dasharatha and Kausalya; he wrecks Dasharatha's boat and drowns his men, Dasharatha and Sumantra drift on a broken plank to the sea; Ravana carries off Kausalya in a box and gives it to the fish Timingila; the fish, attacked, leaves the box on an island; Dasharatha and Kausalya marry there (gandharva); the three get into the box, the fish takes it back; Ravana boasts to Brahma; the box is opened and three come out; Ravana is stopped from killing them and they are sent to Ayodhya. The Sanskrit text could not be opened; checked against four retellings (ramanuja.org Sara Kandam ch 1, patrikalook.in, yantrachants.com, ramanisblog.in), so the voice says 'ऐसे सुनाई जाती है'. Versions differ (one has Narada at the wedding and Mandodari stopping Ravana); the description says so.",
+ "label": "आनंद रामायण की कथा",
+ "cover_text": [
+  "सीता से पहले कौशल्या?",
+  "रावण का संदूक"
+ ],
+ "options": [
+  "हाँ, मेहनत से",
+  "नहीं",
+  "थोड़ा-बहुत"
+ ],
+ "recipe": "YouTube recipe (growth fixes 1-4 + 21 Dec additions); source said inside the story, not as its own line (26 Dec 10k+ comparison).",
+ "status": "SCRIPT (Writer). Fact-check + sounds-like-AI check, then one Charon request.",
+ "est_words": 324,
+ "lines": [
+  {
+   "src": "-",
+   "text": "सीता जी से पहले, रावण राम की माँ को उठा ले गया था।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "तब राम का जन्म नहीं हुआ था। कौशल्या की तो शादी भी नहीं हुई थी।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "कहते हैं, ये कथा आनंद रामायण की है, वाल्मीकि की नहीं। रावण ने ब्रह्मा जी से पूछा, मुझे मारेगा कौन?",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "ब्रह्मा जी बोले, दशरथ और कौशल्या का बेटा, राम।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "कौशल्या कोसल के राजा की बेटी थीं, और दशरथ से उनकी शादी की बात चल रही थी।"
+  },
+  {
+   "src": "-",
+   "text": "रावण ने सोचा, शादी ही नहीं होने दूँगा, तो बेटा कहाँ से आएगा?",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "दशरथ नाव में थे। रावण ने नाव तोड़ दी। वो और उनके मंत्री सुमंत्र, एक तख़्ते के सहारे बहते-बहते समुद्र तक पहुँच गए।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "उधर रावण ने कौशल्या को उठाया, संदूक में बंद किया, और समुद्र की एक बड़ी मछली को सौंप दिया, कि सँभालकर रखना।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "उस मछली पर किसी दुश्मन ने हमला कर दिया। तो उसने संदूक एक टापू पर रख दिया, और लड़ने चली गई।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "लहरों ने दशरथ को भी उसी टापू पर पहुँचा दिया।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "उन्होंने संदूक खोला। अंदर कौशल्या थीं।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "एक अभी डूबते-डूबते बचा था, दूसरी संदूक से निकली थी।"
+  },
+  {
+   "src": "-",
+   "text": "दोनों ने वहीं शादी कर ली। साथ में बस सुमंत्र थे।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "जिनकी शादी में बहुत अड़चनें आईं, और फिर भी हो गई, उन्हें ये अभी भेजिए।"
+  },
+  {
+   "src": "-",
+   "text": "अब टापू से निकलें कैसे? तीनों उसी संदूक में बैठ गए, और मछली उसे वापस उठा ले गई।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "रावण ब्रह्मा जी के सामने हँस रहा था। दशरथ डूब गया, कौशल्या मेरे संदूक में है। अब कौन मारेगा मुझे?",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "ब्रह्मा जी बोले, शादी तो हो चुकी।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "संदूक मँगवाया गया। बंद एक को किया था, निकले तीन।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "रावण तलवार लेकर दौड़ा। ब्रह्मा जी ने रोककर कहा, आज इन्हें मारोगे, तो राम आज ही आ जाएँगे।"
+  },
+  {
+   "src": "-",
+   "text": "हारकर रावण ने तीनों को अयोध्या भिजवा दिया।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "और बरसों बाद, उन्हीं कौशल्या की गोद में राम आए।"
+  },
+  {
+   "src": "-",
+   "text": "जिस शादी को रोकने चला था, रावण ने ख़ुद करवा दी। घर में सुनाइए।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "क्या क़िस्मत बदल सकती है? नंबर लिखिए, और YugYogii को फ़ॉलो और सब्सक्राइब कीजिए।",
+   "cut": 60
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "id": "yt-nandi",
+ "title": "नंदी की कौन सी ग़लती से हम रोज़ खाना खाते हैं? 🚩 Nandi Mistake Story, Mattu Pongal",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 175.0,
+ "length_arm": "YouTube long cut 120-170 s; the FB/IG reel is cut from the same take (cut 60 = in both reel lengths, cut 85 = only in the 80-90 s one)",
+ "slot_proposed": "2027-01-15T19:30:00+05:30",
+ "platforms": "YouTube (this cut) + Instagram and Facebook (reel-nandi)",
+ "comp": "ynandi",
+ "proof_1m": "Nandi's mistake, why we eat three times a day 2.8M (The Sacred Echoes, 49 s; niche study 26 Dec 2026)",
+ "idea_kind": "the viewer's own daily life + a date (Pongal 15 Jan, Mattu Pongal 16 Jan 2027)",
+ "sources": "लोक कथा of South India told at Mattu Pongal: Shiva sends his bull Basava (Nandi) to tell people to take an oil bath every day and eat once a month; he says eat every day and take an oil bath once a month; Shiva sends him to earth to pull the plough and grow the extra food. Mattu Pongal is the day after Pongal: cattle are bathed, horns painted, garlanded and fed pongal. 2027: Makar Sankranti and Pongal 15 Jan, Mattu Pongal 16 Jan (samvat.in, read 26 Dec 2026).",
+ "label": "लोक कथा",
+ "cover_text": [
+  "रोज़ खाना क्यों?",
+  "नंदी की ग़लती"
+ ],
+ "options": [
+  "हाँ",
+  "नहीं",
+  "पता नहीं"
+ ],
+ "recipe": "YouTube recipe (growth fixes 1-4 + 21 Dec additions); source said inside the story, not as its own line (26 Dec 10k+ comparison).",
+ "status": "SCRIPT (Writer). Fact-check + sounds-like-AI check, then one Charon request.",
+ "est_words": 319,
+ "lines": [
+  {
+   "src": "-",
+   "text": "हम रोज़ खाना खाते हैं, क्योंकि नंदी से एक ग़लती हो गई थी।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "महादेव ने तो कहलवाया था, महीने में एक ही बार खाना।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "दक्षिण भारत में पोंगल पर ये लोक कथा सुनाई जाती है। महादेव ने एक दिन नंदी को बुलाया।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "बोले, धरती पर जाकर लोगों से कहो, रोज़ तेल लगाकर नहाएँ, और महीने में एक बार खाएँ।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "संदेश छोटा सा था। नंदी ने सिर हिलाया, और चल दिए।"
+  },
+  {
+   "src": "-",
+   "text": "गाँव पहुँचे, तो सब दौड़े आए। महादेव का संदेश आया है!",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "नंदी बोले, सुनो सब लोग। रोज़ खाओ, और महीने में एक बार तेल लगाकर नहाओ।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "बात उलट गई थी। पर लोगों को बहुत पसंद आई। किसी ने चूल्हा जलाया, किसी ने चावल चढ़ा दिए।",
+   "cut": 85
+  },
+  {
+   "src": "-",
+   "text": "अब ऐसे आदेश पर सवाल कौन पूछे?"
+  },
+  {
+   "src": "-",
+   "text": "नंदी ख़ुशी-ख़ुशी कैलाश लौटे। महादेव ने पूछा, क्या कह आए?",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "नंदी ने जो कहा था, वो सुना दिया।",
+   "cut": 85
+  },
+  {
+   "src": "-",
+   "text": "महादेव नाराज़ हो गए। अब ये सब रोज़ खाएँगे। इतना अनाज उगाएगा कौन?",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "साल में बारह बार पकना था। अब तीन सौ पैंसठ बार पकेगा।"
+  },
+  {
+   "src": "-",
+   "text": "नंदी चुप। अब समझ आया कि क्या बोल आए हैं।"
+  },
+  {
+   "src": "-",
+   "text": "महादेव ने कहा, ग़लती तुम्हारी है, तो मेहनत भी तुम करोगे। जाओ, और किसानों का हल खींचो।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "कथा कहती है, तभी से बैल खेत जोत रहा है।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "गाँव में जिनकी आज भी खेती है, ये कथा उन्हें भेज दीजिए।"
+  },
+  {
+   "src": "-",
+   "text": "ट्रैक्टर तो अभी आया है। उससे पहले हमारी हर रोटी के पीछे एक बैल चलता था।"
+  },
+  {
+   "src": "-",
+   "text": "इसीलिए तमिलनाडु में पोंगल के अगले दिन मट्टू पोंगल मनाते हैं, इस बार सोलह जनवरी को। मट्टू यानी गाय-बैल।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "उस दिन बैल की छुट्टी। उसे नहलाते हैं, सींग रंगते हैं, गले में माला और घंटियाँ डालते हैं।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "फिर पोंगल की खिचड़ी बनाकर उसे भी खिलाते हैं, और गाँव में घुमाते हैं।",
+   "cut": 85
+  },
+  {
+   "src": "-",
+   "text": "साल में एक दिन के लिए, नंदी की सज़ा माफ़।"
+  },
+  {
+   "src": "-",
+   "text": "ग़लती नंदी की थी, पेट हमारा भरा। आज खाने पर घर में सुनाइए।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "नंदी को सज़ा मिलनी चाहिए थी? नंबर लिखिए, और YugYogii को फ़ॉलो और सब्सक्राइब कीजिए।",
+   "cut": 60
+  }
+ ]
+}

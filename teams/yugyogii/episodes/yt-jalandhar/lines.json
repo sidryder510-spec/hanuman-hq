@@ -1,0 +1,146 @@
+{
+ "id": "yt-jalandhar",
+ "title": "विष्णु जी एक असुर के घर क्यों रहने लगे? 🚩 Jalandhar Lakshmi Brother Story, Shiva Purana",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 175.0,
+ "length_arm": "YouTube long cut 120-170 s; the FB/IG reel is cut from the same take (cut 60 = in both reel lengths, cut 85 = only in the 80-90 s one)",
+ "slot_proposed": "2027-01-11T19:30:00+05:30",
+ "platforms": "YouTube (this cut) + Instagram and Facebook (reel-jalandhar)",
+ "comp": "yjaland",
+ "proof_1m": "Jalandhar and why Vishnu held back 2.0M (Satyam AI studio, 176 s; niche study 26 Dec 2026)",
+ "idea_kind": "hidden fact about a figure everyone knows",
+ "sources": "Shiva Purana, Rudra Samhita, Yuddha Khanda: 13-14 (Shiva's brilliance from the forehead eye falls in the ocean and becomes a crying boy; he seizes Brahma's neck, tears come, so the name Jalandhara), 15 (he asks for his father the ocean's jewels; war with Indra), 16.25-28 (Lakshmi: how can my brother be killed by you; Vishnu: I will show my valour but not kill him), 17.13-50 (long duel, boon, 'stay in my house with my sister, brother-in-law', Vishnu goes with Lakshmi; he rules well, none sick or poor), 18-19 (asks for Parvati), 24 (killed by Shiva's discus, his brilliance merges in Shiva). The Vrinda episode is left out.",
+ "label": "",
+ "cover_text": [
+  "लक्ष्मी जी का भाई?",
+  "असुर जालंधर"
+ ],
+ "options": [
+  "हाँ, वचन दिया था",
+  "नहीं",
+  "पता नहीं"
+ ],
+ "recipe": "YouTube recipe (growth fixes 1-4 + 21 Dec additions); source said inside the story, not as its own line (26 Dec 10k+ comparison).",
+ "status": "SCRIPT (Writer). Fact-check + sounds-like-AI check, then one Charon request.",
+ "est_words": 334,
+ "lines": [
+  {
+   "src": "-",
+   "text": "लक्ष्मी जी का एक भाई, असुरों का राजा था।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "विष्णु जी उससे लड़ने गए थे, और फिर उसी के घर रहने लगे।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "शिव पुराण में उसका नाम है जालंधर। महादेव को एक बार ग़ुस्सा आया, तो उनकी आँख का तेज समुद्र में जा गिरा।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "वहाँ वो एक बच्चा बन गया। इतने ज़ोर से रोया कि तीनों लोक काँप गए।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "ब्रह्मा जी देखने आए, तो बच्चे ने उनकी गर्दन पकड़ ली। छोड़े ही नहीं। ब्रह्मा जी के आँसू निकल आए।"
+  },
+  {
+   "src": "-",
+   "text": "आँसू यानी जल। इसी से उसका नाम पड़ा, जालंधर।"
+  },
+  {
+   "src": "-",
+   "text": "लक्ष्मी जी भी समुद्र से निकली थीं। तो दोनों हुए भाई-बहन।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "बड़े होकर उसे पता चला कि देवताओं ने समुद्र मथकर उसके पिता के रत्न ले लिए थे।"
+  },
+  {
+   "src": "-",
+   "text": "उसने इंद्र को संदेश भेजा, मेरे पिता का सामान लौटा दो। इंद्र नहीं माने।",
+   "cut": 85
+  },
+  {
+   "src": "-",
+   "text": "लड़ाई में जालंधर ने देवताओं को हरा दिया। वो भागकर विष्णु जी के पास पहुँचे।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "विष्णु जी चलने लगे, तो लक्ष्मी जी बोलीं, वो मेरा भाई है। आप उसे मारेंगे?",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "विष्णु जी ने कहा, लड़ूँगा ज़रूर, पर मारूँगा नहीं।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "बहुत देर लड़ाई चली। धनुष टूटे, गदा चली, फिर हाथापाई होने लगी।",
+   "cut": 85
+  },
+  {
+   "src": "-",
+   "text": "आख़िर विष्णु जी रुक गए। बोले, क्या ख़ूब लड़ते हो! माँगो, क्या चाहिए?",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "जालंधर बोला, जीजाजी, मेरी बहन को लेकर मेरे घर चलिए। वहीं रहिए।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "विष्णु जी मान गए। लक्ष्मी जी के साथ उसके शहर चले गए।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "जिनकी अपने जीजा से ख़ूब जमती है, उन्हें ये कथा भेज दीजिए।"
+  },
+  {
+   "src": "-",
+   "text": "देवता परेशान हो गए। जिन्हें मदद के लिए बुलाया था, वो दुश्मन के यहाँ मेहमान थे।"
+  },
+  {
+   "src": "-",
+   "text": "वैसे राज उसने अच्छा चलाया। उसके राज में न कोई बीमार था, न कोई ग़रीब।"
+  },
+  {
+   "src": "-",
+   "text": "फिर एक दिन उसके मन में लालच आया। उसने महादेव को संदेश भेजा, पार्वती मुझे दे दो।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "जिन महादेव के तेज से वो जन्मा था, उन्हीं के चक्र से मारा गया।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "और उसका तेज जहाँ से आया था, वहीं लौट गया। महादेव में।"
+  },
+  {
+   "src": "-",
+   "text": "रिश्ते से भगवान घर आए, लालच से सब गया। भाई-बहनों को सुनाइए।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "विष्णु जी का असुर के घर रहना सही था? नंबर लिखिए, और YugYogii को फ़ॉलो और सब्सक्राइब कीजिए।",
+   "cut": 60
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "id": "yt-hanuman-dhwaj",
+ "title": "अर्जुन का रथ अपने आप क्यों जल गया? 🚩 Hanuman on Arjuna Flag Story, Mahabharata",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 175.0,
+ "length_arm": "YouTube long cut 120-170 s; the FB/IG reel is cut from the same take (cut 60 = in both reel lengths, cut 85 = only in the 80-90 s one)",
+ "slot_proposed": "2027-01-12T19:30:00+05:30",
+ "platforms": "YouTube (this cut) + Instagram and Facebook (reel-hanuman-dhwaj)",
+ "comp": "ydhwaj",
+ "proof_1m": "Hanuman's anger at Karna, from Arjun's flag 4.5M (Satyam AI studio, 119 s; niche study 26 Dec 2026)",
+ "idea_kind": "hidden fact in a story everyone knows",
+ "sources": "Mahabharata: Vana Parva 150 (Ganguli; Hanuman tells Bhima he will sit on Arjuna's flag and roar), Shalya Parva 62 (after the war Krishna asks Arjuna to get down first, then gets down; the ape on the flag vanishes; the chariot burns to ashes; Krishna: it was already burnt by the weapons of Drona and Karna, it stood because I sat on it). Hanuman's anger at Karna and Krishna calming him: लोक कथा, not in Vyasa's text; said so in the voice. Retellings read: hindi.webdunia.com, newstrack.com. Drona and Karna are named as the source of the weapons by the narrator in Shalya 62.",
+ "label": "लोक कथा",
+ "cover_text": [
+  "रथ क्यों जल गया?",
+  "झंडे पर हनुमान"
+ ],
+ "options": [
+  "घर पर",
+  "गाड़ी में",
+  "दोनों जगह"
+ ],
+ "recipe": "YouTube recipe (growth fixes 1-4 + 21 Dec additions); source said inside the story, not as its own line (26 Dec 10k+ comparison).",
+ "status": "SCRIPT (Writer). Fact-check + sounds-like-AI check, then one Charon request.",
+ "est_words": 327,
+ "lines": [
+  {
+   "src": "-",
+   "text": "महाभारत जीतते ही, अर्जुन का रथ अपने आप जलकर राख हो गया।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "अठारह दिन तक उस रथ के झंडे पर, हनुमान जी बैठे थे।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "वनवास के दिनों में उन्होंने भीम से कहा था, युद्ध में मैं अर्जुन के झंडे पर बैठूँगा।",
+   "cut": 85
+  },
+  {
+   "src": "-",
+   "text": "और ऐसे गरजूँगा कि दुश्मनों के हौसले टूट जाएँगे।"
+  },
+  {
+   "src": "-",
+   "text": "फिर वो दिन आया, जब कर्ण और अर्जुन आमने-सामने थे।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "अर्जुन के सारथी थे श्रीकृष्ण। लोक कथा कहती है, कर्ण के बाण उन्हें भी लगने लगे।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "कृष्ण ने हथियार न उठाने का वचन दिया था। वो चुपचाप घोड़े सँभालते रहे।"
+  },
+  {
+   "src": "-",
+   "text": "एक बाण से उनका कवच टूटा। अगला बाण सीधे शरीर पर लगा।"
+  },
+  {
+   "src": "-",
+   "text": "ऊपर बैठे हनुमान जी से ये देखा नहीं गया।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "वो ऐसे गरजे कि पांडवों की सेना भी डरकर भागने लगी। कर्ण के हाथ से धनुष छूट गया।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "कृष्ण ने ऊपर देखा। बोले, शांत हो जाओ, हनुमान। मेरी तरफ़ देखो।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "ये त्रेता युग नहीं है। तुम कुछ पल और ऐसे देखते रहे, तो कर्ण तुम्हारी नज़र से ही मर जाएगा।",
+   "cut": 85
+  },
+  {
+   "src": "-",
+   "text": "हनुमान जी ने प्रभु को देखा, और वापस अपनी जगह बैठ गए।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "अपनों पर आँच आए, तो किसका ख़ून सबसे पहले खौलता है? ये कथा उसी को भेजिए।"
+  },
+  {
+   "src": "-",
+   "text": "फिर युद्ध ख़त्म हुआ। महाभारत में लिखा है, शिविर पहुँचकर कृष्ण बोले, अर्जुन, आज पहले तुम उतरो।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "अर्जुन ने अपना धनुष उठाया, और उतर गए।"
+  },
+  {
+   "src": "-",
+   "text": "फिर कृष्ण उतरे। और उसी पल झंडे से हनुमान जी भी ओझल हो गए।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "कोई आग नहीं दिखी, और पूरा रथ राख हो गया। घोड़े, पहिए, कुछ नहीं बचा।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "अर्जुन हाथ जोड़े खड़े थे। पूछा, प्रभु, ये क्या हुआ?"
+  },
+  {
+   "src": "-",
+   "text": "कृष्ण बोले, ये रथ तो कब का जल चुका था, बड़े-बड़े अस्त्रों से। मैं बैठा था, इसलिए चलता रहा।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "अब तुम्हारा काम पूरा हुआ, तो मैंने इसे छोड़ दिया।"
+  },
+  {
+   "src": "-",
+   "text": "वो अस्त्र द्रोण और कर्ण के थे। और अर्जुन को पता तक नहीं चला था।"
+  },
+  {
+   "src": "-",
+   "text": "अर्जुन लड़ रहे थे, पर बचा कोई और रहा था। हनुमान भक्तों को सुनाइए।",
+   "cut": 60
+  },
+  {
+   "src": "-",
+   "text": "हनुमान जी की तस्वीर कहाँ लगी है? नंबर लिखिए, और YugYogii को फ़ॉलो और सब्सक्राइब कीजिए।",
+   "cut": 60
+  }
+ ]
+}
