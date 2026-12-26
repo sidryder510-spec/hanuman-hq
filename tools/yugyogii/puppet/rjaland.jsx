@@ -116,21 +116,22 @@ const BEATS = (L, DUR) => {
     B(0, [['लक्ष्मी जी का भाई?', -0.5], ['असुरों का राजा!', 0.3]], ['Lakshmi had a brother who was ', {k: 'king of the asuras'}, '.']),
     B(1, P(1, 'लड़ने गए, वहीं रहने लगे'), ['Vishnu went to fight him, and then ', {k: 'began living in his house'}, '.']),
     B(2, P(2, 'शिव पुराण: जालंधर', 'आँख का तेज समुद्र में', 3.4), ["The Shiva Purana calls him Jalandhar. ", {k: "Mahadev's angry fire fell into the sea"}, '.']),
-    B(3, P(3, 'दोनों समुद्र से निकले', 'तो हुए भाई-बहन', 2.4), ['Lakshmi too came from the sea. So they were ', {k: 'brother and sister'}, '.']),
-    B(4, P(4, 'पिता के रत्न ले लिए'), ["Grown up, he learned the gods had churned the sea and ", {k: "taken his father's jewels"}, '.']),
-    B(5, P(5, 'देवता हार गए'), ['Jalandhar beat the gods. ', {k: 'They ran to Vishnu'}, '.']),
-    B(6, P(6, 'वो मेरा भाई है'), ['As Vishnu left, Lakshmi said: ', {k: 'he is my brother. Will you kill him'}, '?']),
-    B(7, P(7, 'लड़ूँगा, पर मारूँगा नहीं'), ["Vishnu said: I'll fight him, but ", {k: "I won't kill him"}, '.']),
-    B(8, P(8, 'माँगो, क्या चाहिए?'), ['At last Vishnu stopped: how well you fight! ', {k: 'Ask, what do you want'}, '?']),
-    B(9, P(9, 'जीजाजी, मेरे घर चलिए'), ['Jalandhar: brother-in-law, ', {k: 'bring my sister and live at my home'}, '.']),
-    B(10, P(10, 'विष्णु जी मान गए'), ['Vishnu agreed, and went to his city ', {k: 'with Lakshmi'}, '.']),
-    B(11, P(11, 'फिर लालच आया', 'पार्वती मुझे दे दो', 2.4), ['Then came greed. He sent word to Mahadev: ', {k: 'give me Parvati'}, '.']),
-    B(12, P(12, 'महादेव के चक्र से मरा'), ["Born of Mahadev's fire, he was killed by ", {k: "Mahadev's own chakra"}, '.']),
-    B(13, P(13, 'रिश्ते से भगवान आए', 'लालच से सब गया', 2.2), ['A bond brought God home, greed lost it all. ', {k: 'Tell your brothers and sisters'}, '.']),
-    {t: L[14], e: DUR + 1, pills: [['कमेंट कीजिए', L[14] + 0.2], ['फ़ॉलो कीजिए', L[14] + 3]], cap: ["Was it right for Vishnu to live in an asura's house? ", {k: 'Comment 1, 2 or 3'}, ', follow and subscribe.']},
+    B(3, P(3, 'तेज से बना बच्चा'), ['There it became a child, who cried so loud that ', {k: 'three worlds shook'}, '.']),
+    B(4, P(4, 'दोनों समुद्र से निकले', 'तो हुए भाई-बहन', 2.4), ['Lakshmi too came from the sea. So they were ', {k: 'brother and sister'}, '.']),
+    B(5, P(5, 'पिता के रत्न ले लिए'), ["Grown up, he learned the gods had churned the sea and ", {k: "taken his father's jewels"}, '.']),
+    B(6, P(6, 'देवता हार गए'), ['Jalandhar beat the gods. ', {k: 'They ran to Vishnu'}, '.']),
+    B(7, P(7, 'वो मेरा भाई है'), ['As Vishnu left, Lakshmi said: ', {k: 'he is my brother. Will you kill him'}, '?']),
+    B(8, P(8, 'लड़ूँगा, पर मारूँगा नहीं'), ["Vishnu said: I'll fight him, but ", {k: "I won't kill him"}, '.']),
+    B(9, P(9, 'माँगो, क्या चाहिए?'), ['At last Vishnu stopped: how well you fight! ', {k: 'Ask, what do you want'}, '?']),
+    B(10, P(10, 'जीजाजी, मेरे घर चलिए'), ['Jalandhar: brother-in-law, ', {k: 'bring my sister and live at my home'}, '.']),
+    B(11, P(11, 'विष्णु जी मान गए'), ['Vishnu agreed, and went to his city ', {k: 'with Lakshmi'}, '.']),
+    B(12, P(12, 'फिर लालच आया', 'पार्वती मुझे दे दो', 2.4), ['Then came greed. He sent word to Mahadev: ', {k: 'give me Parvati'}, '.']),
+    B(13, P(13, 'महादेव के चक्र से मारा गया'), ["Born of Mahadev's fire, he was killed by ", {k: "Mahadev's own chakra"}, '.']),
+    B(14, P(14, 'रिश्ते से भगवान आए', 'लालच से सब गया', 2.2), ['A bond brought God home, greed lost it all. ', {k: 'Tell your brothers and sisters'}, '.']),
+    {t: L[15], e: DUR + 1, pills: [['कमेंट कीजिए', L[15] + 0.2], ['फ़ॉलो कीजिए', L[15] + 3]], cap: ["Was it right for Vishnu to live in an asura's house? ", {k: 'Comment 1, 2 or 3'}, ', follow and subscribe.']},
   ];
 };
-const SKY = (L) => [[0, ...SEA], [L[1], ...DUSK], [L[2], ...FIRE], [L[3], ...GOLD], [L[4], ...SEA], [L[5], ...FIRE], [L[6], ...DAWN], [L[8], ...GOLD], [L[9], ...DAY], [L[10], ...SUN], [L[11], ...STORM], [L[12], ...FIRE], [L[13], ...DAWN], [L[14], ...CTA]];
+const SKY = (L) => [[0, ...SEA], [L[1], ...DUSK], [L[2], ...FIRE], [L[3], ...STORM], [L[4], ...GOLD], [L[5], ...SEA], [L[6], ...FIRE], [L[7], ...DAWN], [L[9], ...GOLD], [L[10], ...DAY], [L[11], ...SUN], [L[12], ...STORM], [L[13], ...FIRE], [L[14], ...DAWN], [L[15], ...CTA]];
 const JS = '#5aa08e';
 const Jal = ({laugh, ...p}) => <g><path d="M-54 -640 Q -120 -668 -112 -744 Q -80 -704 -40 -690 M54 -640 Q 120 -668 112 -744 Q 80 -704 40 -690" fill="#f4d35e" stroke="#b8860b" strokeWidth="5" /><Royal skin={JS} robe="#7a1d3a" dhoti="#1e3a5a" trim="#f4d35e" crown="king" beard="dark" {...p} />{[-452, -424].map((y) => <path key={y} d={`M-40 ${y} q 12 14 24 0 q 12 14 24 0 q 12 14 24 0`} stroke="#f4d35e" strokeWidth="4" fill="none" opacity="0.7" />)}{laugh && <Laugh />}</g>;
 const JBaby = ({s = 1, cry = 0, t = 0}) => <g transform={`scale(${s})`}><ellipse cx="0" cy="-70" rx="86" ry="78" fill="#7a1d3a" /><Limb x={-60} y={-100} len={100} w={34} rot={cry ? 140 + 12 * Math.sin(t * 9) : 60} color={JS} /><Limb x={60} y={-100} len={100} w={34} rot={cry ? -140 - 12 * Math.sin(t * 9) : -100} color={JS} /><g transform="translate(0 -200)"><circle r="92" fill={JS} /><path d="M-60 -70 Q 0 -140 60 -70 Q 0 -94 -60 -70Z" fill="#1c1218" />{cry ? <g><path d="M-52 -14 l 34 12 M52 -14 l -34 12" stroke="#1c1218" strokeWidth="9" strokeLinecap="round" /><ellipse cy="42" rx="32" ry={24 + 6 * Math.sin(t * 12)} fill="#7a1d12" /><Tears x={-40} y={10} t={t} /><Tears x={40} y={10} t={t + 0.3} /></g> : <g><circle cx="-32" cy="-6" r="13" fill="#1c1218" /><circle cx="32" cy="-6" r="13" fill="#1c1218" /><path d="M-24 36 q 24 22 48 0" stroke="#7a1d12" strokeWidth="8" fill="none" strokeLinecap="round" /></g>}</g></g>;
@@ -142,6 +143,7 @@ const scenes = [
   ({t, k}) => <g><Sea t={t} y={1230} /><Glow x={300} r={420} /><At x={290} s={1.25}><Lakshmi t={t} coins={0} arm={0.4} /></At><At x={800} s={1.4} flip><Jal arm={0.3} /></At></g>,
   ({t, k}) => <g><Fort x={560} s={2.2} t={t} /><g opacity={1 - k(2, 2.5)}><At x={230} s={1.15}><Vishnu t={t} arm={0.9} /></At><At x={860} s={1.15} flip><Jal arm={0.9} /></At></g><g opacity={k(2.1, 2.7)}><At x={250} s={1.05}><Vishnu t={t} chakra={0} /></At><At x={480} s={1.0}><Lakshmi t={t} coins={0} /></At><At x={850} s={1.15} flip><Jal folded={1} /></At></g></g>,
   ({t, k}) => <g><g transform={`translate(330 ${FLOOR + 260}) scale(1.75)`}><Shiva t={t} arm={0.2} /></g><g opacity={k(2.8, 3.2)}><circle cx="389" cy="614" r="26" fill="#fff6d0" /><Beam x1={392} y1={616} x2={860} y2={1330} /></g><Sea t={t} y={1330} /><g opacity={k(3.4, 4)}><circle cx="860" cy="1330" r="170" fill="url(#aura)" /></g></g>,
+  ({t, k}) => <g><Shake t={t} a={9 * k(1.6, 2)}><Glow x={540} y={1060} r={480} /><g transform="translate(540 1330)"><JBaby s={2.1} cry={1} t={t} /></g></Shake><Sea t={t} y={1290} /></g>,
   ({t, k}) => <g><Glow r={560} /><g transform="translate(300 1300) scale(1.9)"><Lotus /></g><At x={300} y={1300} s={1.05}><Lakshmi t={t} /></At><g opacity={k(1.6, 2.2)}><At x={790} y={1330} s={1.2} flip><Jal arm={0.6} /></At></g><Sea t={t} y={1290} /></g>,
   ({t, k}) => <g><Sea t={t} y={1240} /><At x={280} s={1.2}><Jal folded={0} /></At>{[[620, 640, '#e8582a'], [800, 560, '#4fa86a'], [930, 720, '#4a7ad8'], [700, 850, '#e8c24a'], [880, 960, '#d86ab0']].map(([x, y, c], i) => <g key={x} opacity={k(1.4 + i * 0.35, 1.8 + i * 0.35)}><Gem x={x} y={y} c={c} s={1.35} t={t} /></g>)}</g>,
   ({t, k}) => <g><At x={250} s={1.35}><Jal arm={1} laugh /></At>{[600, 780, 950].map((x, i) => <At key={x} x={x + 130 * k(0.6, 4)} y={FLOOR - 12 * Math.abs(Math.sin(t * 8 + i))} s={0.9 - i * 0.06}>{i === 0 ? <Indra arm={0.6} /> : <King c={['', '#2f8a5a', '#8a5a2a'][i]} arm={0.6} />}</At>)}</g>,

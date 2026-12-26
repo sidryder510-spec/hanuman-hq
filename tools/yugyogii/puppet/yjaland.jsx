@@ -132,7 +132,7 @@ const BEATS = (L, DUR) => {
     B(17, P(17, 'मदद करने वाले ही मेहमान!'), ['The gods were worried. The one they called for help was ', {k: "their enemy's guest"}, '.']),
     B(18, P(18, 'न कोई बीमार, न ग़रीब'), ['He did rule well: no one in his kingdom was ', {k: 'sick or poor'}, '.']),
     B(19, P(19, 'फिर लालच आया', 'पार्वती मुझे दे दो', 2.4), ['Then came greed. He sent word to Mahadev: ', {k: 'give me Parvati'}, '.']),
-    B(20, P(20, 'महादेव के चक्र से मरा'), ["Born of Mahadev's fire, he was killed by ", {k: "Mahadev's own chakra"}, '.']),
+    B(20, P(20, 'महादेव के चक्र से मारा गया'), ["Born of Mahadev's fire, he was killed by ", {k: "Mahadev's own chakra"}, '.']),
     B(21, P(21, 'तेज लौट गया महादेव में'), ['And his fire went back where it came from: ', {k: 'into Mahadev'}, '.']),
     B(22, P(22, 'रिश्ते से भगवान आए', 'लालच से सब गया', 2.2), ['A bond brought God home, greed lost it all. ', {k: 'Tell your brothers and sisters'}, '.']),
     {t: L[23], e: DUR + 1, pills: [['कमेंट कीजिए', L[23] + 0.2], ['सब्सक्राइब कीजिए', L[23] + 3]], cap: ["Was it right for Vishnu to live in an asura's house? ", {k: 'Comment 1, 2 or 3'}, ', follow and subscribe.']},

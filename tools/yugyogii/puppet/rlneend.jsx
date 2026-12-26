@@ -115,7 +115,7 @@ const scenes = [
   ({t, k}) => <g>{[180, 900].map((x) => <g key={x} transform={`translate(${x} ${FLOOR}) scale(1.6)`}><House w={230} h={260} palace t={t} /></g>)}<Glow y={1000} r={560} /><g transform={`translate(540 ${FLOOR - 10}) scale(1.3)`}><Throne /></g><Parasol x={540} y={520} s={0.9} /><At x={540} s={1.1}><Ram /></At></g>,
   ({t, k}) => <g><At x={250} s={1.1}><Lak bow={0} folded={1} /></At><At x={760} s={1.4} flip><Nidra t={t} arm={0.8} /></At><Bub x={400} y={470} text="अब मेरी बारी" s={1.1} tail={1} o={k(2.6, 3)} /></g>,
   ({t, k}) => <g><Medal id="l20" x={285} y={900} r={228}><g transform="translate(-20 860) scale(1.6)"><Lak bow={0} shut={k(0.4, 1.4)} /></g></Medal><Medal id="u20" x={795} y={900} r={228}><g transform="translate(-20 860) scale(1.6)"><Urm shut={1 - k(2.2, 3)} /></g></Medal><Zzz x={360} y={690} t={t} o={k(1.2, 1.8)} /><g opacity={k(2.4, 3)}><g transform="translate(795 900)"><Halo r={246} t={t} /></g></g></g>,
-  ({t, k}) => <g><Hall /><g transform={`translate(560 ${FLOOR - 10}) scale(1.1)`}><Throne /></g><At x={560} s={0.95}><Ram /></At><At x={880} s={1.1} flip><Urm folded={1} /></At><Lie x={640} y={1375} s={0.8}><Lak bow={0} shut={1} /></Lie><Zzz x={190} y={1200} t={t} /></g>,
+  ({t, k}) => <g><Hall /><g transform={`translate(650 ${FLOOR - 10}) scale(1.05)`}><Throne /></g><At x={650} s={0.92}><Ram /></At><At x={930} s={1.1} flip><Urm folded={1} /></At><Lie x={500} y={1385} s={0.62}><Lak bow={0} shut={1} /></Lie><Zzz x={150} y={1240} t={t} /></g>,
   ({t, k}) => <g><Glow r={600} /><At x={300} s={1.25}><Lak arm={0.4} /></At><At x={780} s={1.25} flip><Urm folded={1} /></At></g>,
   ({t, k}) => <g><At x={250} s={0.62}><Lak bow={0} /></At><At x={830} s={0.62} flip><Urm /></At></g>,
 ];

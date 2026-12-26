@@ -117,7 +117,7 @@ const Parasol = ({x, y, s = 1}) => <g transform={`translate(${x} ${y}) scale(${s
 const scenes = [
   ({t, k}) => <g><g transform="translate(860 560)"><Moon r={90} /></g><Woods o={0.75} /><Zoom k={k(0, 4)}><At x={520} s={1.35}><Lak arm={1} /></At></Zoom></g>,
   ({t, k}) => <g><Hall c="#6a3a6a" /><SleepU t={t} s={1.05} x={150} /><Zzz x={330} y={1130} t={t} o={k(0.3, 0.8)} /><g opacity={k(2.2, 2.7)}><Tag x={560} y={800} text="उर्मिला" s={1.5} /></g></g>,
-  ({t, k}) => <g><g transform="translate(200 580)"><Moon r={70} /></g><Woods /><Leaves w={960} /><Lie x={900} y={1160} s={0.92}><Ram /><Shut skin="#4f93b8" /></Lie><Lie x={940} y={1348} s={0.92}><Sita /><Shut skin={LSKIN} /></Lie><Zzz x={330} y={980} t={t} /></g>,
+  ({t, k}) => <g><g transform="translate(200 580)"><Moon r={70} /></g><Woods /><g transform="translate(0 -205)"><Leaves w={960} /></g><Leaves w={960} /><Lie x={900} y={1150} s={0.92}><Ram /><Shut skin="#4f93b8" /></Lie><Lie x={940} y={1348} s={0.92}><Sita /><Shut skin={LSKIN} /></Lie><Zzz x={330} y={980} t={t} /></g>,
   ({t, k}) => <g><Woods o={0.6} /><At x={290} s={1.2}><Lak arm={0.6} /></At><g opacity={k(2.6, 3.4)} transform={`translate(0 ${-60 * (1 - k(2.6, 3.6))})`}><At x={790} s={1.25} flip><Nidra t={t} /></At></g></g>,
   ({t, k}) => <g><Zoom k={k(0, 5)} to={1.06}><At x={660} s={1.2} flip><Nidra t={t} arm={0.7} /></At></Zoom><Bub x={390} y={460} text="सो जाओ, लक्ष्मण" s={1.05} tail={1} o={k(0.6, 1)} /></g>,
   ({t, k}) => <g><At x={810} s={1.05} flip><Nidra t={t} /></At><At x={330} s={1.3}><Lak folded={1} /></At><Num x={560} y={620} n="14" s={1.5} o={k(1.4, 1.9)} /></g>,
@@ -136,7 +136,7 @@ const scenes = [
   ({t, k}) => <g><Hall /><At x={880} s={0.8} flip><Rishi /></At><At x={180} s={0.8}><Yudhi /></At><Zoom k={k(0.6, 1.4)} to={1.08}><At x={520} s={1.15}><Lak bow={0} laugh /></At></Zoom><Bub x={780} y={520} text="हा हा हा!" spiky s={0.9} o={k(1, 1.3)} /></g>,
   ({t, k}) => <g><At x={250} s={1.1}><Lak bow={0} folded={1} /></At><At x={760} s={1.4} flip><Nidra t={t} arm={0.8} /></At><Bub x={400} y={470} text="अब मेरी बारी" s={1.1} tail={1} o={k(2.6, 3)} /></g>,
   ({t, k}) => <g><Medal id="l20" x={285} y={900} r={228}><g transform="translate(-20 860) scale(1.6)"><Lak bow={0} shut={k(0.4, 1.4)} /></g></Medal><Medal id="u20" x={795} y={900} r={228}><g transform="translate(-20 860) scale(1.6)"><Urm shut={1 - k(2.2, 3)} /></g></Medal><Zzz x={360} y={690} t={t} o={k(1.2, 1.8)} /><g opacity={k(2.4, 3)}><g transform="translate(795 900)"><Halo r={246} t={t} /></g></g></g>,
-  ({t, k}) => <g><Hall /><g transform={`translate(560 ${FLOOR - 10}) scale(1.1)`}><Throne /></g><At x={560} s={0.95}><Ram /></At><At x={880} s={1.1} flip><Urm folded={1} /></At><Lie x={640} y={1375} s={0.8}><Lak bow={0} shut={1} /></Lie><Zzz x={190} y={1200} t={t} /></g>,
+  ({t, k}) => <g><Hall /><g transform={`translate(650 ${FLOOR - 10}) scale(1.05)`}><Throne /></g><At x={650} s={0.92}><Ram /></At><At x={930} s={1.1} flip><Urm folded={1} /></At><Lie x={500} y={1385} s={0.62}><Lak bow={0} shut={1} /></Lie><Zzz x={150} y={1240} t={t} /></g>,
   ({t, k}) => <g><Glow r={600} /><At x={300} s={1.25}><Lak arm={0.4} /></At><At x={780} s={1.25} flip><Urm folded={1} /></At></g>,
   ({t, k}) => <g><At x={250} s={0.62}><Lak bow={0} /></At><At x={830} s={0.62} flip><Urm /></At></g>,
 ];

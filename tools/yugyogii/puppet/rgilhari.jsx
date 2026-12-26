@@ -62,18 +62,19 @@ const BEATS = (L, DUR) => {
     B(3, P(3, 'भीगती, लोटती, झाड़ती'), ['She wet herself, rolled in sand, and ', {k: 'shook it off between the rocks'}, '.']),
     B(4, P(4, 'तू यहाँ क्या कर रही है?'), ['One vanara saw her and laughed: ', {k: 'what are you doing here'}, '?']),
     B(5, P(5, 'पुल बना रही हूँ'), ['The squirrel said: ', {k: "I'm building the bridge"}, '.']),
-    B(6, P(6, 'जितना उठता है, उतना'), ["She stayed. I can't lift a mountain. ", {k: 'I bring what I can'}, '.']),
-    B(7, P(7, 'दूर उछाल दिया'), ['One vanara lost his temper, picked her up and ', {k: 'flung her away'}, '.']),
-    B(8, P(8, 'श्रीराम की हथेली पर'), ['And she landed straight in ', {k: "Rama's palm"}, '.']),
-    B(9, P(9, 'दरारें किसने भरीं?'), ['He told the vanaras: look closely. ', {k: 'Who filled the gaps'}, ' between these rocks?']),
-    B(10, P(10, 'हर दरार में रेत'), ['They bent down. ', {k: 'There was sand in every gap'}, '.']),
-    B(11, P(11, 'तीन उँगलियाँ फेरीं'), ['With great love, Rama ', {k: 'ran three fingers down her back'}, '.']),
-    B(12, P(12, 'वहाँ धारियाँ बन गईं'), ['And where his fingers went, ', {k: 'stripes appeared'}, '.']),
-    B(13, P(13, 'रेत भी उतनी ही काम आई', 'बच्चों को सुनाइए', 2.6), ['The sand mattered ', {k: 'as much as the mountains'}, '. Tell the children.']),
-    {t: L[14], e: DUR + 1, pills: [['कमेंट कीजिए', L[14] + 0.2], ['फ़ॉलो कीजिए', L[14] + 3]], cap: ['Where did you hear this story? ', {k: 'Comment 1, 2 or 3'}, ', follow and subscribe.']},
+    B(6, P(6, 'सब हँसने लगे'), ['Now they all laughed. Move, ', {k: "you'll come under a rock"}, '.']),
+    B(7, P(7, 'जितना उठता है, उतना'), ["She stayed. I can't lift a mountain. ", {k: 'I bring what I can'}, '.']),
+    B(8, P(8, 'दूर उछाल दिया'), ['One vanara lost his temper, picked her up and ', {k: 'flung her away'}, '.']),
+    B(9, P(9, 'श्रीराम की हथेली पर'), ['And she landed straight in ', {k: "Rama's palm"}, '.']),
+    B(10, P(10, 'दरारें किसने भरीं?'), ['He told the vanaras: look closely. ', {k: 'Who filled the gaps'}, ' between these rocks?']),
+    B(11, P(11, 'हर दरार में रेत'), ['They bent down. ', {k: 'There was sand in every gap'}, '.']),
+    B(12, P(12, 'तीन उँगलियाँ फेरीं'), ['With great love, Rama ', {k: 'ran three fingers down her back'}, '.']),
+    B(13, P(13, 'वहाँ धारियाँ बन गईं'), ['And where his fingers went, ', {k: 'stripes appeared'}, '.']),
+    B(14, P(14, 'रेत भी उतनी ही काम आई', 'बच्चों को सुनाइए', 2.6), ['The sand mattered ', {k: 'as much as the mountains'}, '. Tell the children.']),
+    {t: L[15], e: DUR + 1, pills: [['कमेंट कीजिए', L[15] + 0.2], ['फ़ॉलो कीजिए', L[15] + 3]], cap: ['Where did you hear this story? ', {k: 'Comment 1, 2 or 3'}, ', follow and subscribe.']},
   ];
 };
-const SKY = (L) => [[0, ...SUN], [L[1], ...DAY], [L[6], ...DUSK], [L[7], ...STORM], [L[8], ...SUN], [L[9], ...DAY], [L[11], ...SUN], [L[13], ...GOLD], [L[14], ...CTA]];
+const SKY = (L) => [[0, ...SUN], [L[1], ...DAY], [L[6], ...DUSK], [L[8], ...STORM], [L[9], ...SUN], [L[10], ...DAY], [L[12], ...SUN], [L[14], ...GOLD], [L[15], ...CTA]];
 const RS = '#4f93b8', RSD = '#35708f', FUR = '#a8703c';
 // squirrel facing right, feet at (0,0), about 330 tall with the tail; stripes 0..1, sand 0..1, wet 0..1
 const Gil = ({t = 0, s = 1, stripes = 0, sand = 0, wet = 0, run = 0, no = 0, sad = 0}) => (
@@ -124,6 +125,7 @@ const scenes = [
   ({t, k}) => { const a = k(1.2, 1.5), b = k(2.8, 3.1); return <g><g opacity={1 - a}><Sea t={t} y={1240} /><G x={540} y={1330} s={1.7} t={t} wet={1} /></g><g opacity={a * (1 - b)}><Sandy y={1280} /><G x={540} y={1370} s={1.7} t={t} rot={18 * Math.sin(t * 7)} sand={1} /></g><g opacity={b}><Rocks y={1180} h={260} sand={0.5} /><Shake t={t} a={10}><G x={520} y={1190} s={1.6} t={t} sand={0.7} /></Shake><SandFall x={450} y={1170} t={t} h={150} /></g></g>; },
   ({t, k}) => <g><Rocks y={1300} h={140} /><At x={330} y={1310} s={1.2}><Vanar t={t} laugh arm={0.7} /></At><G x={800} y={1310} s={0.8} t={t} flip sand={0.7} /><Bub x={690} y={480} text="तू यहाँ क्या कर रही है?" s={0.85} o={k(1.8, 2.2)} /></g>,
   ({t, k}) => <g><Rocks y={1300} h={140} /><G x={470} y={1310} s={2.1} t={t} sand={0.8} /><Bub x={520} y={500} text="पुल बना रही हूँ" s={1.15} o={k(0.5, 0.9)} /></g>,
+  ({t, k}) => <g><Rocks y={1300} h={140} /><At x={190} y={1310} s={1.0}><Vanar t={t} laugh /></At><At x={900} y={1310} s={1.05} flip><Vanar t={t} c="#8a5a3a" laugh arm={0.7} /></At><G x={540} y={1310} s={0.7} t={t} sand={0.7} sad={1} /><Bub x={320} y={500} text="हा हा!" spiky s={0.8} o={k(0.2, 0.5)} /><Bub x={750} y={470} text="हट जा!" spiky s={0.85} o={k(2.2, 2.5)} /></g>,
   ({t, k}) => <g><g transform="translate(790 1300) scale(1.5)"><Hill /></g><Rocks y={1300} h={140} /><G x={400} y={1310} s={1.7} t={t} sand={1} /><SandFall x={550} y={1150} t={t} h={140} o={k(2.6, 3)} /></g>,
   ({t, k}) => { const f = k(1.8, 3.6); return <g><Rocks y={1300} h={140} /><At x={280} y={1310} s={1.25}><Vanar t={t} arm={1} /></At><G x={620 + 330 * f} y={800 - 300 * Math.sin(2.6 * f)} s={0.85 - 0.35 * f} t={t} rot={520 * f} sand={0.8} /></g>; },
   ({t, k}) => <g><Glow r={620} /><Palm x={580} y={1190} s={1.25} /><G x={590} y={1215 - 520 * (1 - k(0.2, 1.2))} s={1.35} t={t} sand={0.8} rot={200 * (1 - k(0.2, 1.2))} /></g>,
