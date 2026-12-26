@@ -49,6 +49,6 @@
 [DEBUG] stable-diffusion.cpp:3885 - sample 36x64x9
 [DEBUG] ggml_extend.hpp:1859 - Wan2.2-TI2V-5B compute buffer size: 488.61 MB(RAM)
                total        used        free      shared  buff/cache   available
-Mem:           15700        5867        7256          46        2951        9833
+Mem:           15700        5861        7199          46        3014        9839
 Swap:           3071           0        3071
-4 min
+8 min
