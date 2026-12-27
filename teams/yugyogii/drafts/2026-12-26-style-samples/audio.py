@@ -28,7 +28,7 @@ if sys.argv[1] == 'a':
 else:
     for a, b, at in [(0, 3.6, 0), (9.80, 14.45, 3.73), (14.65, 17.85, 8.56), (18.02, 23.9, 11.88)]:
         x = V[int(a * SR):int(b * SR)].copy(); f = int(.02 * SR); x[:f] *= np.linspace(0, 1, f); x[-f:] *= np.linspace(1, 0, f); put(x, at)
-    hits = dict(boom=[0.32, 3.7, 11.95], whoosh=[1.65, 6.55, 14.4], twang=[6.6], thud=[7.05], beat=[8.7, 9.75, 10.8]); fires = [(0, 6, .15), (6, 6, .09), (15.5, 2.4, .1)]
+    hits = dict(boom=[0.32, 3.7, 7.18, 11.95], whoosh=[1.8, 6.72, 14.4], twang=[6.6], thud=[7.14], beat=[8.7, 9.75, 10.8]); fires = [(0, 6, .15), (6, 6, .09), (15.5, 2.4, .1)]
 g = dict(boom=.42, whoosh=.13, twang=.10, thud=.40, beat=.5)
 for k, v in hits.items():
     for at in v: put(globals()[k](), at, g[k])

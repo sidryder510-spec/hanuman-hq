@@ -10,6 +10,7 @@ def paint(im, lines, w, col):
     return (im * (1 - a) + c * a).astype(np.uint8)
 def curve(x0, y0, x1, y1, sag, n=20): t = np.linspace(0, 1, n); return np.stack([x0 + (x1 - x0) * t, y0 + (y1 - y0) * t - sag * 4 * t * (1 - t)], 1)
 R = {'arrow': (727, 838, 78, 25, None), 'arrow_open': (727, 838, 78, 25, None), 'ravana_ref_up': (775, 1052, 98, 33, (775, 1062, 46, 104)), 'ten_b': (747, 1232, 62, 20, (747, 1250, 32, 66)), 'ten_a': (749, 1234, 60, 20, (749, 1250, 32, 68)), 'wide': (733, 711, 26, 9, (733, 716, 13, 32))}
+if __name__ != "__main__": R = {}
 for n, (x, y, hw, sp, bad) in R.items():
     im = L(n)
     if bad: m = np.zeros(im.shape[:2], np.uint8); cv2.ellipse(m, bad[:2], bad[2:], 0, 0, 360, 255, -1); im = cv2.inpaint(im, m, 7, cv2.INPAINT_TELEA)

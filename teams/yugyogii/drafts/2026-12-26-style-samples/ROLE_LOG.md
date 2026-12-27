@@ -25,3 +25,16 @@ A: opening and faces work, Ram's forearms look detached at 12-13 s. B: strongest
 **Work per 2-minute video (estimates from this run).** A: about 55 drawn shots, reusable puppets, about 12 min of rendering. B: about 40 to 55 pictures at 40-45 min each on free runners, up to about 18 at once,
 so 2 to 3 hours plus redraws (about a third needed one) and about 30 min of rendering. One B video a day is realistic, two is tight.
 **Clips:** `style-samples/` in the YugYogii channel's shared files. **Waits on Sid:** which style goes into the comparison test planned from about 16 Jan, after the 12 Jan read.
+
+# Round 2: the winners' style fixed (27 Dec 2026)
+Ask: Sid 27 Dec 01:30 IST "Winners' style" = the look to prepare for the January test. Not a yes to post. Nothing uploaded, queued or published.
+**Scores (a new reviewer each time, frames only, lowest item counts):** first 5, after repairs 6, then 7, **last 7** (pull 8, clear 8.5, mood 8.5, faces 7, acting 7, faults 7.5, pace 8.5).
+One fault from the last check (his beard changed when he laughed) was fixed after it and has not been scored again. Under 9, so it may not be posted.
+**Fact-check:** two fails on the way (Lakshman at the head instead of the feet, upright marks on side heads), both fixed; the last check passes. It ran before the mouth and beard fixes, which change faces only.
+**Changed:** ten heads in every wide shot, arrow stays in the chest, hook line for 1.7 s, faces that act (wake, speak, roar, clench, laugh), Lakshman at the feet, dhoti, upright crown, Shri Ram serious.
+**How the acting works:** 2 or 3 drawn faces of the same still, morphed over the face area only (`act.py`), so nothing else drifts. The patch must reach below the open jaw, or old teeth show under the new mouth.
+**Video model tried and dropped:** FastWan 2.2 TI2V 5B (Apache-2.0) on free runners moves well with the light decoder (30 to 50 min a clip) but the arrow, forehead mark and skin drift. The "Turbo" 5B model is non-commercial, so not used.
+**What stops a 9:** bodies and side heads hold still while faces swap; Shri Ram's release jumps; stripes and necklace differ between shots.
+**Work per 2-minute video (estimate, higher than round 1):** each scene now needs 1 to 3 pictures at about 40 min each, about 10 at once, plus redraws. Plan on one video every two days, not one a day.
+**Not checked:** nobody has listened to the sound (-15.5 LUFS, peak -1.3 dBFS). `fix.py` lacks four small helpers used for two finished pictures (`rav`, `hit`), so run it with names, not whole.
+**Clip:** `C-winners-style-fixed.mp4` in the channel's shared files. **Waits on Sid:** another round for a 9, or not. A test only from about 16 Jan, if Sid agrees after the 12 Jan read.

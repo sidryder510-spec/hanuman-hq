@@ -76,6 +76,8 @@ Details in `STATE.md` and the team files.
 **Mira Noir (Vishnu)** — stopped on 26 Dec. Pages stay up, nothing new is made, Kaggle and LivePortrait tests dropped.
 
 ## Last sessions
+- **27 Dec ~08:20 IST (Claude Duet, YugYogii style samples thread):** Sid "Winners' style" (a pick of look, not a yes to post). The 18 s sample is fixed and scores 7 (was 5); fact-check passes. Still under the 9/10 gate, so nothing was uploaded, queued or changed.
+  Method, scores and what stops a 9: round 2 in `teams/yugyogii/drafts/2026-12-26-style-samples/ROLE_LOG.md`. **Waits on Sid:** another round for a 9, or not.
 - **26 Dec ~23:57 IST (Claude Duet, YugYogii style samples thread):** Sid "Make one sample and also make one more sample with the winners style". Two 18 s openings of `yt-ravan-seekh` made to compare: puppets with big faces (scored 6), winners' style scenes (scored 5), current opening scored 2.
   Samples only: nothing uploaded, queued or changed. Code, scores and cost per video: `teams/yugyogii/drafts/2026-12-26-style-samples/`; art and its workflow are on branch `style-samples-2026-12-26`, not main. **Waits on Sid:** which style goes into the test from about 16 Jan.
 - **26 Dec ~18:30 IST (Claude Duet, YugYogii fact-checker thread):** Sid "Yes, do all three" and "Yes, add it". New role 10 Fact-Checker (AGENTS.md); the 9/10 gate now starts

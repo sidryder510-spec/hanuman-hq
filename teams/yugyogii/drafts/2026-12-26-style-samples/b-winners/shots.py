@@ -68,7 +68,7 @@ def b7(t):  # last breaths, close
     f = f * (1 - .16 * ez((u - .8) / .8)); f = f * (.16 + .84 * np.exp(-(np.abs(xx - 540) / 470) ** 6))[..., None]; f = glow(f, 1000, 1500, 900, (20, 90, 255), 55 + 25 * np.sin(t * 9)); return fin(f, t, .4, .2, seed=6)
 def bolt(f, t, ts):
     for a in ts:
-        if a <= t < a + .28: f = f * (1 + .5 * np.exp(-(t - a) * 16) * (.6 + .4 * np.cos((t - a) * 90))) + np.array([60, 25, 45]) * np.exp(-(t - a) * 12)
+        if a <= t < a + .28: f = f * (1 + .28 * np.exp(-(t - a) * 16) * (.6 + .4 * np.cos((t - a) * 90))) + np.array([60, 25, 45]) * np.exp(-(t - a) * 12)
     return f
 def b8(t):  # in his power: ten heads
     u = t - 11.86; f = cam(im('ten_b'), 1.75 - .74 * eo(u / 1.5), .5, .5, warp=warps(t, [('breath', .5, .78, .4, .16, .012, .5)])).astype(np.float32)
