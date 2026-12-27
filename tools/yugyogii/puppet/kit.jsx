@@ -438,7 +438,8 @@ export const makeRemake = ({TIMING, BEATS, SKY, scenes, options, optionsLine, bu
     const last = L.length - 1;
     const oL = optionsLine == null ? last : optionsLine;  // options can come in with the comment question and stay to the end
     const optA = ramp(t, L[oL] + 0.6, L[oL] + 1.0);
-    const camZ = 1 + 0.035 * Math.sin(t * 0.45) + (t > L[last] ? ramp(t, L[last], DUR, 0, 0.05) : 0);
+    // never below 1: a smaller picture shows black edges round the scene
+    const camZ = 1.0175 + 0.0175 * Math.sin(t * 0.45) + (t > L[last] ? ramp(t, L[last], DUR, 0, 0.05) : 0);
     return (
       <AbsoluteFill style={{background: '#000'}}>
         <AbsoluteFill style={{transform: `scale(${camZ})`, transformOrigin: '50% 58%'}}>

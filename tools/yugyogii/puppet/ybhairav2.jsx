@@ -466,7 +466,7 @@ const BEATS = (L, DUR) => {
     B(23, P(23, "कपाल गिरा!"), ["And the skull ", {k: "fell from his hand by itself"}, "."]),
     B(24, P(24, "बोझ उतरा"), ["Years of burden, ", {k: "gone in a moment"}, "."]),
     B(25, P(25, "कपाल मोचन तीर्थ"), ["Where it fell is ", {k: "Kapal Mochan tirtha"}, " today."]),
-    B(26, P(26, "काशी के कोतवाल", "", 0), ["Mahadev made Bhairav ", {k: "the guardian of Kashi"}, ", its kotwal."]),
+    B(26, P(26, "काशी के कोतवाल", "", 0), ["Mahadev made him ", {k: "the guardian of Kashi"}, "; people call him its kotwal."]),
     B(27, P(27, "भैरव दर्शन"), ["It is believed a Kashi visit is ", {k: "not complete without Bhairav’s darshan"}, "."]),
     B(28, P(28, "अहंकार झुकता है", "अपनों को भेजिए", 2.6), ["The head of pride bows one day. ", {k: "Send this to your people"}, "."]),
     {t: L[29], e: DUR + 1, pills: [["कमेंट कीजिए", L[29] + 0.2], ["सब्सक्राइब कीजिए", L[29] + 3.4]], cap: ["Have you had Bhairav’s darshan in Kashi? ", {k: "Comment 1 or 2"}, " and subscribe."]},
@@ -498,6 +498,7 @@ const Sin = ({x, t, o = 1, s = 0.56}) => (
     <Dark x={x} y={FLOOR - 40} t={t} o={0.9} />
   </g>
 );
+const Fallen = ({x}) => <g transform={`translate(${x} ${FLOOR - 30}) rotate(35)`}><Skull s={0.63} /></g>;
 const scenes = [
   // 0 fact on screen: the skull stuck to Bhairav's hand
   ({t, k}) => <g><At x={540} s={0.62}><Bhairav t={t} skull={1} arm={0.6} /></At><Tag y={540} text="खोपड़ी?" bg="#3a3448" o={k(0, 0.3)} /></g>,
@@ -557,9 +558,9 @@ const scenes = [
   // 23 the skull falls
   ({t, k}) => { const f = k(1.5, 2.3) ** 2, b = k(2.3, 2.6) * (1 - k(2.6, 2.9)); return <g><Ghat t={t} /><At x={500} s={0.6}><Bhairav t={t} arm={0.5} fierce={0.3} /></At><g transform={`translate(${626 + 50 * f} ${FLOOR - 255 + 225 * f - 40 * b}) rotate(${35 * f})`}><Skull s={0.63} /></g></g>; },
   // 24 the burden gone
-  ({t, k}) => <g><Aura cx={540} cy={1100} r={460} o={k(0, 1)} /><Ghat t={t} /><At x={540} s={0.52}><Bhairav t={t} folded={1} fierce={0} /></At></g>,
+  ({t, k}) => <g><Aura cx={540} cy={1100} r={460} o={k(0, 1)} /><Ghat t={t} /><At x={540} s={0.52}><Bhairav t={t} folded={1} fierce={0} /></At><Fallen x={760} /></g>,
   // 25 Kapal Mochan tirtha
-  ({t, k}) => <g><Ghat t={t} /><River t={t} /><At x={300} s={0.5}><Bhairav t={t} fierce={0.3} /></At><Tag x={720} y={760} text="कपाल मोचन" bg="#8e1c14" o={k(1.2, 1.7)} /></g>,
+  ({t, k}) => <g><Ghat t={t} /><River t={t} /><At x={300} s={0.5}><Bhairav t={t} fierce={0.3} /></At><Fallen x={720} /><Tag x={720} y={760} text="कपाल मोचन" bg="#8e1c14" o={k(1.2, 1.7)} /></g>,
   // 26 guardian of Kashi, its kotwal
   ({t, k}) => <g><Ghat t={t} lamps={1} /><At x={540} s={0.6}><Bhairav t={t} arm={0.4} fierce={0.5} /></At><Tag y={560} text="काशी के कोतवाल" bg="#3a3448" o={k(3.6, 4.1)} /></g>,
   // 27 no Kashi visit complete without his darshan
