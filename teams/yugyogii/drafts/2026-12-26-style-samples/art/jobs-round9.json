@@ -1,0 +1,132 @@
+[
+ {
+  "name": "rmh",
+  "steps": [
+   {
+    "out": "rmh",
+    "seed": 601,
+    "refs": [
+     "fx/rm0.jpg"
+    ],
+    "prompt": "The blue-skinned archer prince at the very moment he lets go: his right hand has just opened beside his cheek, fingers spread, the bow string is straight again, the golden arrow has already left and is not in the picture. His body leans a little into the shot, his hair and yellow cloth begin to lift in the wind. Change nothing else: same face, same crown, same bow, same light, same background."
+   }
+  ]
+ },
+ {
+  "name": "hitb_a",
+  "steps": [
+   {
+    "out": "hitb_a",
+    "seed": 611,
+    "refs": [
+     "fx/hit.jpg"
+    ],
+    "prompt": "The ten-headed king is thrown backwards by the arrow in his chest: his shoulders twist to one side, his chest is pushed back, both arms fly out wide with open fingers, his long hair and earrings swing, he screams. The golden arrow with white feathers stands in the middle of his chest with sparks. Same man, same face, same beard and moustache, same crown, same thin gold necklace with one round pendant, three short white ash stripes with one red dot on his forehead, nine smaller crowned heads beside his main head, rich 3D animated film look, same light and same background."
+   }
+  ]
+ },
+ {
+  "name": "hitb_b",
+  "steps": [
+   {
+    "out": "hitb_b",
+    "seed": 612,
+    "refs": [
+     "fx/hit.jpg"
+    ],
+    "prompt": "The ten-headed king staggers back, hit by the arrow in his chest: his whole body leans to the left, one shoulder up, one arm thrown out with open fingers, his hair swings, he screams in pain. The golden arrow with white feathers stands in the middle of his chest with sparks. Same man, same face, same beard and moustache, same crown, same thin gold necklace with one round pendant, three short white ash stripes with one red dot on his forehead, nine smaller crowned heads beside his main head, rich 3D animated film look, same light and same background."
+   }
+  ]
+ },
+ {
+  "name": "hitc_a",
+  "steps": [
+   {
+    "out": "hitc_a",
+    "seed": 621,
+    "refs": [
+     "fx/hit2.jpg"
+    ],
+    "prompt": "Closer view from the side: the ten-headed king grips the golden arrow in his chest with his big right hand, bent forward in pain, eyes squeezed shut, teeth clenched, sweat on his face. Gold bracelets on his wrist. Same man, same face, same beard and moustache, same crown, same thin gold necklace with one round pendant, three short white ash stripes with one red dot on his forehead, nine smaller crowned heads beside his main head, rich 3D animated film look, same light and same background."
+   }
+  ]
+ },
+ {
+  "name": "hitc_b",
+  "steps": [
+   {
+    "out": "hitc_b",
+    "seed": 622,
+    "refs": [
+     "fx/hit2.jpg"
+    ],
+    "prompt": "The ten-headed king holds the golden arrow that stands in his chest with both hands, his shoulders pulled up and forward, head bent down, eyes squeezed shut, teeth clenched in pain. Gold bracelets on his wrists. Same man, same face, same beard and moustache, same crown, same thin gold necklace with one round pendant, three short white ash stripes with one red dot on his forehead, nine smaller crowned heads beside his main head, rich 3D animated film look, same light and same background."
+   }
+  ]
+ },
+ {
+  "name": "pw2",
+  "steps": [
+   {
+    "out": "pw2",
+    "seed": 631,
+    "refs": [
+     "fx/pw1.jpg"
+    ],
+    "prompt": "The ten-headed king now raises all his arms high with swords and maces lifted to the sky, chest out, shouting with a wide open mouth. Everything of him stays in the picture. Same man, same face, same beard and moustache, same crown, same thin gold necklace with one round pendant, three short white ash stripes with one red dot on his forehead, nine smaller crowned heads beside his main head, rich 3D animated film look, same light and same background."
+   }
+  ]
+ },
+ {
+  "name": "gd3",
+  "steps": [
+   {
+    "out": "gd3",
+    "seed": 641,
+    "refs": [
+     "fx/gd1.jpg"
+    ],
+    "prompt": "The ten-headed king on his throne leans far back and laughs loudly with his chin up, his right hand lifted from the armrest with the palm open, his left hand on the armrest. All ten heads wear golden crowns, none is hidden behind another. Same man, same face, same beard and moustache, same crown, same thin gold necklace with one round pendant, three short white ash stripes with one red dot on his forehead, nine smaller crowned heads beside his main head, rich 3D animated film look, same light and same background."
+   }
+  ]
+ },
+ {
+  "name": "dkh_a",
+  "steps": [
+   {
+    "out": "dkh_a",
+    "seed": 651,
+    "refs": [
+     "fx/dk.jpg"
+    ],
+    "prompt": "The dying ten-headed king lies on the battlefield and slowly lifts his right hand in front of his chest towards the camera, fingers half open and weak, gold bracelet on his wrist. His eyes are half open and look at the camera. The golden arrow with white feathers stands upright out of his chest. Same man, same face, same beard and moustache, same crown, same thin gold necklace with one round pendant, three short white ash stripes with one red dot on his forehead, nine smaller crowned heads beside his main head, rich 3D animated film look, same light and same background."
+   }
+  ]
+ },
+ {
+  "name": "dkh_b",
+  "steps": [
+   {
+    "out": "dkh_b",
+    "seed": 652,
+    "refs": [
+     "fx/dk.jpg"
+    ],
+    "prompt": "The dying ten-headed king lies on the battlefield, his right hand raised beside his face with one finger pointing up as he teaches, gold bracelet on his wrist, his tired eyes half open, his mouth a little open. The golden arrow with white feathers stands upright out of his chest. Same man, same face, same beard and moustache, same crown, same thin gold necklace with one round pendant, three short white ash stripes with one red dot on his forehead, nine smaller crowned heads beside his main head, rich 3D animated film look, same light and same background."
+   }
+  ]
+ },
+ {
+  "name": "wdc",
+  "steps": [
+   {
+    "out": "wdc",
+    "seed": 661,
+    "refs": [
+     "fx/wide.jpg"
+    ],
+    "prompt": "The fallen king wears a thin gold necklace with one round pendant instead of the broad gold collar. Change nothing else: same faces, same crowns, same arrow, same white and gold dhoti, same light, same position, same background."
+   }
+  ]
+ }
+]
