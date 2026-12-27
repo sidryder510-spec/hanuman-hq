@@ -503,7 +503,7 @@ const Sin = ({x, t, o = 1, s = 0.56}) => (
 const Fallen = ({x}) => <g transform={`translate(${x} ${FLOOR - 30}) rotate(35)`}><Skull s={0.63} /></g>;
 const scenes = [
   // 0 fact on screen: the skull stuck to Bhairav's hand
-  ({t, k}) => <g><At x={540} s={0.62}><Bhairav t={t} skull={1} arm={0.6} /></At><Tag y={540} text="खोपड़ी?" bg="#3a3448" o={k(0, 0.3)} /></g>,
+  ({t, k}) => <g><At x={500} s={0.93}><Bhairav t={t} skull={1} arm={0.6} /></At><Tag y={540} text="खोपड़ी?" bg="#3a3448" o={k(0, 0.3)} /></g>,
   // 1 only in Kashi. why?
   ({t, k}) => <g><Ghat t={t} /><River t={t} /><g transform="translate(840 820)"><Q t={t} s={0.9} /></g></g>,
   // 2 source
@@ -532,7 +532,7 @@ const scenes = [
   // 11 the fifth head cut off
   ({t, k}) => <g><At x={320} s={0.58}><Brahma5 five={1 - k(2.3, 3.1)} /></At><At x={690} s={0.6} flip><Bhairav t={t} arm={k(1.6, 2.2)} /></At><path d="M560 1090 Q 470 960 270 1010" stroke="#fff6c8" strokeWidth="14" fill="none" strokeLinecap="round" opacity={k(2.1, 2.3) * (1 - k(2.5, 2.9))} /></g>,
   // 12 Brahma begs forgiveness
-  ({t, k}) => <g><At x={320} s={0.58}><Brahma5 five={0} folded={k(0.6, 1.4)} /></At><At x={760} s={0.56} flip><Shiva t={t} /></At></g>,
+  ({t, k}) => <g><At x={320} s={0.58} rot={10 * k(1, 2)}><Brahma5 five={0} pray={k(0.6, 1)} /></At><At x={760} s={0.56} flip><Shiva t={t} /></At></g>,
   // 13 the skull sticks
   ({t, k}) => <g><At x={540} s={0.64}><Bhairav t={t} skull={k(1.8, 2.2)} arm={0.5} fierce={0.6} /></At><Tag y={540} text="चिपक गया!" bg="#3a3448" o={k(2.4, 2.9)} /></g>,
   // 14 the sin follows as a woman
@@ -554,9 +554,9 @@ const scenes = [
   // 20 the sin follows everywhere
   ({t, k}) => <g><At x={680 + 40 * Math.sin(t)} s={0.52}><Bhairav t={t} skull={1} arm={0.5} fierce={0.3} /></At><Sin x={300 + 40 * Math.sin(t)} t={t} /></g>,
   // 21 at last, Kashi
-  ({t, k}) => <g><Ghat t={t} /><River t={t} /><At x={140 + 160 * k(0, 2.5)} s={0.48}><Bhairav t={t} skull={1} arm={0.5} fierce={0.3} /></At></g>,
+  ({t, k}) => <g><Ghat t={t} /><At x={140 + 160 * k(0, 2.5)} s={0.48}><Bhairav t={t} skull={1} arm={0.5} fierce={0.3} /></At></g>,
   // 22 the sin stops behind
-  ({t, k}) => <g><Ghat t={t} /><River t={t} /><At x={480} s={0.5}><Bhairav t={t} skull={1} arm={0.5} fierce={0.3} /></At><Sin x={160} t={t} o={1 - k(1.4, 3.4)} /></g>,
+  ({t, k}) => <g><Ghat t={t} /><At x={480} s={0.5}><Bhairav t={t} skull={1} arm={0.5} fierce={0.3} /></At><Sin x={160} t={t} o={1 - k(1.4, 3.4)} /></g>,
   // 23 the skull falls
   ({t, k}) => { const f = k(1.5, 2.3) ** 2, b = k(2.3, 2.6) * (1 - k(2.6, 2.9)); return <g><Ghat t={t} /><At x={500} s={0.6}><Bhairav t={t} arm={0.5} fierce={0.3} /></At><g transform={`translate(${626 + 50 * f} ${FLOOR - 255 + 225 * f - 40 * b}) rotate(${35 * f})`}><Skull s={0.63} /></g></g>; },
   // 24 the burden gone
@@ -568,12 +568,12 @@ const scenes = [
   // 27 no Kashi visit complete without his darshan
   ({t, k}) => <g><Ghat t={t} /><At x={320} s={0.46}><Devotee /></At><At x={720} s={0.56}><Bhairav t={t} fierce={0.3} /></At></g>,
   // 28 lesson + share ask over the final picture
-  ({t, k}) => <g><Aura cx={540} cy={1050} r={460} o={0.8} /><At x={540} s={0.6}><Brahma5 five={0} folded={1} /></At></g>,
+  ({t, k}) => <g><Aura cx={540} cy={1050} r={460} o={0.8} /><At x={520} s={0.66} rot={12 * k(0.3, 1.6)}><Brahma5 five={0} pray={1} /></At></g>,
   // 29 comment question
   ({t, k}) => <g><Ghat t={t} /><River t={t} /></g>,
 ];
 
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ybhairav2', bubble: {line: 17, text: 'ये उसे भेजिए', y: 400}, options: ["हाँ", "जाना है"]});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ybhairav2', bubble: {line: 17, text: 'ये कथा भेजिए', y: 400}, options: ["हाँ", "जाना है"]});
 
 const Thumb = () => (
   <Cover sky={GLOOM} title="खोपड़ी हाथ में क्यों?" pill="काशी का कोतवाल">

@@ -177,7 +177,7 @@ export const Cal = ({top, num, color = '#9e2a20'}) => (
 // ---------------------------------------------------------------------------------------------------------------
 // Cast and props for the evening remake reels (16 Dec 2026). Redrawn from gsurya.jsx so new comps can share them;
 // older comps keep their own copies.
-export const Royal = ({skin, robe, dhoti, trim = '#f4d35e', crown, beard, braid, jata, folded = 0, arm = 0, lift = 0}) => (
+export const Royal = ({skin, robe, dhoti, trim = '#f4d35e', crown, beard, braid, jata, folded = 0, pray = 0, arm = 0, lift = 0}) => (
   <g>
     {braid && <path d="M-40 -600 Q -120 -520 -90 -330" stroke="#1c1218" strokeWidth="26" fill="none" strokeLinecap="round" />}
     <Limb x={-24} y={-190} len={190} w={32} rot={0} color={dhoti} />
@@ -187,7 +187,13 @@ export const Royal = ({skin, robe, dhoti, trim = '#f4d35e', crown, beard, braid,
     <Stitch d="M-72 -310 L-88 -170 M72 -310 L88 -170" />
     <path d="M-66 -510 Q 0 -535 66 -510 L 82 -320 L -82 -320Z" fill={robe} />
     <path d="M-66 -470 L82 -380" stroke={trim} strokeWidth="10" strokeDasharray="2 14" strokeLinecap="round" />
-    {folded > 0.5 ? (
+    {pray > 0.5 ? (  // hands joined at the chest
+      <g>
+        <Limb x={66} y={-495} len={88} rot={-18} color={robe}><Limb x={0} y={88} len={86} rot={126} color={robe} /></Limb>
+        <Limb x={-66} y={-495} len={88} rot={18} color={robe}><Limb x={0} y={88} len={86} rot={-126} color={robe} /></Limb>
+        <ellipse cx="0" cy="-456" rx="15" ry="34" fill={skin} stroke="#00000033" strokeWidth="2" />
+      </g>
+    ) : folded > 0.5 ? (
       <g>
         <Limb x={66} y={-495} len={85} rot={-125} color={robe}><Limb x={0} y={85} len={70} rot={-80} color={robe} /></Limb>
         <Limb x={-66} y={-495} len={85} rot={-55} color={robe}><Limb x={0} y={85} len={90} rot={80} color={robe} /></Limb>
