@@ -1,4 +1,5 @@
-# January look test: big-face puppets against today's look (plan, waits for Sid's OK)
+# January look test: big-face puppets against today's look (plan; pilot made, scored 7, test off by its own rule)
+**Update 28 Dec 2026:** the pilot scored 7 after two fixing rounds, so by the rule below the test is off unless Sid changes the bar. Details: `ROLE_LOG.md`, last section.
 Ask: Sid 27 Dec 14:30 IST "Stop, use puppets" = work on the winners' style (and the 2D rig) stops; plan the January test with sample A's look. Not a yes to post.
 Builds on the six-pair outline in the doc "AMM and YugYogii against 10k+ view Shorts" (26 Dec); only the new half changes, from picture scenes to big-face puppets.
 

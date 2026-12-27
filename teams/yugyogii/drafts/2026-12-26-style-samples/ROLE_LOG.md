@@ -55,3 +55,16 @@ Ask: Sid 27 Dec 12:02 IST "Try the 2D shot" (a trial, not a yes to post). Compar
 **Hands:** the picture model draws raised fingers that read as rude (hp_a, hp_b, pn_b). Never use one without looking; `curl.py` repairs pn_b.
 **Not checked:** nobody has listened to the sound. Religious details checked by the last reviewer: nothing wrong.
 **Sid, 27 Dec 14:30 IST:** "Stop, use puppets". Work on this style and the rig stops. Next: `JANUARY_TEST_PLAN.md`.
+
+# Pilot: one full video with big-face puppets (27 and 28 Dec 2026)
+Ask: Sid 27 Dec 14:33 IST "Make the pilot" (a yes to make it, not to post it). Limit told to Sid: two fixing rounds after the first score, then stop.
+**Story:** yt-kaushalya, planned for 14 Jan in today's look. Script, fact-check and Charon take reused as they are, so the only difference is the picture, the effects and the cover. The same story can't go out in both looks: Sid picks one.
+**Made:** 58 shots in 121.5 s, faces fill the frame, mouths follow the voice, no English box, words kept above the app's title area. Code in `d-pilot/`.
+**Scores (a new reviewer each time, lowest of nine items): 6, 6, then 7.** Last: hook 9, pacing 9, source 9, **pictures 7**, sound 9 (measured), cover 8, title 9, comment and CTA 9, script 9.
+**Today's look, same story, same strict first reviewer:** hook 5, pacing 6, pictures 4 (its own batch check had given 9 all round, so the two checks don't use the same yardstick).
+**What holds it at 7:** joints that look stuck on in the wedding, "रुको!" and "मेरे संदूक में" shots; Kaushalya's hands don't hold baby Ram; the box and the fish hang in the air; calm faces when the box opens; the cover's text sits low.
+**Ceiling:** two reviewers said the flat style tops out at about 8. A 9 needs real body acting in the abduction, wedding and sword charge.
+**Fact-check:** passes. One must-fix after the last score (Ravana's hand on the front of Kaushalya's shoulder at 41 to 43 s) was moved to her sleeve; that change was checked by the maker only.
+**Work by the clock:** about 1 h 5 min for the whole pilot with its checks (14:34 to 15:09 IST on 27 Dec, 01:32 to 02:00 IST on 28 Dec), script and voice not included. The cast, sea, palace and box can be reused.
+**By the plan's rule** (under 9 after two rounds = no test) the January look test is off unless Sid changes the bar.
+**Not checked:** nobody has listened to the sound (-14.1 LUFS, peak -1.4 dBFS). Nothing uploaded, queued or published.
