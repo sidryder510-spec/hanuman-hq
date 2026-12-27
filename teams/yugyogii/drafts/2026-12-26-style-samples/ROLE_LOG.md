@@ -54,4 +54,4 @@ Ask: Sid 27 Dec 12:02 IST "Try the 2D shot" (a trial, not a yes to post). Compar
 **A 2-minute video (estimate from that):** about 24 shots and 8 to 10 set-ups, so about 20 working hours, two days as before. Perhaps a day and a half once Ravana's set-ups can be reused.
 **Hands:** the picture model draws raised fingers that read as rude (hp_a, hp_b, pn_b). Never use one without looking; `curl.py` repairs pn_b.
 **Not checked:** nobody has listened to the sound. Religious details checked by the last reviewer: nothing wrong.
-**Waits on Sid:** whether to stop work on this style.
+**Sid, 27 Dec 14:30 IST:** "Stop, use puppets". Work on this style and the rig stops. Next: `JANUARY_TEST_PLAN.md`.
