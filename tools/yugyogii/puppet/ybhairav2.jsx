@@ -469,7 +469,7 @@ const BEATS = (L, DUR) => {
     B(26, P(26, "काशी के कोतवाल", "", 0), ["Mahadev made him ", {k: "the guardian of Kashi"}, "; people call him its kotwal."]),
     B(27, P(27, "भैरव दर्शन"), ["It is believed a Kashi visit is ", {k: "not complete without Bhairav’s darshan"}, "."]),
     B(28, P(28, "अहंकार झुकता है", "अपनों को भेजिए", 2.6), ["The head of pride bows one day. ", {k: "Send this to your people"}, "."]),
-    {t: L[29], e: DUR + 1, pills: [["कमेंट कीजिए", L[29] + 0.2], ["सब्सक्राइब कीजिए", L[29] + 3.4]], cap: ["Have you had Bhairav’s darshan in Kashi? ", {k: "Comment 1 or 2"}, " and subscribe."]},
+    {t: L[29], e: DUR + 1, pills: [["कमेंट कीजिए", L[29] + 0.2], ["सब्सक्राइब कीजिए", L[29] + 3.4]], cap: ["Have you had Bhairav’s darshan in Kashi? ", {k: "Comment and subscribe"}, "."]},
   ];
 };
 
@@ -503,7 +503,7 @@ const scenes = [
   // 0 fact on screen: the skull stuck to Bhairav's hand
   ({t, k}) => <g><At x={540} s={0.62}><Bhairav t={t} skull={1} arm={0.6} /></At><Tag y={540} text="खोपड़ी?" bg="#3a3448" o={k(0, 0.3)} /></g>,
   // 1 only in Kashi. why?
-  ({t, k}) => <g><Ghat t={t} /><River t={t} /><g transform="translate(540 720)"><Q t={t} s={0.5} /></g></g>,
+  ({t, k}) => <g><Ghat t={t} /><River t={t} /><g transform="translate(840 820)"><Q t={t} s={0.9} /></g></g>,
   // 2 source
   ({t, k}) => <g><Scroll y={900} a="शिव पुराण" b="शतरुद्र संहिता" o={k(0, 0.5)} /></g>,
   // 3 five heads
@@ -539,7 +539,7 @@ const scenes = [
   ({t, k}) => <g><g transform={`translate(${14 * Math.sin(t * 16) * k(0.4, 1)} 0)`}><At x={330} s={1.15}><Bhairav t={t} skull={1} arm={0.5 + 0.3 * Math.sin(t * 8)} fierce={0.6} /></At></g><g transform="translate(830 720)"><Cross o={k(2.4, 2.8)} /></g></g>,
   // 16 cut a head in a moment, yet...
   ({t, k}) => (
-    <g><g opacity={1 - k(2.8, 3.4)}><At x={540} s={0.6}><Brahma5 five={1 - k(1, 1.6)} /></At></g><g opacity={k(2.8, 3.4)}><At x={250} y={FLOOR + 300} s={1.6}><Bhairav t={t} skull={1} arm={0.5} fierce={0.2} /></At></g></g>
+    <g><g opacity={1 - k(2.8, 3.4)}><At x={540} s={0.6}><Brahma5 five={1 - k(1, 1.6)} /></At></g><g opacity={k(2.8, 3.4)}><At x={350} y={FLOOR + 300} s={1.6}><Bhairav t={t} skull={1} arm={0.5} fierce={0.2} /></At></g></g>
   ),
   // 17 mid share ask (bubble from makeRemake)
   ({t, k}) => <g><Aura cx={540} cy={1000} r={480} o={0.9} /><At x={540} s={0.6}><Shiva t={t} folded={1} /></At></g>,
@@ -547,7 +547,7 @@ const scenes = [
   ({t, k}) => <g><Peak x={240} y={FLOOR} s={0.7} c="#3a3448" /><At x={360 + 300 * k(0, 4.5)} s={0.52}><Bhairav t={t} skull={1} arm={0.5} fierce={0.2} /></At></g>,
   // 19 heaven, underworld, pilgrimages
   ({t, k}) => (
-    <g><g transform={`translate(${-200 + 1400 * ((t * 0.12) % 1)} 0)`}><At x={0} s={0.5}><Bhairav t={t} skull={1} arm={0.5} fierce={0.4} /></At></g><Peak x={240} y={FLOOR} s={0.7} c="#3a3448" /><Peak x={860} y={FLOOR} s={0.6} c="#3a3448" /><Tag y={640} text="तीनों लोक" bg="#3a3448" o={k(0.2, 0.7)} /></g>
+    <g><Peak x={240} y={FLOOR} s={0.7} c="#3a3448" /><Peak x={860} y={FLOOR} s={0.6} c="#3a3448" /><g transform={`translate(${-200 + 1400 * ((t * 0.12) % 1)} 0)`}><At x={0} s={0.5}><Bhairav t={t} skull={1} arm={0.5} fierce={0.4} /></At></g><Tag y={640} text="तीनों लोक" bg="#3a3448" o={k(0.2, 0.7)} /></g>
   ),
   // 20 the sin follows everywhere
   ({t, k}) => <g><At x={680 + 40 * Math.sin(t)} s={0.52}><Bhairav t={t} skull={1} arm={0.5} fierce={0.3} /></At><Sin x={300 + 40 * Math.sin(t)} t={t} /></g>,
@@ -560,7 +560,7 @@ const scenes = [
   // 24 the burden gone
   ({t, k}) => <g><Aura cx={540} cy={1100} r={460} o={k(0, 1)} /><Ghat t={t} /><At x={540} s={0.52}><Bhairav t={t} folded={1} fierce={0} /></At><Fallen x={760} /></g>,
   // 25 Kapal Mochan tirtha
-  ({t, k}) => <g><Ghat t={t} /><River t={t} /><At x={300} s={0.5}><Bhairav t={t} fierce={0.3} /></At><Fallen x={720} /><Tag x={720} y={760} text="कपाल मोचन" bg="#8e1c14" o={k(1.2, 1.7)} /></g>,
+  ({t, k}) => <g><Ghat t={t} /><At x={300} s={0.5}><Bhairav t={t} fierce={0.3} /></At><Fallen x={720} /><Tag x={720} y={760} text="कपाल मोचन" bg="#8e1c14" o={k(1.2, 1.7)} /></g>,
   // 26 guardian of Kashi, its kotwal
   ({t, k}) => <g><Ghat t={t} lamps={1} /><At x={540} s={0.6}><Bhairav t={t} arm={0.4} fierce={0.5} /></At><Tag y={560} text="काशी के कोतवाल" bg="#3a3448" o={k(3.6, 4.1)} /></g>,
   // 27 no Kashi visit complete without his darshan
