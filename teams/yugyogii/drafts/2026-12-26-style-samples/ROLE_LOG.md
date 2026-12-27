@@ -38,3 +38,20 @@ One fault from the last check (his beard changed when he laughed) was fixed afte
 **Work per 2-minute video (estimate, higher than round 1):** each scene now needs 1 to 3 pictures at about 40 min each, about 10 at once, plus redraws. Plan on one video every two days, not one a day.
 **Not checked:** nobody has listened to the sound (-15.5 LUFS, peak -1.3 dBFS). `fix.py` lacks four small helpers used for two finished pictures (`rav`, `hit`), so run it with names, not whole.
 **Clip:** `C-winners-style-fixed.mp4` in the channel's shared files. **Waits on Sid:** another round for a 9, or not. A test only from about 16 Jan, if Sid agrees after the 12 Jan read.
+
+# Round 3: bodies that move, last try at a 9 (27 Dec 2026)
+Ask: Sid 27 Dec 09:44 IST "One more round". Ten new pictures (thrown back by the arrow, gripping it, shouting, leaning back laughing, Shri Ram's release), one skin tone, stripes and necklace in every shot.
+**Score: 7 again** (pull 8, clear 8, mood 8, faces 7, acting 7, faults 7, pace 8). **Fact-check: pass** after two fails on Shri Ram's release (a patched frame drew a line across his neck; that frame is gone).
+Two reviewers said the same: a 9 needs real in-between movement and one Ravana drawn the same everywhere. Clip: `D-winners-style-last-round.mp4`. Nothing uploaded, queued or published.
+
+# Trial: one 5-second shot with a 2D rig (27 Dec 2026)
+Ask: Sid 27 Dec 12:02 IST "Try the 2D shot" (a trial, not a yes to post). Compared with the court scene of the last sample (14.36 to 16.45 s).
+**Build (`c-rig/`):** one court drawing cut into parts. Head turns through a depth map, eyes and lids drawn in code, a jaw joint driven by the recorded line, chest that breathes and turns, arm on elbow and wrist, hair and earrings on springs, nine side heads that lean and blink. The old puppet code only moves flat shapes, so it was not reused.
+**Blind scores, a new reviewer each time, lowest item counts (rig / sample's scene):** version 1: 3 / 5, version 2: 5 / 4, version 3 (delivered): **4 / 4**. Acting alone: 5, 5, 6 for the rig against 5, 4, 4. These checks look at one short scene frame by frame, so they run lower than the 7 for the whole sample.
+**What still looks stiff:** the lifted arm looks stuck on at the elbow; smears where hair and neck were filled in; the arm moves fast, then holds; the same half smile under every word; side heads hang behind him.
+**Verdict:** the hope for an 8 did not hold. Movement is better than stills, but every joint shows unless each pose is drawn properly.
+**Work, by the clock:** 1 h 40 min from start to version 3 for one 5-second shot. About an hour of that is setting up one person in one pose; a further shot in the same pose is about 20 min with checks; 5 s renders in about 2 min.
+**A 2-minute video (estimate from that):** about 24 shots and 8 to 10 set-ups, so about 20 working hours, two days as before. Perhaps a day and a half once Ravana's set-ups can be reused.
+**Hands:** the picture model draws raised fingers that read as rude (hp_a, hp_b, pn_b). Never use one without looking; `curl.py` repairs pn_b.
+**Not checked:** nobody has listened to the sound. Religious details checked by the last reviewer: nothing wrong.
+**Waits on Sid:** whether to stop work on this style.

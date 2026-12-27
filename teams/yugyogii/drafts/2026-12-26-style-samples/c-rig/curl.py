@@ -1,0 +1,11 @@
+"""curl.py: pn_b with its one straight finger taken out and a curled one (copied from its neighbour) put in its place, so the pinch can never read as rude."""
+import cv2, numpy as np
+im = cv2.resize(cv2.imread('/home/claude/w/b/src/pn_b.jpg'), (1080, 1920), interpolation=cv2.INTER_AREA).astype(np.float32); G = np.median(im[100:300, 100:300].reshape(-1, 3), 0); s = 2
+def P(q, b=1.6): m = np.zeros(im.shape[:2], np.uint8); cv2.fillPoly(m, [np.int32(np.array(q) * s)], 255, cv2.LINE_AA); return cv2.GaussianBlur(m, (0, 0), b).astype(np.float32)[..., None] / 255
+f = P([(291, 325), (300, 300), (310, 272), (322, 248), (340, 236), (362, 240), (380, 258), (390, 285), (388, 312), (378, 328), (362, 330), (345, 318), (330, 316), (312, 322)])  # the curled middle finger
+src = im.copy(); o = im.copy(); e = P([(219, 330), (228, 250), (240, 100), (305, 95), (302, 250), (296, 318), (262, 318), (226, 332)], 1); o = o * (1 - e) + G * e
+M = cv2.getRotationMatrix2D((340 * s, 290 * s), 4, 1.02); M[0, 2] -= 69 * s; M[1, 2] += 1 * s; fi = cv2.warpAffine(src, M, (1080, 1920)); fa = cv2.warpAffine(f, M, (1080, 1920))[..., None]
+sh = cv2.GaussianBlur(cv2.warpAffine(f, np.float32([[1, 0, -4 * s], [0, 1, 5 * s]]), (1080, 1920)), (0, 0), 7)[..., None]
+o = o * (1 - fa) + fi * .97 * fa; nb = np.clip(f + P([(158, 345), (166, 300), (178, 262), (205, 244), (236, 256), (254, 280), (250, 305), (232, 316), (215, 322), (190, 335)]), 0, 1); sh = np.clip(cv2.GaussianBlur(nb[..., 0], (0, 0), 9)[..., None] - 0, 0, 1) * fa * (1 - nb); o = o * (1 - .45 * sh); o = o * (1 - nb) + src * nb
+gr = ((o[..., 1] - np.maximum(o[..., 0], o[..., 2])) > 25).astype(np.uint8); hand = 1 - gr; cl = cv2.morphologyEx(hand, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (41, 41))); box = P([(190, 268), (330, 262), (350, 330), (330, 345), (190, 345)], 1)[..., 0]; fl = cv2.GaussianBlur((cv2.dilate(((cl > hand) & (box > .5)).astype(np.uint8), np.ones((5, 5)))).astype(np.float32), (0, 0), 1.5)[..., None]; o = o * (1 - fl) + np.float32([30, 48, 92]) * fl  # no green slits between the fingers
+cv2.imwrite('/home/claude/w/b/src/pinchok.jpg', np.clip(o, 0, 255).astype(np.uint8), [1, 96]); cv2.imwrite('/tmp/o2.jpg', cv2.resize(np.clip(o, 0, 255).astype(np.uint8)[100:1000, 250:1000], None, fx=.8, fy=.8))
