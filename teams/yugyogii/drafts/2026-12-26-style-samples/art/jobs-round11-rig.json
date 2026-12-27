@@ -1,0 +1,132 @@
+[
+ {
+  "name": "rh_a",
+  "steps": [
+   {
+    "out": "rh_a",
+    "seed": 801,
+    "refs": [
+     "fx/gd0.jpg"
+    ],
+    "prompt": "The same golden throne hall, completely empty: the king is gone and all his heads are gone. The empty golden throne with red velvet seat and high golden back stands in the middle, dark red curtain behind it, golden pillars and two burning torches at the sides. No person, no face, no body."
+   }
+  ]
+ },
+ {
+  "name": "rh_b",
+  "steps": [
+   {
+    "out": "rh_b",
+    "seed": 802,
+    "refs": [
+     "fx/gd0.jpg"
+    ],
+    "prompt": "The same golden throne hall, completely empty: the king is gone and all his heads are gone. The empty golden throne with red velvet seat and high golden back stands in the middle, dark red curtain behind it, golden pillars and two burning torches at the sides. No person, no face, no body."
+   }
+  ]
+ },
+ {
+  "name": "rn_a",
+  "steps": [
+   {
+    "out": "rn_a",
+    "seed": 811,
+    "refs": [
+     "fx/gd0.jpg"
+    ],
+    "prompt": "Only the nine smaller crowned heads of the picture, in the same places: four on the left side and five on the right side, each a complete head with its golden crown, black hair, moustache and neck. The big king in the middle is gone, the space in the middle is empty. Perfectly flat plain bright green background, nothing else in the picture, no shadow on the background."
+   }
+  ]
+ },
+ {
+  "name": "rn_b",
+  "steps": [
+   {
+    "out": "rn_b",
+    "seed": 812,
+    "refs": [
+     "fx/gd0.jpg"
+    ],
+    "prompt": "Only the nine smaller crowned heads of the picture, in the same places: four on the left side and five on the right side, each a complete head with its golden crown, black hair, moustache and neck. The big king in the middle is gone, the space in the middle is empty. Perfectly flat plain bright green background, nothing else in the picture, no shadow on the background."
+   }
+  ]
+ },
+ {
+  "name": "rk_a",
+  "steps": [
+   {
+    "out": "rk_a",
+    "seed": 821,
+    "refs": [
+     "fx/gd0.jpg"
+    ],
+    "prompt": "Only the big king in the middle, alone, with one single head. He sits upright facing the camera with the same face, crown, long black hair, earrings, thin gold necklace, gold armlets and bracelets and olive silk dhoti. Both arms are held away from his body, elbows bent, open hands beside him at chest height with five fingers spread, arms not touching the body. No throne, no other heads. Perfectly flat plain bright green background, nothing else in the picture, no shadow on the background."
+   }
+  ]
+ },
+ {
+  "name": "rk_b",
+  "steps": [
+   {
+    "out": "rk_b",
+    "seed": 822,
+    "refs": [
+     "fx/gd0.jpg"
+    ],
+    "prompt": "Only the big king in the middle, alone, with one single head. He sits upright facing the camera with the same face, crown, long black hair, earrings, thin gold necklace, gold armlets and bracelets and olive silk dhoti. Both arms are held away from his body, elbows bent, open hands beside him at chest height with five fingers spread, arms not touching the body. No throne, no other heads. Perfectly flat plain bright green background, nothing else in the picture, no shadow on the background."
+   }
+  ]
+ },
+ {
+  "name": "rv_aa",
+  "steps": [
+   {
+    "out": "rv_aa",
+    "seed": 831,
+    "refs": [
+     "fx/gd0.jpg"
+    ],
+    "prompt": "The big king in the middle now says a long A: his mouth is open tall and wide with the dark inside, tongue and upper teeth visible, eyes stay open. Change nothing else: same face shape, same beard and moustache, same crown, same three white ash stripes with a red dot, same light, same position, same background."
+   }
+  ]
+ },
+ {
+  "name": "rv_oo",
+  "steps": [
+   {
+    "out": "rv_oo",
+    "seed": 832,
+    "refs": [
+     "fx/gd0.jpg"
+    ],
+    "prompt": "The big king in the middle now says O: his lips are pushed forward into a small round opening, no teeth, eyes stay open. Change nothing else: same face shape, same beard and moustache, same crown, same three white ash stripes with a red dot, same light, same position, same background."
+   }
+  ]
+ },
+ {
+  "name": "rv_bl",
+  "steps": [
+   {
+    "out": "rv_bl",
+    "seed": 833,
+    "refs": [
+     "fx/gd0.jpg"
+    ],
+    "prompt": "The big king in the middle now has both eyes calmly closed, his mouth stays as it is. Change nothing else: same face shape, same beard and moustache, same crown, same three white ash stripes with a red dot, same light, same position, same background."
+   }
+  ]
+ },
+ {
+  "name": "rv_an",
+  "steps": [
+   {
+    "out": "rv_an",
+    "seed": 834,
+    "refs": [
+     "fx/gd0.jpg"
+    ],
+    "prompt": "The big king in the middle now glares with anger: brows pulled down hard, eyes narrowed, mouth firmly closed. Change nothing else: same face shape, same beard and moustache, same crown, same three white ash stripes with a red dot, same light, same position, same background."
+   }
+  ]
+ }
+]
