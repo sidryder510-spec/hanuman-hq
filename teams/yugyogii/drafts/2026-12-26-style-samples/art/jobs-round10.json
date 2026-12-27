@@ -1,0 +1,80 @@
+[
+ {
+  "name": "dh2_a",
+  "steps": [
+   {
+    "out": "dh2_a",
+    "seed": 701,
+    "refs": [
+     "fx/dh.jpg"
+    ],
+    "prompt": "The golden arrow with white feathers now really stands in the chest of the lying king: round shiny wooden shaft with soft light and shadow, feathers with fine detail, it goes into the skin with a small dark wound and casts a shadow on him. His chest is clean and smooth with natural muscles. The round gold pendant hangs from his necklace. Change nothing else: same face, same crowns, same number of heads, same necklace, same three white ash stripes with a red dot, same light, same position, same background."
+   }
+  ]
+ },
+ {
+  "name": "dh2_b",
+  "steps": [
+   {
+    "out": "dh2_b",
+    "seed": 702,
+    "refs": [
+     "fx/dh.jpg"
+    ],
+    "prompt": "The golden arrow with white feathers now really stands in the chest of the lying king: round shiny wooden shaft with soft light and shadow, feathers with fine detail, it goes into the skin with a small dark wound and casts a shadow on him. His chest is clean and smooth with natural muscles. The round gold pendant hangs from his necklace. Change nothing else: same face, same crowns, same number of heads, same necklace, same three white ash stripes with a red dot, same light, same position, same background."
+   }
+  ]
+ },
+ {
+  "name": "hc2_a",
+  "steps": [
+   {
+    "out": "hc2_a",
+    "seed": 711,
+    "refs": [
+     "fx/hc.jpg"
+    ],
+    "prompt": "Both fists of the king grip one single straight golden arrow shaft that runs from the upper left, through his closed fingers, and goes into the middle of his chest just under his hands with a small dark wound. White feathers only at the upper left end. No loose stick anywhere. Change nothing else: same face, same crowns, same number of heads, same necklace, same three white ash stripes with a red dot, same light, same position, same background."
+   }
+  ]
+ },
+ {
+  "name": "hc2_b",
+  "steps": [
+   {
+    "out": "hc2_b",
+    "seed": 712,
+    "refs": [
+     "fx/hc.jpg"
+    ],
+    "prompt": "Both fists of the king grip one single straight golden arrow shaft that runs from the upper left, through his closed fingers, and goes into the middle of his chest just under his hands with a small dark wound. White feathers only at the upper left end. No loose stick anywhere. Change nothing else: same face, same crowns, same number of heads, same necklace, same three white ash stripes with a red dot, same light, same position, same background."
+   }
+  ]
+ },
+ {
+  "name": "rmc_a",
+  "steps": [
+   {
+    "out": "rmc_a",
+    "seed": 721,
+    "refs": [
+     "fx/rmc.jpg"
+    ],
+    "prompt": "The archer prince just after the shot: the golden arrow has already left. Between his open right hand and the bow there is nothing. His neck, chin, black flowing hair and open blue fingers are whole, smooth and clean, with no line across them. The bow string is straight and thin. Change nothing else: same face, same crown, same mark on the forehead, same yellow cloth, same bow, same light, same background."
+   }
+  ]
+ },
+ {
+  "name": "rmc_b",
+  "steps": [
+   {
+    "out": "rmc_b",
+    "seed": 722,
+    "refs": [
+     "fx/rmc.jpg"
+    ],
+    "prompt": "The archer prince just after the shot: the golden arrow has already left. Between his open right hand and the bow there is nothing. His neck, chin, black flowing hair and open blue fingers are whole, smooth and clean, with no line across them. The bow string is straight and thin. Change nothing else: same face, same crown, same mark on the forehead, same yellow cloth, same bow, same light, same background."
+   }
+  ]
+ }
+]
