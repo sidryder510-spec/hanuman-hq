@@ -461,7 +461,7 @@ const BEATS = (L, DUR) => {
     B(16, P(16, "एक पल में सिर काटा", "कपाल नहीं छूटा", 3.6), ["He cut off a head in a moment, yet ", {k: "could not free his own hand"}, "."]),
     B(17, P(17, "शिव भक्त को भेजिए"), [{k: "Send this"}, " to every Shiva devotee."]),
     B(18, P(18, "भिक्षु भैरव", "कपाल = भिक्षापात्र", 2.2), ["Bhairav wandered as a monk, ", {k: "the skull his begging bowl"}, "."]),
-    B(19, P(19, "स्वर्ग, पाताल, तीर्थ"), ["Heaven, the underworld, every pilgrimage: ", {k: "the skull stayed"}, "."]),
+    B(19, P(19, "स्वर्ग, पाताल, तीर्थ"), ["Heaven, the underworld, pilgrimages: ", {k: "the skull stayed"}, "."]),
     B(20, P(20, "पीछे पीछे"), ["The sin ", {k: "followed him everywhere"}, "."]),
     B(21, P(21, "काशी"), ["At last he reached ", {k: "Kashi, Mahadev’s city"}, "."]),
     B(22, P(22, "ब्रह्महत्या रुकी"), ["As he stepped into Kashi, ", {k: "the sin stopped behind"}, "."]),
@@ -530,7 +530,7 @@ const scenes = [
   // 10 Kaal Bhairav
   ({t, k}) => <g><Aura cx={540} cy={1100} r={460} o={0.6} /><At x={540} s={0.66}><Bhairav t={t} arm={0.4} /></At><Lbl y={560} text="काल भैरव" c="#f5c542" o={k(2.6, 3.1)} /></g>,
   // 11 the fifth head cut off
-  ({t, k}) => <g><At x={320} s={0.58}><Brahma5 five={1 - k(2.3, 3.1)} /></At><At x={690} s={0.6} flip><Bhairav t={t} arm={k(1.6, 2.2)} /></At><path d="M560 1090 Q 470 960 270 1010" stroke="#fff6c8" strokeWidth="14" fill="none" strokeLinecap="round" opacity={k(2.1, 2.3) * (1 - k(2.5, 2.9))} /></g>,
+  ({t, k}) => <g><At x={320} s={0.58}><Brahma5 five={1 - k(3.4, 4.2)} /></At><At x={690} s={0.6} flip><Bhairav t={t} arm={k(2.6, 3.2)} /></At><path d="M560 1090 Q 470 960 270 1010" stroke="#fff6c8" strokeWidth="14" fill="none" strokeLinecap="round" opacity={k(3.2, 3.4) * (1 - k(3.6, 4))} /></g>,
   // 12 Brahma begs forgiveness
   ({t, k}) => <g><At x={320} s={0.58} rot={10 * k(1, 2)}><Brahma5 five={0} pray={k(0.6, 1)} /></At><At x={760} s={0.56} flip><Shiva t={t} /></At></g>,
   // 13 the skull sticks
@@ -556,7 +556,7 @@ const scenes = [
   // 21 at last, Kashi
   ({t, k}) => <g><Ghat t={t} /><At x={140 + 160 * k(0, 2.5)} s={0.48}><Bhairav t={t} skull={1} arm={0.5} fierce={0.3} /></At></g>,
   // 22 the sin stops behind
-  ({t, k}) => <g><Ghat t={t} /><At x={480} s={0.5}><Bhairav t={t} skull={1} arm={0.5} fierce={0.3} /></At><Sin x={160} t={t} o={1 - k(1.4, 3.4)} /></g>,
+  ({t, k}) => <g><g transform="translate(270 0)"><Ghat t={t} /></g><At x={520 + 140 * k(0, 1.8)} s={0.5}><Bhairav t={t} skull={1} arm={0.5} fierce={0.3} /></At><Sin x={130} t={t} /></g>,
   // 23 the skull falls
   ({t, k}) => { const f = k(1.5, 2.3) ** 2, b = k(2.3, 2.6) * (1 - k(2.6, 2.9)); return <g><Ghat t={t} /><At x={500} s={0.6}><Bhairav t={t} arm={0.5} fierce={0.3} /></At><g transform={`translate(${626 + 50 * f} ${FLOOR - 255 + 225 * f - 40 * b}) rotate(${35 * f})`}><Skull s={0.63} /></g></g>; },
   // 24 the burden gone
@@ -566,7 +566,7 @@ const scenes = [
   // 26 guardian of Kashi, its kotwal
   ({t, k}) => <g><Ghat t={t} lamps={1} /><At x={540} s={0.6}><Bhairav t={t} arm={0.4} fierce={0.5} /></At><Tag y={560} text="काशी के कोतवाल" bg="#3a3448" o={k(3.6, 4.1)} /></g>,
   // 27 no Kashi visit complete without his darshan
-  ({t, k}) => <g><Ghat t={t} /><At x={320} s={0.46}><Devotee /></At><At x={720} s={0.56}><Bhairav t={t} fierce={0.3} /></At></g>,
+  ({t, k}) => <g><Ghat t={t} /><At x={320} s={0.46}><Devotee robe="#5a8e4a" dhoti="#f4f1e8" /></At><At x={720} s={0.56}><Bhairav t={t} fierce={0.3} /></At></g>,
   // 28 lesson + share ask over the final picture
   ({t, k}) => <g><Aura cx={540} cy={1050} r={460} o={0.8} /><At x={520} s={0.66} rot={12 * k(0.3, 1.6)}><Brahma5 five={0} pray={1} /></At></g>,
   // 29 comment question
