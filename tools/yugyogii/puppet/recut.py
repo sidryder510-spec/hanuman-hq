@@ -9,6 +9,7 @@ Reads <new-episode>/recut.json:
            {"line": 11, "drop_prefix": true, "text": "..."},   # cut a label such as "हमारी सीख:" up to its first pause
            {"line": 12, "keep_prefix": true, "text": "..."},    # keep a line only up to its first pause
            {"line": 12, "keep_s": [0, 3.1], "text": "..."},     # keep only part of a line (seconds inside the line)
+           {"line": 29, "cut_s": [2.5, 5.5], "text": "..."},    # drop the middle; both ends must sit in a pause
            {"insert": 0}],                                       # line 0 of the inserts episode
    "tail_s": 1.2}                                           # optional silence at the end (last line's end includes it)
 Writes <new-episode>/audio/voice.wav and audio/timing.json in the shape render expects (same as voice.py), and
@@ -105,6 +106,9 @@ def main(ep_dir):
             if "keep_s" in s:
                 a, b = s["keep_s"]
                 x = x[int(a * SR):int(b * SR)]
+            if "cut_s" in s:
+                a, b = s["cut_s"]
+                x = np.concatenate([x[:int(a * SR)], x[int(b * SR):]])
             src = f"{spec['base']}#{s['line']}"
         else:
             l = it["lines"][s["insert"]]

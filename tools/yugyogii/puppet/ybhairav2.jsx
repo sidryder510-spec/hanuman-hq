@@ -1,4 +1,5 @@
-// Corrected copy of ybhairav.jsx for episode yt-bhairav-v2 (27 Dec 2026: Brahma was not killed; only that line changed).
+// Corrected copy of ybhairav.jsx for episode yt-bhairav-v2 (27 Dec 2026: Brahma was not killed; that line changed;
+// after the Reviewer's 7/10 also: front face, the sin as a woman, close-ups in 15-16, the skull falls from the hand, shorter ending).
 // "काल भैरव के हाथ से ब्रह्मा जी की खोपड़ी क्यों चिपक गई?" — YouTube recipe upload (long cut, ~2:20), proposed Mon 28 Dec 07:30 IST.
 // Script: teams/yugyogii/episodes/yt-bhairav/lines.json (Shiva Purana, Shatarudra Samhita). Props copied from mbhairav.jsx (same look).
 import React from 'react';
@@ -235,8 +236,16 @@ const Bhairav = ({t = 0, fierce = 1, arm = 0, skull = 0}) => (
   <g>
     <circle cy="-420" r="300" fill="#e8582a" opacity={0.18 * fierce} />
     <Royal skin="#2e3446" robe="#1a1a24" dhoti="#8a1c14" trim="#f4d35e" jata arm={arm} />
-    <path d="M-20 -548 l 6 16 l 6 -16 M8 -548 l 6 16 l 6 -16" stroke="#fff" strokeWidth="5" fill="none" opacity={fierce} />
-    <circle cx="-20" cy="-600" r="7" fill="#e8582a" /><circle cx="20" cy="-600" r="7" fill="#e8582a" />
+    <g transform="translate(0 -585)">
+      <path d="M-50 -14 q -16 10 -1 20" fill="#2e3446" /><circle r="57" fill="#2e3446" />
+      <path d="M0 -46 Q 11 -34 0 -20 Q -11 -34 0 -46Z" fill="#e8582a" />
+      <ellipse cx="-22" cy="-8" rx="13" ry="9" fill="#fff" /><ellipse cx="22" cy="-8" rx="13" ry="9" fill="#fff" />
+      <circle cx="-21" cy="-7" r="6" fill="#c8321a" /><circle cx="21" cy="-7" r="6" fill="#c8321a" />
+      <path d={`M-38 ${-20 - 5 * fierce} L -9 ${-21 + 6 * fierce} M38 ${-20 - 5 * fierce} L 9 ${-21 + 6 * fierce}`} stroke="#0c0f18" strokeWidth="6" strokeLinecap="round" />
+      <path d="M0 16 Q -16 8 -34 22 M0 16 Q 16 8 34 22" stroke="#0c0f18" strokeWidth="6" fill="none" strokeLinecap="round" />
+      <path d="M-15 32 Q 0 37 15 32" stroke="#7a2a22" strokeWidth="5" fill="none" strokeLinecap="round" />
+      <path d="M-16 32 l 5 13 l 5 -12 M6 33 l 5 12 l 5 -13" stroke="#fff" strokeWidth="4" fill="none" opacity={fierce} />
+    </g>
     {skull > 0 && <g opacity={skull} transform={`translate(${150 + 120 * arm} ${-380 - 90 * arm})`}><circle r="120" fill="url(#aura)" /><Skull s={1.05} /></g>}
     <g transform="translate(-150 0)"><Trident s={0.9} /></g>
   </g>
@@ -460,7 +469,7 @@ const BEATS = (L, DUR) => {
     B(26, P(26, "काशी के कोतवाल", "", 0), ["Mahadev made Bhairav ", {k: "the guardian of Kashi"}, ", its kotwal."]),
     B(27, P(27, "भैरव दर्शन"), ["It is believed a Kashi visit is ", {k: "not complete without Bhairav’s darshan"}, "."]),
     B(28, P(28, "अहंकार झुकता है", "अपनों को भेजिए", 2.6), ["The head of pride bows one day. ", {k: "Send this to your people"}, "."]),
-    {t: L[29], e: DUR + 1, pills: [["कमेंट कीजिए", L[29] + 0.2], ["सब्सक्राइब कीजिए", L[29] + 4.0]], cap: ["Have you had Bhairav’s darshan in Kashi? ", {k: "Comment 1 or 2"}, " and subscribe."]},
+    {t: L[29], e: DUR + 1, pills: [["कमेंट कीजिए", L[29] + 0.2], ["सब्सक्राइब कीजिए", L[29] + 3.4]], cap: ["Have you had Bhairav’s darshan in Kashi? ", {k: "Comment 1 or 2"}, " and subscribe."]},
   ];
 };
 
@@ -475,7 +484,20 @@ const GLOOM = ['#1a1424', '#3a2a3a', '#5a4a58'];
 const SKY = (L) => [[0, ...GLOOM], [L[2], ...DAWN], [L[3], ...GOLD], [L[7], ...DUSK], [L[9], ...FIRE], [L[12], ...GOLD], [L[13], ...GLOOM],
   [L[17], ...GOLD], [L[18], ...NIGHT], [L[21], ...DAWN], [L[23], ...GOLD], [L[26], ...DAY], [L[28], ...GOLD], [L[29], ...CTA]];
 
-const Sin = ({x, t, o = 1}) => <Dark x={x + 30 * Math.sin(t)} y={900} t={t} o={o} />;
+// Brahmahatya as a woman (Shatarudra Samhita 8.63): dark veil, red eyes, reaching towards him, smoke at her feet
+const Sin = ({x, t, o = 1, s = 0.56}) => (
+  <g opacity={o}>
+    <Aura cx={x} cy={1140} r={260} o={0.35} />
+    <At x={x + 14 * Math.sin(t)} y={FLOOR - 24 + 8 * Math.sin(t * 2)} s={s}>
+      <Royal skin="#6a5f82" robe="#46395e" dhoti="#46395e" trim="#8a7aa8" arm={0.8} braid />
+      <g transform="translate(0 -585)">
+        <path d="M-66 60 Q -76 -100 0 -106 Q 74 -100 58 -16 Q 40 -56 4 -56 Q -30 -50 -30 60 L -44 220 L -92 220Z" fill="#241a38" stroke="#8a7aa8" strokeWidth="4" />
+        <circle cx="29" cy="-10" r="8" fill="#ff5a3a" />
+      </g>
+    </At>
+    <Dark x={x} y={FLOOR - 40} t={t} o={0.9} />
+  </g>
+);
 const scenes = [
   // 0 fact on screen: the skull stuck to Bhairav's hand
   ({t, k}) => <g><At x={540} s={0.62}><Bhairav t={t} skull={1} arm={0.6} /></At><Tag y={540} text="खोपड़ी?" bg="#3a3448" o={k(0, 0.3)} /></g>,
@@ -513,10 +535,10 @@ const scenes = [
   // 14 the sin follows as a woman
   ({t, k}) => <g><At x={640} s={0.64}><Bhairav t={t} skull={1} arm={0.5} fierce={0.5} /></At><Sin x={260} t={t} o={k(0.8, 1.6)} /></g>,
   // 15 he shakes it; it won't come off
-  ({t, k}) => <g><g transform={`translate(${14 * Math.sin(t * 16) * k(0.4, 1)} 0)`}><At x={540} s={0.64}><Bhairav t={t} skull={1} arm={0.5 + 0.3 * Math.sin(t * 8)} fierce={0.6} /></At></g><g transform="translate(540 560)"><Cross o={k(2.4, 2.8)} /></g></g>,
+  ({t, k}) => <g><g transform={`translate(${14 * Math.sin(t * 16) * k(0.4, 1)} 0)`}><At x={330} s={1.15}><Bhairav t={t} skull={1} arm={0.5 + 0.3 * Math.sin(t * 8)} fierce={0.6} /></At></g><g transform="translate(830 720)"><Cross o={k(2.4, 2.8)} /></g></g>,
   // 16 cut a head in a moment, yet...
   ({t, k}) => (
-    <g><g opacity={1 - k(2.8, 3.4)}><At x={540} s={0.6}><Brahma5 five={1 - k(1, 1.6)} /></At></g><g opacity={k(2.8, 3.4)}><At x={540} s={0.64}><Bhairav t={t} skull={1} arm={0.5} fierce={0.4} /></At></g></g>
+    <g><g opacity={1 - k(2.8, 3.4)}><At x={540} s={0.6}><Brahma5 five={1 - k(1, 1.6)} /></At></g><g opacity={k(2.8, 3.4)}><At x={250} y={FLOOR + 300} s={1.6}><Bhairav t={t} skull={1} arm={0.5} fierce={0.2} /></At></g></g>
   ),
   // 17 mid share ask (bubble from makeRemake)
   ({t, k}) => <g><Aura cx={540} cy={1000} r={480} o={0.9} /><At x={540} s={0.6}><Shiva t={t} folded={1} /></At></g>,
@@ -533,7 +555,7 @@ const scenes = [
   // 22 the sin stops behind
   ({t, k}) => <g><Ghat t={t} /><River t={t} /><At x={480} s={0.5}><Bhairav t={t} skull={1} arm={0.5} fierce={0.3} /></At><Sin x={160} t={t} o={1 - k(1.4, 3.4)} /></g>,
   // 23 the skull falls
-  ({t, k}) => <g><Ghat t={t} /><River t={t} /><At x={540} s={0.5}><Bhairav t={t} arm={0.5} fierce={0.3} /></At><g transform={`translate(620 ${820 + 560 * k(1.4, 2.8)})`}><Skull s={0.7} /></g></g>,
+  ({t, k}) => { const f = k(1.5, 2.3) ** 2, b = k(2.3, 2.6) * (1 - k(2.6, 2.9)); return <g><Ghat t={t} /><At x={500} s={0.6}><Bhairav t={t} arm={0.5} fierce={0.3} /></At><g transform={`translate(${626 + 50 * f} ${FLOOR - 255 + 225 * f - 40 * b}) rotate(${35 * f})`}><Skull s={0.63} /></g></g>; },
   // 24 the burden gone
   ({t, k}) => <g><Aura cx={540} cy={1100} r={460} o={k(0, 1)} /><Ghat t={t} /><At x={540} s={0.52}><Bhairav t={t} folded={1} fierce={0} /></At></g>,
   // 25 Kapal Mochan tirtha
@@ -552,7 +574,7 @@ const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ybhairav2',
 
 const Thumb = () => (
   <Cover sky={GLOOM} title="खोपड़ी हाथ में क्यों?" pill="काशी का कोतवाल">
-    <g transform="translate(540 1440) scale(1.3) translate(-540 -1440)"><g><At x={540} y={FLOOR} s={0.62}><Bhairav t={0.2} skull={1} arm={0.6} /></At></g></g>
+    <g transform="translate(520 1440) scale(1.5) translate(-540 -1440)"><g><At x={540} y={FLOOR} s={0.62}><Bhairav t={0.2} skull={1} arm={0.6} /></At></g></g>
   </Cover>
 );
 
