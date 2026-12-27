@@ -257,12 +257,14 @@ const Skull = ({s = 1}) => (
     <path d="M-4 10 L0 0 L4 10Z" fill="#2b1a10" /><path d="M-26 34 V 46 M-8 34 V 46 M10 34 V 46 M28 34 V 46" stroke="#8a8478" strokeWidth="4" />
   </g>
 );
+// front, two sides, one behind = 4; the fifth on top comes off as `five` goes 1 -> 0
 const Brahma5 = ({five = 1, ...p}) => (
   <g>
+    <g transform="translate(-4 -664) scale(0.84)"><Face r={58} skin="#dca560" tilak="#c43c3c" ear={false} /></g>
     <Royal skin="#e8b46a" robe="#e8582a" dhoti="#f4d35e" trim="#f4f1e8" beard {...p} />
     <g transform="translate(-92 -585) scale(0.72)"><Face r={58} skin="#e8b46a" tilak="#c43c3c" /></g>
     <g transform="translate(92 -585) scale(-0.72 0.72)"><Face r={58} skin="#e8b46a" tilak="#c43c3c" /></g>
-    {five > 0 && <g opacity={five} transform="translate(0 -700) scale(0.72)"><Face r={58} skin="#e8b46a" tilak="#c43c3c" /></g>}
+    {five > 0 && <g opacity={Math.min(1, five * 3)} transform={`translate(${-110 * (1 - five)} ${-768 + 330 * (1 - five) ** 2}) rotate(${-80 * (1 - five)}) scale(0.72)`}><Face r={58} skin="#e8b46a" tilak="#c43c3c" /></g>}
   </g>
 );
 const River = ({t, y = 1320, o = 1}) => (
@@ -273,7 +275,7 @@ const River = ({t, y = 1320, o = 1}) => (
 );
 const Ghat = ({t, lamps = 1}) => (
   <g>
-    <g transform="translate(540 1080) scale(0.9)"><Temple t={t} /></g>
+    <g transform="translate(540 1182) scale(0.9)"><Temple t={t} /></g>
     {[0, 1, 2, 3, 4].map((i) => <rect key={i} x={120 - i * 20} y={1180 + i * 28} width={840 + i * 40} height="28" fill={i % 2 ? '#c8a87a' : '#b8986a'} />)}
     {lamps > 0 && [180, 360, 720, 900].map((x, i) => <g key={x} transform={`translate(${x} ${1210 + (i % 2) * 40}) scale(0.45)`} opacity={lamps}><Diya t={t + i} /></g>)}
   </g>
@@ -528,7 +530,7 @@ const scenes = [
   // 10 Kaal Bhairav
   ({t, k}) => <g><Aura cx={540} cy={1100} r={460} o={0.6} /><At x={540} s={0.66}><Bhairav t={t} arm={0.4} /></At><Lbl y={560} text="काल भैरव" c="#f5c542" o={k(2.6, 3.1)} /></g>,
   // 11 the fifth head cut off
-  ({t, k}) => <g><At x={320} s={0.58}><Brahma5 five={1 - k(2.2, 2.8)} /></At><At x={760} s={0.6} flip><Bhairav t={t} arm={k(1.6, 2.4)} /></At></g>,
+  ({t, k}) => <g><At x={320} s={0.58}><Brahma5 five={1 - k(2.3, 3.1)} /></At><At x={690} s={0.6} flip><Bhairav t={t} arm={k(1.6, 2.2)} /></At><path d="M560 1090 Q 470 960 270 1010" stroke="#fff6c8" strokeWidth="14" fill="none" strokeLinecap="round" opacity={k(2.1, 2.3) * (1 - k(2.5, 2.9))} /></g>,
   // 12 Brahma begs forgiveness
   ({t, k}) => <g><At x={320} s={0.58}><Brahma5 five={0} folded={k(0.6, 1.4)} /></At><At x={760} s={0.56} flip><Shiva t={t} /></At></g>,
   // 13 the skull sticks
