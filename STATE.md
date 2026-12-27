@@ -138,3 +138,5 @@ Replaces the 14 Dec pause of both channels, and the AMM and Mira lines of the tr
 - 25 Dec 08:55 IST huddle: Brahma/Vishnu paused (no new word from Sid). Nothing new made: every YugYogii slot to 2 Jan 19:30 is queued and batch 3 (3-5 Jan) is scripted, unvoiced (waits Charon reset ~13:30 IST). Annapurna reel IG 1,192 (9.7x median) logged as a viewer-life-hook data point. 25 Dec insights job had not landed at 08:25 IST. Nothing awaiting Sid's approval from this run.
 
 - 26 Dec 08:55 IST huddle: Brahma/Vishnu paused. Nothing new made (slots to 2 Jan queued; batch 3 awaits Sid: 5 of 6 topics overlap queued items). IG +33% is one reel (Annapurna). Nothing awaiting Sid approval of a render.
+
+- 27 Dec 09:00 IST huddle: Mira stopped; AMM G1 scheduled 30 Dec 06:00 IST (G2-G5 on 1, 3, 5, 7 Jan need Sid's posting OK each). YugYogii: nothing to make, all slots queued (IG/FB to 2 Jan, YT to 5 Jan). Open for Sid: batch 3 topic order, Bhairav wording ("ब्रह्मा के वध", live 28 Dec 07:30), Gita-core YouTube rule proposal. Nothing awaiting Sid's approval of a render.
