@@ -1,0 +1,54 @@
+[
+ {
+  "name": "hp_a",
+  "steps": [
+   {
+    "out": "hp_a",
+    "seed": 901,
+    "refs": [
+     "fx/gd0.jpg"
+    ],
+    "prompt": "Only one right forearm and hand of the king: thumb and pointing finger are held a small gap apart, to show that something is tiny, the other three fingers are folded in. The same brown skin, the same wide gold bracelet on the wrist, the same 3D animated film look and warm light as the king in the picture. The forearm comes in from the bottom of the picture and the hand stands upright in the middle, large and complete. Perfectly flat plain bright green background, no body, no head, nothing else."
+   }
+  ]
+ },
+ {
+  "name": "hp_b",
+  "steps": [
+   {
+    "out": "hp_b",
+    "seed": 902,
+    "refs": [
+     "fx/gd0.jpg"
+    ],
+    "prompt": "Only one right forearm and hand of the king seen from the front: thumb and pointing finger are held a small gap apart, to show that something is tiny, the other three fingers are folded in. The same brown skin, the same wide gold bracelet on the wrist, the same 3D animated film look and warm light as the king in the picture. The forearm comes in from the bottom of the picture and the hand stands upright in the middle, large and complete. Perfectly flat plain bright green background, no body, no head, nothing else."
+   }
+  ]
+ },
+ {
+  "name": "ho_a",
+  "steps": [
+   {
+    "out": "ho_a",
+    "seed": 911,
+    "refs": [
+     "fx/gd0.jpg"
+    ],
+    "prompt": "Only one right forearm and hand of the king: the open palm faces the viewer, five fingers relaxed and a little spread. The same brown skin, the same wide gold bracelet on the wrist, the same 3D animated film look and warm light as the king in the picture. The forearm comes in from the bottom of the picture and the hand stands upright in the middle, large and complete. Perfectly flat plain bright green background, no body, no head, nothing else."
+   }
+  ]
+ },
+ {
+  "name": "hf_a",
+  "steps": [
+   {
+    "out": "hf_a",
+    "seed": 921,
+    "refs": [
+     "fx/gd0.jpg"
+    ],
+    "prompt": "Only one right forearm and hand of the king: the hand is closed in a firm fist, knuckles to the viewer. The same brown skin, the same wide gold bracelet on the wrist, the same 3D animated film look and warm light as the king in the picture. The forearm comes in from the bottom of the picture and the hand stands upright in the middle, large and complete. Perfectly flat plain bright green background, no body, no head, nothing else."
+   }
+  ]
+ }
+]
