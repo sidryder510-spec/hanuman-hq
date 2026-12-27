@@ -1,27 +1,53 @@
 [
  {
-  "name": "cr_a",
+  "name": "cr_c",
   "steps": [
    {
-    "out": "cr_a",
-    "seed": 471,
+    "out": "cr_c",
+    "seed": 503,
     "refs": [
-     "fx/two.jpg"
+     "fx/lie.jpg"
     ],
-    "prompt": "Only the golden crown of the big main head of the first picture, same shape, same oval ruby in the front, nobody wears it now. It lies fallen on its side in the dust on cracked dark earth, close to the camera, large in the lower middle of the frame, its opening empty and dark, a little dust on the gold. Broken chariot wheel, small fires, smoke and embers in soft focus behind, dusk sky. Sad, still. No people, no heads. 3D animated film."
+    "prompt": "The same style of rich 3D animated film. The golden crown of a dead king stands upright but tilted on dry cracked earth at dusk, half sunk in grey dust, seen from the front and a little above. A tall pointed front plate with one big red ruby, smaller curved golden points around it, dust and ash on the gold, one point bent. The opening of the crown points down to the ground and is not visible. Small fires far behind, purple evening sky, embers in the air. No person, no face, no head, no ring."
    }
   ]
  },
  {
-  "name": "cr_b",
+  "name": "cr_d",
   "steps": [
    {
-    "out": "cr_b",
-    "seed": 472,
+    "out": "cr_d",
+    "seed": 517,
     "refs": [
-     "fx/two.jpg"
+     "fx/lie.jpg"
     ],
-    "prompt": "Only the golden crown of the big main head of the first picture, same shape, same oval ruby in the front, nobody wears it now. It lies fallen on its side in the dust on cracked dark earth, close to the camera, large in the lower middle of the frame, its opening empty and dark, a little dust on the gold. Broken chariot wheel, small fires, smoke and embers in soft focus behind, dusk sky. Sad, still. No people, no heads. 3D animated film."
+    "prompt": "The same style of rich 3D animated film. The golden crown of a dead king stands upright but tilted on dry cracked earth at dusk, half sunk in grey dust, seen from the front and a little above. A tall pointed front plate with one big red ruby, smaller curved golden points around it, dust and ash on the gold, one point bent. The opening of the crown points down to the ground and is not visible. Small fires far behind, purple evening sky, embers in the air. No person, no face, no head, no ring."
+   }
+  ]
+ },
+ {
+  "name": "hit2",
+  "steps": [
+   {
+    "out": "hit2",
+    "seed": 521,
+    "refs": [
+     "fx/hit.jpg"
+    ],
+    "prompt": "The king in the centre now squeezes his eyes shut in pain and clenches his teeth, his mouth pulled wide, deep lines between his brows. The ash stripes on his forehead stay. Change nothing else: same faces, same crowns, same light, same position, same background."
+   }
+  ]
+ },
+ {
+  "name": "gd2",
+  "steps": [
+   {
+    "out": "gd2",
+    "seed": 531,
+    "refs": [
+     "out/gd1.jpg"
+    ],
+    "prompt": "The king in the centre now has his eyes wide open and proud and grins with closed teeth, one eyebrow raised, chin up. The ash stripes on his forehead stay. Change nothing else: same faces, same crowns, same light, same position, same background."
    }
   ]
  }
