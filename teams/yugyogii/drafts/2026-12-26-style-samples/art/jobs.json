@@ -1,53 +1,66 @@
 [
  {
-  "name": "hp_a",
+  "name": "pn_a",
   "steps": [
    {
-    "out": "hp_a",
-    "seed": 901,
+    "out": "pn_a",
+    "seed": 931,
     "refs": [
-     "fx/gd0.jpg"
+     "fx/palm5.jpg"
     ],
-    "prompt": "Only one right forearm and hand of the king: thumb and pointing finger are held a small gap apart, to show that something is tiny, the other three fingers are folded in. The same brown skin, the same wide gold bracelet on the wrist, the same 3D animated film look and warm light as the king in the picture. The forearm comes in from the bottom of the picture and the hand stands upright in the middle, large and complete. Perfectly flat plain bright green background, no body, no head, nothing else."
+    "prompt": "Keep the same forearm, the same brown skin, the same gold bracelet and the same flat bright green background. Change only the fingers: the 'just a tiny bit' hand sign. The tip of the thumb and the tip of the pointing finger almost touch, with a small gap between them, seen from the side like a pinch. The other three fingers curl into the palm. One hand, five fingers, 3D animated film look."
    }
   ]
  },
  {
-  "name": "hp_b",
+  "name": "pn_b",
   "steps": [
    {
-    "out": "hp_b",
-    "seed": 902,
+    "out": "pn_b",
+    "seed": 932,
     "refs": [
-     "fx/gd0.jpg"
+     "fx/palm5.jpg"
     ],
-    "prompt": "Only one right forearm and hand of the king seen from the front: thumb and pointing finger are held a small gap apart, to show that something is tiny, the other three fingers are folded in. The same brown skin, the same wide gold bracelet on the wrist, the same 3D animated film look and warm light as the king in the picture. The forearm comes in from the bottom of the picture and the hand stands upright in the middle, large and complete. Perfectly flat plain bright green background, no body, no head, nothing else."
+    "prompt": "Keep the same forearm, the same brown skin, the same gold bracelet and the same flat bright green background. Change only the fingers: the 'just a tiny bit' hand sign. The tip of the thumb and the tip of the pointing finger almost touch, with a small gap between them, seen from the side like a pinch. The other three fingers curl into the palm. One hand, five fingers, 3D animated film look."
    }
   ]
  },
  {
-  "name": "ho_a",
+  "name": "pn_c",
   "steps": [
    {
-    "out": "ho_a",
-    "seed": 911,
+    "out": "pn_c",
+    "seed": 933,
     "refs": [
-     "fx/gd0.jpg"
+     "fx/palm5.jpg"
     ],
-    "prompt": "Only one right forearm and hand of the king: the open palm faces the viewer, five fingers relaxed and a little spread. The same brown skin, the same wide gold bracelet on the wrist, the same 3D animated film look and warm light as the king in the picture. The forearm comes in from the bottom of the picture and the hand stands upright in the middle, large and complete. Perfectly flat plain bright green background, no body, no head, nothing else."
+    "prompt": "Keep the same forearm, the same brown skin, the same gold bracelet and the same flat bright green background. Change only the fingers: the 'just a tiny bit' hand sign. The tip of the thumb and the tip of the pointing finger almost touch, with a small gap between them, seen from the side like a pinch. The other three fingers curl into the palm. One hand, five fingers, 3D animated film look."
    }
   ]
  },
  {
-  "name": "hf_a",
+  "name": "pn_d",
   "steps": [
    {
-    "out": "hf_a",
-    "seed": 921,
+    "out": "pn_d",
+    "seed": 941,
     "refs": [
-     "fx/gd0.jpg"
+     "fx/palm5.jpg"
     ],
-    "prompt": "Only one right forearm and hand of the king: the hand is closed in a firm fist, knuckles to the viewer. The same brown skin, the same wide gold bracelet on the wrist, the same 3D animated film look and warm light as the king in the picture. The forearm comes in from the bottom of the picture and the hand stands upright in the middle, large and complete. Perfectly flat plain bright green background, no body, no head, nothing else."
+    "prompt": "Keep the same forearm, the same brown skin, the same gold bracelet and the same flat bright green background. Change only the fingers: an 'OK' like pinch: thumb tip and pointing finger tip meet in a small round ring, the other three fingers are gently bent and close together. One hand, five fingers, 3D animated film look."
+   }
+  ]
+ },
+ {
+  "name": "pn_e",
+  "steps": [
+   {
+    "out": "pn_e",
+    "seed": 942,
+    "refs": [
+     "fx/palm5.jpg"
+    ],
+    "prompt": "Keep the same forearm, the same brown skin, the same gold bracelet and the same flat bright green background. Change only the fingers: an 'OK' like pinch: thumb tip and pointing finger tip meet in a small round ring, the other three fingers are gently bent and close together. One hand, five fingers, 3D animated film look."
    }
   ]
  }

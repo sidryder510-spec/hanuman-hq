@@ -1,0 +1,67 @@
+[
+ {
+  "name": "pn_a",
+  "steps": [
+   {
+    "out": "pn_a",
+    "seed": 931,
+    "refs": [
+     "fx/palm5.jpg"
+    ],
+    "prompt": "Keep the same forearm, the same brown skin, the same gold bracelet and the same flat bright green background. Change only the fingers: the 'just a tiny bit' hand sign. The tip of the thumb and the tip of the pointing finger almost touch, with a small gap between them, seen from the side like a pinch. The other three fingers curl into the palm. One hand, five fingers, 3D animated film look."
+   }
+  ]
+ },
+ {
+  "name": "pn_b",
+  "steps": [
+   {
+    "out": "pn_b",
+    "seed": 932,
+    "refs": [
+     "fx/palm5.jpg"
+    ],
+    "prompt": "Keep the same forearm, the same brown skin, the same gold bracelet and the same flat bright green background. Change only the fingers: the 'just a tiny bit' hand sign. The tip of the thumb and the tip of the pointing finger almost touch, with a small gap between them, seen from the side like a pinch. The other three fingers curl into the palm. One hand, five fingers, 3D animated film look."
+   }
+  ]
+ },
+ {
+  "name": "pn_c",
+  "steps": [
+   {
+    "out": "pn_c",
+    "seed": 933,
+    "refs": [
+     "fx/palm5.jpg"
+    ],
+    "prompt": "Keep the same forearm, the same brown skin, the same gold bracelet and the same flat bright green background. Change only the fingers: the 'just a tiny bit' hand sign. The tip of the thumb and the tip of the pointing finger almost touch, with a small gap between them, seen from the side like a pinch. The other three fingers curl into the palm. One hand, five fingers, 3D animated film look."
+   }
+  ]
+ },
+ {
+  "name": "pn_d",
+  "steps": [
+   {
+    "out": "pn_d",
+    "seed": 941,
+    "refs": [
+     "fx/palm5.jpg"
+    ],
+    "prompt": "Keep the same forearm, the same brown skin, the same gold bracelet and the same flat bright green background. Change only the fingers: an 'OK' like pinch: thumb tip and pointing finger tip meet in a small round ring, the other three fingers are gently bent and close together. One hand, five fingers, 3D animated film look."
+   }
+  ]
+ },
+ {
+  "name": "pn_e",
+  "steps": [
+   {
+    "out": "pn_e",
+    "seed": 942,
+    "refs": [
+     "fx/palm5.jpg"
+    ],
+    "prompt": "Keep the same forearm, the same brown skin, the same gold bracelet and the same flat bright green background. Change only the fingers: an 'OK' like pinch: thumb tip and pointing finger tip meet in a small round ring, the other three fingers are gently bent and close together. One hand, five fingers, 3D animated film look."
+   }
+  ]
+ }
+]
