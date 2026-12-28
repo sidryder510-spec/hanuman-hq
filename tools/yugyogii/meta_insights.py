@@ -58,40 +58,43 @@ for v in vids:
     v["insights"] = {m: metric(v["id"], m, edge="video_insights") for m in ["blue_reels_play_count", "fb_reels_total_plays", "post_video_avg_time_watched", "post_video_followers", "post_video_social_actions"]}
 out["facebook"]["recent_videos"] = vids
 
-# Audience breakdowns (Sid, 28 Dec 2026). Meta hides them under 100 followers or engagements; its answer goes in audience.gaps.
-gaps = []
+# Audience (Sid, 28 Dec 2026). Meta answers with nothing, not an error, when an audience is under its size limit (100), and has
+# retired the Page's own age, city and country fields. Failures go in audience_gaps, so they never touch the numbers above.
+gaps, main_errors = [], len(errors)
 
 
-def audience(obj, name, **p):
-    n = len(errors)
+def audience(obj, name, edge="insights", **p):
     try:
-        d = (get(f"{obj}/insights", metric=name, **p) or {}).get("data") or []
+        return (get(f"{obj}/{edge}", metric=name, **p) or {}).get("data") or []
     except Exception as e:  # timeout etc.: this breakdown only
-        d, _ = [], errors.append(f"{name}: {type(e).__name__}")
-    gaps.extend(f"{e} {p.get('breakdown', '')} {p.get('timeframe', '')}" for e in errors[n:])
-    del errors[n:]
-    return d
+        errors.append(f"{name}: {type(e).__name__}")
+        return []
 
 
-ig_aud, fb_aud = {}, {}
-for m in ["engaged_audience_demographics", "reached_audience_demographics", "follower_demographics"]:
-    for b in ["age", "gender", "city", "country"]:
-        for t in ["this_month", "this_week"]:
-            ig_aud[f"{m}/{b}/{t}"] = audience(IG, m, period="lifetime", metric_type="total_value", timeframe=t, breakdown=b)
-for m in ["reach", "views"]:
-    ig_aud[f"{m}/follow_type"] = audience(IG, m, period="day", metric_type="total_value", since=since, until=until, breakdown="follow_type")
-ig_aud["online_followers"] = audience(IG, "online_followers", period="lifetime")
-for m in ["page_media_view", "page_total_media_view_unique", "page_video_views", "page_follows"]:
-    for b in [None, "is_from_followers", "age", "gender", "country", "city", "age_gender"]:
-        fb_aud[f"{m}/{b}"] = audience(PAGE, m, period="day", since=since, until=until, **({"breakdown": b} if b else {}))
-v = vids[1]["id"]
-for m in ["post_video_retention_graph", "post_video_views_by_age_bucket_and_gender", "total_video_view_time_by_age_bucket_and_gender", "total_video_view_total_time_by_age_bucket_and_gender", "post_video_view_time", "post_video_followers", "post_impressions_unique", "blue_reels_play_count"]:
-    n = len(errors)
-    fb_aud[f"reel {m}"] = [metric(v, m, edge="video_insights")]
-    gaps.extend(errors[n:]); del errors[n:]
-r = get("debug_token", input_token=TOK)
-fb_aud["scopes"] = [sorted((r or {}).get("data", {}).get("scopes", []))] ; gaps.extend(errors); errors.clear()
-out["instagram"]["audience"], out["facebook"]["audience"], out["audience_gaps"] = ig_aud, fb_aud, gaps
+def split(data):
+    """The {bucket: number} part of a breakdown answer; {} when Meta gives none."""
+    for d in data:
+        for b in d.get("total_value", {}).get("breakdowns", []):
+            return {"/".join(r["dimension_values"]): r["value"] for r in b.get("results", [])}
+        v = (d.get("values") or [{}])[0].get("value")
+        return v if isinstance(v, dict) else {}
+    return {}
+
+
+out["instagram"]["audience"] = {
+    **{f"{m}/{b}": split(audience(IG, m, period="lifetime", metric_type="total_value", timeframe="this_month", breakdown=b))
+       for m in ["engaged_audience_demographics", "follower_demographics"] for b in ["age", "gender", "city", "country"]},
+    **{f"{m}/followers_or_not": split(audience(IG, m, period="day", metric_type="total_value", since=since, until=until, breakdown="follow_type"))
+       for m in ["reach", "views"]}}
+fb_all = (get(f"{PAGE}/videos", fields="id,created_time,length", limit=50) or {}).get("data", [])
+out["facebook"]["audience"] = {
+    "views_by_followers_or_not": [{k: v.get(k) for k in ("end_time", "is_from_followers", "value")} for d in audience(
+        PAGE, "page_media_view", period="day", since=since, until=until, breakdown="is_from_followers") for v in d.get("values", [])],
+    "watch_time_by_age_gender": {v["id"]: x for v in fb_all if (x := split(audience(v["id"], "total_video_view_time_by_age_bucket_and_gender", "video_insights")))},
+    "watch_time_by_region": {v["id"]: x for v in fb_all if (x := split(audience(v["id"], "total_video_view_time_by_region_id", "video_insights")))},
+    "videos_asked": len(fb_all)}
+gaps.extend(errors[main_errors:]); del errors[main_errors:]
+out["audience_gaps"] = gaps
 
 os.makedirs("data/analytics", exist_ok=True)
 for p in (f"data/analytics/yugyogii-meta-{today}.json", "data/analytics/yugyogii-meta-latest.json"):
