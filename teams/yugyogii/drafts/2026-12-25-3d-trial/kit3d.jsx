@@ -1,6 +1,6 @@
 // Shared puppet-stage kit (YugYogi reference-reel look). h1p.jsx predates this file and keeps its own copy.
 import React from 'react';
-import {Back3D, DetailDefs, GodRays, DiyaLight, Incense, Petals, Grade} from './detail.jsx';
+import {Back3D, DetailDefs, GodRays, DiyaLight, Contact, Petals, Grade} from './detail.jsx';
 import {AbsoluteFill, Audio, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 
 export const FPS = 30, W = 1080, H = 1920, FLOOR = 1440;
@@ -451,7 +451,7 @@ export const makeRemake = ({TIMING, BEATS, SKY, scenes, options, optionsLine, bu
           <svg width={W} height={H} style={{position: 'absolute'}}>
             <Defs />
             {detail && <DetailDefs />}
-            <g filter={detail ? 'url(#soft)' : undefined}>
+            <g>
             {scenes.map((S, i) => {
               const o = A(i);
               if (o <= 0.001) return null;
@@ -460,7 +460,7 @@ export const makeRemake = ({TIMING, BEATS, SKY, scenes, options, optionsLine, bu
             })}
             </g>
           </svg>
-          {detail && <DiyaLight t={t} />}
+          {detail && <Contact />}
           {bubble && (() => {
             const b = vis(t, L[bubble.line] + 0.3, nx(bubble.line), 0.3);
             return b > 0 ? (
@@ -486,7 +486,7 @@ export const makeRemake = ({TIMING, BEATS, SKY, scenes, options, optionsLine, bu
         </AbsoluteFill>
         {detail ? <Grade /> : <Vignette />}
         <Floor t={t} />
-        {detail && <><DiyaLight t={t} /><Incense t={t} />{detail.petals && <Petals t={t} ts={detail.petals(L)} />}</>}
+        {detail && <><DiyaLight t={t} />{detail.petals && <Petals t={t} ts={detail.petals(L)} />}</>}
         </AbsoluteFill>
         <Texts beats={BEATS(L, DUR)} t={t} />
         <Audio src={staticFile(`${voice}/voice.wav`)} />

@@ -13,7 +13,7 @@ const rnd = (i) => {const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x
 // rows: [distance, count, min height, max height]; heights put peaks around y 600-1150 on screen
 const PEAKS = (() => {
   const a = [];
-  [[32, 8, 3, 6], [58, 11, 10, 18], [92, 12, 16, 28], [145, 10, 26, 44]].forEach(([d, n, h0, h1], r) => {
+  [[58, 11, 10, 18], [92, 12, 16, 28], [145, 10, 26, 44]].forEach(([d, n, h0, h1], r) => {
     const half = d * 0.3 + 6;
     for (let i = 0; i < n; i++) {
       const s = r * 50 + i, h = h0 + (h1 - h0) * rnd(s + 7);
@@ -22,7 +22,7 @@ const PEAKS = (() => {
   });
   return a;
 })();
-const ROCK = ['#6a6070', '#5e6a86', '#6a7a9a', '#7a88a6'];
+const ROCK = ['#8a96b4', '#97a2be', '#a6b0c8'];
 
 const softTexture = () => {
   const c = document.createElement('canvas');
@@ -43,7 +43,7 @@ const Cam = ({x, z}) => {
 const Peak = ({p}) => (
   <group position={[p.x, 0, p.z]} rotation={[0, p.rot, 0]}>
     <mesh position={[0, p.h / 2, 0]}><coneGeometry args={[p.r, p.h, 6, 1]} /><meshStandardMaterial color={ROCK[p.row]} flatShading roughness={0.95} /></mesh>
-    <mesh position={[0, p.h - (p.h * 0.34) / 2 + 0.03, 0]}><coneGeometry args={[p.r * 0.34 * 1.03, p.h * 0.34, 6, 1]} /><meshStandardMaterial color="#f2f5fa" flatShading roughness={0.7} /></mesh>
+    <mesh position={[0, p.h - (p.h * 0.45) / 2 + 0.03, 0]}><coneGeometry args={[p.r * 0.45 * 1.03, p.h * 0.45, 6, 1]} /><meshStandardMaterial color="#f2f5fa" flatShading roughness={0.7} /></mesh>
   </group>
 );
 
@@ -74,7 +74,7 @@ export const Back3D = ({t, t0, sky}) => {
     <ThreeCanvas width={W} height={H} style={{position: 'absolute'}} gl={{alpha: true, antialias: true}} camera={{fov: 50, near: 0.1, far: 400, position: [camX, 3, camZ]}}>
       <Cam x={camX} z={camZ} />
       <fog attach="fog" args={[fog, 18, 175]} />
-      <hemisphereLight args={[sky[0], '#5a4a6a', 0.9]} />
+      <hemisphereLight args={[sky[0], '#9a8aa8', 1.4]} />
       <directionalLight position={[40, 50, 20]} intensity={2.4} color="#ffe2b8" />
       <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0, -120]}><planeGeometry args={[500, 400]} /><meshStandardMaterial color="#dfe5ee" roughness={1} /></mesh>
       {PEAKS.map((p, i) => <Peak key={i} p={p} />)}
@@ -91,12 +91,12 @@ export const Back3D = ({t, t0, sky}) => {
 
 export const DetailDefs = () => (
   <defs>
-    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="-24" dy="10" stdDeviation="14" floodColor="#1a0c24" floodOpacity="0.42" /></filter>
+    <linearGradient id="contact" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#1a0c24" stopOpacity="0" /><stop offset="1" stopColor="#1a0c24" stopOpacity="0.55" /></linearGradient>
     <filter id="blur18"><feGaussianBlur stdDeviation="18" /></filter>
     <filter id="blur8"><feGaussianBlur stdDeviation="8" /></filter>
     <radialGradient id="diya"><stop offset="0" stopColor="#ffc46a" stopOpacity="0.75" /><stop offset="0.45" stopColor="#ff9a3a" stopOpacity="0.25" /><stop offset="1" stopColor="#ff9a3a" stopOpacity="0" /></radialGradient>
     <linearGradient id="smoke" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stopColor="#fff" stopOpacity="0.55" /><stop offset="1" stopColor="#fff" stopOpacity="0" /></linearGradient>
-    <linearGradient id="ray" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#fff2c8" stopOpacity="0.55" /><stop offset="1" stopColor="#fff2c8" stopOpacity="0" /></linearGradient>
+    <linearGradient id="ray" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#fff2c8" stopOpacity="0.85" /><stop offset="1" stopColor="#fff2c8" stopOpacity="0" /></linearGradient>
   </defs>
 );
 
@@ -106,14 +106,19 @@ export const GodRays = ({t}) => (
     <DetailDefs />
     <g filter="url(#blur18)">
       {[0, 1, 2, 3, 4].map((i) => {
-        const a = -28 - i * 9 + 1.5 * Math.sin(t * 0.4 + i), o = 0.22 + 0.1 * Math.sin(t * 0.7 + i * 1.3);
-        return <path key={i} transform={`translate(1000 -60) rotate(${a})`} d="M-18 0 L 18 0 L 120 1900 L -120 1900Z" fill="url(#ray)" opacity={o} />;
+        const a = -28 - i * 9 + 1.5 * Math.sin(t * 0.4 + i), o = 0.45 + 0.12 * Math.sin(t * 0.7 + i * 1.3);
+        return <path key={i} transform={`translate(1000 -60) rotate(${a})`} d="M-30 0 L 30 0 L 170 1900 L -170 1900Z" fill="url(#ray)" opacity={o} />;
       })}
     </g>
   </svg>
 );
 
 // warm pools from the floor diyas (same x as kit Floor), lifting light onto the puppets' feet
+// soft contact shadow where the puppets meet the stage floor
+export const Contact = () => (
+  <svg width={W} height={H} style={{position: 'absolute'}}><DetailDefs /><rect x="0" y={FLOOR - 46} width={W} height="46" fill="url(#contact)" /></svg>
+);
+
 export const DiyaLight = ({t}) => (
   <svg width={W} height={H} style={{position: 'absolute', mixBlendMode: 'screen'}}>
     <DetailDefs />

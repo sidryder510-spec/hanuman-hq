@@ -188,7 +188,7 @@ const scenes = [
   // 15 Indra arrives with his chariot
   ({t, k}) => (
     <g>
-      <g transform={`translate(${720 + 400 * (1 - k(0, 1.6))} ${FLOOR - 40 - 260 * (1 - k(0, 1.6))}) scale(0.9)`}><Chariot t={t} /></g>
+      <g transform={`translate(${720 + 400 * (1 - k(0, 1.6))} ${FLOOR - 40 - 260 * (1 - k(0, 1.6))}) scale(0.9)`}><Aura cx={0} cy={-160} r={520} /><Aura cx={0} cy={-160} r={340} /><g style={{filter: 'drop-shadow(0 0 36px #ffd36a)'}}><Chariot t={t} /></g></g>
       <Walker x={300} s={0.75} t={t} P={Yudhi} />
       <g transform={`translate(110 ${FLOOR})`}><Dog t={t} s={0.55} /></g>
       <g transform={`translate(760 ${FLOOR - 120}) scale(0.55)`} opacity={k(0.8, 1.6)}><Indra t={t} arm={0.7} /></g>
