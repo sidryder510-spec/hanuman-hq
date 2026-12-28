@@ -87,8 +87,8 @@ Replaces the 14 Dec pause of both channels, and the AMM and Mira lines of the tr
   `video_report.py` -> teams/yugyogii/video-reports/<date>.md (every recent video on YT/IG/FB, 48 h and 7 d flags, part vs
   part, last 26 h viewer comments without names or our own first comments). YT/IG/FB rows join by queue id; YT stay%,
   avg s and % viewed come from Analytics (fixed 24 Dec: the report read the wrong key and always fell back to live counts).
-- 08:13 IST huddle (scheduled task "Hanuman morning huddle"), CHECKPOINT 6: lessons -> ledgers/yugyogii.md, comment-reply
-  drafts, next part's script (teams/yugyogii/HANUMAN_SERIES_RULES.md), voice workflow, h<NN>p.jsx scene, GitHub render
+- 08:13 IST huddle (scheduled task "Hanuman morning huddle"), CHECKPOINT 6: lessons -> ledgers/yugyogii.md, a count of
+  comments waiting (`teams/yugyogii/comments/waiting.json`; no reply drafts or reply asks: Sid gets that list at 20:12 IST), next part's script (teams/yugyogii/HANUMAN_SERIES_RULES.md), voice workflow, h<NN>p.jsx scene, GitHub render
   (`yugyogii-puppet.yml`, commit puppet.txt), then the MP4 + thumbnail sent to Sid with "Reply approve Part NN".
 - ON SID'S "approve Part NN" (any Hanuman chat session does this, same day):
   1. Buffer (org 6b06526af4f825225feeab7a): upload_asset the media-branch MP4, create_post on YugYogi YouTube channel

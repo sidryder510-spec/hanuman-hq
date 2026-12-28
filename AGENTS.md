@@ -53,7 +53,7 @@ Says when a sample is too small to conclude anything (under about 100 views or u
 Proposes one testable change for the next piece.
 
 **7. Community & Distribution** (added by the strategist when useful)
-Drafts replies to comments, drafts comments for top niche accounts (Sid posts them where the platform needs a human),
+Replies to our own comments run through the comment desk (`tools/comments/`; Sid gets the ones that need him at 20:12 IST, so no reply asks in the huddle). Drafts comments for top niche accounts (Sid posts them where the platform needs a human),
 finds collab and remix targets. Never automates engagement in ways the hard limits forbid.
 
 **8. Niche Researcher** (YugYogii; AMM from 28 Dec 2026, see below; added 17 Dec 2026, Sid: "Add the roles". Reports to Hanuman, not to the strategist)

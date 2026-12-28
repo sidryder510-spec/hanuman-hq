@@ -193,7 +193,7 @@ def main():
         va, vb = (a["i"] or {}).get("views"), (b["i"] or {}).get("views")
         L.append(f"- {a['title']} vs {b['title']}: YT % viewed {f(pa, 1)} vs {f(pb, 1)}; IG views {f(va)} vs {f(vb)}")
 
-    L += ["", "## Viewer comments, last 26 h (names and our own first comments left out; huddle drafts replies for Sid)", ""]
+    L += ["", "## Viewer comments, last 26 h (names and our own first comments left out; for counting only: teams/yugyogii/comments/waiting.json has the ones that need Sid, and he gets that list at 20:12 IST)", ""]
     since = now - dt.timedelta(hours=26)
     n0 = len(L)
     try:  # reading channel-wide comments needs the youtube.force-ssl token
