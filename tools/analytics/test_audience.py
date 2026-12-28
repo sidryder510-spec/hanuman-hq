@@ -19,7 +19,7 @@ assert len(a["errors"]) == 2 and all("city" in e for e in a["errors"]), a["error
 for w in ("last_28d", "all_time"):
     assert set(a[w]) == {"start", "end"} | (set(pull.audience_queries()) - {"city"}), a[w].keys()
 assert a["last_28d"]["start"] == "2026-11-30" and a["last_28d"]["end"] == "2026-12-27"
-assert len(a["age_by_video"]) == 10
+assert len(a["by_video"]) == 12 and all(set(v) == {"age", "retention", "daily_views"} for v in a["by_video"].values())
 assert pull.age_shares(a["last_28d"]["age_gender"]) == {"age45-54": 10.5, "age65-": 1.0}
 assert pull.age_shares(None) == {} and pull.age_shares({"columns": [], "rows": []}) == {}
 print("ok")
