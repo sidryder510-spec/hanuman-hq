@@ -79,6 +79,10 @@ Details in `STATE.md` and the team files.
 **Mira Noir (Vishnu)** — stopped on 26 Dec. Pages stay up, nothing new is made, Kaggle and LivePortrait tests dropped.
 
 ## Last sessions
+- **28 Dec ~18:00 IST (Claude Duet thread, Telegram table):** Sid asked for a separate YugYogii table on his Telegram. `tools/yugyogii/telegram_report.py` + `yugyogii-telegram.yml` rebuild it after each
+  scheduled daily pull (about 2:15 to 3:20 PM IST) into `data/analytics/yugyogii-telegram.json`; a missing platform is named in the text. On his pick "Use AMM's job", the last step of the AMM repo's `analytics.yml`
+  sends it right after AMM's own message (about 6 to 9 PM IST). **Reading note:** `last_7d` in
+  `data/analytics/<date>.json` undercounts YouTube, because Analytics runs 1-3 days late (28 Dec: 603 there, 2,108 on the live counter). The table compares live counters 7 days apart. No posting or queue changed.
 - **28 Dec 2026, comment replies live (Sid: "Switch them on", to the 54 replies shown to him).** Everyday comments (thanks, praise, chants, one-word answers, emoji) get one
   reply by themselves from the approved set: YugYogii `teams/yugyogii/comments/desk.json` (39 replies, YouTube, Instagram, Facebook), AMM `tools/comments/desk.json` in its
   repo (15 replies, YouTube, Instagram). Changing any reply switches posting off until Sid okays the new set (`approved_sha`). Everything else goes to `waiting.json` for his
