@@ -20,6 +20,8 @@ for w in ("last_28d", "all_time"):
     assert set(a[w]) == {"start", "end"} | (set(pull.audience_queries()) - {"city"}), a[w].keys()
 assert a["last_28d"]["start"] == "2026-11-30" and a["last_28d"]["end"] == "2026-12-27"
 assert len(a["by_video"]) == 12 and all(set(v) == {"age", "retention", "daily_views"} for v in a["by_video"].values())
+us = pull.pull_audience("T", dt.date(2026, 12, 28), [], "amm")  # AMM is made for the US, YugYogii for India
+assert "age_us" in us["all_time"] and "age_india" not in us["all_time"] and "age_india" in a["all_time"]
 pull.AUDIENCE_SECONDS = -1  # out of time: nothing asked, everything noted, no crash
 late = pull.pull_audience("T", dt.date(2026, 12, 28), ["v"])
 assert late["by_video"] == {"v": {}} and all("skipped" in e for e in late["errors"]) and len(late["errors"]) == 2 * len(pull.audience_queries()) + 3
