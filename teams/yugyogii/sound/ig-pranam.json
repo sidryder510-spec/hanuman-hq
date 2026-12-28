@@ -1,0 +1,26 @@
+{
+ "episode": "ig-pranam",
+ "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/ig-pranam-puppet.mp4",
+ "sha256": "e6e52a87de228760861742dcbc43d437cfb9cc7af9c702bac5f41b5b7566c2af",
+ "checked": "2026-12-28T04:17Z",
+ "faults": {},
+ "words": {
+  "verdict": "NOT RUN",
+  "why": "ERROR gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To"
+ },
+ "numbers": {
+  "loudness_lufs": -15.5,
+  "true_peak_dbtp": -0.9,
+  "silent_start_s": 0.0,
+  "silent_end_s": 0.5,
+  "voice_shift_s": 0.0,
+  "voice_level_db": -22.7,
+  "voice_lowest_db": -2.5,
+  "loudest_music_over_voice_db": -0.5,
+  "least_audible_word": 0.63,
+  "median_audible": 0.95,
+  "strongest_click": 0.0003,
+  "flat_tops in the finished sound": 0.0,
+  "flat_tops in the voice take": 0.0
+ }
+}

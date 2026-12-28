@@ -1,0 +1,26 @@
+{
+ "episode": "evening-lakshman-rekha",
+ "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/evening-lakshman-rekha-puppet.mp4",
+ "sha256": "cab929aa843b99458714a826c89aa6b7e6f8dc59c9592d008f4c22388f709511",
+ "checked": "2026-12-28T04:16Z",
+ "faults": {},
+ "words": {
+  "verdict": "NOT RUN",
+  "why": "ERROR gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To"
+ },
+ "numbers": {
+  "loudness_lufs": -15.2,
+  "true_peak_dbtp": -0.7,
+  "silent_start_s": 0.0,
+  "silent_end_s": 0.35,
+  "voice_shift_s": 0.0,
+  "voice_level_db": -24.7,
+  "voice_lowest_db": -2.5,
+  "loudest_music_over_voice_db": 2.0,
+  "least_audible_word": 0.56,
+  "median_audible": 0.92,
+  "strongest_click": 0.0016,
+  "flat_tops in the finished sound": 0.0,
+  "flat_tops in the voice take": 0.0
+ }
+}
