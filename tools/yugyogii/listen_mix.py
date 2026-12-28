@@ -6,7 +6,9 @@
 Every *.m4a in the folder gets one blind listen (the model isn't told what to expect), written to <name>.report.md.
 If timing.json is there too, each narration line is also cut out of the mix and transcribed blind, then compared with
 the script (asr_check.py), so a word drowned by music shows up. asr_check.py alone hears only the bare voice.
-Put a copy with faults planted on purpose in the folder: if its report misses them, don't trust a clean report.
+28 Dec 2026 trial on the Kaushalya pilot: the word check is useful, but the free listen missed a planted click, a burst of
+loud music and a two second drop in the voice, and named sounds that aren't there. Faults come from mix_faults.py; treat the
+listen as an opinion on voice, music and mood only.
 An AI listen is not a person's ear.
 """
 import base64
