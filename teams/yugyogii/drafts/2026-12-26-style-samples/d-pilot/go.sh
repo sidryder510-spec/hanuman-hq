@@ -1,0 +1,1 @@
+npx esbuild render.jsx --bundle --platform=node --external:@resvg/resvg-js --outfile=t.cjs --log-level=error && rm -rf f && mkdir f && echo $1 | tr , '\n' | xargs -P4 -I{} sh -c "node t.cjs at f {} ${2:-300} 2>/dev/null || echo BAD {}" && ffmpeg -loglevel error -y -pattern_type glob -i 'f/*.png' -vf tile=${3:-7x2} -frames:v 1 ${4:-sheet.png}

@@ -76,3 +76,13 @@ Sid: "why can't anyone hear do the needful socyou cannhear it". Two free tools n
 **Tested with a copy that had faults planted:** the AI listen missed the click, the loud music and the two second voice drop, and named sounds that aren't there (a sword, a laugh). The measuring tool found all three. So: faults by measuring, words by the AI listen, and its scores are only an opinion.
 **Fixed:** the hit at 50.4 s covered a word (softened), sea waves now run through both island scenes, one drum hit on "शादी तो हो चुकी". Voice sits 14 dB above the rest, no clicks, -14.2 LUFS. The pictures and the score of 7 are unchanged.
 **Still open:** no person has listened yet.
+
+## New acting for the pilot (28 Dec 2026, 09:46 to 10:30 IST)
+Sid: "Find a way to make it 9". New `d-pilot/rig.jsx` + `act.jsx`: whole bodies that bend, soft elbows, trailing cloth, a real run cycle.
+**Three key scenes, pictures only, each time a fresh blind reviewer:** old way 5.5; new way 7, 7, 7, 7, with fixes after every score and a new fault list each time. The rule was: redo all other shots only if close to 9. Not close, so not done.
+**Whole video instead:** the five new shots, smooth arms everywhere, better faces, chests on stone blocks, moved captions, new cover.
+**Same reviewer, same ruler, same story:** pictures 7 against 4 for today's look; hook 8 against 4; pacing 8 against 4.
+**Final score 7** (hook 8, pacing 8, source 9, pictures 7, cover 9, title 9, comment 8, script 8). Six picture faults it named were then mended (box-opening arms, Kaushalya's sleeve, ten heads in the run, chariot start, cradle hand, empty cradle), checked by the maker only and not scored again. That reviewer expected about 8 at most.
+**Note on the bar:** the daily videos' 9 comes from the channel checklist. On this ruler today's look gets 4 for pictures, so the two numbers don't compare.
+**Sound:** measured, no faults, voice 14 dB above the rest, -14.2 LUFS.
+**Left as is:** the last line is spoken faster than the rest (same voice take as the January version). Nothing uploaded, queued or published.
