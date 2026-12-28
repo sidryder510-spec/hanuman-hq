@@ -82,8 +82,8 @@ Details in `STATE.md` and the team files.
 - **28 Dec 2026, AMM analysis and workflow (Sid: "workflow like yuyoggi to be implemented for amm as well").** AMM now has YugYogii's steps: niche researcher,
   separate fact-checker, "sounds like a person", sound check, 9/10 from an outside reviewer, weekly review: `teams/BRAHMA_AMM.md` "How each AMM Short is made",
   roles 8-10 in `AGENTS.md`. Starts with the first AMM video after the 17 Jan verdict; the five gift Shorts and that verdict are unchanged. `tools/analytics/pull.py`
-  now also reads AMM's audience, places, search terms and retention. AMM Instagram numbers are readable through Buffer. Waiting on Sid: AMM PR #467 (a render with
-  a sound fault is refused); don't merge without his yes. Log: `teams/amm/ROLE_LOG_workflow-2026-12-28.md`.
+  now also reads AMM's audience, places, search terms and retention. AMM Instagram numbers are readable through Buffer. Sid, 28 Dec: "Add the sound check": a new
+  AMM Short with a sound fault is refused at render (AMM PR #467). Log: `teams/amm/ROLE_LOG_workflow-2026-12-28.md`.
 - **28 Dec ~11:40 IST (Claude Duet thread, audience over 50):** Sid asked who watches by age and what holds back growth on all three platforms. **The daily pulls now record the audience**: YouTube age, gender,
   place, device, search terms, shares, retention and packaging (`youtube.yugyogii.audience` / `.settings` / `.reach` in `data/analytics/<date>.json`), Instagram and Facebook what Meta still gives. Baseline, full checklist and
   field guide for the **2 Jan review**: `teams/yugyogii/reviews/2026-12-28-audience-baseline.md`. Today: 25-44 are 77%, 45+ 8.7%, 55+ 2.4% (YouTube has no 50+ group). IG and FB give no ages; nothing to add there.
