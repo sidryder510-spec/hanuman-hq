@@ -70,7 +70,8 @@ def compare(ep: str, heard: str) -> str:
     import difflib
     import re
     t = json.loads((ROOT / "teams/yugyogii/episodes" / ep / "audio/timing.json").read_text())
-    got = {int(m.group(1)): m.group(2).strip() for m in re.finditer(r"^\W*(?:clip\s*)?(\d+)\W*[:.]\s*(.*)$", heard, re.M | re.I)}
+    # some answers number the clips like a clock, "00:24: ...": that is clip 24, not clip 0
+    got = {int(m.group(1)): m.group(2).strip() for m in re.finditer(r"^\W*(?:clip\s*)?(?:00:(?=\d+:))?(\d+)\W*[:.]\s*(.*)$", heard, re.M | re.I)}
     said = dict(zip("123456789", "एक दो तीन चार पाँच छह सात आठ नौ".split()))  # scripts write "1 हाँ 2 नहीं"; big numbers come as words
     norm = lambda x: re.sub(r"[^\w\u0900-\u097F]+", "", x).replace("़", "").translate(str.maketrans(said))
     out, bad = [], []
