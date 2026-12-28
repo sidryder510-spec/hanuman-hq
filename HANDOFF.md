@@ -90,9 +90,11 @@ Details in `STATE.md` and the team files.
   `reviews/review-2026-12-26.md` (why YouTube views fell, rules scored, fix list), `reviews/fact-check-2026-12-26.md`. **Fixed and swapped in at the same slots (Sid 26 Dec 18:19 IST, "Yes to both"):**
   Ganesh-Shani 30 Dec (description), Vidur 31 Dec (YouTube, Instagram, Facebook), Jatayu 3 Jan, Jagannath heart 4 Jan: corrected cuts are episodes/<id>-v2, queue ids unchanged. Shishupal 28 Dec stays as a retelling.
   12 Jan pass mark is in growth fix 3: 0 or 1 of the 20 recipe videos over 600 views stops the recipe. Weekly runs are Claude Duet scheduled tasks: niche Mon, review Fri.
+- **28 Dec ~07:25 IST (Claude Duet, AMM five Shorts thread):** Sid "Schedule all four": **AMM Shorts 2 to 5 are scheduled**, YouTube and Instagram, 06:00 IST on 1, 3, 5 and 7 Jan (Short 1 stays Wed 30 Dec).
+  YouTube G7M0v2rq4oA, EUZC1UjPMzM, hIwXJ8KK6b0, mph9DzQGfCQ (private until the slot); Instagram in Buffer. Don't upload them again. First comment slots: AMM PR #465. Verdict Sun 17 Jan. Nothing waits on Sid.
 - **26 Dec ~19:30 IST (Claude Duet, AMM five Shorts thread):** **Short 1 is scheduled** (Sid: "Yes, schedule Short 1"): YouTube video jC4g5KV9MuQ, private until Wed 30 Dec 06:00 IST; Instagram in Buffer, same time.
   Do not upload it again. Sid "Change the openings": Shorts 2 to 5 now open on a stated surprise, re-rendered and scored by separate reviewers (video, script, kit). AMM PR #464, merged.
-  Slots, 06:00 IST: 2 Christmas cash Fri 1 Jan, 3 gift card Sun 3 Jan, 4 Venmo Tue 5 Jan, 5 free house Thu 7 Jan. **Waits on Sid:** posting OK for 2 to 5; none given yet.
+  Slots, 06:00 IST: 2 Christmas cash Fri 1 Jan, 3 gift card Sun 3 Jan, 4 Venmo Tue 5 Jan, 5 free house Thu 7 Jan. Posting OK for 2 to 5: given 28 Dec, see above.
   Release file hashes: AMM repo drafts tracka-mm-g2-christmas-cash-1496a094, g3-gift-card-52ec6e74, g4-venmo-88475a50, g5-free-house-8e474e85. Older drafts of these four are superseded.
 - **26 Dec ~15:10 IST (Claude Duet, AMM five Shorts thread):** all five gift and tax Shorts are made and scored 9/9/9 (video, script, kit) by a separate reviewer.
   AMM repo PR #462 (merged 26 Dec), role log `docs/proposals/money_math/gift_five/ROLE_LOG.md` (bundles, file hashes, skills used). Files in the project folder amm/gift-five/.
