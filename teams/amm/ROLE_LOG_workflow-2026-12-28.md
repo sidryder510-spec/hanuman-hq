@@ -10,4 +10,4 @@ Sid, 28 Dec: "what are we doing for amm inwant detailed analysis and workflow li
 - **Sounds like a person (read after the fact):** three stiff lines, G1 "the IRS excludes $19,000 per person", G4 "Federal app reporting now starts over...",
   G5 "generally counts gain from its value when she died". Not reopened.
 - **Independent Reviewer:** recomputed the write-up's numbers and scored it 6/10 and the workflow 7/10; its fixes were made, not scored again. `teams/amm/reviews/review-2026-12-28.md`.
-- **Waits for Sid's yes:** AMM PR #467, a render with a sound fault gets no review copy. Not merged.
+- **Sid's yes, 28 Dec ("Add the sound check"):** AMM PR #467, a Short with a sound fault gets no review copy. First live use: the next AMM render.

@@ -31,7 +31,7 @@ Each step is one role, never the role before it, and leaves a line in the piece'
 | 2 | Script and first frame | Hook & Script Writer | first second carries a surprise or a picture, not a textbook question; `amm-script-doctor`, `yt-script` | none (was there) |
 | 3 | Facts | **Fact-Checker** | every claim in script, screen text, title, description, comment opened at a US primary source (irs.gov, ssa.gov, US Code); pass or fail | one reading pass, about 2-5 min of agent time |
 | 4 | Sounds like a person | Independent Reviewer, reading aloud | no line a person wouldn't say to a friend; no "the IRS excludes", no form name without its meaning | part of step 6 |
-| 5 | Render and sound | Editor; `tools/tracka/sound_check.py` in the AMM repo | no measured fault; the reviewer adds what a tool can't judge | about 1 s, no Actions minutes of its own |
+| 5 | Render and sound | Editor; `tools/tracka/sound_check.py` in the AMM repo | no measured fault, or the render is refused (Sid, 28 Dec: "Add the sound check"); the reviewer adds what a tool can't judge | about 1 s, no Actions minutes of its own |
 | 6 | 9/10 gate | **Independent Reviewer** | script, finished video and kit each at least 9; the lowest item is the score | two review passes at most (the five took nine); still under 9 after two: drop the idea |
 | 7 | Sid's posting OK, then queue | Sid; Publisher | his yes to that Short | none |
 | 8 | First comment | Publisher (`youtube-comments.yml`, `instagram-comments.yml`) | posted the same morning | none (was there) |
@@ -91,7 +91,7 @@ Posts already queued or approved by Sid stay as they are, and every post still n
 ## Reach plan (owned by Brahma, revise weekly)
 - Win the first 3 seconds; benchmark is about 3 s watched per view on the first Short, beat it.
 - One topic cluster for about 2 weeks, so viewers who like one video find the next.
-- Pinned question on every Short to drive comments; reply to every comment.
+- Pinned question on every Short to drive comments; every comment is answered: everyday ones by the comment desk in the AMM repo (Sid, 28 Dec: "Switch them on"), the rest on his OK.
 - Instagram: same Short with an Instagram-native caption and cover. No Facebook.
 - Next scripts: start from templates 5 to 7 in the Hook library tab of the Claude Doc "Traction plan: YugYogii, AMM and Mira Noir" (13 Dec 2026). English, US framing, a timely US figure from a federal source in each Short; target stayed % from 27% toward 35%.
 

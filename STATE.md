@@ -98,7 +98,8 @@ Replaces the 14 Dec pause of both channels, and the AMM and Mira lines of the tr
      teams/yugyogii/thumbs.json and push (sets the thumbnail and posts the channel's first comment on YouTube).
   3. Append {"id", "at" (slot, +05:30), "video", "cover", "title", "caption", "first_comment", and from Part 5 "ig_caption" (Instagram-only caption)} to teams/yugyogii/meta_queue.json
      and push (IG Reel + FB Page post go out at the slot; Facebook always on, Sid's rule).
-  4. Post approved comment replies (YT via force-ssl token job not built yet: Sid replies by hand until then).
+  4. Comment replies: `yugyogii-comments.yml` answers everyday comments by itself (28 Dec). For the rest read `teams/yugyogii/comments/waiting.json`; the main
+     chat brings that list to Sid once a day, so the huddle only counts it. On his OK an entry goes in `approved.json` beside it and the job posts it.
   5. Tell Sid: queued. No pinning (Sid 11 Dec: no manual pins; no API can pin): the channel's own first comment goes out
      automatically on YouTube, Instagram and Facebook.
 
