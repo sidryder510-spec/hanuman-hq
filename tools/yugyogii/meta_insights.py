@@ -58,6 +58,39 @@ for v in vids:
     v["insights"] = {m: metric(v["id"], m, edge="video_insights") for m in ["blue_reels_play_count", "fb_reels_total_plays", "post_video_avg_time_watched", "post_video_followers", "post_video_social_actions"]}
 out["facebook"]["recent_videos"] = vids
 
+# Audience breakdowns (Sid, 28 Dec 2026). Meta hides them under 100 followers or engagements; its answer goes in audience.gaps.
+gaps = []
+
+
+def audience(obj, name, **p):
+    n = len(errors)
+    try:
+        d = (get(f"{obj}/insights", metric=name, **p) or {}).get("data") or []
+    except Exception as e:  # timeout etc.: this breakdown only
+        d, _ = [], errors.append(f"{name}: {type(e).__name__}")
+    gaps.extend(f"{e} {p.get('breakdown', '')} {p.get('timeframe', '')}" for e in errors[n:])
+    del errors[n:]
+    return d
+
+
+ig_aud, fb_aud = {}, {}
+for m in ["engaged_audience_demographics", "reached_audience_demographics", "follower_demographics"]:
+    for b in ["age", "gender", "city", "country"]:
+        for t in ["last_30_days", "this_month"]:
+            ig_aud[f"{m}/{b}/{t}"] = audience(IG, m, period="lifetime", metric_type="total_value", timeframe=t, breakdown=b)
+for m in ["reach", "views"]:
+    ig_aud[f"{m}/follow_type"] = audience(IG, m, period="day", metric_type="total_value", since=since, until=until, breakdown="follow_type")
+ig_aud["online_followers"] = audience(IG, "online_followers", period="lifetime")
+for m in ["page_fans_gender_age", "page_fans_country", "page_fans_city", "page_fans_locale", "page_impressions_by_age_gender_unique"]:
+    fb_aud[m] = audience(PAGE, m, period="day")
+for v in vids[:10]:
+    fb_aud[v["id"]] = {}
+    for m in ["post_video_view_time_by_age_bucket_and_gender", "post_video_view_time_by_region_id", "post_video_view_time_by_country_id"]:
+        n = len(errors)
+        fb_aud[v["id"]][m] = [metric(v["id"], m, edge="video_insights")]
+        gaps.extend(errors[n:]); del errors[n:]
+out["instagram"]["audience"], out["facebook"]["audience"], out["audience_gaps"] = ig_aud, fb_aud, gaps
+
 os.makedirs("data/analytics", exist_ok=True)
 for p in (f"data/analytics/yugyogii-meta-{today}.json", "data/analytics/yugyogii-meta-latest.json"):
     json.dump(out, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
