@@ -1150,7 +1150,7 @@
    "channel": {
     "id": "UCrCXXY4hrZnEMtEknk4fMYQ",
     "title": "YugYogii",
-    "viewCount": 18904,
+    "viewCount": 17716,
     "subscriberCount": 52,
     "videoCount": 53
    },
@@ -2378,9 +2378,7 @@
     ]
    },
    "audience": {
-    "errors": [
-     "reach: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Reporting API has not been used in project 101123365238 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubereporting.googleapis.com/overview?project=101123365238 then retry. If you e"
-    ],
+    "errors": [],
     "last_28d": {
      "start": "2026-11-30",
      "end": "2026-12-27",
@@ -6711,7 +6709,7 @@
       "made_for_kids": false,
       "ai_label": null,
       "stats": {
-       "viewCount": "2",
+       "viewCount": "5",
        "likeCount": "1",
        "dislikeCount": "0",
        "favoriteCount": "0",
@@ -7888,6 +7886,24 @@
       "videos": 8
      }
     ]
+   },
+   "reach": {
+    "errors": [],
+    "channel_reach_basic_a1": {
+     "job_created": "2026-12-28T06:02:25.666365Z",
+     "days": 0,
+     "from": null,
+     "to": null,
+     "by_video_id": {}
+    },
+    "channel_reach_combined_a1": {
+     "job_created": "2026-12-28T06:02:25.897287Z",
+     "days": 0,
+     "from": null,
+     "to": null,
+     "by_traffic_source_type": {},
+     "by_device_type": {}
+    }
    }
   }
  },
