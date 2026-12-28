@@ -1,0 +1,26 @@
+{
+ "episode": "yt-govardhan",
+ "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-govardhan-puppet.mp4",
+ "sha256": "bb933b6712c67146aed800c810380b7dab581c135ce4590ec880c2a308eb7268",
+ "checked": "2026-12-28T04:17Z",
+ "faults": {},
+ "words": {
+  "verdict": "NOT RUN",
+  "why": "ERROR gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To"
+ },
+ "numbers": {
+  "loudness_lufs": -16.2,
+  "true_peak_dbtp": -0.6,
+  "silent_start_s": 0.0,
+  "silent_end_s": 0.53,
+  "voice_shift_s": 0.0,
+  "voice_level_db": -23.1,
+  "voice_lowest_db": -2.3,
+  "loudest_music_over_voice_db": -3.3,
+  "least_audible_word": 0.58,
+  "median_audible": 0.95,
+  "strongest_click": 0.0037,
+  "flat_tops in the finished sound": 0.52,
+  "flat_tops in the voice take": 0.53
+ }
+}

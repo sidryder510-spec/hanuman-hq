@@ -1,0 +1,26 @@
+{
+ "episode": "yt-jagannath",
+ "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-jagannath-puppet.mp4",
+ "sha256": "1911c1378e0d608d832414a42b3a18deec9aafca5f7cc8b389093e64f8ee8633",
+ "checked": "2026-12-28T04:17Z",
+ "faults": {},
+ "words": {
+  "verdict": "NOT RUN",
+  "why": "ERROR gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To"
+ },
+ "numbers": {
+  "loudness_lufs": -15.2,
+  "true_peak_dbtp": -0.8,
+  "silent_start_s": 0.0,
+  "silent_end_s": 0.53,
+  "voice_shift_s": 0.0,
+  "voice_level_db": -23.3,
+  "voice_lowest_db": -3.3,
+  "loudest_music_over_voice_db": -0.9,
+  "least_audible_word": 0.62,
+  "median_audible": 0.94,
+  "strongest_click": 0.0016,
+  "flat_tops in the finished sound": 0.0,
+  "flat_tops in the voice take": 0.28
+ }
+}

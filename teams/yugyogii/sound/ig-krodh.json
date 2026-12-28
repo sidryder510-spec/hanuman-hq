@@ -1,0 +1,26 @@
+{
+ "episode": "ig-krodh",
+ "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/ig-krodh-puppet.mp4",
+ "sha256": "b38cbc3037aaa5bb06e23d28d0f5e8f89129c1f33c9717f83702ec5a4dbf49af",
+ "checked": "2026-12-28T04:18Z",
+ "faults": {},
+ "words": {
+  "verdict": "NOT RUN",
+  "why": "ERROR gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To"
+ },
+ "numbers": {
+  "loudness_lufs": -15.4,
+  "true_peak_dbtp": -0.9,
+  "silent_start_s": 0.0,
+  "silent_end_s": 0.83,
+  "voice_shift_s": 0.0,
+  "voice_level_db": -23.3,
+  "voice_lowest_db": -1.1,
+  "loudest_music_over_voice_db": -2.3,
+  "least_audible_word": 0.61,
+  "median_audible": 0.94,
+  "strongest_click": 0.0015,
+  "flat_tops in the finished sound": 0.0,
+  "flat_tops in the voice take": 0.33
+ }
+}

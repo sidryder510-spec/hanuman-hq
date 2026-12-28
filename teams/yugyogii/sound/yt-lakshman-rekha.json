@@ -1,0 +1,28 @@
+{
+ "episode": "yt-lakshman-rekha",
+ "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-lakshman-rekha-puppet.mp4",
+ "sha256": "0b79878d366ca32a6b08611e27de160a7d3616e0959a4522e36e8d4e1c68cc54",
+ "checked": "2026-12-28T04:17Z",
+ "faults": {
+  "peaks over the limit": "0.5 dBTP, should be 0 or lower (encode the sound again a little lower)"
+ },
+ "words": {
+  "verdict": "NOT RUN",
+  "why": "ERROR gemini-3-flash-preview: ReadTimeout"
+ },
+ "numbers": {
+  "loudness_lufs": -14.9,
+  "true_peak_dbtp": 0.5,
+  "silent_start_s": 0.0,
+  "silent_end_s": 0.47,
+  "voice_shift_s": 0.0,
+  "voice_level_db": -22.9,
+  "voice_lowest_db": -2.1,
+  "loudest_music_over_voice_db": -1.4,
+  "least_audible_word": 0.59,
+  "median_audible": 0.93,
+  "strongest_click": 0.0015,
+  "flat_tops in the finished sound": 0.53,
+  "flat_tops in the voice take": 0.53
+ }
+}

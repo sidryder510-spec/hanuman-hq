@@ -1,0 +1,26 @@
+{
+ "episode": "yt-manav-varaha",
+ "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-manav-varaha-puppet.mp4",
+ "sha256": "30da3b87bfd98f85234b02535f277da64fcb50b1bd13b193b8f3bb90bea148bc",
+ "checked": "2026-12-28T04:18Z",
+ "faults": {},
+ "words": {
+  "verdict": "NOT RUN",
+  "why": "ERROR gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To"
+ },
+ "numbers": {
+  "loudness_lufs": -15.5,
+  "true_peak_dbtp": -0.7,
+  "silent_start_s": 0.0,
+  "silent_end_s": 0.6,
+  "voice_shift_s": 0.0,
+  "voice_level_db": -23.5,
+  "voice_lowest_db": -1.4,
+  "loudest_music_over_voice_db": -3.0,
+  "least_audible_word": 0.63,
+  "median_audible": 0.95,
+  "strongest_click": 0.0017,
+  "flat_tops in the finished sound": 0.61,
+  "flat_tops in the voice take": 1.78
+ }
+}
