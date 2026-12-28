@@ -1,0 +1,27 @@
+{
+ "episode": "reel-vastu",
+ "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/reel-vastu-puppet.mp4",
+ "sha256": "e7a8f72583d59ee92d1d09da6df4e817990d62385dd436739908449a8dea4d5f",
+ "checked": "2026-12-28T08:51Z",
+ "faults": {},
+ "words": {
+  "verdict": "PASS",
+  "model": "gemini-3.8-flash",
+  "lines": []
+ },
+ "numbers": {
+  "loudness_lufs": -15.2,
+  "true_peak_dbtp": -0.7,
+  "silent_start_s": 0.0,
+  "silent_end_s": 0.47,
+  "voice_shift_s": 0.0,
+  "voice_level_db": -22.6,
+  "voice_lowest_db": -1.1,
+  "loudest_music_over_voice_db": -1.4,
+  "least_audible_word": 0.57,
+  "median_audible": 0.93,
+  "strongest_click": 0.0008,
+  "flat_tops in the finished sound": 0.0,
+  "flat_tops in the voice take": 0.49
+ }
+}

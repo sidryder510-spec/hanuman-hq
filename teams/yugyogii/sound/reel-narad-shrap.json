@@ -1,0 +1,27 @@
+{
+ "episode": "reel-narad-shrap",
+ "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/reel-narad-shrap-puppet.mp4",
+ "sha256": "8e19ba60a76af15e0c131b712e0a7bd24da9a427c4849863dfda4d0f245094f3",
+ "checked": "2026-12-28T08:59Z",
+ "faults": {},
+ "words": {
+  "verdict": "PASS",
+  "model": "gemini-3-flash-preview",
+  "lines": []
+ },
+ "numbers": {
+  "loudness_lufs": -14.7,
+  "true_peak_dbtp": -0.6,
+  "silent_start_s": 0.0,
+  "silent_end_s": 0.45,
+  "voice_shift_s": 0.0,
+  "voice_level_db": -22.5,
+  "voice_lowest_db": -1.6,
+  "loudest_music_over_voice_db": -0.9,
+  "least_audible_word": 0.58,
+  "median_audible": 0.93,
+  "strongest_click": 0.0012,
+  "flat_tops in the finished sound": 0.0,
+  "flat_tops in the voice take": 0.0
+ }
+}
