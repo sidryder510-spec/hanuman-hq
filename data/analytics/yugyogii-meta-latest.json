@@ -69,7 +69,7 @@
     ],
     [
      "2026-12-28",
-     65
+     66
     ]
    ],
    "page_follows": [
@@ -143,19 +143,19 @@
      "blue_reels_play_count": [
       [
        "",
-       204
+       207
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       212
+       215
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       3470
+       3446
       ]
      ],
      "post_video_followers": [
@@ -196,19 +196,19 @@
      "blue_reels_play_count": [
       [
        "",
-       211
+       213
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       220
+       222
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       3483
+       3458
       ]
      ],
      "post_video_followers": [
@@ -551,7 +551,7 @@
     {
      "end_time": "2026-12-28T08:00:00+0000",
      "is_from_followers": "0",
-     "value": 430
+     "value": 435
     }
    ],
    "watch_time_by_age_gender": {},
@@ -566,11 +566,11 @@
    "username": "yug.yogii"
   },
   "last_7d": {
-   "reach": 2859,
-   "views": 3298,
-   "accounts_engaged": 132,
-   "total_interactions": 200,
-   "likes": 120,
+   "reach": 2875,
+   "views": 3325,
+   "accounts_engaged": 133,
+   "total_interactions": 201,
+   "likes": 121,
    "comments": 14,
    "shares": 39,
    "saves": 21,
@@ -583,7 +583,7 @@
     "id": "18666203107036591",
     "caption": "सोमवार, महादेव का दिन: काल भैरव के हाथ से खोपड़ी क्यों चिपक गई थी? 🚩\nब्रह्मा जी ",
     "comments_count": 1,
-    "like_count": 11,
+    "like_count": 13,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/DheYYJQyIvN/",
@@ -592,13 +592,13 @@
      "views": [
       [
        "",
-       155
+       216
       ]
      ],
      "reach": [
       [
        "",
-       147
+       192
       ]
      ],
      "saved": [
@@ -616,19 +616,19 @@
      "total_interactions": [
       [
        "",
-       14
+       16
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       11931
+       10819
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1741939
+       2077387
       ]
      ]
     }
@@ -646,13 +646,13 @@
      "views": [
       [
        "",
-       112
+       114
       ]
      ],
      "reach": [
       [
        "",
-       105
+       107
       ]
      ],
      "saved": [
@@ -676,13 +676,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       18408
+       18131
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1914480
+       1921986
       ]
      ]
     }
@@ -1400,12 +1400,12 @@
    "follower_demographics/city": {},
    "follower_demographics/country": {},
    "reach/followers_or_not": {
-    "FOLLOWER": 5,
-    "NON_FOLLOWER": 2855
+    "NON_FOLLOWER": 2871,
+    "FOLLOWER": 5
    },
    "views/followers_or_not": {
-    "FOLLOWER": 23,
-    "NON_FOLLOWER": 3275
+    "NON_FOLLOWER": 3302,
+    "FOLLOWER": 23
    }
   }
  },
