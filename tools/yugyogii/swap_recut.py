@@ -7,12 +7,14 @@ Instagram/Facebook: the meta_queue.json entry keeps its slot, captions and first
 YouTube: if the queued entry has a YouTube copy (yt_description), the old upload gets yt_hold (yt_upload.py makes it private,
 never deletes) and a yt_queue.json entry for the re-cut takes the same slot with the re-cut's PUBLISH_PACK title and
 description (read from <recut>/yt.json); thumbs.json gets the first comment + cover for the new title, and the old thumbs
-item is closed so it never comments on the private copy. Reel already posted or slot passed: refuses.
+item is closed so it never comments on the private copy. Reel already posted, slot passed or no passed sound report: refuses.
 """
 import datetime as dt
 import json
 import pathlib
 import sys
+
+import sound_gate
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 Y = ROOT / "teams/yugyogii"
@@ -32,6 +34,8 @@ def main(qid, rid, ok):
     slot = dt.datetime.fromisoformat(e["at"])
     assert slot > dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=20), "slot too close or passed"
     assert not any(e.get("done", {}).get(k) for k in ("ig", "fb")), "already posted"
+    why = sound_gate.problem(MEDIA + f"{rid}-puppet.mp4", folder=Y / "sound")
+    assert not why, f"sound check: {why}"
     e["video_original"] = e["video"]
     e["video"] = MEDIA + f"{rid}-puppet.mp4"
     e["note"] = e.get("note", "") + f"; re-cut {rid} swapped in on Sid's OK ({ok})"
