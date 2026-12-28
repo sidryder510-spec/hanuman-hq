@@ -127,7 +127,7 @@ Live channel changes (names, bios, descriptions, a new test) still wait for Sid'
    The Analyst leads every report with YouTube views, subscribers gained and Shorts views over 90 days.
 6. **Instagram-native test (waits for Sid's yes).** 5 reels, family argument on screen answered from scripture, 850-1,000
    character caption, 5 hashtags, 13:00 IST Sun 3 to Thu 7 Jan 2027, Instagram plus the usual Facebook cross-post, never
-   YouTube (so the recipe freeze holds). Read Thu 14 Jan on Instagram shares + saves and profile visits per 1,000 views.
+   YouTube (so the recipe freeze holds). Read Sun 10 Jan, 6 PM IST (moved from 14 Jan, Sid 25 Dec) on Instagram shares + saves and profile visits per 1,000 views.
    Plan and first draft: `drafts/2026-12-21-fixes-5-10/IG_NATIVE_TEST.md`.
 7. **One name everywhere (waits for Sid's yes).** The YouTube title already reads `YugYogii`. Facebook Page name `YugYogi`
    becomes `YugYogii`; Instagram keeps `yug.yogii` and its name field `YugYogii | पौराणिक कथाएँ`. All three bios drop
@@ -184,7 +184,8 @@ Nothing is finalized, and nothing goes to Sid for his posting OK, until the scri
   2. Pacing: every line moves the story; no sermon or explanation stretch in the middle.
   3. Shlokas: one at most, unless the story is the shloka; quoted only with its source.
   4. Visuals: the first frame grabs on its own, images match the line spoken, characters look the same in every shot, no repeats.
-  5. Voice and sound: Gemini Charon, steady pace, -14 LUFS, clean pronunciation.
+  5. Voice and sound: Gemini Charon, steady pace, clean pronunciation, and a **passed sound report** (section "Sound check" below).
+     No passed report = this item can't score above 5, so the piece can't reach 9. The Reviewer adds what the report can't judge: acting, mood, effects.
   6. Cover: readable inside the centre 1:1 square at phone size; text, faces and key object inside it.
   7. Title and description: the hook in plain words, source cited, AI line present.
   8. First comment and CTA: a question that invites a reply; the CTA spoken in the voice and shown on screen.
@@ -210,6 +211,20 @@ Nothing is finalized, and nothing goes to Sid for his posting OK, until the scri
 - **Already scheduled items:** this gate applies from 18 Dec to everything not yet sent to Sid. Items Sid has already approved
   or that are scheduled are not changed, pulled or re-uploaded unless Sid says so.
 - This tightens the older "Quality bar" self-score below: a self-score no longer counts; only the reviewer's score does.
+
+## Sound check on every video (Sid, 28 Dec 2026: "Sound hearing check sud be deeply implanted for all videos for channel")
+Every new YouTube, Instagram and Facebook video needs a passed report in `teams/yugyogii/sound/<episode>.json` before it is scored, sent to Sid or queued.
+- **How it gets there:** the puppet render writes it by itself. Otherwise start the **yugyogii-sound** workflow with the episode name
+  (`gh workflow run yugyogii-sound.yml -f episodes="yt-x evening-x"`). A queue change on main also checks any new entry that has no passed report.
+- **What decides:** measured faults in the finished file, against the voice take and its original recording: clicks, voice drops and cut words, music or effects over the voice, sudden loud
+  bursts, clipping, silence at the start, end or middle, wrong loudness, one side missing, voice out of step. These can't be waved through: fix the sound.
+- **Words:** a free AI that never sees the script writes down each line through the music. It catches a wrong, missing or swapped phrase; it does not notice a cut or
+  drowned word (28 Dec test: it filled in all six), so never use its pass as proof that the sound is clean. A line that doesn't match goes back to the Editor, or the
+  Independent Reviewer listens and clears it with a reason: `sound_check.py clear <episode> "Reviewer: <what is heard>"`.
+- **It can't be skipped:** queue_long.py and swap_recut.py refuse the video, and meta_post.py and yt_upload.py don't post it (they open an issue instead). A re-render
+  needs a new check, because the report is tied to the exact file. Videos queued before 28 Dec are listed in `sound/exempt.json` and are not affected; add nothing to that list.
+- **It proves itself:** every run first plants 15 faults in a good soundtrack and stops if it misses one (`tools/yugyogii/test_sound_check.py`).
+- **It can't judge** whether the voice acts well, the music fits or an effect sounds cheap, and faint clicks or light clipping can slip by. The Reviewer's and Sid's ears still count.
 
 ## Niche Researcher and Independent Reviewer (Sid, 17 Dec 2026: "Add the roles")
 Roles 8 and 9 in `AGENTS.md`, added after Sid asked for a researcher and an independent reviewer who study the whole

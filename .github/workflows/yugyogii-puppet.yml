@@ -140,3 +140,18 @@ jobs:
           for f in "$R/out/$EP-puppet.mp4" "$R/out/$EP-puppet-thumb.png" "$R/out/$EP-qa-sheet.png"; do
             url=$(bash tools/media/host.sh add yugyogi "$f"); echo "$url" | tee -a "$GITHUB_STEP_SUMMARY"
           done
+
+      # Sid, 28 Dec 2026: every video gets its sound checked before it can be queued (tools/yugyogii/sound_check.py).
+      # A red step here means the video is hosted but can't be queued or posted until the sound is fixed.
+      - name: Sound check (required; the report goes to main)
+        env:
+          EP: ${{ steps.ep.outputs.id }}
+          R: ${{ steps.stage.outputs.dir }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          pip install --quiet requests
+          python tools/yugyogii/test_sound_check.py
+          set -o pipefail; ok=0; python -u tools/yugyogii/sound_check.py run "$EP" --file "$R/out/$EP-puppet.mp4" | tee -a "$GITHUB_STEP_SUMMARY" || ok=1
+          git config user.name hanuman && git config user.email hanuman@users.noreply.github.com
+          python tools/yugyogii/push_records.py "yugyogii: sound report $EP" "teams/yugyogii/sound/$EP.json"
+          exit $ok

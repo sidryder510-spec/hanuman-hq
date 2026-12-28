@@ -9,7 +9,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SCRIPT = os.path.join(HERE, "meta_post.py")
 
 
-def run(entry, reel_fails=False, live=None, ig_live=None, comments=None, videos=None):
+def run(entry, reel_fails=False, live=None, ig_live=None, comments=None, videos=None, sound_ok=True):
     calls = []
 
     def fake(req, timeout=0):
@@ -61,12 +61,14 @@ def run(entry, reel_fails=False, live=None, ig_live=None, comments=None, videos=
         os.makedirs(os.path.join(d, "teams/yugyogii"))
         q = os.path.join(d, "teams/yugyogii/meta_queue.json")
         json.dump([entry], open(q, "w", encoding="utf-8"))
+        os.makedirs(os.path.join(d, "teams/yugyogii/sound"))
+        json.dump([entry.get("video")] if sound_ok else [], open(os.path.join(d, "teams/yugyogii/sound/exempt.json"), "w"))
         os.chdir(d)
         urllib.request.urlopen = fake
         os.environ["META_PUBLISH_TOKEN_YUGYOGI"] = "test"
         os.environ["GITHUB_TOKEN"], os.environ["GITHUB_REPOSITORY"] = "gh", "o/r"
         try:
-            exec(compile(open(SCRIPT, encoding="utf-8").read(), SCRIPT, "exec"), {"__name__": "__main__"})
+            exec(compile(open(SCRIPT, encoding="utf-8").read(), SCRIPT, "exec"), {"__name__": "__main__", "__file__": SCRIPT})
             done = json.load(open(q, encoding="utf-8"))[0]["done"]
         finally:
             os.chdir(old_cwd)
@@ -95,6 +97,19 @@ def test_carousel():
     assert ("POST", "/PAGEPOST/comments", {"message": "FB c"}) in posts
     assert not any(c[2].get("media_type") == "REELS" or "videos" in c[1] for c in posts)
     assert done == {"ig": "IGPOST", "ig_comment": True, "fb": "PAGEPOST"}
+
+
+def test_no_sound_report_not_posted():
+    e = {"id": "s", "at": slot(), "video": "https://x/v.mp4", "cover": "https://x/c.png", "title": "t",
+         "caption": "cap", "first_comment": "fc", "done": {}}
+    calls, done = run(e, sound_ok=False)
+    posts = [c for c in calls if c[0] == "POST"]
+    assert [c[1] for c in posts] == ["ISSUE"] and "no sound report" in posts[0][2]["body"], posts
+    assert done == {"sound_alert": True}
+    calls, done = run({**e, "done": done}, sound_ok=False)  # one issue only, then posts once the report is there
+    assert not [c for c in calls if c[0] == "POST"]
+    calls, done = run({**e, "done": done})
+    assert done["ig"] == "IGPOST" and done["fb"] == "REEL"
 
 
 def test_reel_unchanged():
@@ -203,6 +218,6 @@ def test_ig_comment_dedupe():
 
 
 if __name__ == "__main__":
-    test_carousel(); test_reel_unchanged(); test_reel_fail_retries_then_skips_and_alerts(); test_reel_retry_finds_live_reel()
+    test_carousel(); test_no_sound_report_not_posted(); test_reel_unchanged(); test_reel_fail_retries_then_skips_and_alerts(); test_reel_retry_finds_live_reel()
     test_lost_record_rerun_posts_nothing(); test_live_fb_reel_checked_without_a_failure(); test_other_captions_do_not_block(); test_fb_delete_guarded(); test_ig_comment_dedupe()
     print("meta_post carousel tests: OK")

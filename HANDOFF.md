@@ -18,6 +18,8 @@ Neither can see the other's chats, so this file, `STATE.md` and the commit histo
 - **Free tools only, no spend** without Sid's yes.
 - **YugYogii 9/10 gate (Sid, 18 Dec):** script, video and kit each score at least 9/10 from the Independent Reviewer
   (not the maker) on the rubric in `teams/MAHADEV_YUGYOGII.md` before anything is finalized or sent to Sid; under 9 goes back for rework.
+- **YugYogii sound check (Sid, 28 Dec):** every new video on YouTube, Instagram and Facebook needs a passed report in `teams/yugyogii/sound/`, or it can't be queued and won't post.
+  The puppet render makes it; otherwise start `yugyogii-sound.yml` with the episode names. How and why: "Sound check" in `teams/MAHADEV_YUGYOGII.md`.
 - **First comment on every post by default** (YouTube via `thumbs.json` / AMM `youtube-comments.yml`; IG + FB via
   `meta_queue.json`; AMM IG via `instagram-comments.yml`). No API can pin: pinning is a tap for Sid in YouTube Studio.
 - **Facebook cross-post always on** for every Instagram post, **except AMM** (no AMM Facebook).
@@ -76,11 +78,16 @@ Details in `STATE.md` and the team files.
 **Mira Noir (Vishnu)** — stopped on 26 Dec. Pages stay up, nothing new is made, Kaggle and LivePortrait tests dropped.
 
 ## Last sessions
+- **28 Dec ~09:55 IST (Claude Duet thread, sound check):** Sid "Sound hearing check sud be deeply implanted for all videos for channel". Live on main: `tools/yugyogii/sound_check.py`,
+  `sound_gate.py`, workflow `yugyogii-sound.yml`, a step in the puppet render. **New videos (the ten for 6 to 15 Jan too) need a passed report** in `teams/yugyogii/sound/` before Reviewer, Sid or queue:
+  1) pull main into your branch, 2) render as usual, the report is written by the render; or run `gh workflow run yugyogii-sound.yml -f episodes="yt-x evening-x"` for videos already
+  rendered, 3) red = fix what it names and render again, or (words only) the Reviewer clears it with a reason. The voice take must be in `episodes/<id>/audio/` on the branch you run it from.
+  The 33 posts already queued are on `sound/exempt.json`: nothing about them changed. Log: `teams/yugyogii/ROLE_LOG_sound-check-2026-12-28.md`.
 - **28 Dec 2026, ~07:10 IST (Claude Duet thread, Bhairav wording):** `yt-bhairav-v2` replaced `yt-bhairav` in the 28 Dec 07:30 YouTube slot on Sid's
   "Swap it" (one wrong line, "ब्रह्मा के वध"; 8/10 accepted this once). Old upload deleted. IG/FB reel unchanged. Puppet kit fixed for new renders: the camera
   no longer pulls back past the frame (black edges), hills reach the edge, new `pray` pose. Already rendered queue videos (e.g. yt-shishupal) still have the edges.
 - **27 Dec ~13:55 IST (Claude Duet, YugYogii style samples thread):** Sid "One more round", then "Try the 2D shot". Last round of the 18 s sample scores 7 again. A 5 s Ravana shot with a 2D rig scores 4, level with the same scene from the sample: better acting, but the joined arm looks stuck on. A 2-minute video would still take about two days.
-  Trials only: nothing uploaded, queued or changed. Rounds 3 and rig trial in `teams/yugyogii/drafts/2026-12-26-style-samples/ROLE_LOG.md`, rig code in `c-rig/`. Sid (27 Dec 14:30 IST): "Stop, use puppets", so this style stops. January test plan with big-face puppets: `drafts/2026-12-26-style-samples/JANUARY_TEST_PLAN.md`. Pilot made (Sid: "Make the pilot"): yt-kaushalya with big faces, scored 7 after two fixing rounds, so the January look test is off by its own rule. Code `d-pilot/`, last sections of that ROLE_LOG. New free sound checks for any finished video: `tools/yugyogii/mix_faults.py` (faults) and `listen_mix.py` (words). **Waits on Sid:** what the pilot is used for.
+  Trials only: nothing uploaded, queued or changed. Rounds 3 and rig trial in `teams/yugyogii/drafts/2026-12-26-style-samples/ROLE_LOG.md`, rig code in `c-rig/`. Sid (27 Dec 14:30 IST): "Stop, use puppets", so this style stops. January test plan with big-face puppets: `drafts/2026-12-26-style-samples/JANUARY_TEST_PLAN.md`. Pilot made (Sid: "Make the pilot"): yt-kaushalya with big faces, scored 7 after two fixing rounds, so the January look test is off by its own rule. Code `d-pilot/`, last sections of that ROLE_LOG. Its sound checks grew into `tools/yugyogii/sound_check.py` (28 Dec). **Waits on Sid:** what the pilot is used for.
 - **27 Dec ~08:20 IST (Claude Duet, YugYogii style samples thread):** Sid "Winners' style" (a pick of look, not a yes to post). The 18 s sample is fixed and scores 7 (was 5); fact-check passes. Still under the 9/10 gate, so nothing was uploaded, queued or changed.
   Method, scores and what stops a 9: round 2 in `teams/yugyogii/drafts/2026-12-26-style-samples/ROLE_LOG.md`. **Waits on Sid:** another round for a 9, or not.
 - **26 Dec ~23:57 IST (Claude Duet, YugYogii style samples thread):** Sid "Make one sample and also make one more sample with the winners style". Two 18 s openings of `yt-ravan-seekh` made to compare: puppets with big faces (scored 6), winners' style scenes (scored 5), current opening scored 2.

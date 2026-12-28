@@ -116,6 +116,30 @@ def safe(ep, key, model, only=None):
         return f"ERROR {model}: {type(e).__name__}"
 
 
+def listen(ep, key, cands):
+    """Blind transcript of ROOT's episode compared with its script. Returns (model, text ending in FINAL: ...), or an ERROR text."""
+    for model in cands:  # a busy model answers "high demand": try the next one
+        res = safe(ep, key, model)
+        if not res.startswith("ERROR"):
+            break
+    if res.startswith("ERROR"):
+        return model, res
+    rep = compare(ep, res)
+    bad = [int(i) for i in re.findall(r"\d+", rep.rsplit("VERDICT:", 1)[1].split("(")[0])] if "CHECK lines" in rep else []
+    if not bad or len(bad) > 10:
+        return model, rep + "\n" + ("FINAL: PASS" if not bad else f"FINAL: CHECK lines {bad}") + "\n\nRaw transcript:\n" + res
+    # confirm each flagged line alone, so a word heard in a neighbouring clip can't be borrowed
+    alone = []
+    for i in bad:
+        a = safe(ep, key, model, only=[i])
+        alone.append(a if not a.startswith("ERROR") else f"{i}: ")
+    rep2 = compare(ep, "\n".join(alone))
+    keep = [l for l in rep2.splitlines() if re.match(r"(\d+):", l) and int(l.split(":")[0]) in bad]
+    still = [int(l.split(":")[0]) for l in keep if "CHECK" in l]
+    return model, (rep + "\n\nFlagged lines heard alone (final):\n" + "\n".join(keep) + "\n" +
+                   ("FINAL: PASS" if not still else f"FINAL: CHECK lines {still}") + "\n\nRaw transcript:\n" + res)
+
+
 def main(eps):
     key = os.environ["GEMINI_API_KEY"].strip()
     cands = models(key)
@@ -123,26 +147,7 @@ def main(eps):
     out.mkdir(parents=True, exist_ok=True)
     for ep in eps:
         assert ep.replace("-", "").isalnum(), ep
-        for model in cands:  # a busy model answers "high demand": try the next one
-            res = safe(ep, key, model)
-            if not res.startswith("ERROR"):
-                break
-        if not res.startswith("ERROR"):
-            rep = compare(ep, res)
-            bad = [int(i) for i in re.findall(r"\d+", rep.rsplit("VERDICT:", 1)[1].split("(")[0])] if "CHECK lines" in rep else []
-            if bad and len(bad) <= 10:
-                # confirm each flagged line alone, so a word heard in a neighbouring clip can't be borrowed
-                alone = []
-                for i in bad:
-                    a = safe(ep, key, model, only=[i])
-                    alone.append(a if not a.startswith("ERROR") else f"{i}: ")
-                rep2 = compare(ep, "\n".join(alone))
-                keep = [l for l in rep2.splitlines() if re.match(r"(\d+):", l) and int(l.split(":")[0]) in bad]
-                still = [int(l.split(":")[0]) for l in keep if "CHECK" in l]
-                res = (rep + "\n\nFlagged lines heard alone (final):\n" + "\n".join(keep) + "\n" +
-                       ("FINAL: PASS" if not still else f"FINAL: CHECK lines {still}") + "\n\nRaw transcript:\n" + res)
-            else:
-                res = rep + "\n" + ("FINAL: PASS" if not bad else f"FINAL: CHECK lines {bad}") + "\n\nRaw transcript:\n" + res
+        model, res = listen(ep, key, cands)
         (out / f"{ep}.md").write_text(f"# Listen check (blind): {ep} ({model})\n\n{res}\n")
         print(f"== {ep}\n{res[-400:]}")
 
