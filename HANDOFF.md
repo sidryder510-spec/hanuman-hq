@@ -20,6 +20,7 @@ Neither can see the other's chats, so this file, `STATE.md` and the commit histo
   (not the maker) on the rubric in `teams/MAHADEV_YUGYOGII.md` before anything is finalized or sent to Sid; under 9 goes back for rework.
 - **YugYogii sound check (Sid, 28 Dec):** every new video on YouTube, Instagram and Facebook needs a passed report in `teams/yugyogii/sound/`, or it can't be queued and won't post.
   The puppet render makes it; otherwise start `yugyogii-sound.yml` with the episode names. How and why: "Sound check" in `teams/MAHADEV_YUGYOGII.md`.
+- **AMM 9/10 gate, fact-check and sound check (Sid, 28 Dec):** every AMM video made after the 17 Jan verdict follows "How each AMM Short is made" in `teams/BRAHMA_AMM.md`.
 - **First comment on every post by default** (YouTube via `thumbs.json` / AMM `youtube-comments.yml`; IG + FB via
   `meta_queue.json`; AMM IG via `instagram-comments.yml`). No API can pin: pinning is a tap for Sid in YouTube Studio.
 - **Facebook cross-post always on** for every Instagram post, **except AMM** (no AMM Facebook).
@@ -78,6 +79,11 @@ Details in `STATE.md` and the team files.
 **Mira Noir (Vishnu)** — stopped on 26 Dec. Pages stay up, nothing new is made, Kaggle and LivePortrait tests dropped.
 
 ## Last sessions
+- **28 Dec 2026, AMM analysis and workflow (Sid: "workflow like yuyoggi to be implemented for amm as well").** AMM now has YugYogii's steps: niche researcher,
+  separate fact-checker, "sounds like a person", sound check, 9/10 from an outside reviewer, weekly review: `teams/BRAHMA_AMM.md` "How each AMM Short is made",
+  roles 8-10 in `AGENTS.md`. Starts with the first AMM video after the 17 Jan verdict; the five gift Shorts and that verdict are unchanged. `tools/analytics/pull.py`
+  now also reads AMM's audience, places, search terms and retention. AMM Instagram numbers are readable through Buffer. Waiting on Sid: AMM PR #467 (a render with
+  a sound fault is refused); don't merge without his yes. Log: `teams/amm/ROLE_LOG_workflow-2026-12-28.md`.
 - **28 Dec ~11:40 IST (Claude Duet thread, audience over 50):** Sid asked who watches by age and what holds back growth on all three platforms. **The daily pulls now record the audience**: YouTube age, gender,
   place, device, search terms, shares, retention and packaging (`youtube.yugyogii.audience` / `.settings` / `.reach` in `data/analytics/<date>.json`), Instagram and Facebook what Meta still gives. Baseline, full checklist and
   field guide for the **2 Jan review**: `teams/yugyogii/reviews/2026-12-28-audience-baseline.md`. Today: 25-44 are 77%, 45+ 8.7%, 55+ 2.4% (YouTube has no 50+ group). IG and FB give no ages; nothing to add there.

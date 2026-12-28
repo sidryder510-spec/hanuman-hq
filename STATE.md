@@ -1,7 +1,7 @@
 # STATE — where we left off (read this first in every new chat)
 
 Updated at the end of every Hanuman chat and every huddle. Current state only; history is in `reports/` and `ledgers/`.
-Last updated: 2026-12-26 IST (Mira stopped; AMM on one last five-Short test).
+Last updated: 2026-12-28 IST (Mira stopped; AMM on one last five-Short test, with YugYogii's workflow ready for any video after it).
 
 ## Standing rules (from Sid)
 - Sid talks only to Hanuman. Team work happens in team folders; the chat gets huddle minutes, decisions, escalations,
@@ -39,6 +39,7 @@ Replaces the 14 Dec pause of both channels, and the AMM and Mira lines of the tr
 - **AMM (Brahma): one last test.** Five native Shorts on gifts and US taxes, one every other day from about 30 Dec, repeating the 19 Dec gift tax
   Short's recipe. No new long videos; the long-video Shorts cutter is dropped. Bar: one of the five passes 1,000 views with 30% staying past the
   opening, else Hanuman recommends stopping AMM. Verdict read Sun 17 Jan 2027. Each Short still needs Sid's posting OK.
+  28 Dec: all five are scheduled (30 Dec, 1, 3, 5, 7 Jan, 6:00 AM IST). Workflow for any later AMM video: `teams/BRAHMA_AMM.md`, "How each AMM Short is made".
 - YugYogii (Mahadev) is unchanged and keeps the effort.
 
 ## Goal: monetize YugYogii by end Jan 2027 (Sid, 12 Dec 08:34 IST)
