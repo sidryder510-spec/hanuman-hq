@@ -1,7 +1,9 @@
 # Brahma — American Money Mechanics (AMM)
 
 ## Channel
-- YouTube **@AMMExplains** (Windsor account 93025), Instagram **@americanmoneymechanics** (Windsor 17841461530276094, FavStash connected), Facebook: mirror only.
+- YouTube **@AMMExplains**, Instagram **@americanmoneymechanics**. No Facebook (Sid, 11 Dec 2026).
+- Numbers come from the platforms' own analytics: YouTube from `data/analytics/` here and the AMM repo's daily report; Instagram views and watch time
+  from Buffer's post metrics (`list_posts` with metrics), which are readable. Don't write "Instagram unreadable". Never Windsor or FavStash.
 - Repo: `sidryder510-spec/american-money-mechanics` (private). **Its CLAUDE.md and docs/PROJECT_STATE.md win for all repo work.** Read them before touching anything there.
 - Positioning: explaining the financial and economic systems behind everyday American life. Faceless, English (US).
 
@@ -18,6 +20,35 @@ Sid said yes to Hanuman's plan of 26 Dec. This section wins over every older lin
 - Read "stayed %" only from reports fetched on or after 26 Dec: until then the report left out the first hours of every 6:00 AM IST upload
   (fix in the AMM repo, `scripts/fetch_analytics.py`).
 
+## How each AMM Short is made (Sid, 28 Dec 2026: "workflow like yuyoggi to be implemented for amm as well")
+YugYogii's steps, reusing what AMM already has. **Starts with the first AMM video made after the 17 Jan verdict**, if there is one. It replaces "no new
+process layers" (14 Dec) and "self-score ≥ 8". The five gift Shorts are finished and scheduled: only the read-only checks were run on them.
+Each step is one role, never the role before it, and leaves a line in the piece's role log. A failed step goes back to the role that wrote the line.
+
+| # | Step | Role (AGENTS.md) | Passes when | Extra cost a Short |
+|---|---|---|---|---|
+| 1 | Topic | Strategist, from the Researcher's latest note | the topic is in the niche note as proven for small US channels, or is a hit repeated | none |
+| 2 | Script and first frame | Hook & Script Writer | first second carries a surprise or a picture, not a textbook question; `amm-script-doctor`, `yt-script` | none (was there) |
+| 3 | Facts | **Fact-Checker** | every claim in script, screen text, title, description, comment opened at a US primary source (irs.gov, ssa.gov, US Code); pass or fail | one reading pass, about 2-5 min of agent time |
+| 4 | Sounds like a person | Independent Reviewer, reading aloud | no line a person wouldn't say to a friend; no "the IRS excludes", no form name without its meaning | part of step 6 |
+| 5 | Render and sound | Editor; `tools/tracka/sound_check.py` in the AMM repo | no measured fault; the reviewer adds what a tool can't judge | about 1 s, no Actions minutes of its own |
+| 6 | 9/10 gate | **Independent Reviewer** | script, finished video and kit each at least 9; the lowest item is the score | two review passes at most (the five took nine); still under 9 after two: drop the idea |
+| 7 | Sid's posting OK, then queue | Sid; Publisher | his yes to that Short | none |
+| 8 | First comment | Publisher (`youtube-comments.yml`, `instagram-comments.yml`) | posted the same morning | none (was there) |
+| 9 | Read at 48 h and 7 days | Data Miner & Analyst | views, stayed %, where from, US share, retention curve, follows, plus Instagram from Buffer | none, reads the daily pull |
+
+**9/10 rubric:** YugYogii's nine items in `teams/MAHADEV_YUGYOGII.md`, with these swaps: item 1 "a stranger stops within one second"; item 3 "every figure has a
+US primary source on screen"; item 5 the locked Kokoro cast and a passed sound check; item 9 judged in plain American English.
+**Weekly, only while AMM is making or testing videos:**
+- **Niche Researcher, Monday:** US money Shorts from channels under 1,000 subscribers in the last 7 days: what passed 1,000 and 10,000 views and why.
+  `teams/amm/research/niche-YYYY-MM-DD.md`, 3 recipes and 10 topics. Baseline: `teams/amm/research/niche-2026-12-28.md`.
+- **Independent Reviewer, Friday:** every AMM Short of the last 14 days against the pass mark, and each rule keep, change or drop with its number.
+  `teams/amm/reviews/review-YYYY-MM-DD.md`. First one: `teams/amm/reviews/review-2026-12-28.md`.
+**What the sound check misses:** a word cut for under 0.8 s, a word hidden under one effect, a faint click under speech, a wrong pronunciation. Its limits were set on
+our own finished Shorts, so a pass means "sounds like our others, with no planted-type fault". Nobody's ears are replaced.
+**Honest note:** gift Short 1 says "the IRS excludes", which step 4 would send back today. It stays as it is.
+**Left out on purpose:** a gate on the upload step (the render check covers the same file), an AI-detector score, a second study tool, anything paid.
+
 ## Traction plan in force (Sid, 14 Dec 2026: "Follow all the recommendation")
 Source: Claude Doc "Traction plan: YugYogii, AMM and Mira Noir" (13 Dec). Where an older line below differs, this section wins.
 1. **No new long videos until a Short on that topic passes 5,000 views.** Replaces the 11 Dec every-other-day long video. L1 (car loan, 17 Dec) and
@@ -30,7 +61,7 @@ Source: Claude Doc "Traction plan: YugYogii, AMM and Mira Noir" (13 Dec). Where 
    lines say what the source says ("the IRS limit is..."), never "my advice" or "you should"; every Short shows its source; the three templates rotate so
    the format varies. Sid's own recorded hook line stays open as a second option if he wants it. In place before any YPP application.
 4. **Instagram stays a mirror; no Facebook.**
-5. **Keep production lean:** no new process layers; spend Actions minutes on Shorts.
+5. **Keep production lean:** spend Actions minutes on Shorts. ("No new process layers" was replaced on 28 Dec by "How each AMM Short is made".)
 Every new Short still gets Sid's OK before it is scheduled. Published and scheduled videos are never touched.
 
 ## Hit and idea rules (Sid, 17 Dec 2026: "Add the rules", from the Shorts data study he shared)
@@ -47,7 +78,7 @@ Posts already queued or approved by Sid stay as they are, and every post still n
 
 ## Sid's rules (change only with Sid's yes)
 - US-first audience. Topics: evergreen money mechanics, US-primary but relevant elsewhere, not tied to a pending announcement, US-first score ≥ 8.0/10, explained in plain words for a mass audience.
-- Style: clean paper look, Open Peeps ink characters **Maya and Jordan** chatting, Chatterbox voices, designer-grade graphics.
+- Style: clean paper look, Open Peeps ink characters **Maya and Jordan** chatting, the locked Kokoro cast voices (AMM repo CLAUDE.md), designer-grade graphics.
 - Every Short opens on the hook (number or surprise, under about 10 words, same text on screen at frame 0); never open mid-dialogue.
 - Covers show whole everywhere (Sid, 11 Dec 2026): the YouTube channel, the Instagram grid and the Facebook page must show the full cover. For a 9:16 Short, keep the series badge, every hook word, faces and the hook prop inside the centre 1:1 square of frame 0 (y 444-1476 of 1920, with margin); check the cover cropped to 9:16, 3:4 and 1:1 before any upload.
 - No Facebook for AMM (Sid, 11 Dec 2026: "Skip Facebook for AMM"): AMM Instagram posts go out without a Facebook cross-post. The keep-Facebook-on rule applies to Mira Noir and YugYogii only.
@@ -55,34 +86,22 @@ Posts already queued or approved by Sid stay as they are, and every post still n
 - Publishing (Sid, 4 Dec: "do whatever is necessary, you have all approval"): Hanuman schedules finished, Sid-approved renders on AMM YouTube through **Buffer** (one of its 3 free slots) with the kit's title, description and hashtags. Before 4 Dec: Claude uploaded private and Sid alone scheduled. Never touch published or scheduled videos.
 - Renders of Sid-approved scripts are dispatched by us (Sid, 11 Dec: "Do it yourself"). Still ask Sid (plain yes/no) before changing secrets, posting routes or anything that costs money; merges follow the STATE.md merge rule.
 - No paid promotion. Free tools first; GitHub Actions minutes are tight (2,000/month), so keep renders minimal and never run throwaway workflows.
-- Current plan: see Traction plan in force (14 Dec): one Money Math Short a day, long videos paused.
-
-## Existing scheduled tasks (do not duplicate; read their outputs)
-Daily YouTube-updates check (13:11 IST), daily policy-alert triage, weekly growth review (Mon), Short B/C checks (26 Nov), Shorts-first review (1 Dec).
-Their findings land in the repo (`docs/ANALYTICS_LEARNINGS.md`, `docs/growth/EXPERIMENTS.md`, `docs/analytics/latest.md` on analytics-data). Brahma's Data Miner reads them first.
-
-## Current priority (Hanuman, 3 Dec 2026; Sid said "go render")
-- The AMM repo already has the next approved batch: **Money Math M1-M5** (docs/proposals/money_math; hooks and story scripts approved by Sid 24-25 Nov). Nothing has shipped since 25 Nov because its series look, bundles, previews and rating pass were never built, so no render go could be given.
-- Brahma's first job is to build that batch in the AMM repo under its CLAUDE.md (main session only; sub-agents read-only), then hand Sid the five bundle hashes and previews for one render go. Sid dispatches the render (about 25-35 Actions minutes).
-- Brahma's 3 Dec credit-card Short overlaps M4 (card interest); it is parked as a later native Short, not rendered.
-
-## Daily output
-One Short (script, hook variants, visual plan, US kit, render request). No long video while the pause holds. Instagram Reel cross-post pack for the same Short.
+- Current plan: LAST TEST at the top (26 Dec). No new AMM video before the 17 Jan verdict.
 
 ## Reach plan (owned by Brahma, revise weekly)
 - Win the first 3 seconds; benchmark is about 3 s watched per view on the first Short, beat it.
 - One topic cluster for about 2 weeks, so viewers who like one video find the next.
 - Pinned question on every Short to drive comments; reply to every comment.
-- Instagram: same Short with an Instagram-native caption and cover. Facebook: mirror only.
+- Instagram: same Short with an Instagram-native caption and cover. No Facebook.
 - Next scripts: start from templates 5 to 7 in the Hook library tab of the Claude Doc "Traction plan: YugYogii, AMM and Mira Noir" (13 Dec 2026). English, US framing, a timely US figure from a federal source in each Short; target stayed % from 27% toward 35%.
 
 ## Quality bar
-Hook passes the frame-0 test; cover passes the 9:16, 3:4 and 1:1 crop check (AMM render gate: `vshort.cover_failures`); every number sourced (Fed, CFPB, BLS etc.); plain words; US kit complete; self-score ≥ 8/10 from the editor and ≥ 8/10 from Hanuman QA.
+Hook passes the frame-0 test; cover passes the 9:16, 3:4 and 1:1 crop check (AMM render gate: `vshort.cover_failures`); every number sourced (Fed, CFPB, BLS etc.); plain words; US kit complete; and the 9/10 gate in "How each AMM Short is made" (28 Dec; replaces the 8/10 self-score).
 
-## Current numbers (25 Nov 2026, last 30 days)
-YouTube: 767 views, 152 engaged, 163 min watched, 0 subs gained (2 total, 19 videos). Instagram: 1 follower, 5 posts.
-YPP (4,000 h by 1 Feb 2027) is not realistic at this pace. Treat it as a long-term goal, not a deadline.
-
+## Current numbers (28 Dec 2026)
+YouTube: 5 subscribers, 37 videos. 26 Shorts: 2,581 views, median 37, 17.5% stayed, best 969 (gift tax). 11 long videos: 68 views.
+Instagram: 20 reels, median 39 views, best 270, 3 likes, no saves, no shares.
+Joining YouTube's ad programme from 1 Feb 2027 needs 8,000 watch hours in a year or 20 million Shorts views in 90 days. Not reachable at this pace.
 
 ## Pre-upload performance check (Sid, 10 Dec 2026)
 - Before every post/upload: read all earlier results, diagnose, change upcoming title/hook/description/tags/cover/time on that evidence, backed by official platform guidance read in the run. Details: teams/amm/PRE_UPLOAD_CHECK.md. Published or scheduled posts are never touched.

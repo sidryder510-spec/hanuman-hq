@@ -1,15 +1,13 @@
 name: YugYogii daily Telegram table
 
-# Sid, 28 Dec 2026: "separate analysis update for yugyogii as well in a tabular format". Goes out once a day, when both daily pulls
-# have saved (about 2:15 to 3:20 PM IST). 5:47 PM IST is the fallback: it goes then with the missing platform named.
-# Reads this repo's own files and writes data/analytics/yugyogii-telegram.json. Posts to no channel.
+# Sid, 28 Dec 2026: "separate analysis update for yugyogii as well in a tabular format". Rebuilds the text after each scheduled daily pull
+# (about 2:15 and 3:20 PM IST) and names a platform whose numbers are missing. The AMM repo's daily job sends it in the evening
+# (Sid: "Use AMM's job"). Reads this repo's own files, writes data/analytics/yugyogii-telegram.json, holds no keys, posts to no channel.
 on:
   workflow_run:
     workflows: ["Daily analytics (free, official APIs)", "YugYogii Instagram + Facebook insights (daily, read-only)"]
     types: [completed]
     branches: [main]
-  schedule:
-    - cron: "17 12 * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -26,14 +24,10 @@ jobs:
       - uses: actions/checkout@v4
         with: {ref: main}
       - run: python tools/yugyogii/test_telegram_report.py
-      - name: Build and send
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python -u tools/yugyogii/telegram_report.py ${{ github.event_name != 'workflow_run' && '--force' || '' }}
+      - run: python -u tools/yugyogii/telegram_report.py
       - name: Save
         run: |
-          git add data/analytics/yugyogii-telegram.json 2>/dev/null || exit 0
+          git add data/analytics/yugyogii-telegram.json
           git diff --cached --quiet && exit 0
           git config user.name hanuman && git config user.email hanuman@users.noreply.github.com
           git commit -qm "yugyogii: telegram table"

@@ -1,10 +1,10 @@
 """Daily YugYogii message for Sid's Telegram (Sid, 28 Dec 2026: "separate analysis update for yugyogii as well in a tabular format").
 Reads only files this repo already has: data/analytics/<date>.json (YouTube) and yugyogii-meta-<date>.json (Instagram, Facebook).
-Writes data/analytics/yugyogii-telegram.json {date, text, sent}; sends it when TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID are set.
+Writes data/analytics/yugyogii-telegram.json {date, text}. AMM's daily job sends it on (Sid, 28 Dec: "Use AMM's job"); no keys here.
 
 YouTube weeks come from the channel's live view counter in the daily files, 7 days apart: Analytics runs 1-3 days late, so its
-own "last 7 days" misses days and looks like a fall. Usage: telegram_report.py [--force]   (--force: send even if a file is old)"""
-import datetime as dt, html, json, os, re, sys, urllib.error, urllib.parse, urllib.request
+own "last 7 days" misses days and looks like a fall."""
+import datetime as dt, html, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from video_report import QUEUE, first, load, ts
 
@@ -159,40 +159,13 @@ def build(today, queue, now):
 
     note = "Avg watch on YouTube counts only people who stayed" + (f", and runs to {D(dt.date.fromisoformat(c['YT']['to']))}" if c["YT"].get("to") else "") + "."
     L += ["", f"<i>{note} Facebook’s weekly views are 3 seconds or longer; its slots count every play. In one slot, YouTube and the reels can carry different stories. Instagram’s past day covers its newest 15 posts.</i>"]
-    return "\n".join(L), yd == md == today
-
-
-def send(text):
-    """True only when Telegram's own answer says ok. Never prints the token, chat id or Telegram's reply."""
-    url = f"https://api.telegram.org/bot{os.environ['TELEGRAM_BOT_TOKEN'].strip()}/sendMessage"
-    body = urllib.parse.urlencode({"chat_id": os.environ["TELEGRAM_CHAT_ID"].strip(), "text": text, "parse_mode": "HTML", "disable_web_page_preview": "true"}).encode()
-    try:
-        return json.load(urllib.request.urlopen(url, body, timeout=30)).get("ok") is True
-    except urllib.error.HTTPError as e:
-        print(f"Telegram refused it: HTTP {e.code}")
-    except (urllib.error.URLError, TimeoutError, ValueError) as e:
-        print(f"Telegram not reached: {type(e).__name__}")
-    return False
-
-
-def main(force):
-    now = dt.datetime.now(dt.timezone.utc)
-    today = now.astimezone(IST).date()
-    last = load(OUT, {})
-    if last.get("date") == str(today) and last.get("sent"):
-        return print("already sent today")
-    text, fresh = build(today, load(QUEUE, []), now)
-    print(text)
-    if not (fresh or force):
-        return print("waiting: today's YouTube or Instagram/Facebook numbers have not landed yet")
-    ready = os.environ.get("TELEGRAM_BOT_TOKEN") and os.environ.get("TELEGRAM_CHAT_ID")
-    ok = send(text) if ready else print("Telegram keys not set: message built, not sent")
-    json.dump({"date": str(today), "sent": bool(ok), "text": text}, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    if ready and not ok:
-        sys.exit(1)
-    if ok:
-        print("Telegram sent")
+    return "\n".join(L)
 
 
 if __name__ == "__main__":
-    main("--force" in sys.argv)
+    now = dt.datetime.now(dt.timezone.utc)
+    today = now.astimezone(IST).date()
+    text = build(today, load(QUEUE, []), now)
+    print(text)
+    with open(OUT, "w", encoding="utf-8") as f:
+        json.dump({"date": str(today), "text": text}, f, ensure_ascii=False, indent=1)

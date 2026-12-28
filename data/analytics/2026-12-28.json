@@ -1143,6 +1143,3230 @@
       0
      ]
     ]
+   },
+   "audience": {
+    "errors": [
+     "2020-01-01 retention: skipped, YouTube was slow",
+     "2020-01-01 daily_views: skipped, YouTube was slow",
+     "2020-01-01 age: skipped, YouTube was slow",
+     "2020-01-01 retention: skipped, YouTube was slow",
+     "2020-01-01 daily_views: skipped, YouTube was slow",
+     "2020-01-01 age: skipped, YouTube was slow",
+     "2020-01-01 retention: skipped, YouTube was slow",
+     "2020-01-01 daily_views: skipped, YouTube was slow",
+     "2020-01-01 age: skipped, YouTube was slow",
+     "2020-01-01 retention: skipped, YouTube was slow",
+     "2020-01-01 daily_views: skipped, YouTube was slow",
+     "2020-01-01 age: skipped, YouTube was slow",
+     "2020-01-01 retention: skipped, YouTube was slow",
+     "2020-01-01 daily_views: skipped, YouTube was slow",
+     "2020-01-01 age: skipped, YouTube was slow",
+     "2020-01-01 retention: skipped, YouTube was slow",
+     "2020-01-01 daily_views: skipped, YouTube was slow",
+     "2020-01-01 age: skipped, YouTube was slow",
+     "2020-01-01 retention: skipped, YouTube was slow",
+     "2020-01-01 daily_views: skipped, YouTube was slow",
+     "2020-01-01 age: skipped, YouTube was slow",
+     "2020-01-01 retention: skipped, YouTube was slow",
+     "2020-01-01 daily_views: skipped, YouTube was slow"
+    ],
+    "last_28d": {
+     "start": "2026-11-30",
+     "end": "2026-12-27",
+     "age_gender": {
+      "columns": [
+       "ageGroup",
+       "gender",
+       "viewerPercentage"
+      ],
+      "rows": []
+     },
+     "age_us": {
+      "columns": [
+       "ageGroup",
+       "viewerPercentage"
+      ],
+      "rows": []
+     },
+     "age_by_subscribed": {
+      "columns": [
+       "ageGroup",
+       "subscribedStatus",
+       "viewerPercentage"
+      ],
+      "rows": []
+     },
+     "age_by_content_type": {
+      "columns": [
+       "ageGroup",
+       "creatorContentType",
+       "viewerPercentage"
+      ],
+      "rows": []
+     },
+     "country": {
+      "columns": [
+       "country",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "US",
+        1491,
+        223,
+        110,
+        23,
+        69.51
+       ]
+      ]
+     },
+     "city": {
+      "columns": [
+       "city",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "Seattle",
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        "Houston",
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        "Dallas",
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        "Chicago",
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        "Charlotte",
+        0,
+        0,
+        0,
+        0,
+        0
+       ]
+      ]
+     },
+     "device": {
+      "columns": [
+       "deviceType",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "MOBILE",
+        1379,
+        195,
+        85,
+        20,
+        50.8
+       ],
+       [
+        "TABLET",
+        183,
+        36,
+        12,
+        17,
+        46.97
+       ],
+       [
+        "DESKTOP",
+        154,
+        43,
+        33,
+        43,
+        130.41
+       ],
+       [
+        "TV",
+        72,
+        26,
+        29,
+        49,
+        110.50999999999999
+       ]
+      ]
+     },
+     "system": {
+      "columns": [
+       "operatingSystem",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "IOS",
+        792,
+        126,
+        51,
+        19,
+        47.03
+       ],
+       [
+        "ANDROID",
+        778,
+        109,
+        51,
+        21,
+        53.71
+       ],
+       [
+        "WINDOWS",
+        105,
+        32,
+        29,
+        52,
+        156.69
+       ],
+       [
+        "MACINTOSH",
+        43,
+        11,
+        3,
+        16,
+        51.2
+       ],
+       [
+        "SMART_TV",
+        26,
+        7,
+        7,
+        31,
+        93.99
+       ],
+       [
+        "ROKUOS",
+        18,
+        5,
+        12,
+        136,
+        347.3
+       ],
+       [
+        "AMAZON_FIREOS",
+        7,
+        3,
+        2,
+        25,
+        68.95
+       ],
+       [
+        "CHROME_OS",
+        5,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        "PLAYSTATION",
+        4,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        "APPLE_TVOS",
+        4,
+        4,
+        1,
+        20,
+        66.01
+       ],
+       [
+        "WEBOS",
+        2,
+        1,
+        0,
+        1,
+        2.61
+       ],
+       [
+        "XBOX",
+        1,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        "NINTENDO_SWITCH",
+        0,
+        0,
+        0,
+        0,
+        0
+       ]
+      ]
+     },
+     "content_type": {
+      "columns": [
+       "creatorContentType",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "shorts",
+        1774,
+        297,
+        157,
+        25,
+        72.81
+       ],
+       [
+        "videoOnDemand",
+        16,
+        4,
+        2,
+        23,
+        7.490000000000001
+       ]
+      ]
+     },
+     "subscribed": {
+      "columns": [
+       "subscribedStatus",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "UNSUBSCRIBED",
+        1790,
+        301,
+        160,
+        25,
+        65.86
+       ],
+       [
+        "SUBSCRIBED",
+        0,
+        0,
+        0,
+        0,
+        0
+       ]
+      ]
+     },
+     "traffic": {
+      "columns": [
+       "insightTrafficSourceType",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "SHORTS",
+        1599,
+        241,
+        107,
+        20,
+        60.47
+       ],
+       [
+        "YT_SEARCH",
+        161,
+        50,
+        46,
+        49,
+        111.69
+       ],
+       [
+        "YT_OTHER_PAGE",
+        22,
+        4,
+        0,
+        8,
+        30.079999999999995
+       ],
+       [
+        "EXT_URL",
+        4,
+        3,
+        2,
+        45,
+        42.11
+       ],
+       [
+        "YT_CHANNEL",
+        2,
+        1,
+        1,
+        52,
+        22
+       ],
+       [
+        "NO_LINK_OTHER",
+        1,
+        1,
+        0,
+        23,
+        4.28
+       ],
+       [
+        "SUBSCRIBER",
+        1,
+        1,
+        0,
+        0,
+        0
+       ]
+      ]
+     },
+     "sharing_service": {
+      "columns": [
+       "sharingService",
+       "shares"
+      ],
+      "rows": []
+     },
+     "search_terms": {
+      "columns": [
+       "insightTrafficSourceDetail",
+       "views",
+       "estimatedMinutesWatched"
+      ],
+      "rows": [
+       [
+        "inflation animation",
+        7,
+        0
+       ],
+       [
+        "balance transfer",
+        2,
+        0
+       ],
+       [
+        "compare standard and high-yield savings accounts",
+        2,
+        0
+       ],
+       [
+        "roth 401k vs traditional 401 k",
+        2,
+        0
+       ],
+       [
+        "bruce banner funny moments",
+        1,
+        0
+       ],
+       [
+        "fahri fahri fahri",
+        1,
+        0
+       ],
+       [
+        "shorts",
+        1,
+        0
+       ],
+       [
+        "tax return 2026",
+        1,
+        0
+       ],
+       [
+        "we can be heroes",
+        1,
+        0
+       ]
+      ]
+     },
+     "external_sites": {
+      "columns": [
+       "insightTrafficSourceDetail",
+       "views",
+       "estimatedMinutesWatched"
+      ],
+      "rows": [
+       [
+        "Creator Studio",
+        2,
+        0
+       ],
+       [
+        "Google Search",
+        2,
+        1
+       ]
+      ]
+     }
+    },
+    "all_time": {
+     "start": "2020-01-01",
+     "end": "2026-12-27",
+     "age_gender": {
+      "columns": [
+       "ageGroup",
+       "gender",
+       "viewerPercentage"
+      ],
+      "rows": [
+       [
+        "age25-34",
+        "female",
+        0
+       ],
+       [
+        "age25-34",
+        "male",
+        100
+       ]
+      ]
+     },
+     "age_us": {
+      "columns": [
+       "ageGroup",
+       "viewerPercentage"
+      ],
+      "rows": []
+     },
+     "age_by_subscribed": {
+      "columns": [
+       "ageGroup",
+       "subscribedStatus",
+       "viewerPercentage"
+      ],
+      "rows": [
+       [
+        "age25-34",
+        "UNSUBSCRIBED",
+        100
+       ]
+      ]
+     },
+     "age_by_content_type": {
+      "columns": [
+       "ageGroup",
+       "creatorContentType",
+       "viewerPercentage"
+      ],
+      "rows": [
+       [
+        "age25-34",
+        "shorts",
+        100
+       ]
+      ]
+     },
+     "country": {
+      "columns": [
+       "country",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "US",
+        1491,
+        223,
+        110,
+        23,
+        69.51
+       ],
+       [
+        "IN",
+        328,
+        23,
+        17,
+        31,
+        60.01
+       ],
+       [
+        "RU",
+        36,
+        14,
+        47,
+        202,
+        382.12
+       ],
+       [
+        "IT",
+        0,
+        0,
+        0,
+        0,
+        0
+       ]
+      ]
+     },
+     "city": {
+      "columns": [
+       "city",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "Moscow",
+        36,
+        14,
+        47,
+        202,
+        382.12
+       ],
+       [
+        "Delhi",
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        "Kolkata",
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        "Bengaluru",
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        "Pune",
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        "Seattle",
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        "Houston",
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        "Dallas",
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        "Chicago",
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        "Charlotte",
+        0,
+        0,
+        0,
+        0,
+        0
+       ]
+      ]
+     },
+     "device": {
+      "columns": [
+       "deviceType",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "MOBILE",
+        2140,
+        347,
+        233,
+        34,
+        51.33
+       ],
+       [
+        "DESKTOP",
+        218,
+        70,
+        72,
+        59,
+        50.28
+       ],
+       [
+        "TABLET",
+        204,
+        38,
+        16,
+        21,
+        34.93
+       ],
+       [
+        "TV",
+        88,
+        35,
+        41,
+        54,
+        63.3
+       ]
+      ]
+     },
+     "system": {
+      "columns": [
+       "operatingSystem",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "ANDROID",
+        1389,
+        217,
+        149,
+        35,
+        47.65
+       ],
+       [
+        "IOS",
+        967,
+        175,
+        105,
+        31,
+        48.18
+       ],
+       [
+        "WINDOWS",
+        146,
+        46,
+        54,
+        67,
+        60.68
+       ],
+       [
+        "MACINTOSH",
+        61,
+        19,
+        8,
+        24,
+        62.18
+       ],
+       [
+        "SMART_TV",
+        27,
+        8,
+        7,
+        27,
+        78.28
+       ],
+       [
+        "ROKUOS",
+        25,
+        7,
+        15,
+        110,
+        277.04
+       ],
+       [
+        "APPLE_TVOS",
+        8,
+        7,
+        9,
+        82,
+        80.51
+       ],
+       [
+        "AMAZON_FIREOS",
+        7,
+        3,
+        2,
+        25,
+        68.95
+       ],
+       [
+        "CHROME_OS",
+        5,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        "PLAYSTATION",
+        4,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        "WEBOS",
+        2,
+        1,
+        0,
+        1,
+        2.61
+       ],
+       [
+        "XBOX",
+        1,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        "NINTENDO_SWITCH",
+        0,
+        0,
+        0,
+        0,
+        0
+       ]
+      ]
+     },
+     "content_type": {
+      "columns": [
+       "creatorContentType",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "shorts",
+        2581,
+        452,
+        278,
+        31,
+        77.28
+       ],
+       [
+        "videoOnDemand",
+        71,
+        39,
+        85,
+        127,
+        26.02
+       ]
+      ]
+     },
+     "subscribed": {
+      "columns": [
+       "subscribedStatus",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "UNSUBSCRIBED",
+        2652,
+        491,
+        364,
+        38,
+        51
+       ],
+       [
+        "SUBSCRIBED",
+        0,
+        0,
+        0,
+        0,
+        0
+       ]
+      ]
+     },
+     "traffic": {
+      "columns": [
+       "insightTrafficSourceType",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "SHORTS",
+        2283,
+        358,
+        207,
+        28,
+        73.2
+       ],
+       [
+        "YT_SEARCH",
+        291,
+        91,
+        122,
+        74,
+        64.85
+       ],
+       [
+        "YT_OTHER_PAGE",
+        36,
+        8,
+        2,
+        12,
+        7.95
+       ],
+       [
+        "EXT_URL",
+        20,
+        17,
+        6,
+        24,
+        10.35
+       ],
+       [
+        "YT_CHANNEL",
+        9,
+        6,
+        11,
+        108,
+        27.029999999999998
+       ],
+       [
+        "NO_LINK_OTHER",
+        5,
+        5,
+        0,
+        10,
+        2.26
+       ],
+       [
+        "SUBSCRIBER",
+        4,
+        2,
+        0,
+        3,
+        1.28
+       ],
+       [
+        "RELATED_VIDEO",
+        3,
+        3,
+        1,
+        37,
+        7.08
+       ],
+       [
+        "SHORTS_CONTENT_LINKS",
+        1,
+        1,
+        9,
+        572,
+        99.94
+       ]
+      ]
+     },
+     "sharing_service": {
+      "columns": [
+       "sharingService",
+       "shares"
+      ],
+      "rows": [
+       [
+        "COPY_PASTE",
+        2
+       ]
+      ]
+     },
+     "search_terms": {
+      "columns": [
+       "insightTrafficSourceDetail",
+       "views",
+       "estimatedMinutesWatched"
+      ],
+      "rows": [
+       [
+        "inflation animation",
+        7,
+        0
+       ],
+       [
+        "roth 401k vs traditional 401 k",
+        3,
+        0
+       ],
+       [
+        "roth vs traditional 401 k",
+        3,
+        1
+       ],
+       [
+        "balance transfer",
+        2,
+        0
+       ],
+       [
+        "compare standard and high-yield savings accounts",
+        2,
+        0
+       ],
+       [
+        "credit card interest explained",
+        2,
+        1
+       ],
+       [
+        "high yield savings account explained",
+        2,
+        0
+       ],
+       [
+        "payment video",
+        2,
+        0
+       ],
+       [
+        "401k",
+        1,
+        0
+       ],
+       [
+        "401k withdrawal rate",
+        1,
+        0
+       ],
+       [
+        "bruce banner funny moments",
+        1,
+        0
+       ],
+       [
+        "fahri fahri fahri",
+        1,
+        0
+       ],
+       [
+        "how to reduce breast size",
+        1,
+        0
+       ],
+       [
+        "ibr vs rap",
+        1,
+        0
+       ],
+       [
+        "indoor plants",
+        1,
+        0
+       ],
+       [
+        "paylater app",
+        1,
+        0
+       ],
+       [
+        "roth",
+        1,
+        0
+       ],
+       [
+        "shorts",
+        1,
+        0
+       ],
+       [
+        "stelena",
+        1,
+        0
+       ],
+       [
+        "tax return 2026",
+        1,
+        0
+       ],
+       [
+        "usman merab",
+        1,
+        0
+       ],
+       [
+        "we can be heroes",
+        1,
+        0
+       ]
+      ]
+     },
+     "external_sites": {
+      "columns": [
+       "insightTrafficSourceDetail",
+       "views",
+       "estimatedMinutesWatched"
+      ],
+      "rows": [
+       [
+        "Creator Studio",
+        14,
+        4
+       ],
+       [
+        "Google Search",
+        2,
+        1
+       ],
+       [
+        "WhatsApp",
+        2,
+        0
+       ],
+       [
+        "com.anthropic.claude",
+        2,
+        0
+       ]
+      ]
+     }
+    },
+    "by_video": {
+     "mEWDtsx0BeA": {
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": []
+      },
+      "retention": {
+       "columns": [
+        "elapsedVideoTimeRatio",
+        "audienceWatchRatio",
+        "relativeRetentionPerformance"
+       ],
+       "rows": [
+        [
+         0.01,
+         1.4890999999999999,
+         0.6222
+        ],
+        [
+         0.06,
+         1.4239,
+         0.5416
+        ],
+        [
+         0.11,
+         1.3803999999999998,
+         0.5036
+        ],
+        [
+         0.16,
+         1.3478,
+         0.4949
+        ],
+        [
+         0.21,
+         1.1848,
+         0.4943
+        ],
+        [
+         0.26,
+         1.0761,
+         0.49665
+        ],
+        [
+         0.31,
+         1.0217,
+         0.50095
+        ],
+        [
+         0.36,
+         0.9457,
+         0.50685
+        ],
+        [
+         0.41,
+         0.9129999999999999,
+         0.5143
+        ],
+        [
+         0.46,
+         0.8695999999999999,
+         0.52435
+        ],
+        [
+         0.51,
+         0.8261,
+         0.53995
+        ],
+        [
+         0.56,
+         0.7826000000000001,
+         0.5654
+        ],
+        [
+         0.61,
+         0.7065,
+         0.6023000000000001
+        ],
+        [
+         0.66,
+         0.6739,
+         0.6442
+        ],
+        [
+         0.71,
+         0.6739,
+         0.6809499999999999
+        ],
+        [
+         0.76,
+         0.6739,
+         0.70905
+        ],
+        [
+         0.81,
+         0.6522,
+         0.73045
+        ],
+        [
+         0.86,
+         0.6413,
+         0.74695
+        ],
+        [
+         0.91,
+         0.5978,
+         0.75915
+        ],
+        [
+         0.96,
+         0.5217,
+         0.76745
+        ]
+       ]
+      },
+      "daily_views": {
+       "columns": [
+        "day",
+        "views",
+        "engagedViews"
+       ],
+       "rows": [
+        [
+         "2026-12-18",
+         808,
+         72
+        ],
+        [
+         "2026-12-19",
+         159,
+         20
+        ],
+        [
+         "2026-12-20",
+         2,
+         0
+        ]
+       ]
+      }
+     },
+     "-QgI63WCoss": {
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": []
+      },
+      "retention": {
+       "columns": [
+        "elapsedVideoTimeRatio",
+        "audienceWatchRatio",
+        "relativeRetentionPerformance"
+       ],
+       "rows": [
+        [
+         0.01,
+         1.2105,
+         0.5338
+        ],
+        [
+         0.06,
+         1.1579000000000002,
+         0.41300000000000003
+        ],
+        [
+         0.11,
+         1.1579000000000002,
+         0.38005
+        ],
+        [
+         0.16,
+         1.0526,
+         0.3702
+        ],
+        [
+         0.21,
+         0.8421,
+         0.3618
+        ],
+        [
+         0.26,
+         0.7368000000000001,
+         0.3641
+        ],
+        [
+         0.31,
+         0.5789,
+         0.3794
+        ],
+        [
+         0.36,
+         0.5789,
+         0.39795
+        ],
+        [
+         0.41,
+         0.5789,
+         0.4139
+        ],
+        [
+         0.46,
+         0.5263,
+         0.42405
+        ],
+        [
+         0.51,
+         0.47369999999999995,
+         0.4149
+        ],
+        [
+         0.56,
+         0.4211,
+         0.35255000000000003
+        ],
+        [
+         0.61,
+         0.31579999999999997,
+         0.2649
+        ],
+        [
+         0.66,
+         0.31579999999999997,
+         0.26444999999999996
+        ],
+        [
+         0.71,
+         0.31579999999999997,
+         0.33275
+        ],
+        [
+         0.76,
+         0.31579999999999997,
+         0.3948
+        ],
+        [
+         0.81,
+         0.31579999999999997,
+         0.4315
+        ],
+        [
+         0.86,
+         0.2632,
+         0.4415
+        ],
+        [
+         0.91,
+         0.2632,
+         0.43135
+        ],
+        [
+         0.96,
+         0.2632,
+         0.42555
+        ]
+       ]
+      },
+      "daily_views": {
+       "columns": [
+        "day",
+        "views",
+        "engagedViews"
+       ],
+       "rows": [
+        [
+         "2026-12-19",
+         130,
+         17
+        ],
+        [
+         "2026-12-20",
+         9,
+         2
+        ],
+        [
+         "2026-12-21",
+         2,
+         0
+        ],
+        [
+         "2026-12-23",
+         1,
+         0
+        ]
+       ]
+      }
+     },
+     "A-Fr7J9yOUA": {
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": []
+      },
+      "retention": {
+       "columns": [
+        "elapsedVideoTimeRatio",
+        "audienceWatchRatio",
+        "relativeRetentionPerformance"
+       ],
+       "rows": [
+        [
+         0.01,
+         1.1429,
+         0.47825
+        ],
+        [
+         0.06,
+         1.1429,
+         0.35835
+        ],
+        [
+         0.11,
+         1.1071,
+         0.31865
+        ],
+        [
+         0.16,
+         1,
+         0.31225
+        ],
+        [
+         0.21,
+         0.9286,
+         0.32275
+        ],
+        [
+         0.26,
+         0.8571,
+         0.34109999999999996
+        ],
+        [
+         0.31,
+         0.7143,
+         0.36045
+        ],
+        [
+         0.36,
+         0.6786,
+         0.3748
+        ],
+        [
+         0.41,
+         0.6071,
+         0.37329999999999997
+        ],
+        [
+         0.46,
+         0.5,
+         0.34495
+        ],
+        [
+         0.51,
+         0.4643,
+         0.30015000000000003
+        ],
+        [
+         0.56,
+         0.4286,
+         0.27465
+        ],
+        [
+         0.61,
+         0.35710000000000003,
+         0.2832
+        ],
+        [
+         0.66,
+         0.3214,
+         0.3084
+        ],
+        [
+         0.71,
+         0.3214,
+         0.33785
+        ],
+        [
+         0.76,
+         0.25,
+         0.36175
+        ],
+        [
+         0.81,
+         0.2143,
+         0.3601
+        ],
+        [
+         0.86,
+         0.2143,
+         0.3509
+        ],
+        [
+         0.91,
+         0.17859999999999998,
+         0.3581
+        ],
+        [
+         0.96,
+         0.1429,
+         0.36465000000000003
+        ]
+       ]
+      },
+      "daily_views": {
+       "columns": [
+        "day",
+        "views",
+        "engagedViews"
+       ],
+       "rows": [
+        [
+         "2026-12-04",
+         116,
+         26
+        ],
+        [
+         "2026-12-05",
+         16,
+         2
+        ],
+        [
+         "2026-12-06",
+         5,
+         0
+        ],
+        [
+         "2026-12-13",
+         1,
+         0
+        ]
+       ]
+      }
+     },
+     "5Kf3wBsP_cU": {
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": []
+      },
+      "retention": {
+       "columns": [
+        "elapsedVideoTimeRatio",
+        "audienceWatchRatio",
+        "relativeRetentionPerformance"
+       ],
+       "rows": [
+        [
+         0.01,
+         1.0332999999999999,
+         0.2799
+        ],
+        [
+         0.06,
+         1.0332999999999999,
+         0.16804999999999998
+        ],
+        [
+         0.11,
+         1,
+         0.1421
+        ],
+        [
+         0.16,
+         0.6667000000000001,
+         0.13065
+        ],
+        [
+         0.21,
+         0.5667,
+         0.11549999999999999
+        ],
+        [
+         0.26,
+         0.4667,
+         0.10395000000000004
+        ],
+        [
+         0.31,
+         0.4,
+         0.09979999999999994
+        ],
+        [
+         0.36,
+         0.4,
+         0.09844999999999998
+        ],
+        [
+         0.41,
+         0.4,
+         0.09090000000000004
+        ],
+        [
+         0.46,
+         0.3667,
+         0.07734999999999997
+        ],
+        [
+         0.51,
+         0.3333,
+         0.06395
+        ],
+        [
+         0.56,
+         0.2667,
+         0.05245
+        ],
+        [
+         0.61,
+         0.2667,
+         0.05384999999999995
+        ],
+        [
+         0.66,
+         0.2667,
+         0.06284999999999996
+        ],
+        [
+         0.71,
+         0.2667,
+         0.07850000000000001
+        ],
+        [
+         0.76,
+         0.2667,
+         0.10570000000000002
+        ],
+        [
+         0.81,
+         0.2667,
+         0.14065
+        ],
+        [
+         0.86,
+         0.2,
+         0.16825
+        ],
+        [
+         0.91,
+         0.16670000000000001,
+         0.18214999999999998
+        ],
+        [
+         0.96,
+         0.1333,
+         0.18670000000000003
+        ]
+       ]
+      },
+      "daily_views": {
+       "columns": [
+        "day",
+        "views",
+        "engagedViews"
+       ],
+       "rows": [
+        [
+         "2026-12-06",
+         82,
+         25
+        ],
+        [
+         "2026-12-07",
+         17,
+         6
+        ],
+        [
+         "2026-12-10",
+         1,
+         0
+        ]
+       ]
+      }
+     },
+     "jQXxUjKHIrg": {
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": []
+      },
+      "retention": {
+       "columns": [
+        "elapsedVideoTimeRatio",
+        "audienceWatchRatio",
+        "relativeRetentionPerformance"
+       ],
+       "rows": [
+        [
+         0.01,
+         1.1111,
+         0.39590000000000003
+        ],
+        [
+         0.06,
+         1.0741,
+         0.24555
+        ],
+        [
+         0.11,
+         1.037,
+         0.16560000000000002
+        ],
+        [
+         0.16,
+         0.9259000000000001,
+         0.12655
+        ],
+        [
+         0.21,
+         0.8148000000000001,
+         0.10810000000000003
+        ],
+        [
+         0.26,
+         0.7778,
+         0.10119999999999996
+        ],
+        [
+         0.31,
+         0.6296,
+         0.09804999999999997
+        ],
+        [
+         0.36,
+         0.5556,
+         0.08765
+        ],
+        [
+         0.41,
+         0.4815,
+         0.07650000000000001
+        ],
+        [
+         0.46,
+         0.44439999999999996,
+         0.06679999999999997
+        ],
+        [
+         0.51,
+         0.40740000000000004,
+         0.05365000000000003
+        ],
+        [
+         0.56,
+         0.3704,
+         0.051949999999999996
+        ],
+        [
+         0.61,
+         0.3704,
+         0.059
+        ],
+        [
+         0.66,
+         0.3704,
+         0.07420000000000004
+        ],
+        [
+         0.71,
+         0.3704,
+         0.1068
+        ],
+        [
+         0.76,
+         0.3704,
+         0.1608
+        ],
+        [
+         0.81,
+         0.3333,
+         0.2121
+        ],
+        [
+         0.86,
+         0.2593,
+         0.24345
+        ],
+        [
+         0.91,
+         0.1852,
+         0.2609
+        ],
+        [
+         0.96,
+         0.1481,
+         0.26975000000000005
+        ]
+       ]
+      },
+      "daily_views": {
+       "columns": [
+        "day",
+        "views",
+        "engagedViews"
+       ],
+       "rows": [
+        [
+         "2026-12-16",
+         91,
+         26
+        ],
+        [
+         "2026-12-17",
+         3,
+         1
+        ]
+       ]
+      }
+     },
+     "sAwVqsooQtk": {
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": []
+      },
+      "retention": {
+       "columns": [
+        "elapsedVideoTimeRatio",
+        "audienceWatchRatio",
+        "relativeRetentionPerformance"
+       ],
+       "rows": [
+        [
+         0.01,
+         1.2105,
+         0.4567
+        ],
+        [
+         0.06,
+         1.0526,
+         0.27845
+        ],
+        [
+         0.11,
+         1,
+         0.17810000000000004
+        ],
+        [
+         0.16,
+         0.8946999999999999,
+         0.14590000000000003
+        ],
+        [
+         0.21,
+         0.8946999999999999,
+         0.1356
+        ],
+        [
+         0.26,
+         0.7895,
+         0.12459999999999999
+        ],
+        [
+         0.31,
+         0.7895,
+         0.10625000000000001
+        ],
+        [
+         0.36,
+         0.6315999999999999,
+         0.09749999999999998
+        ],
+        [
+         0.41,
+         0.5789,
+         0.0968
+        ],
+        [
+         0.46,
+         0.5789,
+         0.10670000000000002
+        ],
+        [
+         0.51,
+         0.5263,
+         0.11985000000000001
+        ],
+        [
+         0.56,
+         0.5263,
+         0.12920000000000004
+        ],
+        [
+         0.61,
+         0.5263,
+         0.15365
+        ],
+        [
+         0.66,
+         0.47369999999999995,
+         0.21765
+        ],
+        [
+         0.71,
+         0.4211,
+         0.32375
+        ],
+        [
+         0.76,
+         0.4211,
+         0.40995
+        ],
+        [
+         0.81,
+         0.31579999999999997,
+         0.43265
+        ],
+        [
+         0.86,
+         0.31579999999999997,
+         0.43674999999999997
+        ],
+        [
+         0.91,
+         0.31579999999999997,
+         0.4407
+        ],
+        [
+         0.96,
+         0.31579999999999997,
+         0.4438
+        ]
+       ]
+      },
+      "daily_views": {
+       "columns": [
+        "day",
+        "views",
+        "engagedViews"
+       ],
+       "rows": [
+        [
+         "2026-12-08",
+         63,
+         16
+        ],
+        [
+         "2026-12-09",
+         10,
+         3
+        ],
+        [
+         "2026-12-13",
+         1,
+         0
+        ]
+       ]
+      }
+     },
+     "d9q09AKLkfk": {
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": []
+      },
+      "retention": {
+       "columns": [
+        "elapsedVideoTimeRatio",
+        "audienceWatchRatio",
+        "relativeRetentionPerformance"
+       ],
+       "rows": [
+        [
+         0.01,
+         1.5216999999999998,
+         0.6386000000000001
+        ],
+        [
+         0.06,
+         1.2174,
+         0.5045
+        ],
+        [
+         0.11,
+         1.2174,
+         0.47085
+        ],
+        [
+         0.16,
+         1.087,
+         0.47215
+        ],
+        [
+         0.21,
+         0.9565,
+         0.4827
+        ],
+        [
+         0.26,
+         0.8261,
+         0.49505
+        ],
+        [
+         0.31,
+         0.7826000000000001,
+         0.50785
+        ],
+        [
+         0.36,
+         0.7391,
+         0.5265
+        ],
+        [
+         0.41,
+         0.7391,
+         0.55435
+        ],
+        [
+         0.46,
+         0.6957,
+         0.595
+        ],
+        [
+         0.51,
+         0.6522,
+         0.65195
+        ],
+        [
+         0.56,
+         0.6522,
+         0.7209
+        ],
+        [
+         0.61,
+         0.5652,
+         0.7795
+        ],
+        [
+         0.66,
+         0.5652,
+         0.82385
+        ],
+        [
+         0.71,
+         0.5652,
+         0.8548
+        ],
+        [
+         0.76,
+         0.5217,
+         0.8717
+        ],
+        [
+         0.81,
+         0.5217,
+         0.881
+        ],
+        [
+         0.86,
+         0.5217,
+         0.88645
+        ],
+        [
+         0.91,
+         0.4783,
+         0.89375
+        ],
+        [
+         0.96,
+         0.4783,
+         0.91515
+        ]
+       ]
+      },
+      "daily_views": {
+       "columns": [
+        "day",
+        "views",
+        "engagedViews"
+       ],
+       "rows": [
+        [
+         "2026-12-07",
+         64,
+         19
+        ],
+        [
+         "2026-12-08",
+         9,
+         4
+        ]
+       ]
+      }
+     },
+     "GyS6FXG0OCI": {
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": []
+      }
+     },
+     "YZslvmhI8Ec": {},
+     "drlWZm6PBaQ": {},
+     "ePXMSOoDJ0M": {},
+     "TffQndlL7LQ": {},
+     "hkskKMGLbCo": {},
+     "FHQ18xuCcBI": {},
+     "18tgYjGHByk": {}
+    }
+   },
+   "settings": {
+    "videos": {
+     "wZb9Ira3zKw": {
+      "title": "Gift Tax 2027: How Much Can You Give Before You File?",
+      "publishedAt": "2026-12-26T00:30:05Z",
+      "tags": [
+       "annual exclusion",
+       "gift tax",
+       "gift tax 2027",
+       "how much money can you gift",
+       "irs",
+       "married couple",
+       "tuition",
+       "who pays gift tax"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 1441,
+      "hashtags": 3,
+      "duration": "PT3M27S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "1",
+       "likeCount": "0",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "-QgI63WCoss": {
+      "title": "Social Security COLA 2027 Is 3.6%. What Does It Add to Your Check?",
+      "publishedAt": "2026-12-20T00:30:08Z",
+      "tags": [
+       "cola",
+       "social security",
+       "social security cola 2027",
+       "social security increase",
+       "social security raise"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 809,
+      "hashtags": 4,
+      "duration": "PT33S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "147",
+       "likeCount": "2",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "62IcBu-YUD4": {
+      "title": "What Does Your Bank Earn on Your Savings? You Get 0.39%",
+      "publishedAt": "2026-12-19T00:30:32Z",
+      "tags": [
+       "bank",
+       "card balance",
+       "cd",
+       "fdic",
+       "high-yield savings",
+       "savings account",
+       "savings rate",
+       "treasury bill"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 1527,
+      "hashtags": 2,
+      "duration": "PT3M50S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "0",
+       "likeCount": "0",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "mEWDtsx0BeA": {
+      "title": "Who Pays Gift Tax on a $20,000 Gift?",
+      "publishedAt": "2026-12-19T00:30:08Z",
+      "tags": [
+       "annual exclusion",
+       "gift tax",
+       "gift tax 2026",
+       "who pays gift tax"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 805,
+      "hashtags": 4,
+      "duration": "PT29S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "971",
+       "likeCount": "3",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "W5ZJX4M6FS8": {
+      "title": "Charitable Deduction 2026 Without Itemizing: Does Your $500 Count?",
+      "publishedAt": "2026-12-18T00:30:25Z",
+      "tags": [
+       "cash gifts",
+       "charitable deduction",
+       "charitable deduction 2026",
+       "donations",
+       "tax deduction"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 933,
+      "hashtags": 4,
+      "duration": "PT31S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "6",
+       "likeCount": "0",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "jQXxUjKHIrg": {
+      "title": "What Is the Missed RMD Penalty on $10,000?",
+      "publishedAt": "2026-12-17T00:30:14Z",
+      "tags": [
+       "missed rmd penalty",
+       "required minimum distribution",
+       "rmd",
+       "rmd at 73"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 905,
+      "hashtags": 4,
+      "duration": "PT31S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "94",
+       "likeCount": "0",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "FHQ18xuCcBI": {
+      "title": "How Car Dealers Make Money on Your Car Loan: Is Yours Above 7.17%?",
+      "publishedAt": "2026-12-17T00:30:05Z",
+      "tags": [
+       "add-ons",
+       "buy rate",
+       "car dealers",
+       "car loan",
+       "car loan interest rate",
+       "cfpb",
+       "dealer markup",
+       "trade-in"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 1684,
+      "hashtags": 2,
+      "duration": "PT3M58S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "9",
+       "likeCount": "0",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "_BFf3MSqSlc": {
+      "title": "Savings Account Interest: 0.39% While T-Bills Paid 4.26%",
+      "publishedAt": "2026-12-16T00:30:24Z",
+      "tags": [
+       "bank",
+       "deposit",
+       "fdic insured",
+       "savings account interest",
+       "savings rate",
+       "t-bill rate"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 898,
+      "hashtags": 3,
+      "duration": "PT43S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "1",
+       "likeCount": "0",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "YZslvmhI8Ec": {
+      "title": "High Yield Savings vs CD vs T-Bills: Same $10,000",
+      "publishedAt": "2026-12-15T00:30:38Z",
+      "tags": [
+       "12-month cd",
+       "high yield savings",
+       "savings account",
+       "t-bill",
+       "t-bills",
+       "treasury bills"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 863,
+      "hashtags": 3,
+      "duration": "PT51S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "39",
+       "likeCount": "1",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "ePXMSOoDJ0M": {
+      "title": "Negative Equity Car Loan: $5,000 Becomes About $6,170",
+      "publishedAt": "2026-12-14T00:30:06Z",
+      "tags": [
+       "auto loan",
+       "car loan",
+       "car loan rollover",
+       "extra interest",
+       "negative equity",
+       "underwater"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 909,
+      "hashtags": 3,
+      "duration": "PT35S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "17",
+       "likeCount": "0",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "drlWZm6PBaQ": {
+      "title": "Car Loan Rate: Dealer Markup Can Cost About $1,400",
+      "publishedAt": "2026-12-13T00:30:09Z",
+      "tags": [
+       "auto loan",
+       "buy rate",
+       "car loan",
+       "car loan rate",
+       "dealer markup",
+       "preapproved"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 956,
+      "hashtags": 3,
+      "duration": "PT36S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "34",
+       "likeCount": "0",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "TffQndlL7LQ": {
+      "title": "Will Your FSA Money Vanish on Dec 31? The $680 Carryover Rule",
+      "publishedAt": "2026-12-12T00:30:32Z",
+      "tags": [
+       "carryover",
+       "fsa",
+       "fsa carryover",
+       "fsa deadline",
+       "grace period",
+       "health fsa"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 974,
+      "hashtags": 4,
+      "duration": "PT30S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "15",
+       "likeCount": "0",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "sAwVqsooQtk": {
+      "title": "How Long Does a $400 Emergency Fund Take at $10 a Week?",
+      "publishedAt": "2026-12-08T23:31:27Z",
+      "tags": [
+       "American Money Mechanics",
+       "emergency fund",
+       "how to save money",
+       "savings"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 608,
+      "hashtags": 3,
+      "duration": "PT34S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "74",
+       "likeCount": "1",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "d9q09AKLkfk": {
+      "title": "Your Card Charges 22.36%. One Rule Gets You $0 Interest",
+      "publishedAt": "2026-12-07T23:31:41Z",
+      "tags": [
+       "American Money Mechanics",
+       "credit card",
+       "credit card interest",
+       "grace period"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 845,
+      "hashtags": 3,
+      "duration": "PT41S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "73",
+       "likeCount": "1",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "5Kf3wBsP_cU": {
+      "title": "Your $3,366 Tax Refund: A Free Loan You Gave the IRS?",
+      "publishedAt": "2026-12-06T23:31:09Z",
+      "tags": [
+       "American Money Mechanics",
+       "W-4",
+       "tax refund",
+       "tax refund 2026"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 853,
+      "hashtags": 3,
+      "duration": "PT38S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "100",
+       "likeCount": "0",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "GyS6FXG0OCI": {
+      "title": "72-Month Car Loan: Lower Rate, So Why Pay About $1,200 More?",
+      "publishedAt": "2026-12-05T23:30:53Z",
+      "tags": [
+       "72 month car loan",
+       "American Money Mechanics",
+       "auto loan",
+       "car loan interest"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 738,
+      "hashtags": 3,
+      "duration": "PT44S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "49",
+       "likeCount": "1",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "A-Fr7J9yOUA": {
+      "title": "Prices Are Up 29.6% Since 2020. Did Your Paycheck Keep Up?",
+      "publishedAt": "2026-12-04T23:31:03Z",
+      "tags": [
+       "American Money Mechanics",
+       "cost of living",
+       "inflation",
+       "inflation since 2020"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 786,
+      "hashtags": 3,
+      "duration": "PT38S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "138",
+       "likeCount": "0",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "8qUt53rtkEk": {
+      "title": "Earn Over $173,000? Your Roth 401(k) Still Works. Your Roth IRA Doesn't",
+      "publishedAt": "2026-11-26T06:55:08Z",
+      "tags": [
+       "American Money Mechanics",
+       "roth 401k",
+       "roth ira",
+       "roth ira income limit"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 427,
+      "hashtags": 3,
+      "duration": "PT47S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "4",
+       "likeCount": "0",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "XGlfber-7Ss": {
+      "title": "Roth or Traditional 401(k)? Your Retirement Tax Rate Decides: 12% or 24%",
+      "publishedAt": "2026-11-24T19:30:00Z",
+      "tags": [
+       "American Money Mechanics",
+       "roth 401k",
+       "tax rate",
+       "traditional 401k"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 424,
+      "hashtags": 3,
+      "duration": "PT44S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "33",
+       "likeCount": "1",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "6IkbUxCtR0Y": {
+      "title": "Same $10,000 in a Roth and a Traditional 401(k). Guess Which Wins",
+      "publishedAt": "2026-11-23T20:00:05Z",
+      "tags": [
+       "401k",
+       "American Money Mechanics",
+       "roth 401k",
+       "traditional 401k"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 407,
+      "hashtags": 3,
+      "duration": "PT57S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "30",
+       "likeCount": "0",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "BibhF5VM-2w": {
+      "title": "Roth or Traditional 401(k)? The One Question Your Plan Won't Ask (2027)",
+      "publishedAt": "2026-11-23T19:00:03Z",
+      "tags": [
+       "401k limit 2027",
+       "American Money Mechanics",
+       "irs",
+       "roth 401k",
+       "roth 401k vs traditional 401k",
+       "tax rate",
+       "traditional 401k"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 2456,
+      "hashtags": 2,
+      "duration": "PT9M11S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "0",
+       "likeCount": "0",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "bpJ6-fMQBRA": {
+      "title": "Your Bank Pays About $4 a Year on $1,000. Who Keeps the Rest?",
+      "publishedAt": "2026-11-22T19:00:04Z",
+      "tags": [
+       "American Money Mechanics",
+       "high yield savings account",
+       "savings account",
+       "savings account interest"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 861,
+      "hashtags": 3,
+      "duration": "PT37S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "46",
+       "likeCount": "0",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "hkskKMGLbCo": {
+      "title": "Family of 4 Grocery Budget: Can You Beat USDA's $236.50 a Week?",
+      "publishedAt": "2026-11-18T19:30:05Z",
+      "tags": [
+       "American Money Mechanics",
+       "USDA food plan",
+       "family of 4 grocery budget",
+       "grocery budget"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 621,
+      "hashtags": 3,
+      "duration": "PT37S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "61",
+       "likeCount": "1",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "MJjVa2nQpec": {
+      "title": "Buy Now, Pay Later: Why 63% Ended Up Juggling More Than One Loan",
+      "publishedAt": "2026-11-17T19:30:32Z",
+      "tags": [
+       "American Money Mechanics",
+       "BNPL",
+       "buy now pay later",
+       "pay later apps"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 629,
+      "hashtags": 2,
+      "duration": "PT45S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "23",
+       "likeCount": "0",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "0y3KFlESXrY": {
+      "title": "Saving on a Low Income: Where Your First $100 Is Hiding",
+      "publishedAt": "2026-11-16T20:00:28Z",
+      "tags": [
+       "American Money Mechanics",
+       "budgeting",
+       "emergency fund",
+       "how to save money on a low income",
+       "low income",
+       "save money"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 1425,
+      "hashtags": 2,
+      "duration": "PT4M17S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "2",
+       "likeCount": "0",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "18tgYjGHByk": {
+      "title": "RAP or IBR: Which Student Loan Plan Caps Your Payment?",
+      "publishedAt": "2026-11-15T19:30:03Z",
+      "tags": [
+       "American Money Mechanics",
+       "IBR",
+       "RAP",
+       "student loans"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 229,
+      "hashtags": 3,
+      "duration": "PT51S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "45",
+       "likeCount": "1",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "NCOd5ddzB-s": {
+      "title": "Student Loans on RAP: Pay Less Than the Interest, Still Owe Less?",
+      "publishedAt": "2026-11-14T19:30:37Z",
+      "tags": [
+       "American Money Mechanics",
+       "RAP",
+       "student loan interest",
+       "student loans"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 269,
+      "hashtags": 3,
+      "duration": "PT57S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "10",
+       "likeCount": "1",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "Sk7bwtloFB4": {
+      "title": "SAVE Is Gone. What Does $45K in Student Loans Cost on RAP?",
+      "publishedAt": "2026-11-13T21:00:34Z",
+      "tags": [
+       "American Money Mechanics",
+       "RAP",
+       "SAVE plan",
+       "student loans"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 265,
+      "hashtags": 3,
+      "duration": "PT48S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "16",
+       "likeCount": "1",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "VpanAggZj4o": {
+      "title": "The Car Payment Trick: Lower Monthly, Higher Total?",
+      "publishedAt": "2026-11-13T19:30:31Z",
+      "tags": [
+       "American Money Mechanics",
+       "auto loan",
+       "car loan",
+       "car payment"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 770,
+      "hashtags": 3,
+      "duration": "PT50S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "15",
+       "likeCount": "1",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "LNUH2FvKUK0": {
+      "title": "SAVE Plan Ended: RAP or IBR, Which Student Loan Plan Costs Less?",
+      "publishedAt": "2026-11-13T19:30:12Z",
+      "tags": [
+       "American Money Mechanics",
+       "IBR",
+       "RAP",
+       "SAVE plan",
+       "student loan payment",
+       "student loan repayment",
+       "student loans"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 1742,
+      "hashtags": 2,
+      "duration": "PT9M33S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "8",
+       "likeCount": "0",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "cEh_I9i18lI": {
+      "title": "72-Month Car Loan: Guess Who Owes More After 3 Years",
+      "publishedAt": "2026-11-12T20:30:17Z",
+      "tags": [
+       "72 month car loan",
+       "American Money Mechanics",
+       "auto loan",
+       "car loan"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 608,
+      "hashtags": 3,
+      "duration": "PT53S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "533",
+       "likeCount": "2",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "Um57NNyoh0I": {
+      "title": "The Real Cost of a 72-Month Car Loan (It's Not the Payment)",
+      "publishedAt": "2026-11-12T19:30:29Z",
+      "tags": [
+       "72 month car loan",
+       "American Money Mechanics",
+       "GAP insurance",
+       "auto loan",
+       "car loan interest",
+       "car loan term",
+       "monthly car payment",
+       "negative equity"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 2160,
+      "hashtags": 2,
+      "duration": "PT8M42S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "3",
+       "likeCount": "0",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "KunYvsBqsQ8": {
+      "title": "0% Balance Transfer Cards: How the Bank Still Makes Money",
+      "publishedAt": "2026-11-06T03:30:24Z",
+      "tags": [
+       "0% intro APR",
+       "American Money Mechanics",
+       "balance transfer credit cards",
+       "balance transfer fee",
+       "credit card debt",
+       "deferred interest",
+       "how balance transfer cards work"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 2735,
+      "hashtags": 2,
+      "duration": "PT8M59S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "13",
+       "likeCount": "0",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "HbPgACKuKqg": {
+      "title": "What Debt Settlement Companies Don't Tell You: 4 Catches",
+      "publishedAt": "2026-11-03T15:30:28Z",
+      "tags": [
+       "American Money Mechanics",
+       "credit card debt",
+       "credit counseling",
+       "credit report",
+       "debt management plan",
+       "debt relief",
+       "debt settlement",
+       "stop paying credit cards"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 2602,
+      "hashtags": 2,
+      "duration": "PT8M25S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "3",
+       "likeCount": "0",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "kC74umR_bCo": {
+      "title": "Fed Rate 3.88%, Your Savings 0.38%: Where Does the Gap Go?",
+      "publishedAt": "2026-10-28T14:00:36Z",
+      "tags": [
+       "American Money Mechanics",
+       "federal funds rate",
+       "high yield savings account",
+       "savings account interest rate"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 421,
+      "hashtags": 3,
+      "duration": "PT49S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "15",
+       "likeCount": "1",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "5sD-gUE0oHk": {
+      "title": "Why Your Savings Account Pays 0.38% When the Fed Rate Is 3.88%",
+      "publishedAt": "2026-10-27T14:00:03Z",
+      "tags": [
+       "APY",
+       "American Money Mechanics",
+       "FDIC insurance",
+       "Fed rate hike",
+       "Federal Reserve",
+       "HYSA",
+       "high yield savings account",
+       "savings account interest rate"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 3282,
+      "hashtags": 2,
+      "duration": "PT8M29S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "11",
+       "likeCount": "0",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "d8d1d1opvYg": {
+      "title": "Why Your Credit Card Charges 22.36% (and Who Decides It)",
+      "publishedAt": "2026-10-20T14:00:11Z",
+      "tags": [
+       "APR",
+       "American Money Mechanics",
+       "Fed rate hike",
+       "Federal Reserve",
+       "credit card debt",
+       "credit card interest",
+       "credit card interest rate",
+       "how credit card interest works"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "en-US",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 2055,
+      "hashtags": 2,
+      "duration": "PT8M35S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "24",
+       "likeCount": "1",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     }
+    },
+    "playlists": [
+     {
+      "title": "Debt & Interest Rates Explained",
+      "videos": 6
+     }
+    ]
    }
   },
   "yugyogii": {
@@ -2378,7 +5602,43 @@
     ]
    },
    "audience": {
-    "errors": [],
+    "errors": [
+     "2020-01-01 retention: skipped, YouTube was slow",
+     "2020-01-01 daily_views: skipped, YouTube was slow",
+     "2020-01-01 age: skipped, YouTube was slow",
+     "2020-01-01 retention: skipped, YouTube was slow",
+     "2020-01-01 daily_views: skipped, YouTube was slow",
+     "2020-01-01 age: skipped, YouTube was slow",
+     "2020-01-01 retention: skipped, YouTube was slow",
+     "2020-01-01 daily_views: skipped, YouTube was slow",
+     "2020-01-01 age: skipped, YouTube was slow",
+     "2020-01-01 retention: skipped, YouTube was slow",
+     "2020-01-01 daily_views: skipped, YouTube was slow",
+     "2020-01-01 age: skipped, YouTube was slow",
+     "2020-01-01 retention: skipped, YouTube was slow",
+     "2020-01-01 daily_views: skipped, YouTube was slow",
+     "2020-01-01 age: skipped, YouTube was slow",
+     "2020-01-01 retention: skipped, YouTube was slow",
+     "2020-01-01 daily_views: skipped, YouTube was slow",
+     "2020-01-01 age: skipped, YouTube was slow",
+     "2020-01-01 retention: skipped, YouTube was slow",
+     "2020-01-01 daily_views: skipped, YouTube was slow",
+     "2020-01-01 age: skipped, YouTube was slow",
+     "2020-01-01 retention: skipped, YouTube was slow",
+     "2020-01-01 daily_views: skipped, YouTube was slow",
+     "2020-01-01 age: skipped, YouTube was slow",
+     "2020-01-01 retention: skipped, YouTube was slow",
+     "2020-01-01 daily_views: skipped, YouTube was slow",
+     "2020-01-01 age: skipped, YouTube was slow",
+     "2020-01-01 retention: skipped, YouTube was slow",
+     "2020-01-01 daily_views: skipped, YouTube was slow",
+     "2020-01-01 age: skipped, YouTube was slow",
+     "2020-01-01 retention: skipped, YouTube was slow",
+     "2020-01-01 daily_views: skipped, YouTube was slow",
+     "2020-01-01 age: skipped, YouTube was slow",
+     "2020-01-01 retention: skipped, YouTube was slow",
+     "2020-01-01 daily_views: skipped, YouTube was slow"
+    ],
     "last_28d": {
      "start": "2026-11-30",
      "end": "2026-12-27",
@@ -4808,1888 +8068,19 @@
          33.1
         ]
        ]
-      },
-      "retention": {
-       "columns": [
-        "elapsedVideoTimeRatio",
-        "audienceWatchRatio",
-        "relativeRetentionPerformance"
-       ],
-       "rows": [
-        [
-         0.01,
-         1.1257,
-         0.48125
-        ],
-        [
-         0.06,
-         1.0759999999999998,
-         0.32120000000000004
-        ],
-        [
-         0.11,
-         0.9094,
-         0.2966
-        ],
-        [
-         0.16,
-         0.7368000000000001,
-         0.2881
-        ],
-        [
-         0.21,
-         0.6404000000000001,
-         0.29800000000000004
-        ],
-        [
-         0.26,
-         0.614,
-         0.32415
-        ],
-        [
-         0.31,
-         0.5906,
-         0.3507
-        ],
-        [
-         0.36,
-         0.5760000000000001,
-         0.37995
-        ],
-        [
-         0.41,
-         0.5409,
-         0.3984
-        ],
-        [
-         0.46,
-         0.5117,
-         0.40255
-        ],
-        [
-         0.51,
-         0.48829999999999996,
-         0.39255
-        ],
-        [
-         0.56,
-         0.46490000000000004,
-         0.37545
-        ],
-        [
-         0.61,
-         0.45030000000000003,
-         0.35625
-        ],
-        [
-         0.66,
-         0.4415,
-         0.3492
-        ],
-        [
-         0.71,
-         0.42979999999999996,
-         0.36445
-        ],
-        [
-         0.76,
-         0.35090000000000005,
-         0.38365
-        ],
-        [
-         0.81,
-         0.21050000000000002,
-         0.403
-        ],
-        [
-         0.86,
-         0.15789999999999998,
-         0.44715
-        ],
-        [
-         0.91,
-         0.1462,
-         0.53715
-        ],
-        [
-         0.96,
-         0.1374,
-         0.6061
-        ]
-       ]
-      },
-      "daily_views": {
-       "columns": [
-        "day",
-        "views",
-        "engagedViews"
-       ],
-       "rows": [
-        [
-         "2026-12-09",
-         560,
-         299
-        ],
-        [
-         "2026-12-10",
-         56,
-         26
-        ],
-        [
-         "2026-12-11",
-         32,
-         16
-        ],
-        [
-         "2026-12-12",
-         4,
-         0
-        ],
-        [
-         "2026-12-13",
-         2,
-         0
-        ],
-        [
-         "2026-12-19",
-         2,
-         1
-        ],
-        [
-         "2026-12-23",
-         1,
-         0
-        ]
-       ]
       }
      },
-     "X81Ozu0dAwY": {
-      "age": {
-       "columns": [
-        "ageGroup",
-        "viewerPercentage"
-       ],
-       "rows": [
-        [
-         "age18-24",
-         15.2
-        ],
-        [
-         "age25-34",
-         41.5
-        ],
-        [
-         "age35-44",
-         43.3
-        ]
-       ]
-      },
-      "retention": {
-       "columns": [
-        "elapsedVideoTimeRatio",
-        "audienceWatchRatio",
-        "relativeRetentionPerformance"
-       ],
-       "rows": [
-        [
-         0.01,
-         1.0545,
-         0.32915
-        ],
-        [
-         0.06,
-         1.0353,
-         0.18435
-        ],
-        [
-         0.11,
-         0.9647,
-         0.15665
-        ],
-        [
-         0.16,
-         0.7692,
-         0.15289999999999998
-        ],
-        [
-         0.21,
-         0.6635,
-         0.15204999999999996
-        ],
-        [
-         0.26,
-         0.6218,
-         0.15549999999999997
-        ],
-        [
-         0.31,
-         0.5417000000000001,
-         0.16505000000000003
-        ],
-        [
-         0.36,
-         0.4968,
-         0.17604999999999998
-        ],
-        [
-         0.41,
-         0.4487,
-         0.1879
-        ],
-        [
-         0.46,
-         0.4199,
-         0.20500000000000002
-        ],
-        [
-         0.51,
-         0.4103,
-         0.2284
-        ],
-        [
-         0.56,
-         0.39740000000000003,
-         0.2439
-        ],
-        [
-         0.61,
-         0.375,
-         0.24559999999999998
-        ],
-        [
-         0.66,
-         0.359,
-         0.24285
-        ],
-        [
-         0.71,
-         0.3429,
-         0.2273
-        ],
-        [
-         0.76,
-         0.3301,
-         0.21050000000000002
-        ],
-        [
-         0.81,
-         0.3237,
-         0.2056
-        ],
-        [
-         0.86,
-         0.3109,
-         0.21425
-        ],
-        [
-         0.91,
-         0.22440000000000002,
-         0.23035
-        ],
-        [
-         0.96,
-         0.11220000000000001,
-         0.25305
-        ]
-       ]
-      },
-      "daily_views": {
-       "columns": [
-        "day",
-        "views",
-        "engagedViews"
-       ],
-       "rows": [
-        [
-         "2026-11-30",
-         543,
-         273
-        ],
-        [
-         "2026-12-01",
-         53,
-         30
-        ],
-        [
-         "2026-12-02",
-         12,
-         8
-        ],
-        [
-         "2026-12-07",
-         2,
-         1
-        ],
-        [
-         "2026-12-09",
-         2,
-         0
-        ]
-       ]
-      }
-     },
-     "Q4aMQPefSvk": {
-      "age": {
-       "columns": [
-        "ageGroup",
-        "viewerPercentage"
-       ],
-       "rows": [
-        [
-         "age25-34",
-         46.1
-        ],
-        [
-         "age35-44",
-         53.9
-        ]
-       ]
-      },
-      "retention": {
-       "columns": [
-        "elapsedVideoTimeRatio",
-        "audienceWatchRatio",
-        "relativeRetentionPerformance"
-       ],
-       "rows": [
-        [
-         0.01,
-         1.1502,
-         0.5269
-        ],
-        [
-         0.06,
-         1.1201999999999999,
-         0.3713
-        ],
-        [
-         0.11,
-         0.8755,
-         0.35545
-        ],
-        [
-         0.16,
-         0.721,
-         0.37270000000000003
-        ],
-        [
-         0.21,
-         0.6437999999999999,
-         0.3941
-        ],
-        [
-         0.26,
-         0.5966,
-         0.4169
-        ],
-        [
-         0.31,
-         0.5579,
-         0.43674999999999997
-        ],
-        [
-         0.36,
-         0.5408,
-         0.4597
-        ],
-        [
-         0.41,
-         0.5107,
-         0.47745
-        ],
-        [
-         0.46,
-         0.5021,
-         0.4849
-        ],
-        [
-         0.51,
-         0.4592,
-         0.4827
-        ],
-        [
-         0.56,
-         0.4506,
-         0.4716
-        ],
-        [
-         0.61,
-         0.4378,
-         0.46055
-        ],
-        [
-         0.66,
-         0.42060000000000003,
-         0.4583
-        ],
-        [
-         0.71,
-         0.41200000000000003,
-         0.4696
-        ],
-        [
-         0.76,
-         0.382,
-         0.48275
-        ],
-        [
-         0.81,
-         0.1888,
-         0.4961
-        ],
-        [
-         0.86,
-         0.17170000000000002,
-         0.50935
-        ],
-        [
-         0.91,
-         0.1545,
-         0.57375
-        ],
-        [
-         0.96,
-         0.1545,
-         0.6271
-        ]
-       ]
-      },
-      "daily_views": {
-       "columns": [
-        "day",
-        "views",
-        "engagedViews"
-       ],
-       "rows": [
-        [
-         "2026-12-09",
-         446,
-         210
-        ],
-        [
-         "2026-12-10",
-         54,
-         19
-        ],
-        [
-         "2026-12-11",
-         7,
-         2
-        ],
-        [
-         "2026-12-12",
-         2,
-         2
-        ]
-       ]
-      }
-     },
-     "sF0LztSCHtw": {
-      "age": {
-       "columns": [
-        "ageGroup",
-        "viewerPercentage"
-       ],
-       "rows": [
-        [
-         "age35-44",
-         100
-        ]
-       ]
-      },
-      "retention": {
-       "columns": [
-        "elapsedVideoTimeRatio",
-        "audienceWatchRatio",
-        "relativeRetentionPerformance"
-       ],
-       "rows": [
-        [
-         0.01,
-         1.0837999999999999,
-         0.3765
-        ],
-        [
-         0.06,
-         1.0726,
-         0.24945
-        ],
-        [
-         0.11,
-         1.0503,
-         0.20734999999999998
-        ],
-        [
-         0.16,
-         0.7654000000000001,
-         0.19665
-        ],
-        [
-         0.21,
-         0.6648000000000001,
-         0.1985
-        ],
-        [
-         0.26,
-         0.6145,
-         0.20850000000000002
-        ],
-        [
-         0.31,
-         0.5587,
-         0.2234
-        ],
-        [
-         0.36,
-         0.5251,
-         0.24085
-        ],
-        [
-         0.41,
-         0.486,
-         0.2597
-        ],
-        [
-         0.46,
-         0.486,
-         0.27645
-        ],
-        [
-         0.51,
-         0.4693,
-         0.28815
-        ],
-        [
-         0.56,
-         0.43579999999999997,
-         0.30055
-        ],
-        [
-         0.61,
-         0.4302,
-         0.31995
-        ],
-        [
-         0.66,
-         0.4302,
-         0.3416
-        ],
-        [
-         0.71,
-         0.41340000000000005,
-         0.3578
-        ],
-        [
-         0.76,
-         0.39659999999999995,
-         0.37175
-        ],
-        [
-         0.81,
-         0.3575,
-         0.39395
-        ],
-        [
-         0.86,
-         0.2961,
-         0.42769999999999997
-        ],
-        [
-         0.91,
-         0.21789999999999998,
-         0.4724
-        ],
-        [
-         0.96,
-         0.1229,
-         0.52725
-        ]
-       ]
-      },
-      "daily_views": {
-       "columns": [
-        "day",
-        "views",
-        "engagedViews"
-       ],
-       "rows": [
-        [
-         "2026-12-15",
-         378,
-         151
-        ],
-        [
-         "2026-12-16",
-         53,
-         24
-        ],
-        [
-         "2026-12-17",
-         7,
-         2
-        ],
-        [
-         "2026-12-18",
-         5,
-         2
-        ]
-       ]
-      }
-     },
-     "bAzv_b8kko4": {
-      "age": {
-       "columns": [
-        "ageGroup",
-        "viewerPercentage"
-       ],
-       "rows": [
-        [
-         "age25-34",
-         45.9
-        ],
-        [
-         "age35-44",
-         54.1
-        ]
-       ]
-      },
-      "retention": {
-       "columns": [
-        "elapsedVideoTimeRatio",
-        "audienceWatchRatio",
-        "relativeRetentionPerformance"
-       ],
-       "rows": [
-        [
-         0.01,
-         1.0390000000000001,
-         0.29610000000000003
-        ],
-        [
-         0.06,
-         0.9740000000000001,
-         0.13789999999999997
-        ],
-        [
-         0.11,
-         0.7792,
-         0.13055
-        ],
-        [
-         0.16,
-         0.5779,
-         0.13774999999999998
-        ],
-        [
-         0.21,
-         0.40259999999999996,
-         0.14529999999999998
-        ],
-        [
-         0.26,
-         0.33770000000000006,
-         0.15354999999999996
-        ],
-        [
-         0.31,
-         0.31170000000000003,
-         0.1638
-        ],
-        [
-         0.36,
-         0.2857,
-         0.17595
-        ],
-        [
-         0.41,
-         0.2727,
-         0.19635000000000002
-        ],
-        [
-         0.46,
-         0.2597,
-         0.23204999999999998
-        ],
-        [
-         0.51,
-         0.2468,
-         0.2913
-        ],
-        [
-         0.56,
-         0.23379999999999998,
-         0.37595
-        ],
-        [
-         0.61,
-         0.23379999999999998,
-         0.4566
-        ],
-        [
-         0.66,
-         0.23379999999999998,
-         0.507
-        ],
-        [
-         0.71,
-         0.2273,
-         0.525
-        ],
-        [
-         0.76,
-         0.2143,
-         0.5226
-        ],
-        [
-         0.81,
-         0.2143,
-         0.51605
-        ],
-        [
-         0.86,
-         0.20129999999999998,
-         0.5065500000000001
-        ],
-        [
-         0.91,
-         0.16879999999999998,
-         0.49945
-        ],
-        [
-         0.96,
-         0.1364,
-         0.49595
-        ]
-       ]
-      },
-      "daily_views": {
-       "columns": [
-        "day",
-        "views",
-        "engagedViews"
-       ],
-       "rows": [
-        [
-         "2026-12-06",
-         316,
-         145
-        ],
-        [
-         "2026-12-07",
-         10,
-         3
-        ],
-        [
-         "2026-12-08",
-         7,
-         3
-        ],
-        [
-         "2026-12-09",
-         4,
-         0
-        ],
-        [
-         "2026-12-10",
-         2,
-         1
-        ],
-        [
-         "2026-12-11",
-         2,
-         0
-        ],
-        [
-         "2026-12-12",
-         3,
-         0
-        ],
-        [
-         "2026-12-13",
-         2,
-         1
-        ],
-        [
-         "2026-12-15",
-         1,
-         1
-        ],
-        [
-         "2026-12-25",
-         1,
-         0
-        ]
-       ]
-      }
-     },
-     "xWCit29kzQs": {
-      "age": {
-       "columns": [
-        "ageGroup",
-        "viewerPercentage"
-       ],
-       "rows": [
-        [
-         "age35-44",
-         100
-        ]
-       ]
-      },
-      "retention": {
-       "columns": [
-        "elapsedVideoTimeRatio",
-        "audienceWatchRatio",
-        "relativeRetentionPerformance"
-       ],
-       "rows": [
-        [
-         0.01,
-         1.0986,
-         0.39065
-        ],
-        [
-         0.06,
-         1.0634000000000001,
-         0.23405000000000004
-        ],
-        [
-         0.11,
-         0.9014,
-         0.19225000000000003
-        ],
-        [
-         0.16,
-         0.7535,
-         0.18969999999999998
-        ],
-        [
-         0.21,
-         0.6408,
-         0.19835000000000003
-        ],
-        [
-         0.26,
-         0.5986,
-         0.2098
-        ],
-        [
-         0.31,
-         0.5563,
-         0.22245000000000004
-        ],
-        [
-         0.36,
-         0.5563,
-         0.24035
-        ],
-        [
-         0.41,
-         0.5282,
-         0.2681
-        ],
-        [
-         0.46,
-         0.5282,
-         0.2987
-        ],
-        [
-         0.51,
-         0.5211,
-         0.31565
-        ],
-        [
-         0.56,
-         0.5211,
-         0.31055
-        ],
-        [
-         0.61,
-         0.5141,
-         0.28969999999999996
-        ],
-        [
-         0.66,
-         0.5,
-         0.26180000000000003
-        ],
-        [
-         0.71,
-         0.4789,
-         0.23935
-        ],
-        [
-         0.76,
-         0.45770000000000005,
-         0.23275
-        ],
-        [
-         0.81,
-         0.4155,
-         0.24245
-        ],
-        [
-         0.86,
-         0.33799999999999997,
-         0.2683
-        ],
-        [
-         0.91,
-         0.2606,
-         0.29295000000000004
-        ],
-        [
-         0.96,
-         0.1408,
-         0.3208
-        ]
-       ]
-      },
-      "daily_views": {
-       "columns": [
-        "day",
-        "views",
-        "engagedViews"
-       ],
-       "rows": [
-        [
-         "2026-12-17",
-         24,
-         12
-        ],
-        [
-         "2026-12-18",
-         238,
-         103
-        ],
-        [
-         "2026-12-19",
-         51,
-         25
-        ],
-        [
-         "2026-12-21",
-         2,
-         2
-        ]
-       ]
-      }
-     },
-     "1jTTCT9L62U": {
-      "age": {
-       "columns": [
-        "ageGroup",
-        "viewerPercentage"
-       ],
-       "rows": [
-        [
-         "age25-34",
-         66
-        ],
-        [
-         "age35-44",
-         34
-        ]
-       ]
-      },
-      "retention": {
-       "columns": [
-        "elapsedVideoTimeRatio",
-        "audienceWatchRatio",
-        "relativeRetentionPerformance"
-       ],
-       "rows": [
-        [
-         0.01,
-         1.4591,
-         0.7044
-        ],
-        [
-         0.06,
-         1.3459,
-         0.6454
-        ],
-        [
-         0.11,
-         1.1320999999999999,
-         0.63215
-        ],
-        [
-         0.16,
-         1.0566,
-         0.6408
-        ],
-        [
-         0.21,
-         1.0252,
-         0.67325
-        ],
-        [
-         0.26,
-         0.9937,
-         0.7223999999999999
-        ],
-        [
-         0.31,
-         0.9623,
-         0.7945
-        ],
-        [
-         0.36,
-         0.9497,
-         0.86345
-        ],
-        [
-         0.41,
-         0.9370999999999999,
-         0.90505
-        ],
-        [
-         0.46,
-         0.9308,
-         0.925
-        ],
-        [
-         0.51,
-         0.9308,
-         0.9226
-        ],
-        [
-         0.56,
-         0.9245,
-         0.9043
-        ],
-        [
-         0.61,
-         0.9245,
-         0.8873
-        ],
-        [
-         0.66,
-         0.9245,
-         0.8647
-        ],
-        [
-         0.71,
-         0.9057,
-         0.8167
-        ],
-        [
-         0.76,
-         0.8994,
-         0.71065
-        ],
-        [
-         0.81,
-         0.8679000000000001,
-         0.5697
-        ],
-        [
-         0.86,
-         0.8176000000000001,
-         0.50665
-        ],
-        [
-         0.91,
-         0.7106999999999999,
-         0.49925
-        ],
-        [
-         0.96,
-         0.5912,
-         0.4983
-        ]
-       ]
-      },
-      "daily_views": {
-       "columns": [
-        "day",
-        "views",
-        "engagedViews"
-       ],
-       "rows": [
-        [
-         "2026-12-25",
-         225,
-         159
-        ]
-       ]
-      }
-     },
-     "4Q35vnRJHmg": {
-      "age": {
-       "columns": [
-        "ageGroup",
-        "viewerPercentage"
-       ],
-       "rows": [
-        [
-         "age25-34",
-         54.4
-        ],
-        [
-         "age35-44",
-         45.6
-        ]
-       ]
-      },
-      "retention": {
-       "columns": [
-        "elapsedVideoTimeRatio",
-        "audienceWatchRatio",
-        "relativeRetentionPerformance"
-       ],
-       "rows": [
-        [
-         0.01,
-         1.0825,
-         0.46205
-        ],
-        [
-         0.06,
-         1.0412000000000001,
-         0.28815
-        ],
-        [
-         0.11,
-         0.8865999999999999,
-         0.24059999999999998
-        ],
-        [
-         0.16,
-         0.7216,
-         0.23854999999999998
-        ],
-        [
-         0.21,
-         0.6392,
-         0.25755
-        ],
-        [
-         0.26,
-         0.5670000000000001,
-         0.25215
-        ],
-        [
-         0.31,
-         0.4536,
-         0.2127
-        ],
-        [
-         0.36,
-         0.433,
-         0.20655
-        ],
-        [
-         0.41,
-         0.4021,
-         0.23795
-        ],
-        [
-         0.46,
-         0.3814,
-         0.2931
-        ],
-        [
-         0.51,
-         0.3814,
-         0.38075
-        ],
-        [
-         0.56,
-         0.3711,
-         0.4963
-        ],
-        [
-         0.61,
-         0.3814,
-         0.59935
-        ],
-        [
-         0.66,
-         0.3814,
-         0.63115
-        ],
-        [
-         0.71,
-         0.3814,
-         0.6166
-        ],
-        [
-         0.76,
-         0.3608,
-         0.5831500000000001
-        ],
-        [
-         0.81,
-         0.34020000000000006,
-         0.538
-        ],
-        [
-         0.86,
-         0.3196,
-         0.4872
-        ],
-        [
-         0.91,
-         0.2784,
-         0.45635
-        ],
-        [
-         0.96,
-         0.2165,
-         0.43765
-        ]
-       ]
-      },
-      "daily_views": {
-       "columns": [
-        "day",
-        "views",
-        "engagedViews"
-       ],
-       "rows": [
-        [
-         "2026-12-04",
-         186,
-         93
-        ],
-        [
-         "2026-12-05",
-         5,
-         1
-        ],
-        [
-         "2026-12-06",
-         1,
-         0
-        ],
-        [
-         "2026-12-08",
-         3,
-         2
-        ],
-        [
-         "2026-12-10",
-         1,
-         1
-        ],
-        [
-         "2026-12-14",
-         1,
-         0
-        ]
-       ]
-      }
-     },
-     "UgcrGmPDTUY": {
-      "age": {
-       "columns": [
-        "ageGroup",
-        "viewerPercentage"
-       ],
-       "rows": []
-      },
-      "retention": {
-       "columns": [
-        "elapsedVideoTimeRatio",
-        "audienceWatchRatio",
-        "relativeRetentionPerformance"
-       ],
-       "rows": [
-        [
-         0.01,
-         1.3063,
-         0.6778500000000001
-        ],
-        [
-         0.06,
-         1.0720999999999998,
-         0.61505
-        ],
-        [
-         0.11,
-         0.9279000000000001,
-         0.6288
-        ],
-        [
-         0.16,
-         0.8378,
-         0.6409
-        ],
-        [
-         0.21,
-         0.7748,
-         0.679
-        ],
-        [
-         0.26,
-         0.7117,
-         0.74655
-        ],
-        [
-         0.31,
-         0.7027,
-         0.8129
-        ],
-        [
-         0.36,
-         0.6937000000000001,
-         0.8501
-        ],
-        [
-         0.41,
-         0.6577,
-         0.8664000000000001
-        ],
-        [
-         0.46,
-         0.6667000000000001,
-         0.8791
-        ],
-        [
-         0.51,
-         0.6486,
-         0.8657999999999999
-        ],
-        [
-         0.56,
-         0.6396000000000001,
-         0.82715
-        ],
-        [
-         0.61,
-         0.6126,
-         0.7939499999999999
-        ],
-        [
-         0.66,
-         0.6036,
-         0.77755
-        ],
-        [
-         0.71,
-         0.5946,
-         0.7671
-        ],
-        [
-         0.76,
-         0.5766,
-         0.767
-        ],
-        [
-         0.81,
-         0.5495,
-         0.7774
-        ],
-        [
-         0.86,
-         0.5405,
-         0.7414499999999999
-        ],
-        [
-         0.91,
-         0.5586,
-         0.66065
-        ],
-        [
-         0.96,
-         0.45049999999999996,
-         0.60445
-        ]
-       ]
-      },
-      "daily_views": {
-       "columns": [
-        "day",
-        "views",
-        "engagedViews"
-       ],
-       "rows": [
-        [
-         "2026-12-20",
-         157,
-         97
-        ],
-        [
-         "2026-12-21",
-         16,
-         11
-        ],
-        [
-         "2026-12-22",
-         4,
-         3
-        ]
-       ]
-      }
-     },
-     "g_kOUdgxi70": {
-      "age": {
-       "columns": [
-        "ageGroup",
-        "viewerPercentage"
-       ],
-       "rows": []
-      },
-      "retention": {
-       "columns": [
-        "elapsedVideoTimeRatio",
-        "audienceWatchRatio",
-        "relativeRetentionPerformance"
-       ],
-       "rows": [
-        [
-         0.01,
-         1.1068,
-         0.47415
-        ],
-        [
-         0.06,
-         0.9709,
-         0.28690000000000004
-        ],
-        [
-         0.11,
-         0.6408,
-         0.29545
-        ],
-        [
-         0.16,
-         0.5728,
-         0.2761
-        ],
-        [
-         0.21,
-         0.5437,
-         0.33995
-        ],
-        [
-         0.26,
-         0.534,
-         0.42605
-        ],
-        [
-         0.31,
-         0.4951,
-         0.51515
-        ],
-        [
-         0.36,
-         0.4854,
-         0.6448
-        ],
-        [
-         0.41,
-         0.4951,
-         0.7774
-        ],
-        [
-         0.46,
-         0.5049,
-         0.79695
-        ],
-        [
-         0.51,
-         0.4951,
-         0.78305
-        ],
-        [
-         0.56,
-         0.5146000000000001,
-         0.82195
-        ],
-        [
-         0.61,
-         0.4854,
-         0.7377
-        ],
-        [
-         0.66,
-         0.466,
-         0.6464
-        ],
-        [
-         0.71,
-         0.466,
-         0.6068
-        ],
-        [
-         0.76,
-         0.466,
-         0.5209
-        ],
-        [
-         0.81,
-         0.44659999999999994,
-         0.34845000000000004
-        ],
-        [
-         0.86,
-         0.4175,
-         0.18569999999999998
-        ],
-        [
-         0.91,
-         0.3301,
-         0.12674999999999997
-        ],
-        [
-         0.96,
-         0.1845,
-         0.10944999999999999
-        ]
-       ]
-      },
-      "daily_views": {
-       "columns": [
-        "day",
-        "views",
-        "engagedViews"
-       ],
-       "rows": [
-        [
-         "2026-12-24",
-         155,
-         97
-        ],
-        [
-         "2026-12-25",
-         9,
-         6
-        ]
-       ]
-      }
-     },
-     "HNqozZM-tck": {
-      "age": {
-       "columns": [
-        "ageGroup",
-        "viewerPercentage"
-       ],
-       "rows": [
-        [
-         "age13-17",
-         3.7
-        ],
-        [
-         "age18-24",
-         14.9
-        ],
-        [
-         "age25-34",
-         35.4
-        ],
-        [
-         "age35-44",
-         36.4
-        ],
-        [
-         "age45-54",
-         9.6
-        ]
-       ]
-      },
-      "retention": {
-       "columns": [
-        "elapsedVideoTimeRatio",
-        "audienceWatchRatio",
-        "relativeRetentionPerformance"
-       ],
-       "rows": [
-        [
-         0.01,
-         1.0688,
-         0.33475
-        ],
-        [
-         0.06,
-         1.0338,
-         0.17745
-        ],
-        [
-         0.11,
-         0.9795,
-         0.14704999999999996
-        ],
-        [
-         0.16,
-         0.772,
-         0.14270000000000005
-        ],
-        [
-         0.21,
-         0.5573,
-         0.14284999999999998
-        ],
-        [
-         0.26,
-         0.4885,
-         0.14539999999999997
-        ],
-        [
-         0.31,
-         0.456,
-         0.15270000000000006
-        ],
-        [
-         0.36,
-         0.44270000000000004,
-         0.16505000000000003
-        ],
-        [
-         0.41,
-         0.43670000000000003,
-         0.1834
-        ],
-        [
-         0.46,
-         0.41859999999999997,
-         0.21184999999999998
-        ],
-        [
-         0.51,
-         0.4017,
-         0.25095
-        ],
-        [
-         0.56,
-         0.3945,
-         0.2924
-        ],
-        [
-         0.61,
-         0.3848,
-         0.32115
-        ],
-        [
-         0.66,
-         0.38,
-         0.3301
-        ],
-        [
-         0.71,
-         0.3667,
-         0.3177
-        ],
-        [
-         0.76,
-         0.3583,
-         0.29874999999999996
-        ],
-        [
-         0.81,
-         0.35100000000000003,
-         0.28695000000000004
-        ],
-        [
-         0.86,
-         0.3281,
-         0.28625
-        ],
-        [
-         0.91,
-         0.2859,
-         0.2879
-        ],
-        [
-         0.96,
-         0.1725,
-         0.2923
-        ]
-       ]
-      },
-      "daily_views": {
-       "columns": [
-        "day",
-        "views",
-        "engagedViews"
-       ],
-       "rows": [
-        [
-         "2026-11-28",
-         1291,
-         732
-        ],
-        [
-         "2026-11-29",
-         58,
-         34
-        ],
-        [
-         "2026-11-30",
-         71,
-         39
-        ],
-        [
-         "2026-12-01",
-         55,
-         21
-        ],
-        [
-         "2026-12-02",
-         8,
-         1
-        ],
-        [
-         "2026-12-06",
-         1,
-         1
-        ],
-        [
-         "2026-12-07",
-         2,
-         1
-        ],
-        [
-         "2026-12-13",
-         1,
-         0
-        ]
-       ]
-      }
-     },
-     "DSMByt9GUVk": {
-      "age": {
-       "columns": [
-        "ageGroup",
-        "viewerPercentage"
-       ],
-       "rows": []
-      },
-      "retention": {
-       "columns": [
-        "elapsedVideoTimeRatio",
-        "audienceWatchRatio",
-        "relativeRetentionPerformance"
-       ],
-       "rows": [
-        [
-         0.01,
-         1.0563,
-         0.33375
-        ],
-        [
-         0.06,
-         1.0141,
-         0.15659999999999996
-        ],
-        [
-         0.11,
-         0.7465,
-         0.16155000000000003
-        ],
-        [
-         0.16,
-         0.5634,
-         0.15885
-        ],
-        [
-         0.21,
-         0.493,
-         0.16064999999999996
-        ],
-        [
-         0.26,
-         0.4366,
-         0.19019999999999998
-        ],
-        [
-         0.31,
-         0.4225,
-         0.24870000000000003
-        ],
-        [
-         0.36,
-         0.40850000000000003,
-         0.31515000000000004
-        ],
-        [
-         0.41,
-         0.3944,
-         0.3641
-        ],
-        [
-         0.46,
-         0.40850000000000003,
-         0.38345
-        ],
-        [
-         0.51,
-         0.3803,
-         0.41015
-        ],
-        [
-         0.56,
-         0.3521,
-         0.4803
-        ],
-        [
-         0.61,
-         0.33799999999999997,
-         0.55745
-        ],
-        [
-         0.66,
-         0.33799999999999997,
-         0.5945
-        ],
-        [
-         0.71,
-         0.33799999999999997,
-         0.5670999999999999
-        ],
-        [
-         0.76,
-         0.33799999999999997,
-         0.46515
-        ],
-        [
-         0.81,
-         0.3239,
-         0.34535
-        ],
-        [
-         0.86,
-         0.3099,
-         0.30345
-        ],
-        [
-         0.91,
-         0.2535,
-         0.34485
-        ],
-        [
-         0.96,
-         0.1972,
-         0.4268
-        ]
-       ]
-      },
-      "daily_views": {
-       "columns": [
-        "day",
-        "views",
-        "engagedViews"
-       ],
-       "rows": [
-        [
-         "2026-12-16",
-         48,
-         24
-        ],
-        [
-         "2026-12-17",
-         71,
-         37
-        ],
-        [
-         "2026-12-18",
-         17,
-         10
-        ]
-       ]
-      }
-     }
+     "X81Ozu0dAwY": {},
+     "Q4aMQPefSvk": {},
+     "sF0LztSCHtw": {},
+     "bAzv_b8kko4": {},
+     "xWCit29kzQs": {},
+     "1jTTCT9L62U": {},
+     "4Q35vnRJHmg": {},
+     "UgcrGmPDTUY": {},
+     "g_kOUdgxi70": {},
+     "HNqozZM-tck": {},
+     "DSMByt9GUVk": {}
     }
    },
    "settings": {
@@ -6709,7 +8100,7 @@
       "made_for_kids": false,
       "ai_label": null,
       "stats": {
-       "viewCount": "10",
+       "viewCount": "12",
        "likeCount": "1",
        "dislikeCount": "0",
        "favoriteCount": "0",
@@ -6731,8 +8122,8 @@
       "made_for_kids": false,
       "ai_label": null,
       "stats": {
-       "viewCount": "1107",
-       "likeCount": "38",
+       "viewCount": "1112",
+       "likeCount": "39",
        "dislikeCount": "0",
        "favoriteCount": "0",
        "commentCount": "1"
@@ -6753,7 +8144,7 @@
       "made_for_kids": false,
       "ai_label": null,
       "stats": {
-       "viewCount": "63",
+       "viewCount": "65",
        "likeCount": "3",
        "dislikeCount": "0",
        "favoriteCount": "0",
@@ -6775,7 +8166,7 @@
       "made_for_kids": false,
       "ai_label": null,
       "stats": {
-       "viewCount": "266",
+       "viewCount": "267",
        "likeCount": "9",
        "dislikeCount": "0",
        "favoriteCount": "0",
@@ -6885,7 +8276,7 @@
       "made_for_kids": false,
       "ai_label": null,
       "stats": {
-       "viewCount": "105",
+       "viewCount": "107",
        "likeCount": "2",
        "dislikeCount": "0",
        "favoriteCount": "0",
