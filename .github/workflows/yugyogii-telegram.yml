@@ -1,0 +1,40 @@
+name: YugYogii daily Telegram table
+
+# Sid, 28 Dec 2026: "separate analysis update for yugyogii as well in a tabular format". Goes out once a day, when both daily pulls
+# have saved (about 2:15 to 3:20 PM IST). 5:47 PM IST is the fallback: it goes then with the missing platform named.
+# Reads this repo's own files and writes data/analytics/yugyogii-telegram.json. Posts to no channel.
+on:
+  workflow_run:
+    workflows: ["Daily analytics (free, official APIs)", "YugYogii Instagram + Facebook insights (daily, read-only)"]
+    types: [completed]
+    branches: [main]
+  schedule:
+    - cron: "17 12 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency: {group: yugyogii-telegram, cancel-in-progress: false}
+
+jobs:
+  report:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.event == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - run: python tools/yugyogii/test_telegram_report.py
+      - name: Build and send
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -u tools/yugyogii/telegram_report.py ${{ github.event_name != 'workflow_run' && '--force' || '' }}
+      - name: Save
+        run: |
+          git add data/analytics/yugyogii-telegram.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git config user.name hanuman && git config user.email hanuman@users.noreply.github.com
+          git commit -qm "yugyogii: telegram table"
+          for i in 1 2 3 4 5 6; do git fetch -q --depth=1 origin main && git rebase -q --onto FETCH_HEAD HEAD~1 && git push -q origin HEAD:main && exit 0; sleep $((i * 4)); done; exit 1

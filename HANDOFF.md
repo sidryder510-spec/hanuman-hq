@@ -78,6 +78,9 @@ Details in `STATE.md` and the team files.
 **Mira Noir (Vishnu)** — stopped on 26 Dec. Pages stay up, nothing new is made, Kaggle and LivePortrait tests dropped.
 
 ## Last sessions
+- **28 Dec ~18:00 IST (Claude Duet thread, Telegram table):** Sid asked for a separate YugYogii table on his Telegram. `tools/yugyogii/telegram_report.py` + `yugyogii-telegram.yml` build it once a day after both
+  daily pulls save (about 2:15 to 3:20 PM IST; 5:47 PM fallback names a missing platform) into `data/analytics/yugyogii-telegram.json`, and send it when this repo has the Telegram keys. **Reading note:** `last_7d` in
+  `data/analytics/<date>.json` undercounts YouTube, because Analytics runs 1-3 days late (28 Dec: 603 there, 2,108 on the live counter). The table compares live counters 7 days apart. No posting or queue changed.
 - **28 Dec ~11:40 IST (Claude Duet thread, audience over 50):** Sid asked who watches by age and what holds back growth on all three platforms. **The daily pulls now record the audience**: YouTube age, gender,
   place, device, search terms, shares, retention and packaging (`youtube.yugyogii.audience` / `.settings` / `.reach` in `data/analytics/<date>.json`), Instagram and Facebook what Meta still gives. Baseline, full checklist and
   field guide for the **2 Jan review**: `teams/yugyogii/reviews/2026-12-28-audience-baseline.md`. Today: 25-44 are 77%, 45+ 8.7%, 55+ 2.4% (YouTube has no 50+ group). IG and FB give no ages; nothing to add there.
