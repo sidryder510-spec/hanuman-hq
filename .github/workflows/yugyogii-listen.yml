@@ -5,7 +5,7 @@ name: YugYogii AI listen of a full soundtrack (Gemini free key, reads only)
 on:
   push:
     branches: ["listen/**"]
-    paths: ["listen/**.m4a"]
+    paths: ["listen/**.m4a", "listen/**/again.txt"]
 
 permissions:
   contents: write

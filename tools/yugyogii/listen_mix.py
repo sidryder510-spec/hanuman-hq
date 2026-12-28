@@ -16,13 +16,16 @@ import pathlib
 import subprocess
 import sys
 import tempfile
+import threading
 import time
+from concurrent.futures import ThreadPoolExecutor
 
 import requests
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import asr_check  # noqa: E402
 
+LOCK = threading.Lock()
 PROMPT = """You are a strict sound engineer and a native Hindi speaker. Listen to this whole soundtrack of a short
 Hindi story video: a narrator, music and sound effects. Report only what you really hear. If you are not sure, say so.
 If something is fine, say it is fine; do not invent faults. Give times as seconds from the start (for example 63.5).
@@ -41,23 +44,25 @@ If something is fine, say it is fine; do not invent faults. Give times as second
 
 def ask(key, models, parts):
     err = ""
-    for model in models:  # a busy model answers "high demand": try the next one
-        for _ in range(2):
+    for _ in range(3):  # a busy model answers "high demand" or hangs: go round the list
+        for model in models:
             try:
                 r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                                  headers={"x-goog-api-key": key}, timeout=300,
+                                  headers={"x-goog-api-key": key}, timeout=150,
                                   json={"contents": [{"parts": parts}], "generationConfig": {"temperature": 0.1}}).json()
+                if "error" in r:
+                    raise RuntimeError(r["error"].get("message", "")[:160])
                 return model, "\n".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"]).strip()
             except Exception as e:  # noqa: BLE001
-                err = f"{model}: {type(e).__name__}"
-                print(err)
-                time.sleep(15)
+                err = f"{model}: {type(e).__name__} {e}"[:220]
+                print(err, flush=True)
+        time.sleep(20)
     raise SystemExit(f"no model answered ({err})")
 
 
 def words(audio, timing, key, models):
     """Blind per-line transcript of the mix; borrows asr_check by giving it a throwaway episode folder."""
-    with tempfile.TemporaryDirectory() as tmp:
+    with LOCK, tempfile.TemporaryDirectory() as tmp:  # asr_check.ROOT is shared, so one file at a time
         d = pathlib.Path(tmp) / "teams/yugyogii/episodes/mix/audio"
         d.mkdir(parents=True)
         (d / "timing.json").write_text(timing.read_text())
@@ -74,14 +79,18 @@ def main(folder):
     key = os.environ["GEMINI_API_KEY"].strip()
     folder, models = pathlib.Path(folder), asr_check.models(key)
     timing = folder / "timing.json"
-    for f in sorted(folder.glob("*.m4a")):
+
+    def one(f):
         model, text = ask(key, models, [{"inline_data": {"mime_type": "audio/mp4", "data": base64.b64encode(f.read_bytes()).decode()}},
                                         {"text": PROMPT}])
         rep = f"# AI listen: {f.stem} ({model})\n\n{text}\n"
         if timing.exists():
             rep += f"\n## Words heard through the music, line by line {words(f, timing, key, models)}\n"
         (folder / f"{f.stem}.report.md").write_text(rep)
-        print(rep)
+        print(rep, flush=True)
+
+    with ThreadPoolExecutor(4) as pool:
+        list(pool.map(one, sorted(folder.glob("*.m4a"))))
 
 
 if __name__ == "__main__":
