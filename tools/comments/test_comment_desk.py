@@ -11,6 +11,8 @@ CASES = {  # comment -> (pile, reply set or None = any)
     "बहुत सुंदर कथा 🙏": ("everyday", "praise"), "बढ़िया जानकारी": ("everyday", "praise"), "Niceee video": ("everyday", "praise"),
     "धन्यवाद जी": ("everyday", "thanks"), "1": ("everyday", "answer"), "हाँ": ("everyday", "answer"), "नहीं जी": ("everyday", "answer"),
     "🙏❤️🚩": ("everyday", "emoji"), "जय हो": ("everyday", "hello"),
+    "Jay shanidev": ("everyday", "shani"), "Om shani dev 🙏🙏": ("everyday", "shani"), "Jai parshuram🙏🏻": ("everyday", "parshuram"),
+    "#Jaihanuman #jai Shree Ram 🚩": ("everyday", "hanuman"), "JaiShreeKrishna": ("everyday", "krishna"), "Billi": ("other", None), "#follow4follow": ("other", None),
     # one unknown word, a doubt or a complaint is Sid's
     "ಸ್ವಾಮಿಯೇ ಶರಣಂ ಅಯ್ಯಪ್ಪ": ("other", None), "जानकारी नहीं है": ("other", None), "गलत जानकारी": ("other", None), "बहुत अच्छा नहीं": ("other", None),
     "जय भीम": ("other", None), "जय स्वामीनारायण": ("other", None), "राम नाम सत्य है": ("other", None), "हा हा हा": ("other", None),
@@ -50,6 +52,8 @@ def run(*threads, approved=()):
 p, w, n = run(th(m("जय श्री राम", 1)))
 assert len(p) == 1 and p[0]["reply"] in D["replies"]["ram"] and not w
 assert run(th(m("जय श्री राम", 5), m("राम राम जी 🙏", 4, True)))[0] == []  # answered: never twice
+late = m("जय श्री राम", 1)
+assert c.plan([th(late)], D, [], NOW, [late["id"]])[0] == []  # just answered, the platform doesn't show it yet
 assert run(th(m("आपका जवाब?", 5, True)))[0] == []  # our own comment
 p, w, n = run(th(m("आपका जवाब? 1 या 2", 9, True), m("1", 5), m("2", 4)))  # viewers under our first comment: one reply, not one each
 assert len(p) == 1 and p[0]["reply"] in D["replies"]["answer"]

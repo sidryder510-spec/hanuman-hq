@@ -5,7 +5,7 @@ name: YugYogii comment desk (YouTube, Instagram, Facebook)
 on:
   workflow_dispatch:
   schedule:
-    - cron: "23 1,5,9,12 * * *"  # 06:53, 10:53, 14:53, 17:53 IST; GitHub often starts these hours late
+    - cron: "23 5,11 * * *"  # backstop only (GitHub runs these hours late): the slot keeper starts it 12 and 40 min after each slot
 
 permissions:
   contents: write

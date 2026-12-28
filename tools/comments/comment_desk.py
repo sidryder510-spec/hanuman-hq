@@ -68,7 +68,7 @@ def sort(text, desk):
 def everyday(t, desk):
     """The reply set for a comment made only of listed words and friendly emoji, else None (= goes to Sid)."""
     words = re.findall(r"[\w\u0900-\u097f']+", t)
-    rest = re.sub(r"[\w\u0900-\u097f'\s.,!…~*\-–—\"“”:;()&]+", "", t)
+    rest = re.sub(r"[\w\u0900-\u097f'\s.,!…~*#\-–—\"“”:;()&]+", "", t)
     if any(c not in GOOD_EMOJI for c in rest) or len(words) > 12:
         return None
     if not words:
@@ -177,7 +177,7 @@ def sha(replies):
     return hashlib.sha256(json.dumps(replies, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:16]
 
 
-def plan(threads, desk, approved, now):
+def plan(threads, desk, approved, now, replied=()):
     """Decides for every unanswered viewer message. Returns (to_post, waiting, counts). Posts nothing."""
     ok = {a["comment_id"]: a for a in approved}
     used, today = {}, 0
@@ -192,7 +192,7 @@ def plan(threads, desk, approved, now):
         for n, m in enumerate(t["msgs"]):
             if m["ours"] or now - m["at"] > dt.timedelta(days=LIST_DAYS):
                 continue
-            answered = any(x["ours"] and x["at"] >= m["at"] for x in t["msgs"][n + 1:])
+            answered = m["id"] in replied or any(x["ours"] and x["at"] >= m["at"] for x in t["msgs"][n + 1:])
             pile, kind = sort(m["text"], desk)
             a = ok.get(m["id"])
             row = {"platform": t["platform"], "pile": pile, "kind": kind, "post": t["post"], "comment": redact(m["text"]),
@@ -253,11 +253,14 @@ def main(argv):
             for m in t["msgs"]:
                 if not m["ours"]:
                     print(m["at"].date(), t["platform"], sort(m["text"], desk), "|", redact(m["text"]), "|", t["post"][:40])
-    to_post, waiting, counts = plan(threads, desk, approved, now)
+    # ids we just answered, in case a platform shows our own reply late and two runs come close together
+    replied = json.loads(out.read_text(encoding="utf-8")).get("replied", []) if out and out.exists() else []
+    to_post, waiting, counts = plan(threads, desk, approved, now, replied)
     for r in to_post:
         if live:
             try:
                 print("posted", r["platform"], post_reply(r["platform"], r["top"], r["reply"], toks), "|", r["comment"], "->", r["reply"], flush=True)
+                replied.append(r["comment_id"])
             except RuntimeError as e:
                 problems.append(f"reply not posted on {r['platform']}: {e}")
         else:
@@ -266,7 +269,7 @@ def main(argv):
     print(*(f"PROBLEM: {p}" for p in problems), sep="\n")
     if out:
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(json.dumps({"checked_at": now.isoformat(timespec="minutes"), "posting": live, "problems": problems, "counts": counts,
+        out.write_text(json.dumps({"checked_at": now.isoformat(timespec="minutes"), "posting": live, "problems": problems, "counts": counts, "replied": replied[-100:],
                                    "business": [w for w in waiting if w["pile"] == "business"],
                                    "waiting": [w for w in waiting if w["pile"] != "business"]}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return 1 if problems else 0
