@@ -1,0 +1,24 @@
+name: Comment desk read test (branch only, posts nothing)
+on:
+  push:
+    branches: ["claude/project-thread-7327hy"]
+    paths: ["tools/comments/**", "teams/yugyogii/comments/**"]
+permissions: {contents: read}
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/comments/test_comment_desk.py
+      - run: python -u tools/comments/comment_desk.py teams/yugyogii/comments/desk.json --all-past --out /tmp/w.json && cat /tmp/w.json
+        env:
+          META_TOKEN: ${{ secrets.META_PUBLISH_TOKEN_YUGYOGI }}
+          YT_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          YT_TOKEN: ${{ secrets.YT_WRITE_TOKEN_YUGYOGII }}
+      - if: always()
+        run: python -u tools/comments/amm_probe.py
+        env:
+          META_TOKEN: ${{ secrets.META_PUBLISH_TOKEN_YUGYOGI }}
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
