@@ -1150,7 +1150,7 @@
    "channel": {
     "id": "UCrCXXY4hrZnEMtEknk4fMYQ",
     "title": "YugYogii",
-    "viewCount": 17716,
+    "viewCount": 18904,
     "subscriberCount": 52,
     "videoCount": 53
    },
@@ -2378,7 +2378,9 @@
     ]
    },
    "audience": {
-    "errors": [],
+    "errors": [
+     "reach: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Reporting API has not been used in project 101123365238 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubereporting.googleapis.com/overview?project=101123365238 then retry. If you e"
+    ],
     "last_28d": {
      "start": "2026-11-30",
      "end": "2026-12-27",
@@ -3139,37 +3141,37 @@
         1
        ],
        [
+        "2 shauk sippy gill",
+        1,
+        0
+       ],
+       [
+        "aayu and pihu show",
+        1,
+        0
+       ],
+       [
+        "acche acche shorts",
+        1,
+        0
+       ],
+       [
+        "ace arte",
+        1,
+        0
+       ],
+       [
         "achcha wala tiktok",
         1,
         0
        ],
        [
+        "ai sheru bhai video",
+        1,
+        0
+       ],
+       [
         "arijit singh songs",
-        1,
-        0
-       ],
-       [
-        "chaitanya mahaprabhu",
-        1,
-        0
-       ],
-       [
-        "gta 7",
-        1,
-        0
-       ],
-       [
-        "jardhari classes uttarakhand",
-        1,
-        0
-       ],
-       [
-        "liquid brun",
-        1,
-        0
-       ],
-       [
-        "mahabharat shorts",
         1,
         0
        ]
@@ -203560,7 +203562,7 @@
       "made_for_kids": false,
       "ai_label": null,
       "stats": {
-       "viewCount": "2",
+       "viewCount": "5",
        "likeCount": "1",
        "dislikeCount": "0",
        "favoriteCount": "0",
