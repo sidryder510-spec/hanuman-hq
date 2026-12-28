@@ -16,19 +16,24 @@ Secrets (GitHub Actions -> Settings -> Secrets and variables -> Actions):
 
 from __future__ import annotations
 
+import csv
 import datetime as dt
+import io
 import json
 import os
 import pathlib
 import sys
+import time
 
 import requests
 
 GRAPH = "https://graph.facebook.com/v25.0"
 YTA = "https://youtubeanalytics.googleapis.com/v2/reports"
+YTR = "https://youtubereporting.googleapis.com/v1"
 YTD = "https://www.googleapis.com/youtube/v3"
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 TIMEOUT = 60
+AUDIENCE_SECONDS = 120  # the job is killed at 5 min and saves at the end: a slow YouTube must not cost the main numbers
 
 YOUTUBE = {"amm": "YT_REFRESH_TOKEN_AMM", "yugyogii": "YT_REFRESH_TOKEN_YUGYOGII"}
 META = {"mira-noir": "META_PAGE_TOKEN_MIRA", "yugyogii": "META_PAGE_TOKEN_YUGYOGI"}
@@ -131,6 +136,144 @@ def pull_youtube(refresh_token: str, today: dt.date) -> dict:
     return out
 
 
+def audience_queries() -> dict:
+    """Who watches: name -> (metrics, params). YouTube has no 50+ group (45-54, 55-64, 65-) and gives states only for the US."""
+    base = ["views", "engagedViews", "estimatedMinutesWatched", "averageViewDuration", "averageViewPercentage"]
+    detail = {"dimensions": "insightTrafficSourceDetail", "sort": "-views", "maxResults": "25"}
+    return {
+        "age_gender": (["viewerPercentage"], {"dimensions": "ageGroup,gender"}),
+        "age_india": (["viewerPercentage"], {"dimensions": "ageGroup", "filters": "country==IN"}),
+        "age_by_subscribed": (["viewerPercentage"], {"dimensions": "ageGroup,subscribedStatus"}),
+        "age_by_content_type": (["viewerPercentage"], {"dimensions": "ageGroup,creatorContentType"}),
+        "country": (base, {"dimensions": "country", "sort": "-views", "maxResults": "25"}),
+        "city": (base, {"dimensions": "city", "sort": "-views", "maxResults": "50"}),
+        "device": (base, {"dimensions": "deviceType", "sort": "-views"}),
+        "system": (base, {"dimensions": "operatingSystem", "sort": "-views"}),
+        "content_type": (base, {"dimensions": "creatorContentType"}),
+        "subscribed": (base, {"dimensions": "subscribedStatus"}),
+        "traffic": (base, {"dimensions": "insightTrafficSourceType", "sort": "-views"}),
+        "sharing_service": (["shares"], {"dimensions": "sharingService", "sort": "-shares"}),
+        "search_terms": (["views", "estimatedMinutesWatched"], {**detail, "filters": "insightTrafficSourceType==YT_SEARCH"}),
+        "external_sites": (["views", "estimatedMinutesWatched"], {**detail, "filters": "insightTrafficSourceType==EXT_URL"}),
+    }
+
+
+def pull_audience(token: str, today: dt.date, top_ids: list[str]) -> dict:
+    """Audience breakdowns for the last 28 days and since the channel began. Each query fails on its own into `errors`."""
+    out: dict = {"errors": []}
+    end = (today - dt.timedelta(days=1)).isoformat()
+    stop = time.monotonic() + AUDIENCE_SECONDS
+
+    def ask(where: dict, name: str, start: str, metrics: list[str], extra: dict) -> None:
+        if time.monotonic() > stop:
+            out["errors"].append(f"{start} {name}: skipped, YouTube was slow")
+            return
+        try:
+            where[name] = yt_report(token, start, end, metrics, **extra)
+        except Exception as e:  # network or refused query: record it, keep the rest
+            body = getattr(getattr(e, "response", None), "text", "") or str(e)
+            out["errors"].append(f"{start} {name}: {body[:200]}")
+
+    for window, start in (("last_28d", (today - dt.timedelta(days=28)).isoformat()), ("all_time", "2020-01-01")):
+        out[window] = {"start": start, "end": end}
+        for name, (metrics, extra) in audience_queries().items():
+            ask(out[window], name, start, metrics, extra)
+    out["by_video"] = {}
+    for vid in top_ids[:15]:  # one video per query is an API rule
+        v = out["by_video"][vid] = {}
+        ask(v, "age", "2020-01-01", ["viewerPercentage"], {"dimensions": "ageGroup", "filters": f"video=={vid}"})
+        ask(v, "retention", "2020-01-01", ["audienceWatchRatio", "relativeRetentionPerformance"],
+            {"dimensions": "elapsedVideoTimeRatio", "filters": f"video=={vid}"})
+        ask(v, "daily_views", "2020-01-01", ["views", "engagedViews"], {"dimensions": "day", "filters": f"video=={vid}", "sort": "day"})
+        if "retention" in v:  # one row per 1% of the video; every 5% keeps the daily file small
+            v["retention"]["rows"] = v["retention"]["rows"][::5]
+        if "daily_views" in v:  # YouTube also lists the days before the upload, as zeros
+            v["daily_views"]["rows"] = [r for r in v["daily_views"]["rows"] if r[1]]
+    return out
+
+
+def pull_settings(token: str) -> dict:
+    """Search and packaging settings of the newest 50 uploads, plus playlists (Data API, read-only)."""
+    h = {"Authorization": f"Bearer {token}"}
+
+    def get(path: str, **params) -> dict:
+        r = requests.get(f"{YTD}/{path}", headers=h, timeout=TIMEOUT, params=params)
+        r.raise_for_status()
+        return r.json()
+
+    ch = get("channels", part="contentDetails", mine="true")["items"][0]
+    ups = get("playlistItems", part="contentDetails", maxResults=50,
+              playlistId=ch["contentDetails"]["relatedPlaylists"]["uploads"])["items"]
+    vids = get("videos", part="snippet,contentDetails,status,statistics", id=",".join(u["contentDetails"]["videoId"] for u in ups))["items"]
+    lists = get("playlists", part="snippet,contentDetails", mine="true", maxResults=50)["items"]
+    keep = ("title", "publishedAt", "tags", "categoryId", "defaultLanguage", "defaultAudioLanguage")
+    return {"videos": {v["id"]: {**{k: v["snippet"].get(k) for k in keep}, "description_chars": len(v["snippet"].get("description", "")),
+                                 "hashtags": v["snippet"].get("description", "").count("#"), "duration": v["contentDetails"].get("duration"),
+                                 "caption": v["contentDetails"].get("caption"), "privacy": v["status"].get("privacyStatus"),
+                                 "made_for_kids": v["status"].get("madeForKids"), "ai_label": v["status"].get("containsSyntheticMedia"),
+                                 "stats": v.get("statistics")} for v in vids if v["status"].get("privacyStatus") == "public"},
+            "playlists": [{"title": p["snippet"]["title"], "videos": p["contentDetails"]["itemCount"]} for p in lists]}
+
+
+def sum_reach(rows: list[dict], key: str) -> dict:
+    """Thumbnail impressions and the click rate (weighted by impressions, in the report's own unit) per value of `key`."""
+    out: dict = {}
+    for r in rows:
+        n = int(float(r.get("video_thumbnail_impressions") or 0))
+        c = out.setdefault(r.get(key), {"impressions": 0, "ctr": 0.0})
+        c["ctr"] += n * float(r.get("video_thumbnail_impressions_ctr") or 0)
+        c["impressions"] += n
+    for c in out.values():
+        c["ctr"] = round(c["ctr"] / c["impressions"], 4) if c["impressions"] else None
+    return out
+
+
+def pull_reach(token: str) -> dict:
+    """Thumbnail impressions and click rate (YouTube Reporting API). YouTube only builds these daily files once a job exists,
+    so a missing job is created (free, private to the channel). First files come within about 48 h, with 30 days of history."""
+    h = {"Authorization": f"Bearer {token}"}
+
+    def call(method: str, url: str, **kw) -> requests.Response:
+        r = requests.request(method, url, headers=h, timeout=TIMEOUT, **kw)
+        if not r.ok:
+            raise RuntimeError(f"{r.status_code} {r.text[:300]}")
+        return r
+
+    out: dict = {"errors": []}
+    jobs = {j["reportTypeId"]: j for j in call("GET", f"{YTR}/jobs").json().get("jobs", [])}
+    for kind, keys in (("channel_reach_basic_a1", ["video_id"]),
+                       ("channel_reach_combined_a1", ["traffic_source_type", "device_type"])):
+        try:
+            job = jobs.get(kind) or call("POST", f"{YTR}/jobs", json={"reportTypeId": kind, "name": f"hanuman {kind}"}).json()
+            newest: dict = {}  # YouTube can re-issue a day: keep the latest file per day
+            for r in call("GET", f"{YTR}/jobs/{job['id']}/reports", params={"pageSize": 200}).json().get("reports", []):
+                if r["createTime"] > newest.get(r["startTime"], {}).get("createTime", ""):
+                    newest[r["startTime"]] = r
+            days = [newest[k] for k in sorted(newest)[-28:]]
+            rows: list[dict] = []
+            for r in days:
+                if r["downloadUrl"].startswith(f"{YTR}/"):  # the token goes to YouTube only
+                    rows += csv.DictReader(io.StringIO(call("GET", r["downloadUrl"]).text))
+            out[kind] = {"job_created": job.get("createTime"), "days": len(days),
+                         "from": days[0]["startTime"] if days else None, "to": days[-1]["endTime"] if days else None,
+                         **{f"by_{k}": sum_reach(rows, k) for k in keys}}
+        except Exception as e:
+            out["errors"].append(f"{kind}: {e}"[:300])
+    return out
+
+
+def age_shares(report: dict | None) -> dict:
+    """{'age45-54': 12.3, ...} summed over gender; empty when YouTube gave no rows."""
+    r = report or {}
+    if "viewerPercentage" not in r.get("columns", []):
+        return {}
+    a, p = r["columns"].index("ageGroup"), r["columns"].index("viewerPercentage")
+    out: dict = {}
+    for row in r.get("rows", []):
+        out[row[a]] = round(out.get(row[a], 0) + row[p], 1)
+    return out
+
+
 # ---------- Meta (Facebook Page + linked Instagram) ----------
 
 def graph_get(path: str, token: str, **params) -> dict:
@@ -230,7 +373,16 @@ def main() -> int:
             result["skipped"].append(f"youtube {name} (no {env} or Google client)")
             continue
         try:
-            result["youtube"][name] = pull_youtube(tok, today)
+            d = result["youtube"][name] = pull_youtube(tok, today)
+            if name == "yugyogii":  # audience by age, place, device, search term (Sid, 28 Dec 2026)
+                ids = [r[0] for r in (d.get("top_videos_28d") or {}).get("rows", [])]
+                token = google_access_token(tok)
+                d["audience"] = pull_audience(token, today, ids)
+                for part, pull_part in (("settings", pull_settings), ("reach", pull_reach)):
+                    try:
+                        d[part] = pull_part(token)
+                    except Exception as e:
+                        d["audience"]["errors"].append(f"{part}: {e}"[:300])
         except Exception as e:  # keep going for the other channels
             result["failed"].append(f"youtube {name}: {e}")
 
@@ -251,13 +403,18 @@ def main() -> int:
     lines = [f"# Analytics {today.isoformat()} (IST, official APIs; YouTube lags ~1-2 days)", ""]
     for name, d in result["youtube"].items():
         lines.append(yt_line(name, d))
+        for window in ("last_28d", "all_time"):
+            ages = age_shares((d.get("audience") or {}).get(window, {}).get("age_gender"))
+            if ages:
+                lines.append(f"  - ages {window} (signed-in viewers only): " + ", ".join(f"{k[3:].replace('65-', '65+')} {v}%" for k, v in ages.items()))
     for name, d in result["meta"].items():
         lines.extend(meta_lines(name, d))
     if result["skipped"]:
         lines += ["", "Skipped (secret not set): " + "; ".join(result["skipped"])]
     if result["failed"]:
         lines += ["", "FAILED: " + "; ".join(result["failed"])]
-    errs = [f"{k}/{n}: {e}" for k in ("youtube", "meta") for n, d in result[k].items() for e in d.get("errors", [])]
+    errs = [f"{k}/{n}: {e}" for k in ("youtube", "meta") for n, d in result[k].items() for e in d.get("errors", []) + (d.get("audience") or {}).get("errors", [])
+            + (d.get("reach") or {}).get("errors", [])]
     if errs:
         lines += ["", "Metric errors: " + "; ".join(errs[:15])]
     lines += ["", "AMM Instagram: use FavStash (not in this pull)."]
