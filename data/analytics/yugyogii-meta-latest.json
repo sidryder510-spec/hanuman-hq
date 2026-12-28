@@ -482,440 +482,81 @@
    }
   ],
   "audience": {
-   "page_media_view/None": [
+   "views_by_followers_or_not": [
     {
-     "name": "page_media_view",
-     "period": "day",
-     "values": [
-      {
-       "value": 349,
-       "end_time": "2026-12-22T08:00:00+0000"
-      },
-      {
-       "value": 202,
-       "end_time": "2026-12-23T08:00:00+0000"
-      },
-      {
-       "value": 73,
-       "end_time": "2026-12-24T08:00:00+0000"
-      },
-      {
-       "value": 137,
-       "end_time": "2026-12-25T08:00:00+0000"
-      },
-      {
-       "value": 263,
-       "end_time": "2026-12-26T08:00:00+0000"
-      },
-      {
-       "value": 312,
-       "end_time": "2026-12-27T08:00:00+0000"
-      },
-      {
-       "value": 432,
-       "end_time": "2026-12-28T08:00:00+0000"
-      }
-     ],
-     "title": "Facebook પર જોવાયાની સંખ્યા",
-     "description": "તમારા પેજ પરની પોસ્ટ, સ્ટોરી, જાહેરાતો અને અન્ય કન્ટેન્ટ સહિત વ્યક્તિની સ્ક્રીન પર તમારા પેજનું કોઈ પણ કન્ટેન્ટ કેટલી વખત પ્રદર્શિત કરવામાં આવ્યું હતું તે સંખ્યા.",
-     "id": "1500039859851414/insights/page_media_view/day"
+     "end_time": "2026-12-22T08:00:00+0000",
+     "is_from_followers": "1",
+     "value": 1
+    },
+    {
+     "end_time": "2026-12-22T08:00:00+0000",
+     "is_from_followers": "0",
+     "value": 348
+    },
+    {
+     "end_time": "2026-12-23T08:00:00+0000",
+     "is_from_followers": "1",
+     "value": 3
+    },
+    {
+     "end_time": "2026-12-23T08:00:00+0000",
+     "is_from_followers": "0",
+     "value": 199
+    },
+    {
+     "end_time": "2026-12-24T08:00:00+0000",
+     "is_from_followers": "1",
+     "value": 0
+    },
+    {
+     "end_time": "2026-12-24T08:00:00+0000",
+     "is_from_followers": "0",
+     "value": 73
+    },
+    {
+     "end_time": "2026-12-25T08:00:00+0000",
+     "is_from_followers": "1",
+     "value": 2
+    },
+    {
+     "end_time": "2026-12-25T08:00:00+0000",
+     "is_from_followers": "0",
+     "value": 135
+    },
+    {
+     "end_time": "2026-12-26T08:00:00+0000",
+     "is_from_followers": "1",
+     "value": 0
+    },
+    {
+     "end_time": "2026-12-26T08:00:00+0000",
+     "is_from_followers": "0",
+     "value": 263
+    },
+    {
+     "end_time": "2026-12-27T08:00:00+0000",
+     "is_from_followers": "1",
+     "value": 2
+    },
+    {
+     "end_time": "2026-12-27T08:00:00+0000",
+     "is_from_followers": "0",
+     "value": 310
+    },
+    {
+     "end_time": "2026-12-28T08:00:00+0000",
+     "is_from_followers": "1",
+     "value": 2
+    },
+    {
+     "end_time": "2026-12-28T08:00:00+0000",
+     "is_from_followers": "0",
+     "value": 430
     }
    ],
-   "page_media_view/is_from_followers": [
-    {
-     "name": "page_media_view",
-     "period": "day",
-     "values": [
-      {
-       "value": 1,
-       "end_time": "2026-12-22T08:00:00+0000",
-       "start_time": "2026-12-21T08:00:00+0000",
-       "is_from_followers": "1"
-      },
-      {
-       "value": 348,
-       "end_time": "2026-12-22T08:00:00+0000",
-       "start_time": "2026-12-21T08:00:00+0000",
-       "is_from_followers": "0"
-      },
-      {
-       "value": 3,
-       "end_time": "2026-12-23T08:00:00+0000",
-       "start_time": "2026-12-22T08:00:00+0000",
-       "is_from_followers": "1"
-      },
-      {
-       "value": 199,
-       "end_time": "2026-12-23T08:00:00+0000",
-       "start_time": "2026-12-22T08:00:00+0000",
-       "is_from_followers": "0"
-      },
-      {
-       "value": 0,
-       "end_time": "2026-12-24T08:00:00+0000",
-       "start_time": "2026-12-23T08:00:00+0000",
-       "is_from_followers": "1"
-      },
-      {
-       "value": 73,
-       "end_time": "2026-12-24T08:00:00+0000",
-       "start_time": "2026-12-23T08:00:00+0000",
-       "is_from_followers": "0"
-      },
-      {
-       "value": 2,
-       "end_time": "2026-12-25T08:00:00+0000",
-       "start_time": "2026-12-24T08:00:00+0000",
-       "is_from_followers": "1"
-      },
-      {
-       "value": 135,
-       "end_time": "2026-12-25T08:00:00+0000",
-       "start_time": "2026-12-24T08:00:00+0000",
-       "is_from_followers": "0"
-      },
-      {
-       "value": 0,
-       "end_time": "2026-12-26T08:00:00+0000",
-       "start_time": "2026-12-25T08:00:00+0000",
-       "is_from_followers": "1"
-      },
-      {
-       "value": 263,
-       "end_time": "2026-12-26T08:00:00+0000",
-       "start_time": "2026-12-25T08:00:00+0000",
-       "is_from_followers": "0"
-      },
-      {
-       "value": 2,
-       "end_time": "2026-12-27T08:00:00+0000",
-       "start_time": "2026-12-26T08:00:00+0000",
-       "is_from_followers": "1"
-      },
-      {
-       "value": 310,
-       "end_time": "2026-12-27T08:00:00+0000",
-       "start_time": "2026-12-26T08:00:00+0000",
-       "is_from_followers": "0"
-      },
-      {
-       "value": 2,
-       "end_time": "2026-12-28T08:00:00+0000",
-       "start_time": "2026-12-27T08:00:00+0000",
-       "is_from_followers": "1"
-      },
-      {
-       "value": 430,
-       "end_time": "2026-12-28T08:00:00+0000",
-       "start_time": "2026-12-27T08:00:00+0000",
-       "is_from_followers": "0"
-      }
-     ],
-     "title": "page_media_view",
-     "description": "તમારા પેજ પરની પોસ્ટ, સ્ટોરી, જાહેરાતો અને અન્ય કન્ટેન્ટ સહિત વ્યક્તિની સ્ક્રીન પર તમારા પેજનું કોઈ પણ કન્ટેન્ટ કેટલી વખત પ્રદર્શિત કરવામાં આવ્યું હતું તે સંખ્યા.",
-     "id": "1500039859851414_1500039859851414"
-    }
-   ],
-   "page_media_view/age": [],
-   "page_media_view/gender": [],
-   "page_media_view/country": [],
-   "page_media_view/city": [],
-   "page_media_view/age_gender": [],
-   "page_total_media_view_unique/None": [
-    {
-     "name": "page_total_media_view_unique",
-     "period": "day",
-     "values": [
-      {
-       "value": 331,
-       "end_time": "2026-12-22T08:00:00+0000"
-      },
-      {
-       "value": 195,
-       "end_time": "2026-12-23T08:00:00+0000"
-      },
-      {
-       "value": 69,
-       "end_time": "2026-12-24T08:00:00+0000"
-      },
-      {
-       "value": 134,
-       "end_time": "2026-12-25T08:00:00+0000"
-      },
-      {
-       "value": 243,
-       "end_time": "2026-12-26T08:00:00+0000"
-      },
-      {
-       "value": 302,
-       "end_time": "2026-12-27T08:00:00+0000"
-      },
-      {
-       "value": 408,
-       "end_time": "2026-12-28T08:00:00+0000"
-      }
-     ],
-     "title": null,
-     "description": "FB પેજ માટે કુલ અનન્ય મીડિયા વ્યૂઅરની સંખ્યા",
-     "id": "1500039859851414/insights/page_total_media_view_unique/day"
-    }
-   ],
-   "page_total_media_view_unique/is_from_followers": [
-    {
-     "name": "page_total_media_view_unique",
-     "period": "day",
-     "values": [
-      {
-       "value": 331,
-       "end_time": "2026-12-22T08:00:00+0000"
-      },
-      {
-       "value": 195,
-       "end_time": "2026-12-23T08:00:00+0000"
-      },
-      {
-       "value": 69,
-       "end_time": "2026-12-24T08:00:00+0000"
-      },
-      {
-       "value": 134,
-       "end_time": "2026-12-25T08:00:00+0000"
-      },
-      {
-       "value": 243,
-       "end_time": "2026-12-26T08:00:00+0000"
-      },
-      {
-       "value": 302,
-       "end_time": "2026-12-27T08:00:00+0000"
-      },
-      {
-       "value": 408,
-       "end_time": "2026-12-28T08:00:00+0000"
-      }
-     ],
-     "title": null,
-     "description": "FB પેજ માટે કુલ અનન્ય મીડિયા વ્યૂઅરની સંખ્યા",
-     "id": "1500039859851414/insights/page_total_media_view_unique/day"
-    }
-   ],
-   "page_total_media_view_unique/age": [],
-   "page_total_media_view_unique/gender": [],
-   "page_total_media_view_unique/country": [],
-   "page_total_media_view_unique/city": [],
-   "page_total_media_view_unique/age_gender": [],
-   "page_video_views/None": [
-    {
-     "name": "page_video_views",
-     "period": "day",
-     "values": [
-      {
-       "value": 76,
-       "end_time": "2026-12-22T08:00:00+0000"
-      },
-      {
-       "value": 67,
-       "end_time": "2026-12-23T08:00:00+0000"
-      },
-      {
-       "value": 17,
-       "end_time": "2026-12-24T08:00:00+0000"
-      },
-      {
-       "value": 37,
-       "end_time": "2026-12-25T08:00:00+0000"
-      },
-      {
-       "value": 61,
-       "end_time": "2026-12-26T08:00:00+0000"
-      },
-      {
-       "value": 65,
-       "end_time": "2026-12-27T08:00:00+0000"
-      },
-      {
-       "value": 65,
-       "end_time": "2026-12-28T08:00:00+0000"
-      }
-     ],
-     "title": "Daily Total Video Views",
-     "description": "Daily: Total number of times videos have been viewed for more than 3 seconds. (Total Count)",
-     "id": "1500039859851414/insights/page_video_views/day"
-    }
-   ],
-   "page_video_views/is_from_followers": [
-    {
-     "name": "page_video_views",
-     "period": "day",
-     "values": [
-      {
-       "value": 76,
-       "end_time": "2026-12-22T08:00:00+0000"
-      },
-      {
-       "value": 67,
-       "end_time": "2026-12-23T08:00:00+0000"
-      },
-      {
-       "value": 17,
-       "end_time": "2026-12-24T08:00:00+0000"
-      },
-      {
-       "value": 37,
-       "end_time": "2026-12-25T08:00:00+0000"
-      },
-      {
-       "value": 61,
-       "end_time": "2026-12-26T08:00:00+0000"
-      },
-      {
-       "value": 65,
-       "end_time": "2026-12-27T08:00:00+0000"
-      },
-      {
-       "value": 65,
-       "end_time": "2026-12-28T08:00:00+0000"
-      }
-     ],
-     "title": "Daily Total Video Views",
-     "description": "Daily: Total number of times videos have been viewed for more than 3 seconds. (Total Count)",
-     "id": "1500039859851414/insights/page_video_views/day"
-    }
-   ],
-   "page_video_views/age": [],
-   "page_video_views/gender": [],
-   "page_video_views/country": [],
-   "page_video_views/city": [],
-   "page_video_views/age_gender": [],
-   "page_follows/None": [
-    {
-     "name": "page_follows",
-     "period": "day",
-     "values": [
-      {
-       "value": 139,
-       "end_time": "2026-12-22T08:00:00+0000"
-      },
-      {
-       "value": 140,
-       "end_time": "2026-12-23T08:00:00+0000"
-      },
-      {
-       "value": 140,
-       "end_time": "2026-12-24T08:00:00+0000"
-      },
-      {
-       "value": 140,
-       "end_time": "2026-12-25T08:00:00+0000"
-      },
-      {
-       "value": 140,
-       "end_time": "2026-12-26T08:00:00+0000"
-      },
-      {
-       "value": 140,
-       "end_time": "2026-12-27T08:00:00+0000"
-      },
-      {
-       "value": 140,
-       "end_time": "2026-12-28T08:00:00+0000"
-      }
-     ],
-     "title": "Lifetime Total Follows",
-     "description": "Lifetime: The number of followers of your Facebook Page or profile. This is calculated as the number of follows minus the number of unfollows over the lifetime of your Facebook Page or profile. ",
-     "id": "1500039859851414/insights/page_follows/day"
-    }
-   ],
-   "page_follows/is_from_followers": [
-    {
-     "name": "page_follows",
-     "period": "day",
-     "values": [
-      {
-       "value": 139,
-       "end_time": "2026-12-22T08:00:00+0000"
-      },
-      {
-       "value": 140,
-       "end_time": "2026-12-23T08:00:00+0000"
-      },
-      {
-       "value": 140,
-       "end_time": "2026-12-24T08:00:00+0000"
-      },
-      {
-       "value": 140,
-       "end_time": "2026-12-25T08:00:00+0000"
-      },
-      {
-       "value": 140,
-       "end_time": "2026-12-26T08:00:00+0000"
-      },
-      {
-       "value": 140,
-       "end_time": "2026-12-27T08:00:00+0000"
-      },
-      {
-       "value": 140,
-       "end_time": "2026-12-28T08:00:00+0000"
-      }
-     ],
-     "title": "Lifetime Total Follows",
-     "description": "Lifetime: The number of followers of your Facebook Page or profile. This is calculated as the number of follows minus the number of unfollows over the lifetime of your Facebook Page or profile. ",
-     "id": "1500039859851414/insights/page_follows/day"
-    }
-   ],
-   "page_follows/age": [],
-   "page_follows/gender": [],
-   "page_follows/country": [],
-   "page_follows/city": [],
-   "page_follows/age_gender": [],
-   "reel post_video_retention_graph": [
-    null
-   ],
-   "reel post_video_views_by_age_bucket_and_gender": [
-    null
-   ],
-   "reel total_video_view_time_by_age_bucket_and_gender": [
-    [
-     [
-      "",
-      {}
-     ]
-    ]
-   ],
-   "reel total_video_view_total_time_by_age_bucket_and_gender": [
-    null
-   ],
-   "reel post_video_view_time": [
-    null
-   ],
-   "reel post_video_followers": [
-    null
-   ],
-   "reel post_impressions_unique": [
-    null
-   ],
-   "reel blue_reels_play_count": [
-    null
-   ],
-   "scopes": [
-    [
-     "business_management",
-     "instagram_basic",
-     "instagram_content_publish",
-     "instagram_manage_comments",
-     "instagram_manage_insights",
-     "instagram_manage_messages",
-     "pages_manage_engagement",
-     "pages_manage_posts",
-     "pages_read_engagement",
-     "pages_read_user_content",
-     "pages_show_list",
-     "public_profile",
-     "read_insights"
-    ]
-   ]
+   "watch_time_by_age_gender": {},
+   "watch_time_by_region": {},
+   "videos_asked": 49
   }
  },
  "instagram": {
@@ -1751,123 +1392,24 @@
    }
   ],
   "audience": {
-   "engaged_audience_demographics/age/this_month": [],
-   "engaged_audience_demographics/age/this_week": [],
-   "engaged_audience_demographics/gender/this_month": [],
-   "engaged_audience_demographics/gender/this_week": [],
-   "engaged_audience_demographics/city/this_month": [],
-   "engaged_audience_demographics/city/this_week": [],
-   "engaged_audience_demographics/country/this_month": [],
-   "engaged_audience_demographics/country/this_week": [],
-   "reached_audience_demographics/age/this_month": [],
-   "reached_audience_demographics/age/this_week": [],
-   "reached_audience_demographics/gender/this_month": [],
-   "reached_audience_demographics/gender/this_week": [],
-   "reached_audience_demographics/city/this_month": [],
-   "reached_audience_demographics/city/this_week": [],
-   "reached_audience_demographics/country/this_month": [],
-   "reached_audience_demographics/country/this_week": [],
-   "follower_demographics/age/this_month": [],
-   "follower_demographics/age/this_week": [],
-   "follower_demographics/gender/this_month": [],
-   "follower_demographics/gender/this_week": [],
-   "follower_demographics/city/this_month": [],
-   "follower_demographics/city/this_week": [],
-   "follower_demographics/country/this_month": [],
-   "follower_demographics/country/this_week": [],
-   "reach/follow_type": [
-    {
-     "id": "17841465964250799/insights/reach/day",
-     "name": "reach",
-     "period": "day",
-     "title": "એકાઉન્ટ સુધી પહોંચની સંખ્યા",
-     "description": "જાહેરાતમાં રહેલા કન્ટેન્ટ સહિત તમારા કન્ટેન્ટને ઓછામાં ઓછું એકવાર જેમણે જોયું હોય તે અનન્ય એકાઉન્ટની સંખ્યા. કન્ટેન્ટમાં પોસ્ટ, સ્ટોરી, રીલ, વીડિયો અને લાઇવ વીડિયો સામેલ છે. પહોંચ, ઇમ્પ્રેશનથી અલગ હોય છે, જેમાં સમાન એકાઉન્ટ દ્વારા તમારા કન્ટેન્ટને એકથી વધુ વાર જોવાયાની સંખ્યા સામેલ હોઈ શકે છે. આ મેટ્રિક અંદાજિત છે અને ડેવલપ કરવામાં આવી રહ્યું છે.",
-     "total_value": {
-      "value": 2859,
-      "breakdowns": [
-       {
-        "dimension_keys": [
-         "follow_type"
-        ],
-        "results": [
-         {
-          "dimension_values": [
-           "FOLLOWER"
-          ],
-          "value": 5
-         },
-         {
-          "dimension_values": [
-           "NON_FOLLOWER"
-          ],
-          "value": 2855
-         }
-        ]
-       }
-      ]
-     }
-    }
-   ],
-   "views/follow_type": [
-    {
-     "id": "17841465964250799/insights/views/day",
-     "name": "views",
-     "period": "day",
-     "title": "જોવાયાની સંખ્યા",
-     "description": "તમારું કન્ટેન્ટ કેટલી વખત પ્લે કરવામાં આવ્યું હતું અથવા બતાવવામાં આવ્યું હતું તેની સંખ્યા. કન્ટેન્ટમાં રીલ, પોસ્ટ, સ્ટોરી સામેલ છે.",
-     "total_value": {
-      "value": 3297,
-      "breakdowns": [
-       {
-        "dimension_keys": [
-         "follow_type"
-        ],
-        "results": [
-         {
-          "dimension_values": [
-           "FOLLOWER"
-          ],
-          "value": 23
-         },
-         {
-          "dimension_values": [
-           "NON_FOLLOWER"
-          ],
-          "value": 3274
-         }
-        ]
-       }
-      ]
-     }
-    }
-   ],
-   "online_followers": []
+   "engaged_audience_demographics/age": {},
+   "engaged_audience_demographics/gender": {},
+   "engaged_audience_demographics/city": {},
+   "engaged_audience_demographics/country": {},
+   "follower_demographics/age": {},
+   "follower_demographics/gender": {},
+   "follower_demographics/city": {},
+   "follower_demographics/country": {},
+   "reach/followers_or_not": {
+    "NON_FOLLOWER": 2855,
+    "FOLLOWER": 5
+   },
+   "views/followers_or_not": {
+    "FOLLOWER": 23,
+    "NON_FOLLOWER": 3274
+   }
   }
  },
  "errors": [],
- "audience_gaps": [
-  "1500039859851414/insights page_media_view: {\"error\":{\"message\":\"(#100) The breakdown value is invalid\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AKzl9H310Pj2W8P6BJdqXFB\"}} age ",
-  "1500039859851414/insights page_media_view: {\"error\":{\"message\":\"(#100) The breakdown value is invalid\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AVWv8g5aRzAAMsGBmuNNAlB\"}} gender ",
-  "1500039859851414/insights page_media_view: {\"error\":{\"message\":\"(#100) The breakdown value is invalid\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AUnUDNp3ghKKrNWge-s60eu\"}} country ",
-  "1500039859851414/insights page_media_view: {\"error\":{\"message\":\"(#100) The breakdown value is invalid\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ASjTJHJkSV6FwdGqAy0Bsy3\"}} city ",
-  "1500039859851414/insights page_media_view: {\"error\":{\"message\":\"(#100) The breakdown value is invalid\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AfweLQrXEWN6X8Cmdo7QPlB\"}} age_gender ",
-  "1500039859851414/insights page_total_media_view_unique: {\"error\":{\"message\":\"(#100) The breakdown value is invalid\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A4xiloWUfe-EUtcwJbeQekR\"}} age ",
-  "1500039859851414/insights page_total_media_view_unique: {\"error\":{\"message\":\"(#100) The breakdown value is invalid\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AD0Car4f78xMgoXs9Qa9g0B\"}} gender ",
-  "1500039859851414/insights page_total_media_view_unique: {\"error\":{\"message\":\"(#100) The breakdown value is invalid\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AIzihuxtYB2HXFtCM4N4VV1\"}} country ",
-  "1500039859851414/insights page_total_media_view_unique: {\"error\":{\"message\":\"(#100) The breakdown value is invalid\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AfDPj0lMbZYdVlyx-sj-zrX\"}} city ",
-  "1500039859851414/insights page_total_media_view_unique: {\"error\":{\"message\":\"(#100) The breakdown value is invalid\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AIcSi1yOMZgnKc78eLb544L\"}} age_gender ",
-  "1500039859851414/insights page_video_views: {\"error\":{\"message\":\"(#100) The breakdown value is invalid\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ACumAnjzdMjrNMrOtvjlYqT\"}} age ",
-  "1500039859851414/insights page_video_views: {\"error\":{\"message\":\"(#100) The breakdown value is invalid\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ALIz0iQHGx6nCchXYREMphn\"}} gender ",
-  "1500039859851414/insights page_video_views: {\"error\":{\"message\":\"(#100) The breakdown value is invalid\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ADQZ43Sqczp8CqhANzUe8Ss\"}} country ",
-  "1500039859851414/insights page_video_views: {\"error\":{\"message\":\"(#100) The breakdown value is invalid\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A0cgZpafabFXnRxTiJHodAx\"}} city ",
-  "1500039859851414/insights page_video_views: {\"error\":{\"message\":\"(#100) The breakdown value is invalid\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AfTM1IVjX2-D5LqjKdXdgIC\"}} age_gender ",
-  "1500039859851414/insights page_follows: {\"error\":{\"message\":\"(#100) The breakdown value is invalid\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AgfPD0eaIAyt5bLPApIFfJ5\"}} age ",
-  "1500039859851414/insights page_follows: {\"error\":{\"message\":\"(#100) The breakdown value is invalid\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AEFhTEdyIRX_hFBDLI0hm2M\"}} gender ",
-  "1500039859851414/insights page_follows: {\"error\":{\"message\":\"(#100) The breakdown value is invalid\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ARLhXqhRljBhD3MNrUOog9p\"}} country ",
-  "1500039859851414/insights page_follows: {\"error\":{\"message\":\"(#100) The breakdown value is invalid\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Amo0PSQuWgLRDZab_jZ2wHP\"}} city ",
-  "1500039859851414/insights page_follows: {\"error\":{\"message\":\"(#100) The breakdown value is invalid\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"APYNXh78nlL5cCWZcjolfeX\"}} age_gender ",
-  "1041880208344913/video_insights post_video_views_by_age_bucket_and_gender: {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AX6qwElqhbUWqKcb8UqWeHg\"}}",
-  "1041880208344913/video_insights total_video_view_total_time_by_age_bucket_and_gender: {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A4R6-BzYmGX_lTctRq4U5Yk\"}}",
-  "1041880208344913/video_insights post_impressions_unique: {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AeTGXaZMz0X-eGN4_Y9deO8\"}}"
- ]
+ "audience_gaps": []
 }
