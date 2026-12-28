@@ -1,0 +1,26 @@
+{
+ "episode": "yt-jatayu-v2",
+ "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-jatayu-v2-puppet.mp4",
+ "sha256": "3f44443e792db5a940f161efc9f59d7798fcadcaf992e3a351cc62ddcc8bb75f",
+ "checked": "2026-12-28T04:17Z",
+ "faults": {},
+ "words": {
+  "verdict": "NOT RUN",
+  "why": "ERROR gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To"
+ },
+ "numbers": {
+  "loudness_lufs": -15.9,
+  "true_peak_dbtp": -0.6,
+  "silent_start_s": 0.0,
+  "silent_end_s": 0.43,
+  "voice_shift_s": 0.0,
+  "voice_level_db": -23.8,
+  "voice_lowest_db": -1.6,
+  "loudest_music_over_voice_db": -2.1,
+  "least_audible_word": 0.57,
+  "median_audible": 0.94,
+  "strongest_click": 0.0012,
+  "flat_tops in the finished sound": 1.18,
+  "flat_tops in the voice take": 0.59
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "episode": "yt-makardhwaj",
+ "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-makardhwaj-puppet.mp4",
+ "sha256": "bccde2413e63545834f8df5dd9e44a360a50aa69861e7dfa569bd6b47c4df40e",
+ "checked": "2026-12-28T04:17Z",
+ "faults": {},
+ "words": {
+  "verdict": "NOT RUN",
+  "why": "ERROR gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To"
+ },
+ "numbers": {
+  "loudness_lufs": -15.5,
+  "true_peak_dbtp": -0.9,
+  "silent_start_s": 0.0,
+  "silent_end_s": 0.38,
+  "voice_shift_s": 0.0,
+  "voice_level_db": -25.1,
+  "voice_lowest_db": -1.6,
+  "loudest_music_over_voice_db": -0.4,
+  "least_audible_word": 0.53,
+  "median_audible": 0.92,
+  "strongest_click": 0.0064,
+  "flat_tops in the finished sound": 0.0,
+  "flat_tops in the voice take": 0.36
+ }
+}

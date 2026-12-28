@@ -1,0 +1,26 @@
+{
+ "episode": "ig-muhurt",
+ "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/ig-muhurt-puppet.mp4",
+ "sha256": "0d99b4e80d76b9c9f9f6be9cda376d4247bdc408ac4df00afe56989559f1fd80",
+ "checked": "2026-12-28T04:17Z",
+ "faults": {},
+ "words": {
+  "verdict": "NOT RUN",
+  "why": "ERROR gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To"
+ },
+ "numbers": {
+  "loudness_lufs": -15.7,
+  "true_peak_dbtp": -0.8,
+  "silent_start_s": 0.0,
+  "silent_end_s": 0.6,
+  "voice_shift_s": 0.0,
+  "voice_level_db": -23.3,
+  "voice_lowest_db": -2.3,
+  "loudest_music_over_voice_db": -0.4,
+  "least_audible_word": 0.64,
+  "median_audible": 0.93,
+  "strongest_click": 0.0009,
+  "flat_tops in the finished sound": 0.0,
+  "flat_tops in the voice take": 0.61
+ }
+}
