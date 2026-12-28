@@ -59,7 +59,7 @@ def check_lines(ep: str, key: str, model: str, only=None) -> str:
                       {"inline_data": {"mime_type": "audio/wav", "data": base64.b64encode(open(f, "rb").read()).decode()}}]
     body = {"contents": [{"parts": parts}], "generationConfig": {"temperature": 0.1}}
     r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                      headers={"x-goog-api-key": key}, json=body, timeout=300).json()
+                      headers={"x-goog-api-key": key}, json=body, timeout=90).json()
     if "error" in r:
         return f"ERROR {model}: {r['error'].get('message', '')[:300]}"
     return "\n".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"]).strip()
@@ -92,7 +92,7 @@ def check(ep: str, key: str, model: str) -> str:
                                     {"text": PROMPT.format(lines=lines)}]}],
             "generationConfig": {"temperature": 0.1}}
     r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                      headers={"x-goog-api-key": key}, json=body, timeout=300).json()
+                      headers={"x-goog-api-key": key}, json=body, timeout=90).json()
     if "error" in r:
         return f"ERROR {model}: {r['error'].get('message', '')[:300]}"
     return "\n".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"]).strip()
