@@ -22,6 +22,6 @@ These 10 are NOT among the 20 recipe uploads read on 12 Jan. Per-episode logs: `
 **Pipeline, on this branch only:** branch renders have their own lane, and `tools/media/host.sh` adds files without downloading the branch and refuses to overwrite someone else's change.
 
 ## Sound check, 28 Dec 2026 (Editor)
-Measured on the hosted files: all 20 cuts have no faults (loudness -14.3 to -15.5 LUFS, no clicks, no cut or covered words). Word check: yt-lakshman-neend PASS;
-the other 19 not run yet (free daily limit used up, resets 13:30 IST). Start `yugyogii-sound.yml` on this branch with a few names at a time.
+Measured on the hosted files: all 20 cuts have no faults (loudness -14.3 to -15.5 LUFS, no clicks, no cut or covered words). Word check: all 20 PASS (finished 15:35 IST).
+The branch copy of `asr_check.py` waits 4 minutes for a slow answer and reads clip numbers written like a clock (00:24); the 0.80 match limit is unchanged.
 Sid, 28 Dec: "Hold until 2 January". Nothing queued.
