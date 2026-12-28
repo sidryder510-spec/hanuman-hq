@@ -76,19 +76,21 @@ def audience(obj, name, **p):
 ig_aud, fb_aud = {}, {}
 for m in ["engaged_audience_demographics", "reached_audience_demographics", "follower_demographics"]:
     for b in ["age", "gender", "city", "country"]:
-        for t in ["last_30_days", "this_month"]:
+        for t in ["this_month", "this_week"]:
             ig_aud[f"{m}/{b}/{t}"] = audience(IG, m, period="lifetime", metric_type="total_value", timeframe=t, breakdown=b)
 for m in ["reach", "views"]:
     ig_aud[f"{m}/follow_type"] = audience(IG, m, period="day", metric_type="total_value", since=since, until=until, breakdown="follow_type")
 ig_aud["online_followers"] = audience(IG, "online_followers", period="lifetime")
-for m in ["page_fans_gender_age", "page_fans_country", "page_fans_city", "page_fans_locale", "page_impressions_by_age_gender_unique"]:
-    fb_aud[m] = audience(PAGE, m, period="day")
-for v in vids[:10]:
-    fb_aud[v["id"]] = {}
-    for m in ["post_video_view_time_by_age_bucket_and_gender", "post_video_view_time_by_region_id", "post_video_view_time_by_country_id"]:
-        n = len(errors)
-        fb_aud[v["id"]][m] = [metric(v["id"], m, edge="video_insights")]
-        gaps.extend(errors[n:]); del errors[n:]
+for m in ["page_media_view", "page_total_media_view_unique", "page_video_views", "page_follows"]:
+    for b in [None, "is_from_followers", "age", "gender", "country", "city", "age_gender"]:
+        fb_aud[f"{m}/{b}"] = audience(PAGE, m, period="day", since=since, until=until, **({"breakdown": b} if b else {}))
+v = vids[1]["id"]
+for m in ["post_video_retention_graph", "post_video_views_by_age_bucket_and_gender", "total_video_view_time_by_age_bucket_and_gender", "total_video_view_total_time_by_age_bucket_and_gender", "post_video_view_time", "post_video_followers", "post_impressions_unique", "blue_reels_play_count"]:
+    n = len(errors)
+    fb_aud[f"reel {m}"] = [metric(v, m, edge="video_insights")]
+    gaps.extend(errors[n:]); del errors[n:]
+r = get("debug_token", input_token=TOK)
+fb_aud["scopes"] = [sorted((r or {}).get("data", {}).get("scopes", []))] ; gaps.extend(errors); errors.clear()
 out["instagram"]["audience"], out["facebook"]["audience"], out["audience_gaps"] = ig_aud, fb_aud, gaps
 
 os.makedirs("data/analytics", exist_ok=True)
