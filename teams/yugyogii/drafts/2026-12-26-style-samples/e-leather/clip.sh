@@ -1,0 +1,2 @@
+cd "$(dirname "$0")"; rm -rf c; mkdir c; for i in $(seq 0 15); do echo "$(printf %02d $i) $((506*i/16)) $((506*(i+1)/16))"; done | xargs -P4 -L1 sh -c 'python3 comp.py c/$0.mp4 $1 $2 || echo BAD $0'
+ls c/*.mp4 | sed "s/c./file /" > c/l.txt; ffmpeg -loglevel error -y -f concat -i c/l.txt -c copy c/v.mp4; ffmpeg -loglevel error -y -i c/v.mp4 -t 16.866 -i ../k2/P8.mp4 -map 0:v -map 1:a -af "afade=t=out:st=16.75:d=0.11" -c:v copy -c:a aac -b:a 160k -shortest $1; ffprobe -v error -show_entries stream=nb_frames,duration -of csv=p=0 $1

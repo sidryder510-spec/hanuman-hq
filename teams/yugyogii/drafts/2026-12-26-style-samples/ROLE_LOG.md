@@ -86,3 +86,11 @@ Sid: "Find a way to make it 9". New `d-pilot/rig.jsx` + `act.jsx`: whole bodies 
 **Note on the bar:** the daily videos' 9 comes from the channel checklist. On this ruler today's look gets 4 for pictures, so the two numbers don't compare.
 **Sound:** measured, no faults, voice 14 dB above the rest, -14.2 LUFS.
 **Left as is:** the last line is spoken faster than the rest (same voice take as the January version). Nothing uploaded, queued or published.
+
+## 28 Dec 2026: one scene as Indian leather shadow puppets
+**Ask:** Sid: can an installed film plugin get this to 9? Its shadow puppet guide was read as reference (free for our own films, earning ones included); the drawing code in `e-leather/` is our own. Nothing installed or paid.
+**Scene:** first 17 s of the Kaushalya story, same words, voice and sound. Jointed puppets lit from behind, six shots, ten heads in the wide shots.
+**Scores, pictures only, two fresh blind reviewers a round:** 7 and 6.5; 7.5 and 7.5; 7 and 7; final 7 and 7. The same scene of the new-acting version got 5.5 to 6. Both final reviewers expect 8.5 at most: side faces show little feeling.
+**Sound:** measured, no faults, voice 15.1 dB above the rest, -14.8 LUFS.
+**Open faults:** petal over Ram's jaw (8.3-9 s), hand slides over the cradle, colour jump at 14.6 s, opening faces small.
+**Full video:** not built, since 7 isn't close to 9. About ten times this scene's drawing. Video and source are in the shared project folder. Nothing uploaded, queued or published.
