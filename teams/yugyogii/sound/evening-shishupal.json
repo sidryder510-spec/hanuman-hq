@@ -1,0 +1,29 @@
+{
+ "episode": "evening-shishupal",
+ "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/evening-shishupal-puppet.mp4",
+ "sha256": "c6e9ceecf73efc34fb3f0b0136eb49e3ddc629753720073e35613ea61e37df3d",
+ "checked": "2026-12-28T03:55Z",
+ "faults": {},
+ "words": {
+  "verdict": "CHECK",
+  "model": "gemini-3-flash-preview",
+  "lines": [
+   "1: CHECK 0.77 | script: फिर एक सौ एकवीं पर, क्या हुआ? | heard: फिर 101वीं पर क्या हुआ?"
+  ]
+ },
+ "numbers": {
+  "loudness_lufs": -15.6,
+  "true_peak_dbtp": -0.9,
+  "silent_start_s": 0.0,
+  "silent_end_s": 0.52,
+  "voice_shift_s": 0.0,
+  "voice_level_db": -23.6,
+  "voice_lowest_db": -1.6,
+  "loudest_music_over_voice_db": 0.0,
+  "least_audible_word": 0.52,
+  "median_audible": 0.89,
+  "strongest_click": 0.0024,
+  "flat_tops in the finished sound": 0.0,
+  "flat_tops in the voice take": 0.0
+ }
+}

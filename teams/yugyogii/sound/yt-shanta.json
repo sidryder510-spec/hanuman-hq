@@ -1,0 +1,27 @@
+{
+ "episode": "yt-shanta",
+ "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-shanta-puppet.mp4",
+ "sha256": "ae9fb87cee6354dec8cf9367b9bd1eda9e69f03990041d37db86335b2aea2e7d",
+ "checked": "2026-12-28T04:12Z",
+ "faults": {},
+ "words": {
+  "verdict": "PASS",
+  "model": "gemini-3-flash-preview",
+  "lines": []
+ },
+ "numbers": {
+  "loudness_lufs": -16.0,
+  "true_peak_dbtp": -0.7,
+  "silent_start_s": 0.0,
+  "silent_end_s": 0.42,
+  "voice_shift_s": 0.0,
+  "voice_level_db": -24.9,
+  "voice_lowest_db": -1.3,
+  "loudest_music_over_voice_db": -1.4,
+  "least_audible_word": 0.52,
+  "median_audible": 0.91,
+  "strongest_click": 0.0015,
+  "flat_tops in the finished sound": 0.0,
+  "flat_tops in the voice take": 0.95
+ }
+}
