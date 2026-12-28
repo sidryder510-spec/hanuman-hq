@@ -1,0 +1,26 @@
+{
+ "episode": "morning-puri-ekadashi",
+ "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/morning-puri-ekadashi-puppet.mp4",
+ "sha256": "fd8cce9c50ed2eb11f892647f7b6d0adfd8f1408027fafe79de022718c5672db",
+ "checked": "2026-12-28T04:17Z",
+ "faults": {},
+ "words": {
+  "verdict": "NOT RUN",
+  "why": "ERROR gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To"
+ },
+ "numbers": {
+  "loudness_lufs": -15.5,
+  "true_peak_dbtp": -0.6,
+  "silent_start_s": 0.0,
+  "silent_end_s": 0.55,
+  "voice_shift_s": 0.0,
+  "voice_level_db": -21.5,
+  "voice_lowest_db": -1.7,
+  "loudest_music_over_voice_db": -3.5,
+  "least_audible_word": 0.65,
+  "median_audible": 0.95,
+  "strongest_click": 0.0015,
+  "flat_tops in the finished sound": 0.0,
+  "flat_tops in the voice take": 0.0
+ }
+}
