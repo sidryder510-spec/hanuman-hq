@@ -128,21 +128,6 @@ def pull_youtube(refresh_token: str, today: dt.date) -> dict:
                               filters=f"video=={row[0]}", sort="-views")["rows"] for row in top[:10]}
     except requests.HTTPError as e:
         out["errors"].append(f"traffic: {e.response.status_code} {e.response.text[:200]}")
-    # Who watches (Sid, 28 Dec 2026: audience age, 50+ above all). Read-only. YouTube gives ages of signed-in viewers as a share, and nothing when views are few.
-    end_d = today - dt.timedelta(days=1)
-    for name, days, metrics, extra in (
-            ("audience_age_28d", 28, ["viewerPercentage"], {"dimensions": "ageGroup"}),
-            ("audience_age_90d", 90, ["viewerPercentage"], {"dimensions": "ageGroup"}),
-            ("audience_age_gender_90d", 90, ["viewerPercentage"], {"dimensions": "ageGroup,gender"}),
-            ("countries_28d", 28, ["views", "averageViewPercentage"], {"dimensions": "country", "sort": "-views", "maxResults": "15"}),
-            ("devices_28d", 28, ["views", "averageViewPercentage"], {"dimensions": "deviceType", "sort": "-views"}),
-            ("subscribed_28d", 28, ["views", "averageViewPercentage"], {"dimensions": "subscribedStatus"}),
-            ("search_terms_90d", 90, ["views"], {"dimensions": "insightTrafficSourceDetail", "filters": "insightTrafficSourceType==YT_SEARCH", "sort": "-views", "maxResults": "25"}),
-            ("shared_to_90d", 90, ["shares"], {"dimensions": "sharingService", "sort": "-shares", "maxResults": "15"})):
-        try:
-            out[name] = yt_report(token, (end_d - dt.timedelta(days=days - 1)).isoformat(), end_d.isoformat(), metrics, **extra)
-        except requests.HTTPError as e:
-            out["errors"].append(f"{name}: {e.response.status_code} {e.response.text[:200]}")
     return out
 
 

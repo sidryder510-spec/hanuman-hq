@@ -42,11 +42,6 @@ for m in ["reach", "views", "accounts_engaged", "total_interactions", "likes", "
     acc[m] = metric(IG, m, period="day", metric_type="total_value", since=since, until=until)
 acc["follower_count_daily"] = metric(IG, "follower_count", period="day", since=since, until=until)
 out["instagram"]["last_7d"] = acc
-# who follows and who reacts, by age (Sid, 28 Dec 2026). Meta answers only from 100 followers or 100 reactions up; a gap means too few.
-for m in ("follower_demographics", "engaged_audience_demographics"):
-    r = get(f"{IG}/insights", metric=m, period="lifetime", timeframe="this_month", metric_type="total_value", breakdown="age")
-    br = ((r or {}).get("data") or [{}])[0].get("total_value", {}).get("breakdowns") or [{}]
-    out["instagram"][m] = {x["dimension_values"][0]: x["value"] for x in br[0].get("results", [])} or None
 
 media = (get(f"{IG}/media", fields="id,caption,media_type,media_product_type,timestamp,permalink,like_count,comments_count", limit=15) or {}).get("data", [])
 for x in media:
@@ -62,12 +57,6 @@ vids = (get(f"{PAGE}/videos", fields="id,title,created_time,length,permalink_url
 for v in vids:
     v["insights"] = {m: metric(v["id"], m, edge="video_insights") for m in ["blue_reels_play_count", "fb_reels_total_plays", "post_video_avg_time_watched", "post_video_followers", "post_video_social_actions"]}
 out["facebook"]["recent_videos"] = vids
-# Facebook ages: Meta retires these names one by one, so each is tried and a refusal shows under "errors"
-for m in ("page_fans_gender_age", "page_follows_gender_age", "page_impressions_by_age_gender_unique", "page_video_view_time_by_age_bucket_and_gender"):
-    out["facebook"][m] = metric(PAGE, m, period="day", since=since, until=until)
-for v in vids:
-    v["insights"]["view_time_by_age"] = metric(v["id"], "total_video_view_time_by_age_bucket_and_gender", edge="video_insights")
-    v["insights"]["post_view_time_by_age"] = metric(v["id"], "post_video_view_time_by_age_bucket_and_gender", edge="video_insights")
 
 os.makedirs("data/analytics", exist_ok=True)
 for p in (f"data/analytics/yugyogii-meta-{today}.json", "data/analytics/yugyogii-meta-latest.json"):
