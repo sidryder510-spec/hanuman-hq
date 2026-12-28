@@ -1,9 +1,12 @@
 // Cast, limbs, props and places for the big-face pilot. Same paper-cut + stitches + rivets look as sample A.
 import React from 'react';
-import {W, H, id, cl, lin, ss, out, pop, rnd, St, Riv, Soft, Eye, Head, Gem, KingCrown, PrinceCrown, RamCrown, Jata, Bust, At, FACE, RavanHead} from './base.jsx';
+import {W, H, id, cl, lin, ss, out, pop, rnd, St, Riv, Soft, Eye, Head, Gem, KingCrown, PrinceCrown, RamCrown, Jata, Bust, At, FACE, RavanHead, mixc} from './base.jsx';
 import AMP from './amp.json';
+import WIDE from './wide.json';
+import {tube, cline} from './tube.js';
 export const NOW = {t: 0};
 export const A = (t) => AMP[Math.max(0, Math.floor(t * 30))] || 0; // voice loudness, drives the mouths
+export const Wd = (t) => WIDE[Math.max(0, Math.floor(t * 30))] || 0; // wide (ee) or round (oo) mouth
 export const bl = (t, k = 0) => { const p = 2.3 + 0.5 * rnd(k), x = (t + k * 0.77) % p; return x < 0.16 ? Math.sin((x / 0.16) * Math.PI) : 0; };
 const FF = 'M-146 -110 C-160 0 -140 100 -58 188 Q0 240 58 188 C140 100 160 0 146 -110 Q140 -225 0 -230 Q-140 -225 -146 -110Z';
 const FO = 'M-158 -110 C-178 30 -170 140 -96 202 Q0 250 96 202 C170 140 178 30 158 -110 Q150 -225 0 -230 Q-150 -225 -158 -110Z';
@@ -30,20 +33,20 @@ export const Paw = ({pose = 'open', skin, dark, f = 1}) => ( // hand pointing al
     </g>}
   </g>
 );
+export const Namaste = ({skin, dark}) => <g fill={skin} stroke={dark} strokeWidth="5" strokeLinejoin="round">{[1, 0].map((i) => <g key={i} transform={`translate(${i ? 13 : -6} ${i ? -4 : 0})`}><path d="M-34 40 C-44 0 -38 -34 -30 -62 L-26 -132 Q-14 -150 -4 -132 L-3 -148 Q8 -166 18 -146 L20 -132 Q32 -142 36 -122 L34 -60 C44 -20 40 10 34 40Z" /><path d="M-4 -132 L-5 -64 M19 -132 L15 -62" fill="none" strokeWidth="3.5" strokeLinecap="round" />{!i && <path d="M-30 -20 C-14 -50 6 -62 18 -84 Q34 -86 30 -66 C20 -36 0 -8 -14 14" />}</g>)}</g>;
 export const Arm = ({from, to, bend = 1, skin, dark, sleeve, pose, f = 1, rot, k = 1, bangle, held, L = 300, el}) => {
   const dx = to[0] - from[0], dy = to[1] - from[1], d = Math.max(60, Math.hypot(dx, dy)), l = Math.max(L * k, d / 1.96), a = Math.atan2(dy, dx), b = Math.acos(cl(d / (2 * l), -1, 1)) * bend;
   const e = el || [from[0] + Math.cos(a + b) * l, from[1] + Math.sin(a + b) * l], fa = Math.atan2(to[1] - e[1], to[0] - e[0]) * 57.296, u = (p, q, x) => [p[0] + (q[0] - p[0]) * x, p[1] + (q[1] - p[1]) * x];
-  const w = [62 * k, 52 * k, 38 * k], up = poly(from, e, w[0], w[1]), lo = poly(e, to, w[1], w[2]), sl = u(from, e, 0.62);
+  const p = cline(from, e, to), w = [[0, 60 * k], [0.3, 54 * k], [0.55, 46 * k], [0.8, 41 * k], [1, 34 * k]], g = w.map(([a, h]) => [a, h + 10 * k]), q = tube(p, w);
   return (
     <g>
-      <g transform="translate(-10 16)" fill="#0c0410" stroke="#0c0410" strokeWidth="26" strokeLinejoin="round" opacity="0.22"><path d={up} /><path d={lo} /></g>
-      <g fill={dark} stroke={dark} strokeWidth="11" strokeLinejoin="round"><path d={up} /><path d={lo} /><circle cx={from[0]} cy={from[1]} r={w[0]} /><circle cx={e[0]} cy={e[1]} r={w[1]} /></g>
-      <g fill={skin}><path d={up} /><path d={lo} /><circle cx={from[0]} cy={from[1]} r={w[0]} /><circle cx={e[0]} cy={e[1]} r={w[1]} /></g>
-      <path d={`M${u(e, to, 0.06)} L${u(e, to, 0.7)}`} stroke="#fff" strokeOpacity="0.4" strokeWidth="4" strokeDasharray="3 13" strokeLinecap="round" />
-      {sleeve && <g><path d={poly(from, sl, w[0] + 9, w[1] + 15)} fill={sleeve} stroke="#00000055" strokeWidth="5" strokeLinejoin="round" /><circle cx={from[0]} cy={from[1]} r={w[0] + 8} fill={sleeve} /><path d={poly(u(from, e, 0.55), sl, w[1] + 17, w[1] + 16)} fill="url(#gold)" stroke="#8a5a14" strokeWidth="4" /></g>}
-      {!sleeve && <path d={poly(u(from, e, 0.42), u(from, e, 0.56), w[1] + 11, w[1] + 9)} fill="url(#gold)" stroke="#8a5a14" strokeWidth="5" />}
+      <path d={tube(p, w, 0, 1, 10)} transform="translate(-10 16)" fill="#0c0410" opacity="0.2" />
+      <path d={q} fill={skin} stroke={dark} strokeWidth="6" strokeLinejoin="round" />
+      <path d={tube(p, w.map(([a, h]) => [a, h * 0.3]), 0.02, 0.96)} transform={`translate(${-11 * k} ${11 * k})`} fill="#000" opacity="0.1" />
+      {sleeve && <g><path d={tube(p, g, 0, 0.38, 0, 0)} fill={sleeve} stroke="#00000066" strokeWidth="6" strokeLinejoin="round" /><circle cx={from[0]} cy={from[1]} r={66 * k} fill={sleeve} /><path d={tube(p, g, 0.33, 0.39, 4, 0)} fill="url(#gold)" stroke="#8a5a14" strokeWidth="4" /></g>}
+      {!sleeve && <path d={tube(p, w, 0.24, 0.31, 9, 0)} fill="url(#gold)" stroke="#8a5a14" strokeWidth="5" />}
       <g transform={`translate(${to[0]} ${to[1]}) rotate(${rot === undefined ? fa : rot}) scale(${k})`}>{held && held.back}<Paw pose={pose} skin={skin} dark={dark} f={f} />{held && held.front}</g>
-      {bangle ? [0.72, 0.79, 0.86].map((x, i) => <path key={x} d={poly(u(e, to, x), u(e, to, x + 0.045), w[2] + 13, w[2] + 12)} fill={i === 1 ? '#c4241a' : 'url(#gold)'} stroke="#8a5a14" strokeWidth="3" />) : <path d={poly(u(e, to, 0.74), u(e, to, 0.9), w[2] + 13, w[2] + 11)} fill="url(#gold)" stroke="#8a5a14" strokeWidth="5" />}
+      {bangle ? [0.84, 0.885, 0.93].map((x, i) => <path key={x} d={tube(p, w, x, x + 0.032, 7 * k, 0)} fill={i === 1 ? '#c4241a' : 'url(#gold)'} stroke="#8a5a14" strokeWidth="3" />) : <path d={tube(p, w, 0.84, 0.95, 8 * k, 0)} fill="url(#gold)" stroke="#8a5a14" strokeWidth="5" />}
     </g>
   );
 };
@@ -103,7 +106,7 @@ export const Prof = ({skin, dark, hair, lid = 0.12, look = [0.3, 0], brow = 0, s
     <path d="M90 82 Q126 66 152 72 Q160 82 146 88 Q118 90 90 88Z" fill={lip} />
     <clipPath id={q}><path d={PU} /></clipPath><g clipPath={`url(#${q})`}><path d="M-140 -240 H-40 C-90 -100 -80 40 -50 130 H-160Z" fill="#000" opacity="0.13" /><path d="M-150 -130 C-60 -190 60 -180 136 -130 V-260 H-150Z" fill={hair} /></g>
     <path d="M150 38 Q134 34 138 18" fill="none" stroke={dark} strokeWidth="7" strokeLinecap="round" />
-    <Eye x={66} sc={0.98} nx={0.92} lid={lid} look={look} skin={dark} line="#170c10" iris={iris} male={!fem} fear={fear} />
+    <Eye x={66} sc={0.98} nx={0.92} lid={lid} look={look} skin={dark} lidc={mixc(skin, dark, 0.42)} slant={-(cl(brow, -1, 1) * 0.9 - 0.7 * cl(Math.max(sad, fear)))} squint={0.5 * cl(-sad - 0.3)} line="#170c10" iris={iris} male={!fem} fear={fear} />
     <path transform={`translate(66 ${-106 + 8 * brow - 24 * fear}) rotate(${18 * brow - 16 * Math.max(sad, fear)}) scale(1 ${fem ? 0.6 : 1.15})`} d="M58 14 Q10 -26 -66 -4 Q0 -4 54 26Z" fill={hair === '#e9e5dc' ? '#f7f3ea' : hair} stroke={hair === '#e9e5dc' ? '#f7f3ea' : hair} strokeWidth="6" strokeLinejoin="round" />
     <g transform="translate(-46 -4)"><path d="M0 -46 C34 -52 40 -6 22 20 Q10 48 -6 40 C-26 20 -30 -40 0 -46Z" fill={skin} stroke={dark} strokeWidth="6" /><circle cy="64" cx="2" r="22" fill="none" stroke="url(#gold)" strokeWidth="9" /><circle cy="98" cx="2" r="15" fill="url(#gold)" stroke="#8a6420" strokeWidth="3" /></g>
     {must && <path d="M150 52 C110 46 70 62 40 60 C6 58 -10 34 6 16 C-34 24 -34 90 22 94 C80 98 130 84 152 68Z" fill={must} stroke="#000" strokeOpacity="0.4" strokeWidth="4" />}

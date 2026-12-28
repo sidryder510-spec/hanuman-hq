@@ -31,7 +31,7 @@ export const Defs = () => (
 // ---------------- the big puppet face (local units: about 320 wide, 430 tall, centre at the nose) ----------------
 export const FACE = 'M-156 -110 C-170 10 -150 120 -78 196 Q0 256 78 196 C150 120 170 10 156 -110 Q150 -225 0 -230 Q-150 -225 -156 -110Z';
 export const EYE = 'M-60 4 Q-6 -46 58 -4 Q4 36 -60 4Z';
-export const Eye = ({fear = 0, sc = 1.02, nx = 1, baby, x, flip, lid, look, skin, line, iris, male}) => {
+export const Eye = ({slant = 0, squint = 0, lidc, fear = 0, sc = 1.02, nx = 1, baby, x, flip, lid, look, skin, line, iris, male}) => {
   const c = id('e');
   return (
     <g transform={`translate(${x} -34) scale(${(flip ? -1 : 1) * sc * nx} ${sc * (1 + 0.3 * fear)})`}>
@@ -42,16 +42,19 @@ export const Eye = ({fear = 0, sc = 1.02, nx = 1, baby, x, flip, lid, look, skin
           <circle cx="0" cy="-6" r={baby ? 33 : 25 - 7 * fear} fill={iris} /><circle cx="0" cy="-6" r={baby ? 20 : 13 - 5 * fear} fill="#120a0a" /><circle cx={flip ? 8 : -8} cy="-14" r="6" fill="#fff" />
         </g>
         <path d="M-70 -60 H70 V-34 Q0 -14 -70 -26Z" fill="#000" opacity="0.22" />
-        <rect x="-70" y="-64" width="140" height={26 + 78 * lid} fill={skin} />
-        <path d={`M-70 ${-38 + 78 * lid} H70`} stroke={line} strokeWidth="9" />
+        <path d={`M-74 -70 H74 V${-38 + 78 * lid - 13 * slant} Q0 ${-44 + 90 * lid} -74 ${-38 + 78 * lid + 13 * slant}Z`} fill={lidc || skin} />
+        <path d={`M-74 ${-38 + 78 * lid + 13 * slant} Q0 ${-44 + 90 * lid} 74 ${-38 + 78 * lid - 13 * slant}`} stroke={line} strokeWidth={lid > 0.7 ? 11 : 9} fill="none" />
+        {squint > 0.02 && <g><path d={`M-74 60 V${40 - 26 * squint} Q0 ${34 - 52 * squint} 74 ${40 - 26 * squint} V60Z`} fill={lidc || skin} /><path d={`M-74 ${40 - 26 * squint} Q0 ${34 - 52 * squint} 74 ${40 - 26 * squint}`} stroke={line} strokeWidth="6" fill="none" /></g>}
       </g>
       <path d={'M-60 5 Q-6 -52 60 -6' + (male || baby ? '' : ' L74 -15')} stroke={line} strokeWidth={baby ? 7 : male ? 9 : 11} fill="none" strokeLinecap="round" strokeLinejoin="round" opacity={1 - 0.75 * lid} />
-      <path d="M-60 6 Q4 40 60 -2" stroke={line} strokeWidth={baby ? 3 : 6} fill="none" strokeLinecap="round" />
+      <path d="M-60 6 Q4 40 60 -2" stroke={line} opacity={1 - squint} strokeWidth={baby ? 3 : 6} fill="none" strokeLinecap="round" />
       <path d="M-70 -44 Q0 -84 72 -40" stroke="#000" strokeOpacity="0.18" strokeWidth="7" fill="none" strokeLinecap="round" />
     </g>
   );
 };
-export const Head = ({skin, dark, hair = '#1b1018', lid = 0, look = [0, 0], brow = 0, mouth = 0, crown, must, beard, tilak = 'u', male, iris = '#5a2f16', simple, turn = 0, lip = '#b2473f', sad = 0, glow = 0, sil, face = FACE, fem, extra, big = 1, back, cheek, noear, bk = 1, nose = 1, drop = 0, baby, ear, crop, fear = 0}) => {
+export const mixc = (a, b, k) => '#' + [1, 3, 5].map((i) => Math.round(parseInt(a.slice(i, i + 2), 16) * (1 - k) + parseInt(b.slice(i, i + 2), 16) * k).toString(16).padStart(2, '0')).join('');
+export const Head = ({skin, dark, hair = '#1b1018', lid = 0, look = [0, 0], brow = 0, mouth = 0, crown, must, beard, tilak = 'u', male, iris = '#5a2f16', simple, turn = 0, lip = '#b2473f', sad = 0, glow = 0, sil, face = FACE, fem, extra, big = 1, back, cheek, noear, bk = 1, nose = 1, drop = 0, baby, ear, crop, fear = 0, wide = 0, browL = 0, browR = 0}) => {
+  const joy = cl(-sad) * (baby ? 0.4 : 1), sqz = 0.62 * cl(joy * 1.25 - 0.25), fx = 1 + 0.035 * joy - 0.035 * fear * Math.max(0, mouth), lidc = mixc(skin, dark, 0.42), sl = cl(brow, -1, 1) * 0.9 - 0.7 * cl(Math.max(sad, fear)), wd0 = 1 + 0.22 * wide;
   const ex = fem ? 77 : 82, jw = 0.075 * Math.max(0, mouth) * (1 + 0.5 * fear), L1 = Math.min(1, Math.abs(turn) / 1.4), far = turn > 0 ? 1 : -1;
   const c = id('f');
   return (
@@ -63,26 +66,27 @@ export const Head = ({skin, dark, hair = '#1b1018', lid = 0, look = [0, 0], brow
         <ellipse cx="-164" cy="-8" rx="17" ry="32" fill={skin} opacity="0.7" /><ellipse cx="164" cy="-8" rx="17" ry="32" fill={skin} opacity="0.7" />
         {[-172, 172].map((x) => <g key={x}><circle cx={x} cy="62" r="22" fill="none" stroke={ear || 'url(#gold)'} strokeWidth="9" /><circle cx={x} cy="96" r="15" fill={ear || 'url(#gold)'} stroke="#8a6420" strokeWidth="3" /></g>)}
       </g>
-      <path transform={`translate(0 ${230 * jw}) scale(1 ${1 + jw})`} d={face} fill={skin} stroke={dark} strokeWidth="5" />
-      <clipPath id={c}><path transform={`translate(0 ${230 * jw}) scale(1 ${1 + jw})`} d={face} /></clipPath>
+      <path transform={`translate(0 ${230 * jw}) scale(${fx} ${1 + jw})`} d={face} fill={skin} stroke={dark} strokeWidth="5" />
+      <clipPath id={c}><path transform={`translate(0 ${230 * jw}) scale(${fx} ${1 + jw})`} d={face} /></clipPath>
       <g clipPath={`url(#${c})`}>
         <path d="M-170 -240 H-60 C-150 -90 -140 90 -40 260 H-170Z" fill="#000" opacity="0.13" />
         <path d="M-160 -130 Q0 -250 160 -130 V-260 H-160Z" fill={hair} />
+        {joy > 0.45 && !baby && !fem && <g fill="none" stroke={dark} strokeWidth="6" strokeLinecap="round" opacity={(joy - 0.45) * 0.7}><path d="M-118 34 Q-92 58 -64 44" /><path d="M118 34 Q92 58 64 44" /></g>}
         {(!male || cheek) && <g><ellipse cx="-84" cy="70" rx="46" ry="30" fill={baby ? '#ff7a9a' : '#ff6a3a'} opacity={baby ? 0.4 : 0.13} /><ellipse cx="84" cy="70" rx="46" ry="30" fill={baby ? '#ff7a9a' : '#ff6a3a'} opacity={baby ? 0.4 : 0.13} /></g>}
         {male && <path d="M-150 60 Q-120 160 -60 196 Q0 240 60 196 Q120 160 150 60 Q110 150 50 172 Q0 190 -50 172 Q-110 150 -150 60Z" fill="#3a2a2a" opacity="0.16" />}
         {glow > 0 && <rect x="-180" y="-240" width="360" height="500" fill="url(#under)" opacity={glow} />}
       </g>
       <g transform={`translate(${turn * 32} ${drop}) scale(${drop ? 0.92 : 1})`}>
-        <g transform={`translate(0 ${-34 * (1 - big)}) scale(1 ${big})`}><Eye fear={fear} nx={far < 0 ? 1 - 0.2 * L1 : 1} baby={baby} x={-ex + (far < 0 ? 8 * L1 : 0)} lid={lid} look={look} skin={dark} line="#170c10" iris={iris} male={male} flip />
-        <Eye fear={fear} nx={far > 0 ? 1 - 0.2 * L1 : 1} baby={baby} x={ex - (far > 0 ? 8 * L1 : 0)} lid={lid} look={look} skin={dark} line="#170c10" iris={iris} male={male} /></g>
-        {[-1, 1].map((s) => <path key={s} transform={`translate(${s * 78} ${-112 + 8 * brow - 9 * Math.max(0, -sad) - 26 * fear}) scale(${s} ${fem ? 0.62 : bk}) rotate(${-20 * brow + 16 * Math.max(0, sad) + 22 * fear + 5 * Math.max(0, -sad)})${male ? ' scale(1.05 1.25)' : ''}`} d="M-58 14 Q-10 -26 66 -4 Q0 -4 -54 26Z" fill={hair} stroke={hair} strokeWidth="6" strokeLinejoin="round" />)}
+        <g transform={`translate(0 ${-34 * (1 - big)}) scale(1 ${big})`}><Eye slant={sl} squint={sqz} lidc={lidc} fear={fear} nx={far < 0 ? 1 - 0.2 * L1 : 1} baby={baby} x={-ex + (far < 0 ? 8 * L1 : 0)} lid={lid} look={look} skin={dark} line="#170c10" iris={iris} male={male} flip />
+        <Eye slant={sl} squint={sqz} lidc={lidc} fear={fear} nx={far > 0 ? 1 - 0.2 * L1 : 1} baby={baby} x={ex - (far > 0 ? 8 * L1 : 0)} lid={lid} look={look} skin={dark} line="#170c10" iris={iris} male={male} /></g>
+        {[-1, 1].map((s) => { const a = cl(brow, -1, 1), up = Math.max(sad, fear, 0), e = s < 0 ? browL : browR, th = (fem ? 9 : 15) * (fem ? 1 : bk), y = -112 - 12 * joy - 20 * fear - 20 * e, inn = y + 20 * a - 24 * up + 4, mid = y - 20 - 12 * joy - 10 * fear + 6 * a - 6 * e, out = y + 6 - 12 * a + 12 * up + 6 * joy; return <path key={s} transform={`translate(${s * 14} 0) scale(${s} 1)`} d={`M4 ${inn + th} Q56 ${mid + th * 0.5} 134 ${out} Q62 ${mid - th * 1.5} 6 ${inn - th}Z`} fill={hair} stroke={hair} strokeWidth="6" strokeLinejoin="round" />; })}
         {brow > 0.4 && <path d="M-14 -112 V-86 M12 -112 V-86" stroke={dark} strokeWidth="6" strokeLinecap="round" />}
         <g transform={`translate(0 ${62 * (1 - nose)}) scale(${nose * (turn > 0.3 ? -1 : 1)} ${nose})`}>
         <path d="M-8 -60 Q-20 20 -36 44 Q-30 66 0 66 Q30 66 36 44" fill="none" stroke={dark} strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
         <path d="M-6 -50 Q-10 10 -4 46 Q8 52 14 40 Q4 0 6 -50Z" fill="#fff" opacity="0.14" />
         </g>
         <g transform={`translate(0 118) scale(${baby ? 0.7 : 1})`}>
-          {(() => { const sm = Math.max(0, -sad), wd = 52 + 26 * sm, cy = 22 * Math.max(0, sad) - 26 * sm, dp = 24 * sm, m = Math.max(mouth, 0) * (1 + 0.7 * fear); return <g>
+          {(() => { const sm = Math.max(0, -sad), wd = (52 + 26 * sm) * wd0, cy = 22 * Math.max(0, sad) - 26 * sm, dp = 24 * sm, m = Math.max(mouth, 0) * (1 + 0.7 * fear); return <g>
             {sm > 0.25 && !fem && <path d={`M${-wd - 12} ${cy - 12} q-10 12 -2 28 M${wd + 12} ${cy - 12} q10 12 2 28`} stroke={dark} strokeWidth="7" fill="none" strokeLinecap="round" />}
             {(m > 0.05 || sm > 0.55) && <path d={`M${-wd + 6} ${cy} Q0 ${-16 + dp} ${wd - 6} ${cy} Q0 ${20 + 60 * m + 1.9 * dp} ${-wd + 6} ${cy}Z`} fill="#3a0d12" />}
             {(m > 0.25 || sm > 0.55) && sad < 0.3 && <path d={`M${-wd * 0.72} ${cy * 0.55 - 1 + dp * 0.3} Q0 ${-12 + dp * 1.05} ${wd * 0.72} ${cy * 0.55 - 1 + dp * 0.3} L${wd * 0.6} ${cy * 0.4 + 10 + dp * 0.55} Q0 ${6 + dp * 1.5} ${-wd * 0.6} ${cy * 0.4 + 10 + dp * 0.55}Z`} fill="#fffaf0" />}
@@ -96,7 +100,7 @@ export const Head = ({skin, dark, hair = '#1b1018', lid = 0, look = [0, 0], brow
         {tilak === 'u' && <g><path d="M-20 -178 Q-20 -112 0 -106 Q20 -112 20 -178" fill="none" stroke="#f7e6b0" strokeWidth="9" strokeLinecap="round" /><path d="M0 -180 V-122" stroke="#c43c3c" strokeWidth="11" strokeLinecap="round" /></g>}
         {tilak === 'tri' && <g>{[-168, -150, -132].map((y) => <path key={y} d={`M-58 ${y + 6} Q0 ${y - 8} 58 ${y + 6}`} stroke="#f2eee6" strokeWidth="8" fill="none" strokeLinecap="round" />)}<circle cx="0" cy="-150" r="12" fill="#c43c3c" /></g>}
       </g>
-      <St d="M-138 -80 C-148 20 -128 116 -66 180 Q0 230 66 180 C128 116 148 20 138 -80" />
+      {!fem && <St d="M-138 -80 C-148 20 -128 116 -66 180 Q0 230 66 180 C128 116 148 20 138 -80" />}
       {crop && <g transform={`translate(${turn * 7} 0)`}>{crop}</g>}
       {extra && <g transform={`translate(${turn * 32} 0)`}>{extra}</g>}
       <g transform={`translate(${turn * 9} 0)`}>{crown}</g>
