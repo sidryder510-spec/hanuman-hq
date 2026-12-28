@@ -18,16 +18,23 @@ import datetime as dt, hashlib, json, os, pathlib, re, sys, unicodedata, urllib.
 
 G, YT = "https://graph.facebook.com/v27.0", "https://www.googleapis.com/youtube/v3"
 AUTO_DAYS, LIST_DAYS, DAY_CAP, RUN_CAP = 3, 7, 20, 8
-GOOD_EMOJI = set("🙏❤🧡💛💚💙💜💖💕💗💓🤍🚩🔱🕉🌹🌺🌸🌼🌷💐👏👍👌🙌🔥😊🥰😍😇🤗💯✨🎉🪔🔔📿🛕🐒🏹")
-JOINERS = dict.fromkeys([0xFE0F, 0xFE0E, 0x200D, 0x200C, *range(0x1F3FB, 0x1F400)])
-SENSITIVE = r"suicid|kill (my|him|her)self|want to die|end my life|self.?harm|hurt (myself|me)|abus(e|ed|ing) me|beats me|in danger|save me|emergency|" \
-            r"आत्महत्या|खुदकुशी|मरना चाह|मर जाऊ|जीना नह|जान दे|जान से मार|बचाओ|मुझे मारत|खतरे में|aatm?a?hatya|khud ?kushi|marna chah|mar jau|jeena nah|bachao"
-SPAM = r"sub ?4 ?sub|sub (for|to) sub|(check|visit|see) (out )?my (channel|profile|page|bio|link)|(free|buy) (followers|likes|subs)|" \
-       r"(earn|make) (₹|\$|money|\d)|(recover|double) your (money|crypto|funds)|(forex|crypto|bitcoin) (trad|expert|mentor|invest)|t\.me/|" \
-       r"मेरा चैनल|मेरे चैनल|mera channel|mere channel"
+GOOD_EMOJI = set("🙏❤🧡💛💚💙💜💖💕💗💓🤍🚩🔱🕉🌹🌺🌸🌼🌷💐👏👍👌🙌🔥😊🥰😍😇🤗💯✨🎉🪔🔔📿🛕🏹")
+JOINERS = dict.fromkeys([0xFE0F, 0xFE0E, 0x200D, 0x200C, 0x20E3, *range(0x1F3FB, 0x1F400)])
+SENSITIVE = r"suicid|kill (my|him|her)self|(want to|wanna) die|\bkms\b|end (my life|it all)|no reason to live|can'?t go on|self.?harm|hurt (myself|me)|" \
+            r"abus(e|ed|ing) me|(beats|hits) me|in danger|save me(?! money)|emergency(?! (fund|saving))|" \
+            r"आत्महत्या|खुदकुशी|मरना चाह|मरने का मन|मर जा|जीना नह|जान दे|जान से मार|फांसी|जहर|उठा लो|बचाओ|मुझे मारत|खतरे में|" \
+            r"aa?tma?hatya|khud ?kushi|marna chah|marne ka man|mar ja|jeena nah|jaan de|phaa?nsi|bachao"
+SPAM = r"sub ?4 ?sub|sub (for|to) sub|(free|buy) (followers|likes|subs)|(recover|double) your (money|crypto|funds)|" \
+       r"(forex|crypto|bitcoin) (trad|expert|mentor|invest)|t\.me/"
+MAYBE_SPAM = r"(check|visit|see) (out )?my (channel|profile|page|bio|link)|(earn|make) .{0,20}(daily|a day|per day|from home)|मेरा चैनल|मेरे चैनल|mera channel|mere channel"
 ABUSE = r"\bf+u+c+k|bitch|asshole|madar ?chod|bh?en ?chod|chutiy|\bgandu|bhosdi|haram(i|zad)|मादरचोद|बहनचोद|भेनचोद|चूतिय|गांडू|भोसड|हराम(ी|ज)"
-ASKS_AI = r"\ba\.?i\b|एआई|एआइ|chat ?gpt|\b(ro)?bots?\b|artificial|automated|real (person|human|voice)|are you (real|human)|रोबोट|इंसान"
-YES_NO = {"no", "nahi", "nahin", "नही", "नहीं", "ना"}
+ASKS_AI = r"\ba\.?i\b|\ba i\b|एआई|एआइ|\btts\b|gpt|\b(ro)?bots?\b|robotic|artificial|automated|fake voice|not human|real (person|human|voice)|" \
+          r"are you (real|human)|रोबोट|इंसान|असली आवाज|asli awa"
+# Made only of listed words, yet not a plain thanks, praise or chant (found by the Independent Reviewer, 28 Dec 2026).
+NOT_PLAIN = r"[\"“”]|\b(is|was) (it|this|the)\b|^so much for\b|\b(good|nice|great) for (you|u)\b|\b(jobs?|work) for\b|" \
+            r"(namo|नमो)(?! (bhag|भग|nar|नार|shiv|शिव|nam|नम))|(ki|की) (maa?|मां)(?!\S)|^(maa?|मां) (ki|ka|की|का)$|" \
+            r"^(acha|accha|achha|अच्छा)( (ji|जी|haan|हां))?$"
+YES_NO = {"no", "nope", "true", "false", "nahi", "nahin", "नही", "नहीं", "ना"}
 
 
 def norm(t):
@@ -48,7 +55,7 @@ def sort(text, desk):
     if has(norm(SENSITIVE)):
         return "sensitive", "may need care"
     if has(norm(desk["business"])):
-        return "business", "looks like spam too" if has(norm(SPAM)) else ""
+        return "business", "looks like spam too" if has(norm(SPAM)) or has(norm(MAYBE_SPAM)) else ""
     if has(norm(ABUSE)):
         return "no_reply", "abuse"
     if has(norm(SPAM)):
@@ -59,6 +66,8 @@ def sort(text, desk):
         return "no_reply", "keyword, answered by the DM tool"
     if has(ASKS_AI):
         return "asks_ai", "asks about AI"
+    if has(norm(MAYBE_SPAM)):
+        return "other", "looks like spam"
     if "?" in t or "？" in t:
         return "other", "question"
     kind = everyday(t, desk)
@@ -69,7 +78,7 @@ def everyday(t, desk):
     """The reply set for a comment made only of listed words and friendly emoji, else None (= goes to Sid)."""
     words = re.findall(r"[\w\u0900-\u097f']+", t)
     rest = re.sub(r"[\w\u0900-\u097f'\s.,!…~*#\-–—\"“”:;()&]+", "", t)
-    if any(c not in GOOD_EMOJI for c in rest) or len(words) > 12:
+    if any(c not in GOOD_EMOJI or c in desk.get("unfriendly_emoji", "") for c in rest) or len(words) > 12 or re.search(NOT_PLAIN, t):
         return None
     if not words:
         return "emoji" if rest else None
@@ -86,6 +95,8 @@ def everyday(t, desk):
     if "answer" in kinds and all(in_list(w, sets["answer"]) or w in {"जी", "ji"} for w in words):
         return "answer"
     if any(in_list(w, YES_NO) for w in words):  # "नहीं" beside anything else can be a complaint ("जानकारी नहीं है")
+        return None
+    if kinds.count("shiv") == 1 and {"har", "हर"} & set(words):  # one "har" is "every", not a chant
         return None
     return min(kinds, key=list(sets).index)  # desk.json lists the kinds in order: a chant beats praise, praise beats thanks
 
@@ -106,7 +117,7 @@ def call(method, url, headers=None, body=None, **p):
         return json.load(urllib.request.urlopen(urllib.request.Request(full, data=data, headers=h, method=method), timeout=60))
     except urllib.error.HTTPError as e:  # never the URL: it can carry the token
         raise RuntimeError(f"{url.split('/', 3)[-1]} -> {e.code} {e.read().decode(errors='replace')[:250]}") from None
-    except urllib.error.URLError as e:
+    except OSError as e:  # URLError, timeout
         raise RuntimeError(f"{url.split('/', 3)[-1]} -> {type(e).__name__}") from None
 
 
@@ -134,7 +145,8 @@ def read_youtube(desk, tok):
         msgs = [{"id": c["id"], "text": c["snippet"].get("textOriginal") or c["snippet"].get("textDisplay"), "at": ts(c["snippet"]["publishedAt"]),
                  "ours": (c["snippet"].get("authorChannelId") or {}).get("value") == me, "link": f"https://www.youtube.com/watch?v={vid}&lc={c['id']}"}
                 for c in [i["snippet"]["topLevelComment"], *sorted(i.get("replies", {}).get("comments", []), key=lambda c: c["snippet"]["publishedAt"])]]
-        out.append({"platform": "YouTube", "top": i["id"], "post": line1(title.get(vid)), "post_id": vid, "msgs": msgs})
+        out.append({"platform": "YouTube", "top": i["id"], "post": line1(title.get(vid)), "post_id": vid, "msgs": msgs,
+                    "partial": i["snippet"]["totalReplyCount"] > len(msgs) - 1})  # our own reply may be among those not shown
     return out
 
 
@@ -144,7 +156,7 @@ def read_instagram(desk, tok):
     c = "id,text,timestamp,username"
     media = call("GET", f"{G}/{ig}/media", limit=40, access_token=tok,
                  fields=f"id,caption,permalink,comments.limit(50){{{c},replies.limit(50){{{c}}}}}").get("data", [])
-    msg = lambda x, m: {"id": x["id"], "text": x.get("text"), "at": ts(x["timestamp"]), "ours": x.get("username") == me, "link": m.get("permalink")}
+    msg = lambda x, m: {"id": x["id"], "text": x.get("text"), "at": ts(x["timestamp"]), "ours": x.get("username") in (me, None), "link": m.get("permalink")}
     return [{"platform": "Instagram", "top": x["id"], "post": line1(m.get("caption")), "post_id": m["id"],
              "msgs": [msg(x, m), *sorted((msg(r, m) for r in x.get("replies", {}).get("data", [])), key=lambda r: r["at"])]}
             for m in media for x in m.get("comments", {}).get("data", [])]
@@ -180,6 +192,7 @@ def sha(replies):
 def plan(threads, desk, approved, now, replied=()):
     """Decides for every unanswered viewer message. Returns (to_post, waiting, counts). Posts nothing."""
     ok = {a["comment_id"]: a for a in approved}
+    from_set = {norm(r) for rs in desk["replies"].values() for r in rs}
     used, today = {}, 0
     for t in threads:
         for n, m in enumerate(t["msgs"]):
@@ -192,8 +205,9 @@ def plan(threads, desk, approved, now, replied=()):
         for n, m in enumerate(t["msgs"]):
             if m["ours"] or now - m["at"] > dt.timedelta(days=LIST_DAYS):
                 continue
-            answered = m["id"] in replied or any(x["ours"] and x["at"] >= m["at"] for x in t["msgs"][n + 1:])
             pile, kind = sort(m["text"], desk)
+            # an everyday reply to someone else in the thread doesn't answer a question or a business comment
+            answered = m["id"] in replied or any(x["ours"] and x["at"] >= m["at"] and (pile == "everyday" or norm(x["text"]) not in from_set) for x in t["msgs"][n + 1:])
             a = ok.get(m["id"])
             row = {"platform": t["platform"], "pile": pile, "kind": kind, "post": t["post"], "comment": redact(m["text"]),
                    "comment_id": m["id"], "at": m["at"].isoformat(), "link": m["link"]}
@@ -203,7 +217,7 @@ def plan(threads, desk, approved, now, replied=()):
                 key = "already answered"
             elif a and not a.get("reply"):
                 key = "left alone on Sid's word"
-            elif a and norm(a["comment"]) == norm(redact(m["text"])):
+            elif a and a.get("ok") and norm(a["comment"]) == norm(redact(m["text"])):
                 key = "Sid's OK"
                 to_post.append({**row, "top": t["top"], "reply": a["reply"]})
             elif pile == "no_reply":
@@ -211,7 +225,7 @@ def plan(threads, desk, approved, now, replied=()):
             elif pile == "everyday":
                 mine = used.setdefault((t["platform"], t["post_id"]), set())
                 free = [r for r in desk["replies"][kind] if norm(r) not in mine]
-                if n and not top_ours or auto_here or now - m["at"] > dt.timedelta(days=AUTO_DAYS) or not free or today >= DAY_CAP or len(to_post) >= RUN_CAP:
+                if n and not top_ours or auto_here or t.get("partial") or now - m["at"] > dt.timedelta(days=AUTO_DAYS) or not free or today >= DAY_CAP or len(to_post) >= RUN_CAP:
                     key = "everyday, no reply needed"  # viewers chatting, our second reply in a thread, old, every variant used here, or cap
                 else:
                     r = free[int(hashlib.sha256(m["id"].encode()).hexdigest(), 16) % len(free)]
@@ -258,10 +272,12 @@ def main(argv):
     to_post, waiting, counts = plan(threads, desk, approved, now, replied)
     for r in to_post:
         if live:
+            replied.append(r["comment_id"])  # before the call: after a timeout the reply may still be up
             try:
                 print("posted", r["platform"], post_reply(r["platform"], r["top"], r["reply"], toks), "|", r["comment"], "->", r["reply"], flush=True)
-                replied.append(r["comment_id"])
             except RuntimeError as e:
+                if "-> 4" in str(e):  # refused, so surely not up: may be tried again
+                    replied.remove(r["comment_id"])
                 problems.append(f"reply not posted on {r['platform']}: {e}")
         else:
             print("would post", r["platform"], "|", r["comment"], "->", r["reply"])

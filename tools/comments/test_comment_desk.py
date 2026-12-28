@@ -5,7 +5,7 @@ import comment_desk as c  # noqa: E402
 
 D = json.loads(pathlib.Path("teams/yugyogii/comments/desk.json").read_text(encoding="utf-8"))
 CASES = {  # comment -> (pile, reply set or None = any)
-    "जय श्री राम 🙏🙏": ("everyday", "ram"), "Jai Shree Raaam": ("everyday", "ram"), "हरे राम हरे कृष्ण": ("everyday", "ram"),
+    "जय श्री राम 🙏🙏": ("everyday", "ram"), "Jai Shree Raaam": ("everyday", "ram"), "हरे राम हरे कृष्ण": ("everyday", "krishna"), "Hare Ram": ("everyday", "ram"),
     "जय बजरंगबली की जय": ("everyday", "hanuman"), "Har Har Mahadev 🔱": ("everyday", "shiv"), "ॐ नमः शिवाय।": ("everyday", "shiv"),
     "Radhe Radhe": ("everyday", "krishna"), "जय माँ दुर्गा": ("everyday", "devi"), "गणपति बप्पा मोरया": ("everyday", "ganesh"),
     "बहुत सुंदर कथा 🙏": ("everyday", "praise"), "बढ़िया जानकारी": ("everyday", "praise"), "Niceee video": ("everyday", "praise"),
@@ -13,6 +13,12 @@ CASES = {  # comment -> (pile, reply set or None = any)
     "🙏❤️🚩": ("everyday", "emoji"), "जय हो": ("everyday", "hello"),
     "Jay shanidev": ("everyday", "shani"), "Om shani dev 🙏🙏": ("everyday", "shani"), "Jai parshuram🙏🏻": ("everyday", "parshuram"),
     "#Jaihanuman #jai Shree Ram 🚩": ("everyday", "hanuman"), "JaiShreeKrishna": ("everyday", "krishna"), "Billi": ("other", None), "#follow4follow": ("other", None),
+    "1️⃣": ("everyday", "answer"), "जय श्रीराम": ("everyday", "ram"), "ॐ नमो भगवते वासुदेवाय": ("everyday", "krishna"),
+    # the Reviewer's finds, 28 Dec 2026
+    "भाई की माँ": ("other", None), "sir ki ma": ("other", None), "har har namo": ("other", None), "hey ram": ("other", None), "अच्छा जी": ("other", None),
+    "is this good": ("other", None), 'great "information"': ("other", None), "har video best": ("other", None), "हर भाई": ("other", None),
+    "mere channel ke liye video banao, kitna loge": ("business", None), "shoutout doge": ("business", None), "marne ka man hai": ("sensitive", None),
+    "wanna die": ("sensitive", None), "robotic voice": ("asks_ai", None), "check my channel": ("other", "looks like spam"),
     # one unknown word, a doubt or a complaint is Sid's
     "ಸ್ವಾಮಿಯೇ ಶರಣಂ ಅಯ್ಯಪ್ಪ": ("other", None), "जानकारी नहीं है": ("other", None), "गलत जानकारी": ("other", None), "बहुत अच्छा नहीं": ("other", None),
     "जय भीम": ("other", None), "जय स्वामीनारायण": ("other", None), "राम नाम सत्य है": ("other", None), "हा हा हा": ("other", None),
@@ -77,4 +83,12 @@ s = run(th(m("मैं मरना चाहता हूँ", 1)))[1][0]
 assert "मरना" not in s["comment"]
 b = run(th(m("Paid collab?", 1)))
 assert b[0] == [] and b[1][0]["pile"] == "business"
+# a busy thread under our first comment: the everyday answer goes out, and the other three stay on Sid's list on the next run too
+busy = [m("आपका जवाब? 1 या 2", 9, True), m("1", 5), m("Paid collab?", 5), m("यह कहाँ लिखा है", 5), m("मैं मरना चाहता हूँ", 5)]
+p, w, _ = run(th(*busy))
+assert len(p) == 1 and len(w) == 3
+p, w, _ = run(th(*busy, m(p[0]["reply"], 1, True)))
+assert p == [] and len(w) == 3
+assert run(th(q), approved=[{**ok, "ok": ""}])[0] == []  # no record of Sid's yes, no post
+assert run({**th(m("जय श्री राम", 1)), "partial": True})[0] == []  # YouTube didn't show every reply
 print("ok", len(CASES), "comments,", sum(map(len, D["replies"].values())), "replies, set", c.sha(D["replies"]))
