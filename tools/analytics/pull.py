@@ -16,7 +16,9 @@ Secrets (GitHub Actions -> Settings -> Secrets and variables -> Actions):
 
 from __future__ import annotations
 
+import csv
 import datetime as dt
+import io
 import json
 import os
 import pathlib
@@ -26,6 +28,7 @@ import requests
 
 GRAPH = "https://graph.facebook.com/v25.0"
 YTA = "https://youtubeanalytics.googleapis.com/v2/reports"
+YTR = "https://youtubereporting.googleapis.com/v1"
 YTD = "https://www.googleapis.com/youtube/v3"
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 TIMEOUT = 60
@@ -200,6 +203,53 @@ def pull_settings(token: str) -> dict:
             "playlists": [{"title": p["snippet"]["title"], "videos": p["contentDetails"]["itemCount"]} for p in lists]}
 
 
+def sum_reach(rows: list[dict], key: str) -> dict:
+    """Thumbnail impressions and the click rate (weighted by impressions, in the report's own unit) per value of `key`."""
+    out: dict = {}
+    for r in rows:
+        n = int(float(r.get("video_thumbnail_impressions") or 0))
+        c = out.setdefault(r.get(key), {"impressions": 0, "ctr": 0.0})
+        c["ctr"] += n * float(r.get("video_thumbnail_impressions_ctr") or 0)
+        c["impressions"] += n
+    for c in out.values():
+        c["ctr"] = round(c["ctr"] / c["impressions"], 4) if c["impressions"] else None
+    return out
+
+
+def pull_reach(token: str) -> dict:
+    """Thumbnail impressions and click rate (YouTube Reporting API). YouTube only builds these daily files once a job exists,
+    so a missing job is created (free, private to the channel). First files come within about 48 h, with 30 days of history."""
+    h = {"Authorization": f"Bearer {token}"}
+
+    def call(method: str, url: str, **kw) -> requests.Response:
+        r = requests.request(method, url, headers=h, timeout=TIMEOUT, **kw)
+        if not r.ok:
+            raise RuntimeError(f"{r.status_code} {r.text[:300]}")
+        return r
+
+    out: dict = {"errors": []}
+    jobs = {j["reportTypeId"]: j for j in call("GET", f"{YTR}/jobs").json().get("jobs", [])}
+    for kind, keys in (("channel_reach_basic_a1", ["video_id"]),
+                       ("channel_reach_combined_a1", ["traffic_source_type", "device_type"])):
+        try:
+            job = jobs.get(kind) or call("POST", f"{YTR}/jobs", json={"reportTypeId": kind, "name": f"hanuman {kind}"}).json()
+            newest: dict = {}  # YouTube can re-issue a day: keep the latest file per day
+            for r in call("GET", f"{YTR}/jobs/{job['id']}/reports", params={"pageSize": 200}).json().get("reports", []):
+                if r["createTime"] > newest.get(r["startTime"], {}).get("createTime", ""):
+                    newest[r["startTime"]] = r
+            days = [newest[k] for k in sorted(newest)[-28:]]
+            rows: list[dict] = []
+            for r in days:
+                if r["downloadUrl"].startswith(f"{YTR}/"):  # the token goes to YouTube only
+                    rows += csv.DictReader(io.StringIO(call("GET", r["downloadUrl"]).text))
+            out[kind] = {"job_created": job.get("createTime"), "days": len(days),
+                         "from": days[0]["startTime"] if days else None, "to": days[-1]["endTime"] if days else None,
+                         **{f"by_{k}": sum_reach(rows, k) for k in keys}}
+        except Exception as e:
+            out["errors"].append(f"{kind}: {e}"[:300])
+    return out
+
+
 def age_shares(report: dict | None) -> dict:
     """{'age45-54': 12.3, ...} summed over gender; empty when YouTube gave no rows."""
     r = report or {}
@@ -316,10 +366,11 @@ def main() -> int:
                 ids = [r[0] for r in (d.get("top_videos_28d") or {}).get("rows", [])]
                 token = google_access_token(tok)
                 d["audience"] = pull_audience(token, today, ids)
-                try:
-                    d["settings"] = pull_settings(token)
-                except Exception as e:
-                    d["audience"]["errors"].append(f"settings: {e}"[:200])
+                for part, pull_part in (("settings", pull_settings), ("reach", pull_reach)):
+                    try:
+                        d[part] = pull_part(token)
+                    except Exception as e:
+                        d["audience"]["errors"].append(f"{part}: {e}"[:300])
         except Exception as e:  # keep going for the other channels
             result["failed"].append(f"youtube {name}: {e}")
 
@@ -350,7 +401,8 @@ def main() -> int:
         lines += ["", "Skipped (secret not set): " + "; ".join(result["skipped"])]
     if result["failed"]:
         lines += ["", "FAILED: " + "; ".join(result["failed"])]
-    errs = [f"{k}/{n}: {e}" for k in ("youtube", "meta") for n, d in result[k].items() for e in d.get("errors", []) + (d.get("audience") or {}).get("errors", [])]
+    errs = [f"{k}/{n}: {e}" for k in ("youtube", "meta") for n, d in result[k].items() for e in d.get("errors", []) + (d.get("audience") or {}).get("errors", [])
+            + (d.get("reach") or {}).get("errors", [])]
     if errs:
         lines += ["", "Metric errors: " + "; ".join(errs[:15])]
     lines += ["", "AMM Instagram: use FavStash (not in this pull)."]

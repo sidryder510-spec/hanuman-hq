@@ -22,4 +22,8 @@ assert a["last_28d"]["start"] == "2026-11-30" and a["last_28d"]["end"] == "2026-
 assert len(a["by_video"]) == 12 and all(set(v) == {"age", "retention", "daily_views"} for v in a["by_video"].values())
 assert pull.age_shares(a["last_28d"]["age_gender"]) == {"age45-54": 10.5, "age65-": 1.0}
 assert pull.age_shares(None) == {} and pull.age_shares({"columns": [], "rows": []}) == {}
+
+R = lambda v, n, c: {"video_id": v, "video_thumbnail_impressions": n, "video_thumbnail_impressions_ctr": c}
+assert pull.sum_reach([R("a", "100", "0.1"), R("a", "300", "0.02"), R("b", "0", "")], "video_id") == {
+    "a": {"impressions": 400, "ctr": 0.04}, "b": {"impressions": 0, "ctr": None}}
 print("ok")
