@@ -1,0 +1,33 @@
+name: YugYogii comment desk (YouTube, Instagram, Facebook)
+
+# Sid, 28 Dec 2026: reads viewer comments, answers everyday ones from the reply set he approved, lists the rest for him in
+# teams/yugyogii/comments/waiting.json. On since his "Switch them on" (28 Dec). Off switch: "posting": false in desk.json. See tools/comments/comment_desk.py.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 5,11 * * *"  # backstop only (GitHub runs these hours late): the slot keeper starts it 12 and 40 min after each slot
+
+permissions:
+  contents: write
+
+concurrency: {group: yugyogii-comments, cancel-in-progress: false}
+
+jobs:
+  desk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/comments/test_comment_desk.py
+      - run: python -u tools/comments/comment_desk.py teams/yugyogii/comments/desk.json --out teams/yugyogii/comments/waiting.json
+        env:
+          META_TOKEN: ${{ secrets.META_PUBLISH_TOKEN_YUGYOGI }}
+          YT_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          YT_TOKEN: ${{ secrets.YT_WRITE_TOKEN_YUGYOGII }}
+      - name: Save the list
+        if: always()
+        run: |
+          git add teams/yugyogii/comments/waiting.json && git diff --cached --quiet && exit 0
+          git config user.name hanuman && git config user.email hanuman@users.noreply.github.com
+          git commit -m "yugyogii: comment list" && for i in 1 2 3 4 5 6; do git pull -q --rebase && git push && break; [ $i = 6 ] && exit 1; sleep $((i * 4)); done

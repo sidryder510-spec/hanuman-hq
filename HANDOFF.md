@@ -79,6 +79,11 @@ Details in `STATE.md` and the team files.
 **Mira Noir (Vishnu)** — stopped on 26 Dec. Pages stay up, nothing new is made, Kaggle and LivePortrait tests dropped.
 
 ## Last sessions
+- **28 Dec 2026, comment replies live (Sid: "Switch them on", to the 54 replies shown to him).** Everyday comments (thanks, praise, chants, one-word answers, emoji) get one
+  reply by themselves from the approved set: YugYogii `teams/yugyogii/comments/desk.json` (39 replies, YouTube, Instagram, Facebook), AMM `tools/comments/desk.json` in its
+  repo (15 replies, YouTube, Instagram). Changing any reply switches posting off until Sid okays the new set (`approved_sha`). Everything else goes to `waiting.json` for his
+  OK, collab and business first and on their own; okayed replies go in `approved.json`. Off switch: `"posting": false`. Code: `tools/comments/comment_desk.py`, the same file
+  in both repos, change both. How it runs: `teams/yugyogii/comments/ROLE_LOG_comment-desk-2026-12-28.md`.
 - **28 Dec 2026, AMM analysis and workflow (Sid: "workflow like yuyoggi to be implemented for amm as well").** AMM now has YugYogii's steps: niche researcher,
   separate fact-checker, "sounds like a person", sound check, 9/10 from an outside reviewer, weekly review: `teams/BRAHMA_AMM.md` "How each AMM Short is made",
   roles 8-10 in `AGENTS.md`. Starts with the first AMM video after the 17 Jan verdict; the five gift Shorts and that verdict are unchanged. `tools/analytics/pull.py`

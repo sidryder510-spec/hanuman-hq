@@ -81,6 +81,7 @@ def main(start=None, clock=now, sleep=time.sleep):
             tasks.remove(task)
             if kind == "thumbs":
                 dispatch("yugyogii-thumbs.yml")
+                dispatch("yugyogii-comments.yml")  # comment desk (Sid, 28 Dec 2026)
             elif not any(e["id"] == eid and done(e) for e in q):
                 log("still not posted:", eid)
                 dispatch("yugyogii-meta.yml")

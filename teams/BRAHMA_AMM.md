@@ -91,7 +91,7 @@ Posts already queued or approved by Sid stay as they are, and every post still n
 ## Reach plan (owned by Brahma, revise weekly)
 - Win the first 3 seconds; benchmark is about 3 s watched per view on the first Short, beat it.
 - One topic cluster for about 2 weeks, so viewers who like one video find the next.
-- Pinned question on every Short to drive comments; reply to every comment.
+- Pinned question on every Short to drive comments; every comment is answered: everyday ones by the comment desk in the AMM repo (Sid, 28 Dec: "Switch them on"), the rest on his OK.
 - Instagram: same Short with an Instagram-native caption and cover. No Facebook.
 - Next scripts: start from templates 5 to 7 in the Hook library tab of the Claude Doc "Traction plan: YugYogii, AMM and Mira Noir" (13 Dec 2026). English, US framing, a timely US figure from a federal source in each Short; target stayed % from 27% toward 35%.
 
