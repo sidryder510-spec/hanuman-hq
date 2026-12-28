@@ -76,6 +76,9 @@ Details in `STATE.md` and the team files.
 **Mira Noir (Vishnu)** — stopped on 26 Dec. Pages stay up, nothing new is made, Kaggle and LivePortrait tests dropped.
 
 ## Last sessions
+- **28 Dec 2026, ~07:10 IST (Claude Duet thread, Bhairav wording):** `yt-bhairav-v2` replaced `yt-bhairav` in the 28 Dec 07:30 YouTube slot on Sid's
+  "Swap it" (one wrong line, "ब्रह्मा के वध"; 8/10 accepted this once). Old upload deleted. IG/FB reel unchanged. Puppet kit fixed for new renders: the camera
+  no longer pulls back past the frame (black edges), hills reach the edge, new `pray` pose. Already rendered queue videos (e.g. yt-shishupal) still have the edges.
 - **27 Dec ~13:55 IST (Claude Duet, YugYogii style samples thread):** Sid "One more round", then "Try the 2D shot". Last round of the 18 s sample scores 7 again. A 5 s Ravana shot with a 2D rig scores 4, level with the same scene from the sample: better acting, but the joined arm looks stuck on. A 2-minute video would still take about two days.
   Trials only: nothing uploaded, queued or changed. Rounds 3 and rig trial in `teams/yugyogii/drafts/2026-12-26-style-samples/ROLE_LOG.md`, rig code in `c-rig/`. Sid (27 Dec 14:30 IST): "Stop, use puppets", so this style stops. January test plan with big-face puppets: `drafts/2026-12-26-style-samples/JANUARY_TEST_PLAN.md`. Pilot made (Sid: "Make the pilot"): yt-kaushalya with big faces, scored 7 after two fixing rounds, so the January look test is off by its own rule. Code `d-pilot/`, last section of that ROLE_LOG. **Waits on Sid:** what the pilot is used for.
 - **27 Dec ~08:20 IST (Claude Duet, YugYogii style samples thread):** Sid "Winners' style" (a pick of look, not a yes to post). The 18 s sample is fixed and scores 7 (was 5); fact-check passes. Still under the 9/10 gate, so nothing was uploaded, queued or changed.
