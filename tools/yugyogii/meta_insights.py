@@ -62,6 +62,12 @@ vids = (get(f"{PAGE}/videos", fields="id,title,created_time,length,permalink_url
 for v in vids:
     v["insights"] = {m: metric(v["id"], m, edge="video_insights") for m in ["blue_reels_play_count", "fb_reels_total_plays", "post_video_avg_time_watched", "post_video_followers", "post_video_social_actions"]}
 out["facebook"]["recent_videos"] = vids
+# Facebook ages: Meta retires these names one by one, so each is tried and a refusal shows under "errors"
+for m in ("page_fans_gender_age", "page_follows_gender_age", "page_impressions_by_age_gender_unique", "page_video_view_time_by_age_bucket_and_gender"):
+    out["facebook"][m] = metric(PAGE, m, period="day", since=since, until=until)
+for v in vids:
+    v["insights"]["view_time_by_age"] = metric(v["id"], "total_video_view_time_by_age_bucket_and_gender", edge="video_insights")
+    v["insights"]["post_view_time_by_age"] = metric(v["id"], "post_video_view_time_by_age_bucket_and_gender", edge="video_insights")
 
 os.makedirs("data/analytics", exist_ok=True)
 for p in (f"data/analytics/yugyogii-meta-{today}.json", "data/analytics/yugyogii-meta-latest.json"):
