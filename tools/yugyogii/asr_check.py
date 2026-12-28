@@ -35,7 +35,7 @@ Answer in plain text, two parts:
 
 
 PROMPT_LINES = """Each audio clip below is one short piece of a Hindi narration. Transcribe each clip on its own, word for
-word, in Devanagari, exactly as spoken (numbers as digits). Do not guess or complete sentences: if a clip starts or ends
+word, in Devanagari, exactly as spoken (numbers in words, the way they are said). Do not guess or complete sentences: if a clip starts or ends
 mid-word, write only what is audible. Answer one line per clip, in order: "<index>: <words>". Nothing else.
 """
 
@@ -71,7 +71,8 @@ def compare(ep: str, heard: str) -> str:
     import re
     t = json.loads((ROOT / "teams/yugyogii/episodes" / ep / "audio/timing.json").read_text())
     got = {int(m.group(1)): m.group(2).strip() for m in re.finditer(r"^\W*(?:clip\s*)?(\d+)\W*[:.]\s*(.*)$", heard, re.M | re.I)}
-    norm = lambda x: re.sub(r"[^\w\u0900-\u097F]+", "", x).replace("़", "")
+    said = dict(zip("123456789", "एक दो तीन चार पाँच छह सात आठ नौ".split()))  # scripts write "1 हाँ 2 नहीं"; big numbers come as words
+    norm = lambda x: re.sub(r"[^\w\u0900-\u097F]+", "", x).replace("़", "").translate(str.maketrans(said))
     out, bad = [], []
     for x in t["lines"]:
         h = got.get(x["i"], "")

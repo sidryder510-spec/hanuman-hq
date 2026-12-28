@@ -221,6 +221,7 @@ Every new YouTube, Instagram and Facebook video needs a passed report in `teams/
 - **Words:** a free AI that never sees the script writes down each line through the music. It catches a wrong, missing or swapped phrase; it does not notice a cut or
   drowned word (28 Dec test: it filled in all six), so never use its pass as proof that the sound is clean. A line that doesn't match goes back to the Editor, or the
   Independent Reviewer listens and clears it with a reason: `sound_check.py clear <episode> "Reviewer: <what is heard>"`.
+  "NOT RUN" means the free daily limit is used up or the AI was busy: start the workflow again after 13:30 IST, when the limit resets. Check one or two videos at a time.
 - **It can't be skipped:** queue_long.py and swap_recut.py refuse the video, and meta_post.py and yt_upload.py don't post it (they open an issue instead). A re-render
   needs a new check, because the report is tied to the exact file. Videos queued before 28 Dec are listed in `sound/exempt.json` and are not affected; add nothing to that list.
 - **It proves itself:** every run first plants 15 faults in a good soundtrack and stops if it misses one (`tools/yugyogii/test_sound_check.py`).
