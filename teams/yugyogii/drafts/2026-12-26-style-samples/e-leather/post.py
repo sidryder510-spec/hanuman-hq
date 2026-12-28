@@ -12,12 +12,13 @@ VIG = np.clip((d - .12) / .42, 0, 1); VIG = (VIG * VIG * (3 - 2 * VIG))[..., Non
 WARM = np.array([1, .84, .56], np.float32); AMB = np.array([1, .72, .38], np.float32); HOT = np.array([1, .93, .72], np.float32)
 def light(T, lamps, amb=.3, expo=1.75, vig=.8):
     """T: HxWx3 float 0..1 what the hide lets through; lamps: [x, y, power, spread, core]"""
+    tint = np.array(next((q['c'] for q in lamps if isinstance(q, dict)), [1, 1, 1]), np.float32); lamps = [q for q in lamps if not isinstance(q, dict)]
     soft = np.zeros((H // 4, W // 4), np.float32); core = soft.copy(); x, y = X[::4, ::4], Y[::4, ::4]
     for lx, ly, p, s, c in lamps:
         r = (x - lx) ** 2 + (y - ly) ** 2; soft += p * np.exp(-r / (2 * s * s)); core += p * c * np.exp(-r / (2 * (s * .24) ** 2))
     soft, core = (cv2.resize(q, (W, H))[..., None] for q in (soft, core))
     T = T ** 1.55  # deeper dyes
-    c = 1 - np.exp(-((soft * WARM + amb * AMB + core * HOT) * T * CLOTH * expo))
+    c = 1 - np.exp(-((soft * WARM * tint + amb * AMB * tint + core * HOT * (.5 + .5 * tint)) * T * CLOTH * expo))
     s = cv2.resize(c, (W // 4, H // 4), interpolation=cv2.INTER_AREA); l = s @ np.array([.3, .55, .15], np.float32); s = s * np.clip((l - .62) / .25, 0, 1)[..., None]
     b = cv2.GaussianBlur(s, (0, 0), 7) * .5 + cv2.GaussianBlur(s, (0, 0), 26) * .6
     c = np.clip(c + cv2.resize(b, (W, H)) * np.array([.42, .32, .18], np.float32), 0, 1)

@@ -7,8 +7,8 @@ n = subprocess.Popen(['node', 'render.mjs', a, b, step], stdout=subprocess.PIPE)
 v = None if os.path.isdir(out) else subprocess.Popen(f'ffmpeg -loglevel error -y -f rawvideo -pix_fmt rgb24 -s 1080x1920 -r 30 -i - -c:v libx264 -preset veryfast -crf 13 -pix_fmt yuv420p {out}'.split(), stdin=subprocess.PIPE)
 g = np.random.default_rng(int(a)); i = 0
 while True:
-    h = n.stdout.read(256)
-    if len(h) < 256: break
+    h = n.stdout.read(512)
+    if len(h) < 512: break
     t, lamps = json.loads(h); p = np.frombuffer(n.stdout.read(1080 * 1920 * 4), np.uint8).reshape(1920, 1080, 4)[..., :3].astype(np.float32) / 255
     c = post.light(p, lamps)
     for im, t0, t1, y in CAP:
