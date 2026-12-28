@@ -191,3 +191,12 @@ LESSON 2026-12-27 (Gita first-told fg8A-rgx4Y0, 7 d): 73 views (report; Reviewer
 LESSON 2026-12-27 (Yudhishthira dog px5nr9FdlNs, 7 d): 944 views, stay 66.6%, 83.0% viewed, 26 likes, 1 sub. Root cause (n=1): reach ended after about 2 days (930 at 2.6 d), no conversion (1 sub per 944). Change: baseline for the 2 Jan check (act only if median stay under 45%) and the 12 Jan read.
 HYPOTHESIS 2026-12-27: morning-sampati reaches IG 185+ (1.5x median 123) at 24 h and yt-sampati 150+ views at 48 h. Judge 28 and 29 Dec; under 100 = direction only.
 DECISIONS 2026-12-27 (Hanuman): YouTube Analytics figures in the video report are canonical (Reviewer's 111 vs 73 for Gita first-told: noted as a counting difference). yugyogii-meta-latest.json is real (publisher token); latest.md's skipped Page-token line concerns a different pull.
+
+## 2026-12-28 — Mahadev
+LESSON 2026-12-28 (Lakshmi, 48 h): root cause (n=1): IG 40 views, 6.1 s hold, 1 save, 0 shares vs FB 136 plays at 5.7 s on the same video, so the IG opening did not hold. Change: no Lakshmi-family sequel on IG until line 1 is an own-life situation.
+LESSON 2026-12-28 (Dwarka, 48 h): root cause (n=1): IG 132 at 12.9 s hold, 0 saves/shares; FB 20 plays. The 369+ hypothesis missed; hold fine, nothing forwarded; scout 3,670x did not transfer. Change: no remake chosen by scout multiple; Publisher checks FB status of the 10-20 play reels.
+LESSON 2026-12-28 (Ketaki YT g_kOUdgxi70, 48 h): root cause (n=1, ~155 views, direction only): stay 62.6%, 59 s avg, 50.9% viewed, 1 sub; hold like Gandiva, reach limited like Rudra. Change: none; recipe frozen to 12 Jan, re-read at 7 d.
+LESSON 2026-12-28 (Mokshada chakra, 7 d): root cause (n=1): IG 128 at 6.6 s hold, 0 saves/shares; median reach, weak hold, an event detail with no viewer stake. FB number missing. Change: none, own-life-question rule stands.
+READ 2026-12-28 (Sabarimala, 0.8 d): IG 133, FB 125; "stays under 150" holds so far (direction only). Sampati 0.3 d: IG 138, FB 183, YT 22; not judgeable yet.
+HYPOTHESIS 2026-12-28: yt-shishupal (28 Dec 19:30) reaches 150+ YT views at 48 h (judge 30 Dec; under 100 = direction only); Sampati IG 185+ on the 28 Dec pull. Reach action (Sid): after 19:30 forward the Shishupal link once to one real family/satsang group; judge on YT views and shares at 48 h.
+DATA GAP 2026-12-28: 28 Dec insights/video report had not landed at 08:25 IST; all numbers are 27 Dec.
