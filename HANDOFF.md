@@ -79,6 +79,8 @@ Details in `STATE.md` and the team files.
 **Mira Noir (Vishnu)** — stopped on 26 Dec. Pages stay up, nothing new is made, Kaggle and LivePortrait tests dropped.
 
 ## Last sessions
+- **28 Dec ~18:45 IST (Claude Duet thread, question-chain rule):** the rule Sid approved on 24 Dec ("After the read") had stayed on a side branch; it is now in the 9/10 gate,
+  item 2 (Pacing), in `teams/MAHADEV_YUGYOGII.md`. It starts with scripts written after the ~12 Jan read. The 20 recipe uploads, the ten 6 to 15 Jan videos and the queue are unchanged.
 - **28 Dec ~18:00 IST (Claude Duet thread, Telegram table):** Sid asked for a separate YugYogii table on his Telegram. `tools/yugyogii/telegram_report.py` + `yugyogii-telegram.yml` rebuild it after each
   scheduled daily pull (about 2:15 to 3:20 PM IST) into `data/analytics/yugyogii-telegram.json`; a missing platform is named in the text. On his pick "Use AMM's job", the last step of the AMM repo's `analytics.yml`
   sends it right after AMM's own message (about 6 to 9 PM IST). **Reading note:** `last_7d` in
