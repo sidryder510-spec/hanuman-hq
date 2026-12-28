@@ -42,6 +42,11 @@ for m in ["reach", "views", "accounts_engaged", "total_interactions", "likes", "
     acc[m] = metric(IG, m, period="day", metric_type="total_value", since=since, until=until)
 acc["follower_count_daily"] = metric(IG, "follower_count", period="day", since=since, until=until)
 out["instagram"]["last_7d"] = acc
+# who follows and who reacts, by age (Sid, 28 Dec 2026). Meta answers only from 100 followers or 100 reactions up; a gap means too few.
+for m in ("follower_demographics", "engaged_audience_demographics"):
+    r = get(f"{IG}/insights", metric=m, period="lifetime", timeframe="this_month", metric_type="total_value", breakdown="age")
+    br = ((r or {}).get("data") or [{}])[0].get("total_value", {}).get("breakdowns") or [{}]
+    out["instagram"][m] = {x["dimension_values"][0]: x["value"] for x in br[0].get("results", [])} or None
 
 media = (get(f"{IG}/media", fields="id,caption,media_type,media_product_type,timestamp,permalink,like_count,comments_count", limit=15) or {}).get("data", [])
 for x in media:
