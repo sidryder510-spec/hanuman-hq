@@ -142,6 +142,7 @@ def audience_queries() -> dict:
         "age_gender": (["viewerPercentage"], {"dimensions": "ageGroup,gender"}),
         "age_india": (["viewerPercentage"], {"dimensions": "ageGroup", "filters": "country==IN"}),
         "age_by_subscribed": (["viewerPercentage"], {"dimensions": "ageGroup,subscribedStatus"}),
+        "age_by_content_type": (["viewerPercentage"], {"dimensions": "ageGroup,creatorContentType"}),
         "country": (base, {"dimensions": "country", "sort": "-views", "maxResults": "25"}),
         "city": (base, {"dimensions": "city", "sort": "-views", "maxResults": "50"}),
         "device": (base, {"dimensions": "deviceType", "sort": "-views"}),
@@ -178,6 +179,8 @@ def pull_audience(token: str, today: dt.date, top_ids: list[str]) -> dict:
         ask(v, "retention", "2020-01-01", ["audienceWatchRatio", "relativeRetentionPerformance"],
             {"dimensions": "elapsedVideoTimeRatio", "filters": f"video=={vid}"})
         ask(v, "daily_views", "2020-01-01", ["views", "engagedViews"], {"dimensions": "day", "filters": f"video=={vid}", "sort": "day"})
+        if "daily_views" in v:  # YouTube also lists the days before the upload, as zeros
+            v["daily_views"]["rows"] = [r for r in v["daily_views"]["rows"] if r[1]]
     return out
 
 
