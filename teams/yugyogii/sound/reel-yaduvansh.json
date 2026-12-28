@@ -1,0 +1,26 @@
+{
+ "episode": "reel-yaduvansh",
+ "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/reel-yaduvansh-puppet.mp4",
+ "sha256": "89a342cd719221ecf88d4b674cfaebc5ebd23f687088e97024a5e661ddd2a101",
+ "checked": "2026-12-28T04:41Z",
+ "faults": {},
+ "words": {
+  "verdict": "NOT RUN",
+  "why": "ERROR gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To"
+ },
+ "numbers": {
+  "loudness_lufs": -15.3,
+  "true_peak_dbtp": -0.8,
+  "silent_start_s": 0.0,
+  "silent_end_s": 0.72,
+  "voice_shift_s": 0.0,
+  "voice_level_db": -23.0,
+  "voice_lowest_db": -1.2,
+  "loudest_music_over_voice_db": -2.5,
+  "least_audible_word": 0.64,
+  "median_audible": 0.95,
+  "strongest_click": 0.0025,
+  "flat_tops in the finished sound": 0.0,
+  "flat_tops in the voice take": 0.49
+ }
+}
