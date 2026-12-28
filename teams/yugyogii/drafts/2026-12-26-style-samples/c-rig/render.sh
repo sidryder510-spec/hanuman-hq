@@ -1,0 +1,4 @@
+cd /home/claude/w/r; rm -f seg/*; for k in 0 1 2 3 ; do python3 shot2.py render $k $((k*38)) $(( (k+1)*38>150?150:(k+1)*38 )) & done; wait; for k in 0 1 2 3; do echo "file '/home/claude/w/r/seg/$k.mp4'"; done > seg/l.txt
+V=/home/claude/hanuman-hq/teams/yugyogii/episodes/yt-ravan-seekh/audio/voice.wav
+ffmpeg -loglevel error -y -f concat -safe 0 -i seg/l.txt -ss 92.572 -t 3.45 -i $V -ss 2 -t 5 -i /home/claude/w/music.wav -filter_complex "[1:a]afade=t=out:st=3.3:d=0.12,adelay=600|600,apad=whole_dur=5,volume=1.0[v];[2:a]volume=0.22,afade=t=out:st=4.6:d=0.4[m];[v][m]amix=2:duration=longest:normalize=0,loudnorm=I=-15:TP=-1.3:LRA=9,aresample=48000[a]" -map 0:v -map "[a]" -c:v libx264 -crf 17 -preset medium -pix_fmt yuv420p -c:a aac -b:a 192k -t 5 -movflags +faststart E.mp4
+ffprobe -v error -show_entries stream=codec_type,nb_frames,duration -of csv=p=0 E.mp4

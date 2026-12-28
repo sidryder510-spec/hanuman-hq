@@ -1,0 +1,61 @@
+name: YugYogii sound check (required for every new video, free)
+
+# Sid, 28 Dec 2026: "Sound hearing check sud be deeply implanted for all videos for channel".
+# Checks the finished sound of a video and writes teams/yugyogii/sound/<episode>.json on main. queue_long.py, swap_recut.py,
+# meta_post.py and yt_upload.py refuse a new video without a passed report. Reads the videos only; posts nothing.
+# Starts: Actions tab with episode names, by itself when a queue file changes on main, or a push to a sound/ branch that
+# changes teams/yugyogii/sound/run.txt (episode names; the reports then stay on that branch).
+on:
+  workflow_dispatch:
+    inputs:
+      episodes: {description: "Episode ids, space separated (blank = every queued video without a passed report)", required: false, default: ""}
+  push:
+    branches: [main, "sound/**"]
+    paths: ["teams/yugyogii/meta_queue.json", "teams/yugyogii/yt_queue.json", "teams/yugyogii/sound/run.txt"]
+
+permissions:
+  contents: write
+  issues: write  # an issue when a queued video fails
+
+concurrency: {group: "yugyogii-sound-${{ github.ref }}", cancel-in-progress: false}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null && pip install --quiet numpy requests
+      - name: The check must first catch every planted fault
+        run: python -u tools/yugyogii/test_sound_check.py
+      - name: Check the videos
+        id: check
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          EPISODES: ${{ inputs.episodes }}
+        run: |
+          set -o pipefail
+          if [ "$GITHUB_REF" != refs/heads/main ] && [ -z "$EPISODES" ]; then EPISODES=$(cat teams/yugyogii/sound/run.txt); fi
+          read -ra eps <<< "$EPISODES"
+          python -u tools/yugyogii/sound_check.py run "${eps[@]}" | tee "$RUNNER_TEMP/out.txt"
+      - name: Save the reports
+        if: always() && steps.check.outcome != 'skipped'
+        run: |
+          grep -E '^(PASS|FAIL) ' "$RUNNER_TEMP/out.txt" >> "$GITHUB_STEP_SUMMARY" || true
+          git config user.name hanuman && git config user.email hanuman@users.noreply.github.com
+          git add teams/yugyogii/sound; git diff --cached --quiet && exit 0
+          files=$(git diff --cached --name-only)
+          if [ "$GITHUB_REF" = refs/heads/main ] || [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
+            python tools/yugyogii/push_records.py "yugyogii: sound reports" $files
+          else
+            git commit -qm "yugyogii: sound reports" && git push -q
+          fi
+      - name: Tell Sid when a queued video fails
+        if: failure() && github.ref == 'refs/heads/main' && github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          t="Sound check failed for a queued YugYogii video"
+          [ "$(gh issue list --search "in:title \"$t\"" --state open --json number --jq length)" = 0 ] || exit 0
+          { echo "These will not be posted until their report passes (tools/yugyogii/sound_check.py):"; echo; grep '^FAIL ' "$RUNNER_TEMP/out.txt" || echo "The check itself stopped: see the run."; echo; echo "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"; } > body.txt
+          gh issue create --title "$t" --body-file body.txt

@@ -40,7 +40,7 @@ export const Sky = ({cols, t}) => (
 
 export const Hills = ({t}) => (
   <svg width={W} height={H} style={{position: 'absolute'}}>
-    <path d={`M0 1180 Q 220 1040 460 1130 T 1080 1090 V ${FLOOR} H0Z`} fill="#fff" opacity="0.13" transform={`translate(${Math.sin(t * 0.3) * 8} 0)`} />
+    <path d={`M0 1180 Q 220 1040 460 1130 T 1080 1090 V ${FLOOR} H0Z`} fill="#fff" opacity="0.13" transform={`translate(${Math.sin(t * 0.3) * 8 - 10.8} 0) scale(1.02 1)`} />
     <path d={`M0 1260 Q 300 1150 600 1240 T 1080 1210 V ${FLOOR} H0Z`} fill="#2a1840" opacity="0.18" />
     <path d={`M0 1330 Q 260 1270 540 1320 T 1080 1300 V ${FLOOR} H0Z`} fill="#2a1840" opacity="0.22" />
   </svg>
@@ -177,7 +177,7 @@ export const Cal = ({top, num, color = '#9e2a20'}) => (
 // ---------------------------------------------------------------------------------------------------------------
 // Cast and props for the evening remake reels (16 Dec 2026). Redrawn from gsurya.jsx so new comps can share them;
 // older comps keep their own copies.
-export const Royal = ({skin, robe, dhoti, trim = '#f4d35e', crown, beard, braid, jata, folded = 0, arm = 0, lift = 0}) => (
+export const Royal = ({skin, robe, dhoti, trim = '#f4d35e', crown, beard, braid, jata, folded = 0, pray = 0, arm = 0, lift = 0}) => (
   <g>
     {braid && <path d="M-40 -600 Q -120 -520 -90 -330" stroke="#1c1218" strokeWidth="26" fill="none" strokeLinecap="round" />}
     <Limb x={-24} y={-190} len={190} w={32} rot={0} color={dhoti} />
@@ -187,7 +187,13 @@ export const Royal = ({skin, robe, dhoti, trim = '#f4d35e', crown, beard, braid,
     <Stitch d="M-72 -310 L-88 -170 M72 -310 L88 -170" />
     <path d="M-66 -510 Q 0 -535 66 -510 L 82 -320 L -82 -320Z" fill={robe} />
     <path d="M-66 -470 L82 -380" stroke={trim} strokeWidth="10" strokeDasharray="2 14" strokeLinecap="round" />
-    {folded > 0.5 ? (
+    {pray > 0.5 ? (  // hands joined at the chest
+      <g>
+        <Limb x={66} y={-495} len={88} rot={-18} color={robe}><Limb x={0} y={88} len={86} rot={126} color={robe} /></Limb>
+        <Limb x={-66} y={-495} len={88} rot={18} color={robe}><Limb x={0} y={88} len={86} rot={-126} color={robe} /></Limb>
+        <ellipse cx="0" cy="-456" rx="15" ry="34" fill={skin} stroke="#00000033" strokeWidth="2" />
+      </g>
+    ) : folded > 0.5 ? (
       <g>
         <Limb x={66} y={-495} len={85} rot={-125} color={robe}><Limb x={0} y={85} len={70} rot={-80} color={robe} /></Limb>
         <Limb x={-66} y={-495} len={85} rot={-55} color={robe}><Limb x={0} y={85} len={90} rot={80} color={robe} /></Limb>
@@ -438,7 +444,8 @@ export const makeRemake = ({TIMING, BEATS, SKY, scenes, options, optionsLine, bu
     const last = L.length - 1;
     const oL = optionsLine == null ? last : optionsLine;  // options can come in with the comment question and stay to the end
     const optA = ramp(t, L[oL] + 0.6, L[oL] + 1.0);
-    const camZ = 1.035 + 0.035 * Math.sin(t * 0.45) + (t > L[last] ? ramp(t, L[last], DUR, 0, 0.05) : 0);
+    // never below 1: a smaller picture shows black edges round the scene
+    const camZ = 1.0175 + 0.0175 * Math.sin(t * 0.45) + (t > L[last] ? ramp(t, L[last], DUR, 0, 0.05) : 0);
     return (
       <AbsoluteFill style={{background: '#000'}}>
         <AbsoluteFill style={{transform: `scale(${camZ})`, transformOrigin: '50% 58%'}}>

@@ -38,7 +38,7 @@ on-screen text. Uses the channel's tools and identity rules (Mira's face lock, A
 
 **4. Editor**
 Assembles the cut: pacing, captions, transitions, sound, safe areas, loop ending for Shorts. Checks the
-channel's voice and speed rules. Delivers the final file and a frame-0 check.
+channel's voice and speed rules. Delivers the final file and a frame-0 check. YugYogii: also a passed sound report (`tools/yugyogii/sound_check.py`).
 
 **5. Publisher**
 Posting pack per platform: title, caption, description, hashtags, tags, cover, posting time (from the channel's

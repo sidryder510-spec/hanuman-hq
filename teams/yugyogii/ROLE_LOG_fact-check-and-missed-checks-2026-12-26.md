@@ -7,4 +7,4 @@ One session ran roles 8, 9 and 10 one after the other. It wrote none of the scri
 - **9. Independent Reviewer:** `reviews/review-2026-12-26.md`, 5 lines in `reports/2026-12-26.md`.
 - **10. Fact-Checker:** role in `AGENTS.md`, rules in the 9/10 gate, first run `reviews/fact-check-2026-12-26.md`: 41 queued items, 5 with a line to fix, none due within a day.
 - **9/10 gate:** item 9 "sounds like a person" added, from the 6 Jan slots on.
-- **Publisher:** nothing published, queued, pulled or changed. Fixes to queued videos wait for Sid's yes.
+- **Publisher:** nothing published, queued, pulled or changed. Later the same day, on Sid's "Yes to both": four queued videos corrected, checked again and swapped into their own slots; the 12 Jan pass mark written into growth fix 3.

@@ -60,6 +60,8 @@ def run(entries, write=True, done=None, existing=(), public=()):
     json.dump(entries, open(f"{d}/teams/yugyogii/meta_queue.json", "w"))
     json.dump(done or {}, open(f"{d}/teams/yugyogii/yt_done.json", "w"))
     json.dump([], open(f"{d}/teams/yugyogii/ai_label_done.json", "w"))
+    os.makedirs(f"{d}/teams/yugyogii/sound")
+    json.dump([e.get("video") for e in entries if e["id"] != "nosound"], open(f"{d}/teams/yugyogii/sound/exempt.json", "w"))
     cwd = os.getcwd()
     os.chdir(d)
     calls = []
@@ -105,6 +107,10 @@ assert len(sessions(calls)) == 3 and "dup" not in done and "e0" in done
 # 4. lock check: an uploaded video still private after its slot is reported (no issue without a GitHub token)
 calls, done, _ = run([entry("old", -1)], done={"old": "VOLD"})
 assert any("/youtube/v3/videos" in c[1] and c[0] == "GET" for c in calls)
+
+# 5. sound gate: a new video without a passed sound report is not uploaded, and does not stop the next one
+calls, done, _ = run([entry("nosound", 2), entry("fine", 3)])
+assert set(done) == {"fine"} and len(sessions(calls)) == 1
 print("yt_upload tests passed")
 
 
@@ -174,6 +180,8 @@ def test_hold():
         json.dump(entries[-1:], open(f"{d}/teams/yugyogii/yt_queue.json", "w"))
         json.dump(done, open(f"{d}/teams/yugyogii/yt_done.json", "w"))
         json.dump([], open(f"{d}/teams/yugyogii/ai_label_done.json", "w"))
+        os.makedirs(f"{d}/teams/yugyogii/sound")
+        json.dump([e.get("video") for e in entries], open(f"{d}/teams/yugyogii/sound/exempt.json", "w"))
         cwd = os.getcwd()
         os.chdir(d)
         urllib.request.urlopen = urlopen

@@ -1,0 +1,107 @@
+{
+ "base": "yt-bhairav",
+ "gap_s": 0.45,
+ "why": "Sid 27 Dec 'Swap and delete old copy': Brahma was not killed, so the words 'ब्रह्मा के वध का पाप, यानी' are cut; nothing is re-voiced.",
+ "seq": [
+  {
+   "line": 0
+  },
+  {
+   "line": 1
+  },
+  {
+   "line": 2
+  },
+  {
+   "line": 3
+  },
+  {
+   "line": 4
+  },
+  {
+   "line": 5
+  },
+  {
+   "line": 6
+  },
+  {
+   "line": 7
+  },
+  {
+   "line": 8
+  },
+  {
+   "line": 9
+  },
+  {
+   "line": 10
+  },
+  {
+   "line": 11
+  },
+  {
+   "line": 12
+  },
+  {
+   "line": 13
+  },
+  {
+   "line": 14,
+   "keep_s": [
+    2.545,
+    5.594
+   ],
+   "text": "ब्रह्महत्या, एक स्त्री के रूप में उनके पीछे पड़ गई।"
+  },
+  {
+   "line": 15
+  },
+  {
+   "line": 16
+  },
+  {
+   "line": 17
+  },
+  {
+   "line": 18
+  },
+  {
+   "line": 19
+  },
+  {
+   "line": 20
+  },
+  {
+   "line": 21
+  },
+  {
+   "line": 22
+  },
+  {
+   "line": 23
+  },
+  {
+   "line": 24
+  },
+  {
+   "line": 25
+  },
+  {
+   "line": 26
+  },
+  {
+   "line": 27
+  },
+  {
+   "line": 28
+  },
+  {
+   "line": 29,
+   "cut_s": [
+    2.51,
+    5.48
+   ],
+   "text": "आप काशी में भैरव जी के दर्शन कर चुके हैं? कमेंट कीजिए, और YugYogii को सब्सक्राइब कीजिए।"
+  }
+ ]
+}

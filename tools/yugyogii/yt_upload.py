@@ -34,8 +34,13 @@ cancel the scheduled upload ... redo the yt videos with the new rules"):
   teams/yugyogii/yt_deleted.json and are never tried again; a video YouTube no longer has counts as deleted.
   Instagram/Facebook ignore yt_hold (meta_post.py), so those posts go out as queued.
 - teams/yugyogii/yt_queue.json: YouTube-only entries (same fields as meta_queue.json; remakes under growth fixes 1-4),
-  added only after Sid's posting OK. meta_post.py never reads it."""
+  added only after Sid's posting OK. meta_post.py never reads it.
+
+Sound gate (Sid, 28 Dec 2026): a video with no passed sound report is not uploaded; sound_gate.py says why, one issue is opened."""
 import datetime as dt, json, os, sys, urllib.error, urllib.parse, urllib.request
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import sound_gate  # noqa: E402
 
 Q = "teams/yugyogii/meta_queue.json"
 YQ = "teams/yugyogii/yt_queue.json"  # YouTube-only remakes (Sid's OK first); Instagram/Facebook never read it
@@ -155,9 +160,17 @@ def channel_titles(H, uploads, pages=10):
     sys.exit("refusing: uploads list longer than expected; duplicate check could not finish")
 
 
+class SoundHold(Exception):
+    """The video has no passed sound report; nothing was sent to YouTube."""
+
+
 def upload(H, e, b):
     # Growth fix 1 (Sid, 17 Dec): a 120-170 s YouTube cut in "yt_video"; IG/FB keep the <90 s "video".
-    video = urllib.request.urlopen(e.get("yt_video") or e["video"], timeout=300).read()
+    url = e.get("yt_video") or e["video"]
+    video = sound_gate.fetch(url)
+    why = sound_gate.problem(url, video)
+    if why:
+        raise SoundHold(why)
     s = call(f"{UP}/videos?uploadType=resumable&part=snippet,status&notifySubscribers=false",
              data=json.dumps(b).encode(), method="POST", raw=True,
              headers={**H, "Content-Type": "application/json; charset=UTF-8", "X-Upload-Content-Type": "video/mp4",
@@ -366,6 +379,11 @@ def main():
             continue
         try:
             vid, st = upload(H, e, b)
+        except SoundHold as err:
+            log(f"SOUND CHECK, not uploaded: {e['id']}: {err}")
+            issue(f"Not uploaded, sound check: {e['id']}", f"{e['id']} ({e['at']}) was not uploaded to YouTube: {err}.\n\n"
+                  "It uploads by itself once its report passes. How: tools/yugyogii/sound_check.py.")
+            continue
         except RuntimeError as err:
             log(f"upload failed: {e['id']}: {err}")
             if "quotaExceeded" in str(err) or "uploadLimitExceeded" in str(err):

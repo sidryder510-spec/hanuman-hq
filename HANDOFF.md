@@ -18,6 +18,8 @@ Neither can see the other's chats, so this file, `STATE.md` and the commit histo
 - **Free tools only, no spend** without Sid's yes.
 - **YugYogii 9/10 gate (Sid, 18 Dec):** script, video and kit each score at least 9/10 from the Independent Reviewer
   (not the maker) on the rubric in `teams/MAHADEV_YUGYOGII.md` before anything is finalized or sent to Sid; under 9 goes back for rework.
+- **YugYogii sound check (Sid, 28 Dec):** every new video on YouTube, Instagram and Facebook needs a passed report in `teams/yugyogii/sound/`, or it can't be queued and won't post.
+  The puppet render makes it; otherwise start `yugyogii-sound.yml` with the episode names. How and why: "Sound check" in `teams/MAHADEV_YUGYOGII.md`.
 - **First comment on every post by default** (YouTube via `thumbs.json` / AMM `youtube-comments.yml`; IG + FB via
   `meta_queue.json`; AMM IG via `instagram-comments.yml`). No API can pin: pinning is a tap for Sid in YouTube Studio.
 - **Facebook cross-post always on** for every Instagram post, **except AMM** (no AMM Facebook).
@@ -76,11 +78,32 @@ Details in `STATE.md` and the team files.
 **Mira Noir (Vishnu)** — stopped on 26 Dec. Pages stay up, nothing new is made, Kaggle and LivePortrait tests dropped.
 
 ## Last sessions
+- **28 Dec ~09:55 IST (Claude Duet thread, sound check):** Sid "Sound hearing check sud be deeply implanted for all videos for channel". Live on main: `tools/yugyogii/sound_check.py`,
+  `sound_gate.py`, workflow `yugyogii-sound.yml`, a step in the puppet render. **New videos (the ten for 6 to 15 Jan too) need a passed report** in `teams/yugyogii/sound/` before Reviewer, Sid or queue:
+  1) pull main into your branch, 2) render as usual, the report is written by the render; or run `gh workflow run yugyogii-sound.yml -f episodes="yt-x evening-x"` for videos already
+  rendered, 3) red = fix what it names and render again, or (words only) the Reviewer clears it with a reason. The voice take must be in `episodes/<id>/audio/` on the branch you run it from.
+  The 33 posts already queued are on `sound/exempt.json`: nothing about them changed. Log: `teams/yugyogii/ROLE_LOG_sound-check-2026-12-28.md`.
+- **28 Dec 2026, ~07:10 IST (Claude Duet thread, Bhairav wording):** `yt-bhairav-v2` replaced `yt-bhairav` in the 28 Dec 07:30 YouTube slot on Sid's
+  "Swap it" (one wrong line, "ब्रह्मा के वध"; 8/10 accepted this once). Old upload deleted. IG/FB reel unchanged. Puppet kit fixed for new renders: the camera
+  no longer pulls back past the frame (black edges), hills reach the edge, new `pray` pose. Already rendered queue videos (e.g. yt-shishupal) still have the edges.
+- **27 Dec ~13:55 IST (Claude Duet, YugYogii style samples thread):** Sid "One more round", then "Try the 2D shot". Last round of the 18 s sample scores 7 again. A 5 s Ravana shot with a 2D rig scores 4, level with the same scene from the sample: better acting, but the joined arm looks stuck on. A 2-minute video would still take about two days.
+  Trials only: nothing uploaded, queued or changed. Rounds 3 and rig trial in `teams/yugyogii/drafts/2026-12-26-style-samples/ROLE_LOG.md`, rig code in `c-rig/`. Sid (27 Dec 14:30 IST): "Stop, use puppets", so this style stops. January test plan with big-face puppets: `drafts/2026-12-26-style-samples/JANUARY_TEST_PLAN.md`. Pilot made (Sid: "Make the pilot"): yt-kaushalya with big faces, scored 7 after two fixing rounds, so the January look test is off by its own rule. Code `d-pilot/`, last sections of that ROLE_LOG. Its sound checks grew into `tools/yugyogii/sound_check.py` (28 Dec). **Waits on Sid:** what the pilot is used for.
+- **27 Dec ~08:20 IST (Claude Duet, YugYogii style samples thread):** Sid "Winners' style" (a pick of look, not a yes to post). The 18 s sample is fixed and scores 7 (was 5); fact-check passes. Still under the 9/10 gate, so nothing was uploaded, queued or changed.
+  Method, scores and what stops a 9: round 2 in `teams/yugyogii/drafts/2026-12-26-style-samples/ROLE_LOG.md`. **Waits on Sid:** another round for a 9, or not.
+- **26 Dec ~23:57 IST (Claude Duet, YugYogii style samples thread):** Sid "Make one sample and also make one more sample with the winners style". Two 18 s openings of `yt-ravan-seekh` made to compare: puppets with big faces (scored 6), winners' style scenes (scored 5), current opening scored 2.
+  Samples only: nothing uploaded, queued or changed. Code, scores and cost per video: `teams/yugyogii/drafts/2026-12-26-style-samples/`; art and its workflow are on branch `style-samples-2026-12-26`, not main. **Waits on Sid:** which style goes into the test from about 16 Jan.
 - **26 Dec 2026 (Claude Duet, 10 YugYogii videos for 6-15 Jan):** all ten made on branch `claude/project-thread-grgtdn` (YouTube long cut + IG/FB reel each), fact-checked, 9/10. NOT queued: they wait for Sid's posting OK. Batch log: `teams/yugyogii/ROLE_LOG_jan-6-15-2027.md`. They are not among the 20 recipe uploads read on 12 Jan. On his OK: merge the episode folders to main and add the queue entries (reel texts are in each reel's `meta.json`, YouTube texts in `yt.json`). The branch also changes `host.sh`, the puppet workflow and the listen check: ask Sid before those go to main.
 - **26 Dec ~18:30 IST (Claude Duet, YugYogii fact-checker thread):** Sid "Yes, do all three" and "Yes, add it". New role 10 Fact-Checker (AGENTS.md); the 9/10 gate now starts
   with a pass or fail fact-check and has item 9 "sounds like a person", for new scripts from the 6 Jan slots on. Missed checks done: `research/niche-2026-12-26.md` (3 recipes, 10 topics),
-  `reviews/review-2026-12-26.md` (why YouTube views fell, rules scored, fix list), `reviews/fact-check-2026-12-26.md`. **Waits on Sid:** fixes to five queued stories (Shishupal 28 Dec, Ganesh-Shani 30 Dec,
-  Vidur 31 Dec, Jatayu 3 Jan, Jagannath heart 4 Jan). Nothing queued was changed. Weekly runs are Claude Duet scheduled tasks: niche Mon, review Fri.
+  `reviews/review-2026-12-26.md` (why YouTube views fell, rules scored, fix list), `reviews/fact-check-2026-12-26.md`. **Fixed and swapped in at the same slots (Sid 26 Dec 18:19 IST, "Yes to both"):**
+  Ganesh-Shani 30 Dec (description), Vidur 31 Dec (YouTube, Instagram, Facebook), Jatayu 3 Jan, Jagannath heart 4 Jan: corrected cuts are episodes/<id>-v2, queue ids unchanged. Shishupal 28 Dec stays as a retelling.
+  12 Jan pass mark is in growth fix 3: 0 or 1 of the 20 recipe videos over 600 views stops the recipe. Weekly runs are Claude Duet scheduled tasks: niche Mon, review Fri.
+- **28 Dec ~07:25 IST (Claude Duet, AMM five Shorts thread):** Sid "Schedule all four": **AMM Shorts 2 to 5 are scheduled**, YouTube and Instagram, 06:00 IST on 1, 3, 5 and 7 Jan (Short 1 stays Wed 30 Dec).
+  YouTube G7M0v2rq4oA, EUZC1UjPMzM, hIwXJ8KK6b0, mph9DzQGfCQ (private until the slot); Instagram in Buffer. Don't upload them again. First comment slots: AMM PR #465. Verdict Sun 17 Jan. Nothing waits on Sid.
+- **26 Dec ~19:30 IST (Claude Duet, AMM five Shorts thread):** **Short 1 is scheduled** (Sid: "Yes, schedule Short 1"): YouTube video jC4g5KV9MuQ, private until Wed 30 Dec 06:00 IST; Instagram in Buffer, same time.
+  Do not upload it again. Sid "Change the openings": Shorts 2 to 5 now open on a stated surprise, re-rendered and scored by separate reviewers (video, script, kit). AMM PR #464, merged.
+  Slots, 06:00 IST: 2 Christmas cash Fri 1 Jan, 3 gift card Sun 3 Jan, 4 Venmo Tue 5 Jan, 5 free house Thu 7 Jan. Posting OK for 2 to 5: given 28 Dec, see above.
+  Release file hashes: AMM repo drafts tracka-mm-g2-christmas-cash-1496a094, g3-gift-card-52ec6e74, g4-venmo-88475a50, g5-free-house-8e474e85. Older drafts of these four are superseded.
 - **26 Dec ~15:10 IST (Claude Duet, AMM five Shorts thread):** all five gift and tax Shorts are made and scored 9/9/9 (video, script, kit) by a separate reviewer.
   AMM repo PR #462 (merged 26 Dec), role log `docs/proposals/money_math/gift_five/ROLE_LOG.md` (bundles, file hashes, skills used). Files in the project folder amm/gift-five/.
   Slots 06:00 IST: 1 Wed 30 Dec, 2 Fri 1 Jan, 3 Sun 3 Jan, 4 Tue 5 Jan, 5 Thu 7 Jan; YouTube plus Instagram through Buffer, no Facebook. **NOT uploaded or scheduled: waits on Sid's posting OK.**

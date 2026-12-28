@@ -8,8 +8,12 @@ Instagram gets a CAROUSEL post; Facebook gets one multi-photo Page post. "fb_fir
 Every run first checks the token (Page name + linked Instagram id). Secret: META_PUBLISH_TOKEN_YUGYOGI (Page token).
 Sid's rule (11 Dec 2026): every Instagram post is also published to the Facebook Page, always. Do not add a way to skip Facebook.
 One exception, Sid 15 Dec 2026 ("Add the alert"): if the Facebook Reel fails twice, do not post it as a Page video (those got
-0 Reels plays); mark Facebook "skipped" for that entry and open a GitHub issue so Sid hears the same day."""
+0 Reels plays); mark Facebook "skipped" for that entry and open a GitHub issue so Sid hears the same day.
+Sound gate (Sid, 28 Dec 2026): a video with no passed sound report is not posted; sound_gate.py says why, one issue is opened."""
 import datetime as dt, json, os, sys, time, urllib.error, urllib.parse, urllib.request
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import sound_gate  # noqa: E402
 
 PAGE = "1500039859851414"  # YugYogi Facebook Page
 G = "https://graph.facebook.com/v27.0"
@@ -212,6 +216,15 @@ for x in items:
         continue
     if now - dt.datetime.fromisoformat(x["at"]) > dt.timedelta(hours=6):
         print("skipping, more than 6 h past its slot (post by hand or re-date it):", x["id"]); continue
+    if x.get("video"):  # carousels have no sound
+        why = sound_gate.problem(x["video"])
+        if why:
+            print("SOUND CHECK, not posted:", x["id"], why, flush=True)
+            if not done.get("sound_alert"):
+                done["sound_alert"] = True; changed = True
+                alert(f"Not posted, sound check: {x['id']} ({x['at']})", f"`{x['id']}` was not posted to Instagram and Facebook: {why}.\n\n"
+                      "It posts by itself once its report passes, up to 6 h after the slot. How: tools/yugyogii/sound_check.py.")
+            continue
     if not done.get("ig"):
         try:
             mid = live_reel(x, IG)  # never post twice: a failed run may still have published

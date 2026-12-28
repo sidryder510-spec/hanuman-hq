@@ -35,7 +35,7 @@ Answer in plain text, two parts:
 
 
 PROMPT_LINES = """Each audio clip below is one short piece of a Hindi narration. Transcribe each clip on its own, word for
-word, in Devanagari, exactly as spoken (numbers as digits). Do not guess or complete sentences: if a clip starts or ends
+word, in Devanagari, exactly as spoken (numbers in words, the way they are said). Do not guess or complete sentences: if a clip starts or ends
 mid-word, write only what is audible. Answer one line per clip, in order: "<index>: <words>". Nothing else.
 """
 
@@ -59,7 +59,7 @@ def check_lines(ep: str, key: str, model: str, only=None) -> str:
                       {"inline_data": {"mime_type": "audio/wav", "data": base64.b64encode(open(f, "rb").read()).decode()}}]
     body = {"contents": [{"parts": parts}], "generationConfig": {"temperature": 0.1}}
     r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                      headers={"x-goog-api-key": key}, json=body, timeout=300).json()
+                      headers={"x-goog-api-key": key}, json=body, timeout=90).json()
     if "error" in r:
         return f"ERROR {model}: {r['error'].get('message', '')[:300]}"
     return "\n".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"]).strip()
@@ -71,7 +71,8 @@ def compare(ep: str, heard: str) -> str:
     import re
     t = json.loads((ROOT / "teams/yugyogii/episodes" / ep / "audio/timing.json").read_text())
     got = {int(m.group(1)): m.group(2).strip() for m in re.finditer(r"^\W*(?:clip\s*)?(\d+)\W*[:.]\s*(.*)$", heard, re.M | re.I)}
-    norm = lambda x: re.sub(r"[^\w\u0900-\u097F]+", "", x).replace("़", "")
+    said = dict(zip("123456789", "एक दो तीन चार पाँच छह सात आठ नौ".split()))  # scripts write "1 हाँ 2 नहीं"; big numbers come as words
+    norm = lambda x: re.sub(r"[^\w\u0900-\u097F]+", "", x).replace("़", "").translate(str.maketrans(said))
     out, bad = [], []
     for x in t["lines"]:
         h = got.get(x["i"], "")
@@ -92,7 +93,7 @@ def check(ep: str, key: str, model: str) -> str:
                                     {"text": PROMPT.format(lines=lines)}]}],
             "generationConfig": {"temperature": 0.1}}
     r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                      headers={"x-goog-api-key": key}, json=body, timeout=300).json()
+                      headers={"x-goog-api-key": key}, json=body, timeout=90).json()
     if "error" in r:
         return f"ERROR {model}: {r['error'].get('message', '')[:300]}"
     return "\n".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"]).strip()
@@ -116,6 +117,30 @@ def safe(ep, key, model, only=None):
         return f"ERROR {model}: {type(e).__name__}"
 
 
+def listen(ep, key, cands):
+    """Blind transcript of ROOT's episode compared with its script. Returns (model, text ending in FINAL: ...), or an ERROR text."""
+    for model in cands:  # a busy model answers "high demand": try the next one
+        res = safe(ep, key, model)
+        if not res.startswith("ERROR"):
+            break
+    if res.startswith("ERROR"):
+        return model, res
+    rep = compare(ep, res)
+    bad = [int(i) for i in re.findall(r"\d+", rep.rsplit("VERDICT:", 1)[1].split("(")[0])] if "CHECK lines" in rep else []
+    if not bad or len(bad) > 10:
+        return model, rep + "\n" + ("FINAL: PASS" if not bad else f"FINAL: CHECK lines {bad}") + "\n\nRaw transcript:\n" + res
+    # confirm each flagged line alone, so a word heard in a neighbouring clip can't be borrowed
+    alone = []
+    for i in bad:
+        a = safe(ep, key, model, only=[i])
+        alone.append(a if not a.startswith("ERROR") else f"{i}: ")
+    rep2 = compare(ep, "\n".join(alone))
+    keep = [l for l in rep2.splitlines() if re.match(r"(\d+):", l) and int(l.split(":")[0]) in bad]
+    still = [int(l.split(":")[0]) for l in keep if "CHECK" in l]
+    return model, (rep + "\n\nFlagged lines heard alone (final):\n" + "\n".join(keep) + "\n" +
+                   ("FINAL: PASS" if not still else f"FINAL: CHECK lines {still}") + "\n\nRaw transcript:\n" + res)
+
+
 def main(eps):
     key = os.environ["GEMINI_API_KEY"].strip()
     cands = models(key)
@@ -123,26 +148,7 @@ def main(eps):
     out.mkdir(parents=True, exist_ok=True)
     for ep in eps:
         assert ep.replace("-", "").isalnum(), ep
-        for model in cands:  # a busy model answers "high demand": try the next one
-            res = safe(ep, key, model)
-            if not res.startswith("ERROR"):
-                break
-        if not res.startswith("ERROR"):
-            rep = compare(ep, res)
-            bad = [int(i) for i in re.findall(r"\d+", rep.rsplit("VERDICT:", 1)[1].split("(")[0])] if "CHECK lines" in rep else []
-            if bad and len(bad) <= 10:
-                # confirm each flagged line alone, so a word heard in a neighbouring clip can't be borrowed
-                alone = []
-                for i in bad:
-                    a = safe(ep, key, model, only=[i])
-                    alone.append(a if not a.startswith("ERROR") else f"{i}: ")
-                rep2 = compare(ep, "\n".join(alone))
-                keep = [l for l in rep2.splitlines() if re.match(r"(\d+):", l) and int(l.split(":")[0]) in bad]
-                still = [int(l.split(":")[0]) for l in keep if "CHECK" in l]
-                res = (rep + "\n\nFlagged lines heard alone (final):\n" + "\n".join(keep) + "\n" +
-                       ("FINAL: PASS" if not still else f"FINAL: CHECK lines {still}") + "\n\nRaw transcript:\n" + res)
-            else:
-                res = rep + "\n" + ("FINAL: PASS" if not bad else f"FINAL: CHECK lines {bad}") + "\n\nRaw transcript:\n" + res
+        model, res = listen(ep, key, cands)
         (out / f"{ep}.md").write_text(f"# Listen check (blind): {ep} ({model})\n\n{res}\n")
         print(f"== {ep}\n{res[-400:]}")
 

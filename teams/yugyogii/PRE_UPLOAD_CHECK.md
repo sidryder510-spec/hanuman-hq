@@ -23,6 +23,7 @@ Every Instagram Reel is also published on the YugYogi Facebook Page, every time.
 
 ## Step 4: pack for Sid
 Title (Hindi + English keywords), description lead (2 lines), source line, AI line, hashtags (about 3), tags (few, true to the video), Facebook caption, pinned comment, time.
+**Sound report (Sid, 28 Dec 2026):** the pack is not ready until `teams/yugyogii/sound/<episode>.json` has no faults and its words pass. Rule: teams/MAHADEV_YUGYOGII.md, "Sound check".
 **Follow / subscribe ask (Sid, 16 Dec 2026):** the pack is not ready until it has the FB follow line, the IG follow line, the YouTube subscribe line (2nd line of the description and on the YouTube first comment) and the on-screen "फ़ॉलो कीजिए" end pill. Wording: teams/MAHADEV_YUGYOGII.md. Each change says: observed evidence -> change -> source. Nothing is queued until Sid approves.
 
 ## Gates for twice daily (deferred; revisit with data)
