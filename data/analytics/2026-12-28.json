@@ -1150,8 +1150,8 @@
    "channel": {
     "id": "UCrCXXY4hrZnEMtEknk4fMYQ",
     "title": "YugYogii",
-    "viewCount": 17716,
-    "subscriberCount": 52,
+    "viewCount": 18904,
+    "subscriberCount": 51,
     "videoCount": 53
    },
    "last_7d": {
@@ -6709,7 +6709,7 @@
       "made_for_kids": false,
       "ai_label": null,
       "stats": {
-       "viewCount": "5",
+       "viewCount": "10",
        "likeCount": "1",
        "dislikeCount": "0",
        "favoriteCount": "0",
@@ -6731,7 +6731,7 @@
       "made_for_kids": false,
       "ai_label": null,
       "stats": {
-       "viewCount": "1096",
+       "viewCount": "1107",
        "likeCount": "38",
        "dislikeCount": "0",
        "favoriteCount": "0",
@@ -6775,7 +6775,7 @@
       "made_for_kids": false,
       "ai_label": null,
       "stats": {
-       "viewCount": "265",
+       "viewCount": "266",
        "likeCount": "9",
        "dislikeCount": "0",
        "favoriteCount": "0",
@@ -6885,7 +6885,7 @@
       "made_for_kids": false,
       "ai_label": null,
       "stats": {
-       "viewCount": "104",
+       "viewCount": "105",
        "likeCount": "2",
        "dislikeCount": "0",
        "favoriteCount": "0",
@@ -7462,7 +7462,7 @@
       "made_for_kids": false,
       "ai_label": null,
       "stats": {
-       "viewCount": "1487",
+       "viewCount": "1488",
        "likeCount": "22",
        "dislikeCount": "0",
        "favoriteCount": "0",
@@ -7890,19 +7890,266 @@
    "reach": {
     "errors": [],
     "channel_reach_basic_a1": {
-     "job_created": "2026-12-28T06:02:25.666365Z",
-     "days": 0,
-     "from": null,
-     "to": null,
-     "by_video_id": {}
+     "job_created": "2026-12-28T06:02:25Z",
+     "days": 28,
+     "from": "2026-11-29T08:00:00Z",
+     "to": "2026-12-27T08:00:00Z",
+     "by_video_id": {
+      "BG0RB-Uhuf8": {
+       "impressions": 19,
+       "ctr": 0.0
+      },
+      "HNqozZM-tck": {
+       "impressions": 132,
+       "ctr": 0.0227
+      },
+      "IbIPY9JfUEg": {
+       "impressions": 33,
+       "ctr": 0.0909
+      },
+      "KgkKoH2D0WE": {
+       "impressions": 7,
+       "ctr": 0.1429
+      },
+      "LFa1VbQxfXQ": {
+       "impressions": 17,
+       "ctr": 0.0
+      },
+      "RyNNGSxhSJ0": {
+       "impressions": 279,
+       "ctr": 0.043
+      },
+      "UDTwr2qiDhM": {
+       "impressions": 15,
+       "ctr": 0.0
+      },
+      "mKTh-aWvEeU": {
+       "impressions": 9,
+       "ctr": 0.0
+      },
+      "BXiZt1uToGM": {
+       "impressions": 14,
+       "ctr": 0.1429
+      },
+      "FiA3W8Wl6Yw": {
+       "impressions": 14,
+       "ctr": 0.0
+      },
+      "OiIngE82Dwo": {
+       "impressions": 39,
+       "ctr": 0.0
+      },
+      "X81Ozu0dAwY": {
+       "impressions": 181,
+       "ctr": 0.0331
+      },
+      "GARmz_mdbCw": {
+       "impressions": 2,
+       "ctr": 0.0
+      },
+      "QnV3mBdJ7mI": {
+       "impressions": 10,
+       "ctr": 0.0
+      },
+      "oLCZSQqMJSc": {
+       "impressions": 12,
+       "ctr": 0.25
+      },
+      "_KAv-VOB4Uw": {
+       "impressions": 247,
+       "ctr": 0.0243
+      },
+      "4Q35vnRJHmg": {
+       "impressions": 252,
+       "ctr": 0.0159
+      },
+      "bAzv_b8kko4": {
+       "impressions": 231,
+       "ctr": 0.0346
+      },
+      "iCCRfxMeiR8": {
+       "impressions": 6,
+       "ctr": 0.1667
+      },
+      "_adxPZUlx7U": {
+       "impressions": 7,
+       "ctr": 0.0
+      },
+      "GoESMWXOZYw": {
+       "impressions": 238,
+       "ctr": 0.0378
+      },
+      "Q4aMQPefSvk": {
+       "impressions": 32,
+       "ctr": 0.0938
+      },
+      "uQ73bCQnftQ": {
+       "impressions": 24,
+       "ctr": 0.0833
+      },
+      "sKYNpYtFxDQ": {
+       "impressions": 51,
+       "ctr": 0.0196
+      },
+      "eIMtS7psxro": {
+       "impressions": 34,
+       "ctr": 0.0294
+      },
+      "ony8XGhjmBM": {
+       "impressions": 37,
+       "ctr": 0.0811
+      },
+      "2leTLkBw8Ig": {
+       "impressions": 39,
+       "ctr": 0.0
+      },
+      "_-7mWN5SpCA": {
+       "impressions": 61,
+       "ctr": 0.0164
+      },
+      "GfBxgrxrtLk": {
+       "impressions": 52,
+       "ctr": 0.0192
+      },
+      "gk_Lz8qqvgk": {
+       "impressions": 25,
+       "ctr": 0.12
+      },
+      "sF0LztSCHtw": {
+       "impressions": 113,
+       "ctr": 0.0265
+      },
+      "DSMByt9GUVk": {
+       "impressions": 32,
+       "ctr": 0.0
+      },
+      "rL70O_Cf9xc": {
+       "impressions": 82,
+       "ctr": 0.0488
+      },
+      "PbtlbNpnN4U": {
+       "impressions": 2,
+       "ctr": 0.0
+      },
+      "X2tP7hYu2ag": {
+       "impressions": 177,
+       "ctr": 0.0169
+      },
+      "xWCit29kzQs": {
+       "impressions": 40,
+       "ctr": 0.05
+      },
+      "fg8A-rgx4Y0": {
+       "impressions": 33,
+       "ctr": 0.1212
+      },
+      "px5nr9FdlNs": {
+       "impressions": 165,
+       "ctr": 0.0364
+      },
+      "jPePn8_08Ws": {
+       "impressions": 5,
+       "ctr": 0.0
+      },
+      "BPKvi3LV3Uk": {
+       "impressions": 1,
+       "ctr": 0.0
+      },
+      "UgcrGmPDTUY": {
+       "impressions": 26,
+       "ctr": 0.0769
+      },
+      "h13w-MiJDxI": {
+       "impressions": 1,
+       "ctr": 0.0
+      },
+      "mhdeqp0IrRY": {
+       "impressions": 1,
+       "ctr": 0.0
+      },
+      "xKsw50Hq7y4": {
+       "impressions": 1,
+       "ctr": 0.0
+      },
+      "yKbHis2HaN8": {
+       "impressions": 484,
+       "ctr": 0.0351
+      },
+      "qy4kvt8Un38": {
+       "impressions": 10,
+       "ctr": 0.1
+      },
+      "cnp6D4tPgSI": {
+       "impressions": 39,
+       "ctr": 0.0769
+      },
+      "g_kOUdgxi70": {
+       "impressions": 25,
+       "ctr": 0.12
+      },
+      "1jTTCT9L62U": {
+       "impressions": 30,
+       "ctr": 0.0333
+      },
+      "Ph72FnMDIs0": {
+       "impressions": 26,
+       "ctr": 0.1154
+      },
+      "zFSP8PQjDTU": {
+       "impressions": 5,
+       "ctr": 0.4
+      }
+     }
     },
     "channel_reach_combined_a1": {
-     "job_created": "2026-12-28T06:02:25.897287Z",
-     "days": 0,
-     "from": null,
-     "to": null,
-     "by_traffic_source_type": {},
-     "by_device_type": {}
+     "job_created": "2026-12-28T06:02:25Z",
+     "days": 28,
+     "from": "2026-11-29T08:00:00Z",
+     "to": "2026-12-27T08:00:00Z",
+     "by_traffic_source_type": {
+      "5": {
+       "impressions": 2970,
+       "ctr": 0.0236
+      },
+      "3": {
+       "impressions": 154,
+       "ctr": 0.3052
+      },
+      "4": {
+       "impressions": 279,
+       "ctr": 0.0358
+      },
+      "18": {
+       "impressions": 7,
+       "ctr": 0.0
+      },
+      "7": {
+       "impressions": 4,
+       "ctr": 0.0
+      },
+      "14": {
+       "impressions": 3,
+       "ctr": 0.0
+      }
+     },
+     "by_device_type": {
+      "104": {
+       "impressions": 3129,
+       "ctr": 0.0323
+      },
+      "102": {
+       "impressions": 209,
+       "ctr": 0.1148
+      },
+      "101": {
+       "impressions": 65,
+       "ctr": 0.0308
+      },
+      "105": {
+       "impressions": 14,
+       "ctr": 0.0
+      }
+     }
     }
    }
   }
