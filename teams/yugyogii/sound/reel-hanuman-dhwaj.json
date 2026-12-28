@@ -2,11 +2,12 @@
  "episode": "reel-hanuman-dhwaj",
  "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/reel-hanuman-dhwaj-puppet.mp4",
  "sha256": "d2004e53565e37f34e7acd7ac7c22201558665d53bf3d81844bfcd46f4444f12",
- "checked": "2026-12-28T04:40Z",
+ "checked": "2026-12-28T09:14Z",
  "faults": {},
  "words": {
-  "verdict": "NOT RUN",
-  "why": "ERROR gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To"
+  "verdict": "PASS",
+  "model": "gemini-3.8-flash",
+  "lines": []
  },
  "numbers": {
   "loudness_lufs": -14.3,

@@ -2,13 +2,13 @@
  "episode": "yt-gilhari",
  "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-gilhari-puppet.mp4",
  "sha256": "377204e452a339d264289a3c0292dca47afe7f2d2e80ff40cafac3ea35a73422",
- "checked": "2026-12-28T08:38Z",
+ "checked": "2026-12-28T09:10Z",
  "faults": {},
  "words": {
   "verdict": "CHECK",
   "model": "gemini-3-flash-preview",
   "lines": [
-   "0: CHECK 0.27 | script: कहते हैं, गिलहरी की पीठ पर श्रीराम की उँगलियों के निशान हैं। | heard: 24: ये कथा कहाँ से पता चली? नंबर लिखिए। और योग-योगी को फॉलो और सब्सक्राइब कीजिए।",
+   "0: CHECK 0.26 | script: कहते हैं, गिलहरी की पीठ पर श्रीराम की उँगलियों के निशान हैं। | heard: 00:24: ये कथा कहाँ से पता चली नंबर लिखिए। और युग-योगी को फॉलो और सब्सक्राइब कीजिए।",
    "1: CHECK 0.00 | script: लंका जाने के लिए समुद्र पर पुल बन रहा था। वानर पूरे-पूरे पहाड़ उठाकर ला रहे थे। | heard: ",
    "2: CHECK 0.00 | script: और उन्हीं के पैरों के बीच, एक छोटी सी गिलहरी दौड़ रही थी। | heard: ",
    "3: CHECK 0.00 | script: पानी में भीगती, रेत में लोटती, और पत्थरों के बीच जाकर सारी रेत झाड़ आती। | heard: ",
