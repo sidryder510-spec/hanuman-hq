@@ -74,3 +74,7 @@ Hypothesis: M11 (2027 401(k) limit, 21 Dec) with a question hook spoken and the 
 ## 2026-12-27 — Hanuman/Brahma
 HYPOTHESIS: G1 (mm-g1-one-day, live 30 Dec 06:00 IST) keeps 30%+ past the opening with the hook on screen from frame 0; judge at 48 h (1 Jan). Under 100 views = direction only. Bar for the five-Short test: one Short at 1,000 views and 30% stayed, verdict 17 Jan.
 NOTE: M10 stayed 9% (92 of 969) despite 87% viewed: the opening, not the body, is the loss. AMM IG numbers missing (FavStash has no AMM IG).
+
+## 2026-12-28 — Brahma
+HYPOTHESIS: G1 keeps 30%+ past the opening (judge 1 Jan at 48 h; under 100 views = direction only). G2-G5 (stated-surprise openings) scheduled 1-7 Jan 06:00 IST. Bar for the test is YouTube-only (AMM IG unreadable). Verdict 17 Jan.
+NOTE: 7d views 23 vs 1,279 is provisional (YouTube lag). Check Buffer/YouTube read-back for all five before 30 Dec 06:00 IST.
