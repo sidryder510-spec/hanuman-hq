@@ -7,4 +7,9 @@
 
 Skipped (secret not set): meta mira-noir (no META_PAGE_TOKEN_MIRA); meta yugyogii (no META_PAGE_TOKEN_YUGYOGI)
 
+Metric errors: youtube/yugyogii: reach: 403 {
+  "error": {
+    "code": 403,
+    "message": "YouTube Reporting API has not been used in project 101123365238 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubereporting.googleapis.com/overview?project=101123365238 then retry. If you e
+
 AMM Instagram: use FavStash (not in this pull).
