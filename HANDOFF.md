@@ -81,7 +81,7 @@ Details in `STATE.md` and the team files.
 - **28 Dec ~11:40 IST (Claude Duet thread, audience over 50):** Sid asked who watches by age and what holds back growth on all three platforms. **The daily pulls now record the audience**: YouTube age, gender,
   place, device, search terms, shares, retention and packaging (`youtube.yugyogii.audience` / `.settings` / `.reach` in `data/analytics/<date>.json`), Instagram and Facebook what Meta still gives. Baseline, full checklist and
   field guide for the **2 Jan review**: `teams/yugyogii/reviews/2026-12-28-audience-baseline.md`. Today: 25-44 are 77%, 45+ 8.7%, 55+ 2.4% (YouTube has no 50+ group). IG and FB give no ages; nothing to add there.
-  Nothing on any channel changed. **Optional for Sid:** switch on the free YouTube Reporting API (steps in the baseline, section 9); until then one "reach" line under Metric errors is expected.
+  Nothing on any channel changed. Sid switched on the free YouTube Reporting API ~11:30 IST; cover impressions and click rate (`reach`) start about 30 Dec. Nothing waits on Sid.
 - **28 Dec ~09:55 IST (Claude Duet thread, sound check):** Sid "Sound hearing check sud be deeply implanted for all videos for channel". Live on main: `tools/yugyogii/sound_check.py`,
   `sound_gate.py`, workflow `yugyogii-sound.yml`, a step in the puppet render. **New videos (the ten for 6 to 15 Jan too) need a passed report** in `teams/yugyogii/sound/` before Reviewer, Sid or queue:
   1) pull main into your branch, 2) render as usual, the report is written by the render; or run `gh workflow run yugyogii-sound.yml -f episodes="yt-x evening-x"` for videos already

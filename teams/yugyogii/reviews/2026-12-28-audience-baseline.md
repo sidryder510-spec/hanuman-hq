@@ -213,7 +213,7 @@ Not worth effort now: tags, category, hashtags, day of the week, profile text.
 
 Steps on a phone: 1) open console.cloud.google.com in the browser, signed in with the Google account that owns the project, 2) pick the project **hanuman-analytics** at the top, 3) menu, APIs & Services, Library, 4) search **YouTube Reporting API**,
 5) press **Enable**. There is no key to copy and nothing to paste anywhere. The next daily pull starts the reports by itself; first numbers come about 2 days later and reach back 30 days.
-Until then the pull shows one line under "Metric errors" for it. That is expected.
+**Done: Sid switched it on 28 Dec ~11:30 IST; both report jobs exist since 11:32 IST.** `reach` shows 0 days until YouTube delivers the first files (about 30 Dec). If it still shows 0 days on 2 Jan, say so and go on without it.
 
 ## 10. Where each new number lives (for the 2 Jan session)
 - `data/analytics/latest.md`: two "ages" lines under YugYogii, YouTube.
