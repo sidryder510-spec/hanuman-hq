@@ -1,0 +1,1056 @@
+{
+ "periods": {
+  "2023-24 uploads era": {
+   "ages": {
+    "age13-17": 4.3,
+    "age18-24": 40.5,
+    "age25-34": 44.4,
+    "age35-44": 10.8
+   },
+   "totals": {
+    "views": 5020,
+    "engagedViews": 4752,
+    "averageViewPercentage": 25.569999999999997,
+    "shares": 38,
+    "subscribersGained": 47
+   }
+  },
+  "since 22 Nov": {
+   "ages": {
+    "age13-17": 1.7,
+    "age18-24": 14.3,
+    "age25-34": 40,
+    "age35-44": 33.9,
+    "age45-54": 7,
+    "age55-64": 1.6,
+    "age65-": 1.4
+   },
+   "totals": {
+    "views": 12418,
+    "engagedViews": 6336,
+    "averageViewPercentage": 59.79,
+    "shares": 14,
+    "subscribersGained": 15
+   }
+  },
+  "22 Nov-10 Dec": {
+   "ages": {
+    "age13-17": 2.1,
+    "age18-24": 14.4,
+    "age25-34": 39.8,
+    "age35-44": 34.2,
+    "age45-54": 6.9,
+    "age55-64": 1.7,
+    "age65-": 0.9
+   },
+   "totals": {
+    "views": 7063,
+    "engagedViews": 3444,
+    "averageViewPercentage": 51.910000000000004,
+    "shares": 5,
+    "subscribersGained": 10
+   }
+  },
+  "11-27 Dec": {
+   "ages": {
+    "age13-17": 1.1,
+    "age18-24": 14.1,
+    "age25-34": 40.5,
+    "age35-44": 33.6,
+    "age45-54": 7.3,
+    "age55-64": 1.4,
+    "age65-": 2.2
+   },
+   "totals": {
+    "views": 5355,
+    "engagedViews": 2892,
+    "averageViewPercentage": 65.46,
+    "shares": 9,
+    "subscribersGained": 5
+   }
+  },
+  "last 90 d": {
+   "ages": {
+    "age13-17": 1.7,
+    "age18-24": 14.3,
+    "age25-34": 40,
+    "age35-44": 33.9,
+    "age45-54": 7,
+    "age55-64": 1.6,
+    "age65-": 1.4
+   },
+   "totals": {
+    "views": 12426,
+    "engagedViews": 6341,
+    "averageViewPercentage": 59.709999999999994,
+    "shares": 14,
+    "subscribersGained": 15
+   }
+  }
+ },
+ "groups": {
+  "2 min and longer, vertical": {
+   "n": 9,
+   "ids": [
+    "6F9qv4OkDzU",
+    "zHvcM2a61o8",
+    "zFSP8PQjDTU",
+    "Ph72FnMDIs0",
+    "1jTTCT9L62U",
+    "g_kOUdgxi70",
+    "cnp6D4tPgSI",
+    "UgcrGmPDTUY",
+    "px5nr9FdlNs"
+   ],
+   "median_views": 180,
+   "ages": {
+    "age18-24": 12.5,
+    "age25-34": 40.1,
+    "age35-44": 29.7,
+    "age45-54": 13.6,
+    "age65-": 4.1
+   },
+   "totals": {
+    "views": 1559,
+    "engagedViews": 1032,
+    "averageViewPercentage": 79.03,
+    "shares": 3,
+    "subscribersGained": 3
+   }
+  },
+  "under 100 s": {
+   "n": 30,
+   "ids": [
+    "qy4kvt8Un38",
+    "yKbHis2HaN8",
+    "fg8A-rgx4Y0",
+    "xWCit29kzQs",
+    "X2tP7hYu2ag",
+    "DSMByt9GUVk",
+    "rL70O_Cf9xc",
+    "GfBxgrxrtLk",
+    "sF0LztSCHtw",
+    "_-7mWN5SpCA",
+    "gk_Lz8qqvgk",
+    "2leTLkBw8Ig",
+    "eIMtS7psxro",
+    "ony8XGhjmBM",
+    "sKYNpYtFxDQ",
+    "uQ73bCQnftQ",
+    "GoESMWXOZYw",
+    "Q4aMQPefSvk",
+    "bAzv_b8kko4",
+    "4Q35vnRJHmg",
+    "_KAv-VOB4Uw",
+    "X81Ozu0dAwY",
+    "HNqozZM-tck",
+    "RyNNGSxhSJ0",
+    "IbIPY9JfUEg",
+    "mKTh-aWvEeU",
+    "FiA3W8Wl6Yw",
+    "BXiZt1uToGM",
+    "oLCZSQqMJSc",
+    "OiIngE82Dwo"
+   ],
+   "median_views": 123.5,
+   "ages": {
+    "age13-17": 2.2,
+    "age18-24": 14.4,
+    "age25-34": 38.1,
+    "age35-44": 37.8,
+    "age45-54": 6.1,
+    "age55-64": 0.8,
+    "age65-": 0.7
+   },
+   "totals": {
+    "views": 10831,
+    "engagedViews": 5288,
+    "averageViewPercentage": 49.64,
+    "shares": 11,
+    "subscribersGained": 12
+   }
+  },
+  "horizontal, 5-10 min (2024)": {
+   "n": 2,
+   "ids": [
+    "iCCRfxMeiR8",
+    "_adxPZUlx7U"
+   ],
+   "median_views": 1518.0,
+   "ages": {
+    "age13-17": 4.5,
+    "age18-24": 41.4,
+    "age25-34": 42.8,
+    "age35-44": 11.3
+   },
+   "totals": {
+    "views": 3036,
+    "engagedViews": 3034,
+    "averageViewPercentage": 24.17,
+    "shares": 14,
+    "subscribersGained": 17
+   }
+  },
+  "2023 English titles": {
+   "n": 5,
+   "ids": [
+    "QnV3mBdJ7mI",
+    "GARmz_mdbCw",
+    "LFa1VbQxfXQ",
+    "UDTwr2qiDhM",
+    "BG0RB-Uhuf8"
+   ],
+   "median_views": 90,
+   "ages": {},
+   "totals": {
+    "views": 1137,
+    "engagedViews": 921,
+    "averageViewPercentage": 57.37,
+    "shares": 11,
+    "subscribersGained": 6
+   }
+  },
+  "Hanuman": {
+   "n": 15,
+   "ids": [
+    "1jTTCT9L62U",
+    "xWCit29kzQs",
+    "X2tP7hYu2ag",
+    "DSMByt9GUVk",
+    "rL70O_Cf9xc",
+    "GfBxgrxrtLk",
+    "sF0LztSCHtw",
+    "_-7mWN5SpCA",
+    "gk_Lz8qqvgk",
+    "2leTLkBw8Ig",
+    "ony8XGhjmBM",
+    "sKYNpYtFxDQ",
+    "uQ73bCQnftQ",
+    "Q4aMQPefSvk",
+    "BXiZt1uToGM"
+   ],
+   "median_views": 136,
+   "ages": {
+    "age13-17": 1.5,
+    "age18-24": 11.9,
+    "age25-34": 37.1,
+    "age35-44": 42.8,
+    "age45-54": 4.7,
+    "age55-64": 2
+   },
+   "totals": {
+    "views": 4711,
+    "engagedViews": 2295,
+    "averageViewPercentage": 55.61000000000001,
+    "shares": 1,
+    "subscribersGained": 6
+   }
+  },
+  "Ravana": {
+   "n": 7,
+   "ids": [
+    "zHvcM2a61o8",
+    "bAzv_b8kko4",
+    "4Q35vnRJHmg",
+    "_KAv-VOB4Uw",
+    "X81Ozu0dAwY",
+    "HNqozZM-tck",
+    "RyNNGSxhSJ0"
+   ],
+   "median_views": 612,
+   "ages": {
+    "age13-17": 2.5,
+    "age18-24": 12,
+    "age25-34": 39.6,
+    "age35-44": 40.4,
+    "age45-54": 5.5
+   },
+   "totals": {
+    "views": 3509,
+    "engagedViews": 1901,
+    "averageViewPercentage": 48.56,
+    "shares": 2,
+    "subscribersGained": 2
+   }
+  },
+  "Mahabharata and Gita": {
+   "n": 6,
+   "ids": [
+    "Ph72FnMDIs0",
+    "qy4kvt8Un38",
+    "UgcrGmPDTUY",
+    "fg8A-rgx4Y0",
+    "px5nr9FdlNs",
+    "gk_Lz8qqvgk"
+   ],
+   "median_views": 145.5,
+   "ages": {
+    "age18-24": 14.4,
+    "age25-34": 36.1,
+    "age35-44": 29,
+    "age45-54": 15.7,
+    "age65-": 4.7
+   },
+   "totals": {
+    "views": 1274,
+    "engagedViews": 818,
+    "averageViewPercentage": 78.84,
+    "shares": 3,
+    "subscribersGained": 1
+   }
+  },
+  "Shiva": {
+   "n": 4,
+   "ids": [
+    "6F9qv4OkDzU",
+    "g_kOUdgxi70",
+    "cnp6D4tPgSI",
+    "eIMtS7psxro"
+   ],
+   "median_views": 71.5,
+   "ages": {},
+   "totals": {
+    "views": 300,
+    "engagedViews": 177,
+    "averageViewPercentage": 49.69,
+    "shares": 0,
+    "subscribersGained": 2
+   }
+  },
+  "dated days and practice": {
+   "n": 7,
+   "ids": [
+    "yKbHis2HaN8",
+    "GfBxgrxrtLk",
+    "sF0LztSCHtw",
+    "eIMtS7psxro",
+    "GoESMWXOZYw",
+    "IbIPY9JfUEg",
+    "OiIngE82Dwo"
+   ],
+   "median_views": 104,
+   "ages": {
+    "age13-17": 2.6,
+    "age18-24": 18.2,
+    "age25-34": 37.4,
+    "age35-44": 31.2,
+    "age45-54": 8.2,
+    "age65-": 2.5
+   },
+   "totals": {
+    "views": 2959,
+    "engagedViews": 1328,
+    "averageViewPercentage": 51.28,
+    "shares": 8,
+    "subscribersGained": 4
+   }
+  },
+  "morning": {
+   "n": 12,
+   "ids": [
+    "6F9qv4OkDzU",
+    "zFSP8PQjDTU",
+    "yKbHis2HaN8",
+    "fg8A-rgx4Y0",
+    "xWCit29kzQs",
+    "DSMByt9GUVk",
+    "GfBxgrxrtLk",
+    "_-7mWN5SpCA",
+    "2leTLkBw8Ig",
+    "eIMtS7psxro",
+    "GoESMWXOZYw",
+    "oLCZSQqMJSc"
+   ],
+   "median_views": 86.5,
+   "ages": {
+    "age18-24": 23.7,
+    "age25-34": 32.8,
+    "age35-44": 43.5
+   },
+   "totals": {
+    "views": 1593,
+    "engagedViews": 768,
+    "averageViewPercentage": 49.34,
+    "shares": 6,
+    "subscribersGained": 3
+   }
+  },
+  "evening": {
+   "n": 27,
+   "ids": [
+    "zHvcM2a61o8",
+    "Ph72FnMDIs0",
+    "1jTTCT9L62U",
+    "g_kOUdgxi70",
+    "cnp6D4tPgSI",
+    "qy4kvt8Un38",
+    "UgcrGmPDTUY",
+    "px5nr9FdlNs",
+    "X2tP7hYu2ag",
+    "rL70O_Cf9xc",
+    "sF0LztSCHtw",
+    "gk_Lz8qqvgk",
+    "ony8XGhjmBM",
+    "sKYNpYtFxDQ",
+    "uQ73bCQnftQ",
+    "Q4aMQPefSvk",
+    "bAzv_b8kko4",
+    "4Q35vnRJHmg",
+    "_KAv-VOB4Uw",
+    "X81Ozu0dAwY",
+    "HNqozZM-tck",
+    "RyNNGSxhSJ0",
+    "IbIPY9JfUEg",
+    "mKTh-aWvEeU",
+    "FiA3W8Wl6Yw",
+    "BXiZt1uToGM",
+    "OiIngE82Dwo"
+   ],
+   "median_views": 260,
+   "ages": {
+    "age13-17": 2.1,
+    "age18-24": 13.2,
+    "age25-34": 38.8,
+    "age35-44": 36.6,
+    "age45-54": 7.4,
+    "age55-64": 0.7,
+    "age65-": 1.1
+   },
+   "totals": {
+    "views": 10797,
+    "engagedViews": 5552,
+    "averageViewPercentage": 61.38,
+    "shares": 8,
+    "subscribersGained": 12
+   }
+  }
+ },
+ "videos": {
+  "6F9qv4OkDzU": {
+   "title": "काल भैरव के हाथ से ब्रह्मा जी की खोपड़ी क्यों चिपक गई? 🚩 Kaal Bhairav Kashi Story",
+   "duration": "PT2M18S",
+   "ages": {},
+   "totals": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
+  },
+  "zHvcM2a61o8": {
+   "title": "मरते रावण ने लक्ष्मण को कौन सी 3 बातें सिखाईं? पहले चुप क्यों रहा 🚩 Ravana Lakshman Story",
+   "duration": "PT2M19S",
+   "ages": {},
+   "totals": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
+  },
+  "zFSP8PQjDTU": {
+   "title": "जटायु के भाई के पंख सूरज ने क्यों जलाए? संपाती की कथा 🚩 Valmiki Ramayana",
+   "duration": "PT2M28S",
+   "ages": {},
+   "totals": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
+  },
+  "Ph72FnMDIs0": {
+   "title": "महाभारत में दोनों सेनाओं का खाना किसने बनाया? श्रीकृष्ण की मूंगफली का रहस्य 🚩 Udupi Story",
+   "duration": "PT2M6S",
+   "ages": {},
+   "totals": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
+  },
+  "1jTTCT9L62U": {
+   "title": "श्रीराम का बाण राम नाम से क्यों हारा? हनुमान जी और काशी के राजा की कथा 🚩 Ram Naam Story",
+   "duration": "PT2M2S",
+   "ages": {
+    "age25-34": 66,
+    "age35-44": 34
+   },
+   "totals": {
+    "views": 225,
+    "engagedViews": 159,
+    "averageViewPercentage": 92.59,
+    "shares": 0,
+    "subscribersGained": 0
+   }
+  },
+  "g_kOUdgxi70": {
+   "title": "शिव जी पर केतकी का फूल क्यों नहीं चढ़ता? ब्रह्मा जी का झूठ और महादेव का श्राप 🚩 Shiv Puran",
+   "duration": "PT1M57S",
+   "ages": {},
+   "totals": {
+    "views": 164,
+    "engagedViews": 103,
+    "averageViewPercentage": 50.17,
+    "shares": 0,
+    "subscribersGained": 1
+   }
+  },
+  "cnp6D4tPgSI": {
+   "title": "महादेव का पहला नाम 'रुद्र' क्यों पड़ा? जन्म लेते ही क्यों रोए 🚩 Vishnu Purana",
+   "duration": "PT2M10S",
+   "ages": {},
+   "totals": {
+    "views": 49,
+    "engagedViews": 30,
+    "averageViewPercentage": 57.269999999999996,
+    "shares": 0,
+    "subscribersGained": 1
+   }
+  },
+  "qy4kvt8Un38": {
+   "title": "गीता के 3 दरवाज़े, जो हमारे घर में ही हैं: काम, क्रोध, लोभ 🚩 Gita 16.21 #shorts",
+   "duration": "PT1M17S",
+   "ages": {},
+   "totals": {
+    "views": 21,
+    "engagedViews": 7,
+    "averageViewPercentage": 36.92,
+    "shares": 0,
+    "subscribersGained": 0
+   }
+  },
+  "yKbHis2HaN8": {
+   "title": "आपका गोत्र किस ऋषि का नाम है? शादी से पहले क्यों पूछते हैं 🚩 Gotra Meaning #shorts",
+   "duration": "PT1M",
+   "ages": {},
+   "totals": {
+    "views": 91,
+    "engagedViews": 43,
+    "averageViewPercentage": 49.87,
+    "shares": 3,
+    "subscribersGained": 0
+   }
+  },
+  "UgcrGmPDTUY": {
+   "title": "अर्जुन ने गांडीव क्यों रख दिया? कृष्ण का जवाब और विश्वरूप 🚩 Bhagavad Gita #shorts",
+   "duration": "PT2M47S",
+   "ages": {},
+   "totals": {
+    "views": 177,
+    "engagedViews": 111,
+    "averageViewPercentage": 68.04,
+    "shares": 1,
+    "subscribersGained": 0
+   }
+  },
+  "fg8A-rgx4Y0": {
+   "title": "गीता सबसे पहले अर्जुन को नहीं, किसे सुनाई गई? 🙏 Gita Jayanti",
+   "duration": "PT1M",
+   "ages": {},
+   "totals": {
+    "views": 111,
+    "engagedViews": 57,
+    "averageViewPercentage": 47.58,
+    "shares": 0,
+    "subscribersGained": 0
+   }
+  },
+  "px5nr9FdlNs": {
+   "title": "युधिष्ठिर ने स्वर्ग का रथ क्यों लौटा दिया? वो कुत्ता कौन था 🚩 Mahabharata #shorts",
+   "duration": "PT2M29S",
+   "ages": {
+    "age18-24": 14.4,
+    "age25-34": 36.1,
+    "age35-44": 29,
+    "age45-54": 15.7,
+    "age65-": 4.7
+   },
+   "totals": {
+    "views": 944,
+    "engagedViews": 629,
+    "averageViewPercentage": 83.01,
+    "shares": 2,
+    "subscribersGained": 1
+   }
+  },
+  "xWCit29kzQs": {
+   "title": "हनुमान जी आज भी जीवित क्यों माने जाते हैं? 🚩 Hanuman Chiranjeevi Boon",
+   "duration": "PT49S",
+   "ages": {
+    "age35-44": 100
+   },
+   "totals": {
+    "views": 315,
+    "engagedViews": 142,
+    "averageViewPercentage": 53.68999999999999,
+    "shares": 1,
+    "subscribersGained": 0
+   }
+  },
+  "X2tP7hYu2ag": {
+   "title": "हनुमान जी के पाँच मुख क्यों हैं? पंचमुखी हनुमान की कथा 🚩 Panchmukhi Hanuman Story",
+   "duration": "PT45S",
+   "ages": {
+    "age18-24": 16.5,
+    "age25-34": 38,
+    "age35-44": 38.7,
+    "age45-54": 6.8
+   },
+   "totals": {
+    "views": 1040,
+    "engagedViews": 537,
+    "averageViewPercentage": 37.34,
+    "shares": 0,
+    "subscribersGained": 0
+   }
+  },
+  "DSMByt9GUVk": {
+   "title": "पहली मुलाकात में श्रीराम ने हनुमान जी की कौन सी बात पकड़ ली? 🚩 Ram Hanuman First Meeting",
+   "duration": "PT1M17S",
+   "ages": {},
+   "totals": {
+    "views": 136,
+    "engagedViews": 71,
+    "averageViewPercentage": 41.21,
+    "shares": 0,
+    "subscribersGained": 0
+   }
+  },
+  "rL70O_Cf9xc": {
+   "title": "ब्रह्मचारी हनुमान जी का पुत्र कैसे हुआ? मकरध्वज की कथा 🚩 Makardhwaj Story",
+   "duration": "PT1M24S",
+   "ages": {},
+   "totals": {
+    "views": 41,
+    "engagedViews": 19,
+    "averageViewPercentage": 51.59,
+    "shares": 0,
+    "subscribersGained": 0
+   }
+  },
+  "GfBxgrxrtLk": {
+   "title": "हनुमान जी पर सिंदूर क्यों चढ़ता है? सीता जी का एक जवाब 🚩 Hanuman Sindoor Story",
+   "duration": "PT44S",
+   "ages": {},
+   "totals": {
+    "views": 32,
+    "engagedViews": 9,
+    "averageViewPercentage": 63.72,
+    "shares": 0,
+    "subscribersGained": 0
+   }
+  },
+  "sF0LztSCHtw": {
+   "title": "शनि देव पर तेल क्यों चढ़ता है? असली वजह हनुमान जी हैं 🚩 Shani Dev Oil Story",
+   "duration": "PT39S",
+   "ages": {
+    "age35-44": 100
+   },
+   "totals": {
+    "views": 443,
+    "engagedViews": 179,
+    "averageViewPercentage": 51.05,
+    "shares": 0,
+    "subscribersGained": 0
+   }
+  },
+  "_-7mWN5SpCA": {
+   "title": "सूर्य रुकते नहीं, तो हनुमान जी ने उनसे पढ़ाई कैसे की? 🚩 Hanuman Surya Story",
+   "duration": "PT44S",
+   "ages": {},
+   "totals": {
+    "views": 48,
+    "engagedViews": 24,
+    "averageViewPercentage": 42.79,
+    "shares": 0,
+    "subscribersGained": 1
+   }
+  },
+  "gk_Lz8qqvgk": {
+   "title": "भीम एक बूढ़े वानर की पूँछ क्यों नहीं हिला पाए? 🚩 Bhima Hanuman Story",
+   "duration": "PT1M35S",
+   "ages": {},
+   "totals": {
+    "views": 21,
+    "engagedViews": 14,
+    "averageViewPercentage": 32.83,
+    "shares": 0,
+    "subscribersGained": 0
+   }
+  },
+  "2leTLkBw8Ig": {
+   "title": "हनुमान जी ने सूर्य को ही गुरु क्यों बनाया? 🚩 हनुमान · भाग 5 | Hanuman Surya",
+   "duration": "PT43S",
+   "ages": {},
+   "totals": {
+    "views": 86,
+    "engagedViews": 26,
+    "averageViewPercentage": 64.26,
+    "shares": 0,
+    "subscribersGained": 0
+   }
+  },
+  "eIMtS7psxro": {
+   "title": "14 दिसंबर विवाह पंचमी: राम ने शिव का धनुष कैसे उठाया? 🚩 Vivah Panchami 2026",
+   "duration": "PT44S",
+   "ages": {},
+   "totals": {
+    "views": 87,
+    "engagedViews": 44,
+    "averageViewPercentage": 31.379999999999995,
+    "shares": 0,
+    "subscribersGained": 0
+   }
+  },
+  "ony8XGhjmBM": {
+   "title": "सुरसा के मुँह में हनुमान जी क्यों गए? 🚩 हनुमान · भाग 4 | Hanuman Surasa",
+   "duration": "PT41S",
+   "ages": {},
+   "totals": {
+    "views": 110,
+    "engagedViews": 32,
+    "averageViewPercentage": 50.73,
+    "shares": 0,
+    "subscribersGained": 0
+   }
+  },
+  "sKYNpYtFxDQ": {
+   "title": "हनुमान · भाग 3 · सबसे बड़ा वरदान किसका? | Hanuman Boons",
+   "duration": "PT53S",
+   "ages": {
+    "age13-17": 4.6,
+    "age18-24": 12.8,
+    "age25-34": 35.6,
+    "age35-44": 39.6,
+    "age45-54": 7.3
+   },
+   "totals": {
+    "views": 1109,
+    "engagedViews": 605,
+    "averageViewPercentage": 47.71,
+    "shares": 0,
+    "subscribersGained": 1
+   }
+  },
+  "uQ73bCQnftQ": {
+   "title": "हनुमान जी अपनी शक्ति क्यों भूल गए? 🚩 Hanuman Story | भाग 2",
+   "duration": "PT51S",
+   "ages": {},
+   "totals": {
+    "views": 8,
+    "engagedViews": 3,
+    "averageViewPercentage": 172.63,
+    "shares": 0,
+    "subscribersGained": 0
+   }
+  },
+  "GoESMWXOZYw": {
+   "title": "11 दिसंबर को शनि मार्गी: 3 बातें जानिए 🪔 Shani Margi 2026",
+   "duration": "PT59S",
+   "ages": {
+    "age18-24": 28.1,
+    "age25-34": 38.8,
+    "age35-44": 33.1
+   },
+   "totals": {
+    "views": 657,
+    "engagedViews": 342,
+    "averageViewPercentage": 49.49,
+    "shares": 2,
+    "subscribersGained": 2
+   }
+  },
+  "Q4aMQPefSvk": {
+   "title": "हनुमान नाम कैसे पड़ा? इंद्र ने वज्र क्यों चलाया 🚩 Hanuman Name Story #shorts #hanuman",
+   "duration": "PT59S",
+   "ages": {
+    "age25-34": 46.1,
+    "age35-44": 53.9
+   },
+   "totals": {
+    "views": 509,
+    "engagedViews": 233,
+    "averageViewPercentage": 49.32,
+    "shares": 0,
+    "subscribersGained": 2
+   }
+  },
+  "bAzv_b8kko4": {
+   "title": "रावण ने किसके बाल छुए? | Vedavati Ravana (अंतिम भाग)",
+   "duration": "PT56S",
+   "ages": {
+    "age25-34": 45.9,
+    "age35-44": 54.1
+   },
+   "totals": {
+    "views": 348,
+    "engagedViews": 154,
+    "averageViewPercentage": 34.45,
+    "shares": 0,
+    "subscribersGained": 0
+   }
+  },
+  "4Q35vnRJHmg": {
+   "title": "रावण ने कैलाश उठाया और खुद फँस गया? | Ravana Nandi Curse",
+   "duration": "PT50S",
+   "ages": {
+    "age25-34": 54.4,
+    "age35-44": 45.6
+   },
+   "totals": {
+    "views": 197,
+    "engagedViews": 97,
+    "averageViewPercentage": 47.39,
+    "shares": 0,
+    "subscribersGained": 0
+   }
+  },
+  "_KAv-VOB4Uw": {
+   "title": "रावण को जंगल में मिली रानी और शक्तिशाली भाला? | Ravana Mandodari",
+   "duration": "PT44S",
+   "ages": {},
+   "totals": {
+    "views": 43,
+    "engagedViews": 16,
+    "averageViewPercentage": 65.08,
+    "shares": 0,
+    "subscribersGained": 0
+   }
+  },
+  "X81Ozu0dAwY": {
+   "title": "रावण ने भाई कुबेर की लंका कैसे ली? | Ravana Kubera Lanka",
+   "duration": "PT43S",
+   "ages": {
+    "age18-24": 15.2,
+    "age25-34": 41.5,
+    "age35-44": 43.3
+   },
+   "totals": {
+    "views": 612,
+    "engagedViews": 312,
+    "averageViewPercentage": 47.82,
+    "shares": 0,
+    "subscribersGained": 0
+   }
+  },
+  "HNqozZM-tck": {
+   "title": "रावण ने नौ बार सिर काटा, फिर क्या हुआ? | Ravana Brahma Boon",
+   "duration": "PT46S",
+   "ages": {
+    "age13-17": 3.7,
+    "age18-24": 14.9,
+    "age25-34": 35.4,
+    "age35-44": 36.4,
+    "age45-54": 9.6
+   },
+   "totals": {
+    "views": 1487,
+    "engagedViews": 829,
+    "averageViewPercentage": 47.57,
+    "shares": 0,
+    "subscribersGained": 0
+   }
+  },
+  "RyNNGSxhSJ0": {
+   "title": "Ravana,रावण का असली नाम क्या था? | Ravana ka asli naam",
+   "duration": "PT50S",
+   "ages": {
+    "age18-24": 13.2,
+    "age25-34": 46.2,
+    "age35-44": 40.5
+   },
+   "totals": {
+    "views": 822,
+    "engagedViews": 493,
+    "averageViewPercentage": 55.169999999999995,
+    "shares": 2,
+    "subscribersGained": 2
+   }
+  },
+  "IbIPY9JfUEg": {
+   "title": "जिस चाँद से कलंक लगता है, उसी की पूजा क्यों? 🌕 Sankashti Chaturthi Katha",
+   "duration": "PT59S",
+   "ages": {},
+   "totals": {
+    "views": 64,
+    "engagedViews": 26,
+    "averageViewPercentage": 64.55,
+    "shares": 0,
+    "subscribersGained": 0
+   }
+  },
+  "mKTh-aWvEeU": {
+   "title": "हम मानव क्यों कहलाते हैं? 🐟 Matsya Avatar Story",
+   "duration": "PT45S",
+   "ages": {},
+   "totals": {
+    "views": 40,
+    "engagedViews": 10,
+    "averageViewPercentage": 88.83,
+    "shares": 0,
+    "subscribersGained": 0
+   }
+  },
+  "FiA3W8Wl6Yw": {
+   "title": "लक्ष्मी जी स्वर्ग छोड़कर क्यों गईं? 🪷 Samudra Manthan Story",
+   "duration": "PT47S",
+   "ages": {},
+   "totals": {
+    "views": 150,
+    "engagedViews": 27,
+    "averageViewPercentage": 73.21,
+    "shares": 0,
+    "subscribersGained": 0
+   }
+  },
+  "BXiZt1uToGM": {
+   "title": "हनुमान जी आज भी जीवित हैं, किसके वरदान से? 🚩 Hanuman Chiranjeevi",
+   "duration": "PT52S",
+   "ages": {
+    "age18-24": 15.2,
+    "age25-34": 42.9,
+    "age35-44": 28.3,
+    "age55-64": 13.7
+   },
+   "totals": {
+    "views": 588,
+    "engagedViews": 242,
+    "averageViewPercentage": 72.55,
+    "shares": 0,
+    "subscribersGained": 2
+   }
+  },
+  "oLCZSQqMJSc": {
+   "title": "ब्रह्मा जी के पाँच मुख थे, अब चार क्यों हैं? 🔱 Kalabhairav Story",
+   "duration": "PT59S",
+   "ages": {},
+   "totals": {
+    "views": 30,
+    "engagedViews": 10,
+    "averageViewPercentage": 109.17000000000002,
+    "shares": 0,
+    "subscribersGained": 0
+   }
+  },
+  "OiIngE82Dwo": {
+   "title": "देवता दीवाली 15 दिन बाद क्यों मनाते हैं? 🪔 Dev Deepawali Story",
+   "duration": "PT51S",
+   "ages": {
+    "age13-17": 3.5,
+    "age18-24": 16.6,
+    "age25-34": 39.8,
+    "age35-44": 25.5,
+    "age45-54": 11.2,
+    "age65-": 3.4
+   },
+   "totals": {
+    "views": 1585,
+    "engagedViews": 685,
+    "averageViewPercentage": 52.849999999999994,
+    "shares": 3,
+    "subscribersGained": 2
+   }
+  },
+  "iCCRfxMeiR8": {
+   "title": "Shiv Tandav Strotram",
+   "duration": "PT10M28S",
+   "ages": {
+    "age13-17": 3.6,
+    "age18-24": 37.4,
+    "age25-34": 46.3,
+    "age35-44": 12.7
+   },
+   "totals": {
+    "views": 2243,
+    "engagedViews": 2242,
+    "averageViewPercentage": 21.87,
+    "shares": 10,
+    "subscribersGained": 14
+   }
+  },
+  "_adxPZUlx7U": {
+   "title": "Hanuman Chalisa Slow +Reverb",
+   "duration": "PT4M53S",
+   "ages": {
+    "age13-17": 6.8,
+    "age18-24": 51.1,
+    "age25-34": 34.1,
+    "age35-44": 8
+   },
+   "totals": {
+    "views": 793,
+    "engagedViews": 792,
+    "averageViewPercentage": 38.11,
+    "shares": 4,
+    "subscribersGained": 3
+   }
+  },
+  "QnV3mBdJ7mI": {
+   "title": "Matsya avatar story #shorts #religion #hindu",
+   "duration": "PT54S",
+   "ages": {},
+   "totals": {
+    "views": 90,
+    "engagedViews": 77,
+    "averageViewPercentage": 43.71,
+    "shares": 1,
+    "subscribersGained": 1
+   }
+  },
+  "GARmz_mdbCw": {
+   "title": "Matsya Avatar and Manu Meet #vishnu #matsyapuran #shorts #religion #hindu",
+   "duration": "PT56S",
+   "ages": {},
+   "totals": {
+    "views": 59,
+    "engagedViews": 38,
+    "averageViewPercentage": 47.04,
+    "shares": 0,
+    "subscribersGained": 0
+   }
+  },
+  "LFa1VbQxfXQ": {
+   "title": "🌊 Matsya Avatar: Vishnu's Epic Tale with Manu  #shorts #sanatandharma #vishnu #hindu",
+   "duration": "PT56S",
+   "ages": {},
+   "totals": {
+    "views": 167,
+    "engagedViews": 132,
+    "averageViewPercentage": 50.99,
+    "shares": 6,
+    "subscribersGained": 0
+   }
+  },
+  "UDTwr2qiDhM": {
+   "title": "\"Vamana's Three Steps: King Mahabali's Ultimate Sacrifice\" #shorts #religion  #vamanavatar",
+   "duration": "PT38S",
+   "ages": {},
+   "totals": {
+    "views": 745,
+    "engagedViews": 618,
+    "averageViewPercentage": 62.3,
+    "shares": 3,
+    "subscribersGained": 5
+   }
+  },
+  "BG0RB-Uhuf8": {
+   "title": "Garud Puran:  Yamraj Calling #shorts #religion #Hindu",
+   "duration": "PT51S",
+   "ages": {},
+   "totals": {
+    "views": 76,
+    "engagedViews": 56,
+    "averageViewPercentage": 60.92999999999999,
+    "shares": 1,
+    "subscribersGained": 0
+   }
+  }
+ },
+ "errors": []
+}
