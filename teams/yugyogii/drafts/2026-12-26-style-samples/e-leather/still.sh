@@ -1,0 +1,1 @@
+cd "$(dirname "$0")"; rm -rf f; mkdir f; echo $1 | tr , '\n' | xargs -P4 -I{} sh -c 'a=$(python3 -c "print(round({}*30))"); python3 comp.py f $a $((a+1)) || echo BAD {}'; ffmpeg -loglevel error -y -pattern_type glob -i 'f/*.jpg' -vf "scale=${2:-360}:-1,tile=${3:-6x1}" -frames:v 1 sheet.png

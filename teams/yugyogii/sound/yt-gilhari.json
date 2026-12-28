@@ -1,0 +1,27 @@
+{
+ "episode": "yt-gilhari",
+ "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-gilhari-puppet.mp4",
+ "sha256": "377204e452a339d264289a3c0292dca47afe7f2d2e80ff40cafac3ea35a73422",
+ "checked": "2026-12-28T09:39Z",
+ "faults": {},
+ "words": {
+  "verdict": "PASS",
+  "model": "gemini-flash-latest",
+  "lines": []
+ },
+ "numbers": {
+  "loudness_lufs": -15.4,
+  "true_peak_dbtp": -0.7,
+  "silent_start_s": 0.0,
+  "silent_end_s": 0.45,
+  "voice_shift_s": 0.0,
+  "voice_level_db": -22.5,
+  "voice_lowest_db": -1.6,
+  "loudest_music_over_voice_db": -2.5,
+  "least_audible_word": 0.49,
+  "median_audible": 0.95,
+  "strongest_click": 0.0007,
+  "flat_tops in the finished sound": 0.26,
+  "flat_tops in the voice take": 0.18
+ }
+}

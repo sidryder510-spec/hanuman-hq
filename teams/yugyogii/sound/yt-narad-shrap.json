@@ -1,0 +1,27 @@
+{
+ "episode": "yt-narad-shrap",
+ "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-narad-shrap-puppet.mp4",
+ "sha256": "45c201aa6d901cb88b95eb1fcdae0399fa179168736a0a62ef6d0acc0bec6895",
+ "checked": "2026-12-28T08:55Z",
+ "faults": {},
+ "words": {
+  "verdict": "PASS",
+  "model": "gemini-flash-latest",
+  "lines": []
+ },
+ "numbers": {
+  "loudness_lufs": -14.7,
+  "true_peak_dbtp": -0.3,
+  "silent_start_s": 0.0,
+  "silent_end_s": 0.58,
+  "voice_shift_s": 0.0,
+  "voice_level_db": -22.5,
+  "voice_lowest_db": -2.3,
+  "loudest_music_over_voice_db": -1.3,
+  "least_audible_word": 0.6,
+  "median_audible": 0.95,
+  "strongest_click": 0.0042,
+  "flat_tops in the finished sound": 0.0,
+  "flat_tops in the voice take": 0.0
+ }
+}

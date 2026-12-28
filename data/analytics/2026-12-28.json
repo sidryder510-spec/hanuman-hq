@@ -1,0 +1,8163 @@
+{
+ "date_ist": "2026-12-28",
+ "youtube": {
+  "amm": {
+   "errors": [],
+   "channel": {
+    "id": "UC_ILuW6FQjMfUMZhH2H3HDw",
+    "title": "American Money Mechanics",
+    "viewCount": 2658,
+    "subscriberCount": 5,
+    "videoCount": 37
+   },
+   "last_7d": {
+    "columns": [
+     "views",
+     "engagedViews",
+     "estimatedMinutesWatched",
+     "averageViewDuration",
+     "averageViewPercentage",
+     "likes",
+     "comments",
+     "shares",
+     "subscribersGained",
+     "subscribersLost"
+    ],
+    "rows": [
+     [
+      10,
+      3,
+      2,
+      42,
+      90.82,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "prior_7d": {
+    "columns": [
+     "views",
+     "engagedViews",
+     "estimatedMinutesWatched",
+     "averageViewDuration",
+     "averageViewPercentage",
+     "likes",
+     "comments",
+     "shares",
+     "subscribersGained",
+     "subscribersLost"
+    ],
+    "rows": [
+     [
+      1267,
+      169,
+      103,
+      29,
+      74.63,
+      6,
+      9,
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "last_28d": {
+    "columns": [
+     "views",
+     "engagedViews",
+     "estimatedMinutesWatched",
+     "averageViewDuration",
+     "averageViewPercentage",
+     "likes",
+     "comments",
+     "shares",
+     "subscribersGained",
+     "subscribersLost"
+    ],
+    "rows": [
+     [
+      1790,
+      301,
+      160,
+      25,
+      65.86,
+      9,
+      15,
+      0,
+      3,
+      0
+     ]
+    ]
+   },
+   "daily_28d": {
+    "columns": [
+     "day",
+     "views",
+     "engagedViews",
+     "estimatedMinutesWatched",
+     "averageViewDuration",
+     "averageViewPercentage",
+     "likes",
+     "comments",
+     "shares",
+     "subscribersGained",
+     "subscribersLost"
+    ],
+    "rows": [
+     [
+      "2026-11-30",
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-01",
+      2,
+      1,
+      0,
+      5,
+      9.93,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-02",
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-03",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-04",
+      118,
+      27,
+      11,
+      22,
+      58.18,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      "2026-12-05",
+      59,
+      17,
+      6,
+      20,
+      47.66,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-06",
+      87,
+      25,
+      7,
+      14,
+      39.2,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-07",
+      82,
+      25,
+      11,
+      23,
+      59.31999999999999,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-08",
+      75,
+      20,
+      9,
+      25,
+      71.33,
+      2,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      "2026-12-09",
+      11,
+      3,
+      1,
+      26,
+      76.76,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-10",
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-11",
+      18,
+      2,
+      3,
+      47,
+      142.69,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-12",
+      27,
+      4,
+      1,
+      13,
+      38.43,
+      0,
+      5,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-13",
+      26,
+      5,
+      0,
+      4,
+      10.82,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-14",
+      22,
+      9,
+      4,
+      21,
+      46.21,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-15",
+      16,
+      8,
+      11,
+      87,
+      185.47,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-16",
+      98,
+      29,
+      17,
+      33,
+      86.08,
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-17",
+      11,
+      6,
+      4,
+      35,
+      46.53,
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-18",
+      812,
+      74,
+      44,
+      26,
+      90.86,
+      3,
+      2,
+      0,
+      1,
+      0
+     ],
+     [
+      "2026-12-19",
+      294,
+      39,
+      17,
+      18,
+      37.79,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-20",
+      14,
+      4,
+      3,
+      43,
+      113.14,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-21",
+      4,
+      1,
+      0,
+      49,
+      97.8,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-22",
+      2,
+      1,
+      0,
+      25,
+      67.65,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-23",
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-24",
+      2,
+      1,
+      0,
+      51,
+      100.64,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-25",
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "top_videos_28d": {
+    "columns": [
+     "video",
+     "views",
+     "engagedViews",
+     "estimatedMinutesWatched",
+     "averageViewDuration",
+     "averageViewPercentage",
+     "likes",
+     "comments",
+     "shares",
+     "subscribersGained",
+     "subscribersLost"
+    ],
+    "rows": [
+     [
+      "mEWDtsx0BeA",
+      969,
+      92,
+      53,
+      25,
+      87.19,
+      3,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      "-QgI63WCoss",
+      142,
+      19,
+      8,
+      18,
+      54.77000000000001,
+      2,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "A-Fr7J9yOUA",
+      138,
+      28,
+      11,
+      21,
+      55.57,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      "5Kf3wBsP_cU",
+      100,
+      31,
+      9,
+      15,
+      40.08,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "jQXxUjKHIrg",
+      94,
+      27,
+      8,
+      16,
+      51.629999999999995,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "sAwVqsooQtk",
+      74,
+      19,
+      7,
+      20,
+      60.260000000000005,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "d9q09AKLkfk",
+      73,
+      23,
+      12,
+      30,
+      73.35,
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      "GyS6FXG0OCI",
+      49,
+      17,
+      5,
+      17,
+      39.34,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "YZslvmhI8Ec",
+      39,
+      19,
+      27,
+      84,
+      164.93,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "drlWZm6PBaQ",
+      34,
+      4,
+      1,
+      13,
+      37.72,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "ePXMSOoDJ0M",
+      17,
+      6,
+      1,
+      11,
+      34.01,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "TffQndlL7LQ",
+      15,
+      2,
+      0,
+      11,
+      38.83,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "hkskKMGLbCo",
+      13,
+      4,
+      5,
+      54,
+      147.24,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "FHQ18xuCcBI",
+      7,
+      3,
+      2,
+      23,
+      9.91,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "18tgYjGHByk",
+      5,
+      1,
+      0,
+      51,
+      100.64,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "W5ZJX4M6FS8",
+      5,
+      2,
+      1,
+      37,
+      122.29999999999998,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "6IkbUxCtR0Y",
+      3,
+      1,
+      0,
+      5,
+      9.93,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "KunYvsBqsQ8",
+      3,
+      1,
+      0,
+      23,
+      4.28,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "LNUH2FvKUK0",
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "d8d1d1opvYg",
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "Sk7bwtloFB4",
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "Um57NNyoh0I",
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "XGlfber-7Ss",
+      1,
+      1,
+      0,
+      8,
+      18.45,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "_BFf3MSqSlc",
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "cEh_I9i18lI",
+      1,
+      1,
+      0,
+      5,
+      10.15,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "video_meta": {
+     "mEWDtsx0BeA": {
+      "title": "Who Pays Gift Tax on a $20,000 Gift?",
+      "published": "2026-12-19T00:30:08Z",
+      "duration": "PT29S"
+     },
+     "-QgI63WCoss": {
+      "title": "Social Security COLA 2027 Is 3.6%. What Does It Add to Your Check?",
+      "published": "2026-12-20T00:30:08Z",
+      "duration": "PT33S"
+     },
+     "A-Fr7J9yOUA": {
+      "title": "Prices Are Up 29.6% Since 2020. Did Your Paycheck Keep Up?",
+      "published": "2026-12-04T23:31:03Z",
+      "duration": "PT38S"
+     },
+     "5Kf3wBsP_cU": {
+      "title": "Your $3,366 Tax Refund: A Free Loan You Gave the IRS?",
+      "published": "2026-12-06T23:31:09Z",
+      "duration": "PT38S"
+     },
+     "jQXxUjKHIrg": {
+      "title": "What Is the Missed RMD Penalty on $10,000?",
+      "published": "2026-12-17T00:30:14Z",
+      "duration": "PT31S"
+     },
+     "sAwVqsooQtk": {
+      "title": "How Long Does a $400 Emergency Fund Take at $10 a Week?",
+      "published": "2026-12-08T23:31:27Z",
+      "duration": "PT34S"
+     },
+     "d9q09AKLkfk": {
+      "title": "Your Card Charges 22.36%. One Rule Gets You $0 Interest",
+      "published": "2026-12-07T23:31:41Z",
+      "duration": "PT41S"
+     },
+     "GyS6FXG0OCI": {
+      "title": "72-Month Car Loan: Lower Rate, So Why Pay About $1,200 More?",
+      "published": "2026-12-05T23:30:53Z",
+      "duration": "PT44S"
+     },
+     "YZslvmhI8Ec": {
+      "title": "High Yield Savings vs CD vs T-Bills: Same $10,000",
+      "published": "2026-12-15T00:30:38Z",
+      "duration": "PT51S"
+     },
+     "drlWZm6PBaQ": {
+      "title": "Car Loan Rate: Dealer Markup Can Cost About $1,400",
+      "published": "2026-12-13T00:30:09Z",
+      "duration": "PT36S"
+     },
+     "ePXMSOoDJ0M": {
+      "title": "Negative Equity Car Loan: $5,000 Becomes About $6,170",
+      "published": "2026-12-14T00:30:06Z",
+      "duration": "PT35S"
+     },
+     "TffQndlL7LQ": {
+      "title": "Will Your FSA Money Vanish on Dec 31? The $680 Carryover Rule",
+      "published": "2026-12-12T00:30:32Z",
+      "duration": "PT30S"
+     },
+     "hkskKMGLbCo": {
+      "title": "Family of 4 Grocery Budget: Can You Beat USDA's $236.50 a Week?",
+      "published": "2026-11-18T19:30:05Z",
+      "duration": "PT37S"
+     },
+     "FHQ18xuCcBI": {
+      "title": "How Car Dealers Make Money on Your Car Loan: Is Yours Above 7.17%?",
+      "published": "2026-12-17T00:30:05Z",
+      "duration": "PT3M58S"
+     },
+     "18tgYjGHByk": {
+      "title": "RAP or IBR: Which Student Loan Plan Caps Your Payment?",
+      "published": "2026-11-15T19:30:03Z",
+      "duration": "PT51S"
+     },
+     "W5ZJX4M6FS8": {
+      "title": "Charitable Deduction 2026 Without Itemizing: Does Your $500 Count?",
+      "published": "2026-12-18T00:30:25Z",
+      "duration": "PT31S"
+     },
+     "6IkbUxCtR0Y": {
+      "title": "Same $10,000 in a Roth and a Traditional 401(k). Guess Which Wins",
+      "published": "2026-11-23T20:00:05Z",
+      "duration": "PT57S"
+     },
+     "KunYvsBqsQ8": {
+      "title": "0% Balance Transfer Cards: How the Bank Still Makes Money",
+      "published": "2026-11-06T03:30:24Z",
+      "duration": "PT8M59S"
+     },
+     "LNUH2FvKUK0": {
+      "title": "SAVE Plan Ended: RAP or IBR, Which Student Loan Plan Costs Less?",
+      "published": "2026-11-13T19:30:12Z",
+      "duration": "PT9M33S"
+     },
+     "d8d1d1opvYg": {
+      "title": "Why Your Credit Card Charges 22.36% (and Who Decides It)",
+      "published": "2026-10-20T14:00:11Z",
+      "duration": "PT8M35S"
+     },
+     "Sk7bwtloFB4": {
+      "title": "SAVE Is Gone. What Does $45K in Student Loans Cost on RAP?",
+      "published": "2026-11-13T21:00:34Z",
+      "duration": "PT48S"
+     },
+     "Um57NNyoh0I": {
+      "title": "The Real Cost of a 72-Month Car Loan (It's Not the Payment)",
+      "published": "2026-11-12T19:30:29Z",
+      "duration": "PT8M42S"
+     },
+     "XGlfber-7Ss": {
+      "title": "Roth or Traditional 401(k)? Your Retirement Tax Rate Decides: 12% or 24%",
+      "published": "2026-11-24T19:30:00Z",
+      "duration": "PT44S"
+     },
+     "_BFf3MSqSlc": {
+      "title": "Savings Account Interest: 0.39% While T-Bills Paid 4.26%",
+      "published": "2026-12-16T00:30:24Z",
+      "duration": "PT43S"
+     },
+     "cEh_I9i18lI": {
+      "title": "72-Month Car Loan: Guess Who Owes More After 3 Years",
+      "published": "2026-11-12T20:30:17Z",
+      "duration": "PT53S"
+     }
+    }
+   },
+   "traffic_sources_28d": {
+    "columns": [
+     "insightTrafficSourceType",
+     "views",
+     "estimatedMinutesWatched"
+    ],
+    "rows": [
+     [
+      "SHORTS",
+      1599,
+      107
+     ],
+     [
+      "YT_SEARCH",
+      161,
+      46
+     ],
+     [
+      "YT_OTHER_PAGE",
+      22,
+      0
+     ],
+     [
+      "EXT_URL",
+      4,
+      2
+     ],
+     [
+      "YT_CHANNEL",
+      2,
+      1
+     ],
+     [
+      "NO_LINK_OTHER",
+      1,
+      0
+     ],
+     [
+      "SUBSCRIBER",
+      1,
+      0
+     ]
+    ]
+   },
+   "traffic_sources_by_video_28d": {
+    "mEWDtsx0BeA": [
+     [
+      "SHORTS",
+      945
+     ],
+     [
+      "YT_OTHER_PAGE",
+      17
+     ],
+     [
+      "YT_SEARCH",
+      7
+     ],
+     [
+      "NO_LINK_OTHER",
+      0
+     ]
+    ],
+    "-QgI63WCoss": [
+     [
+      "SHORTS",
+      122
+     ],
+     [
+      "YT_SEARCH",
+      19
+     ],
+     [
+      "YT_OTHER_PAGE",
+      1
+     ],
+     [
+      "NO_LINK_OTHER",
+      0
+     ]
+    ],
+    "A-Fr7J9yOUA": [
+     [
+      "SHORTS",
+      120
+     ],
+     [
+      "YT_SEARCH",
+      16
+     ],
+     [
+      "YT_OTHER_PAGE",
+      1
+     ],
+     [
+      "EXT_URL",
+      1
+     ],
+     [
+      "NO_LINK_OTHER",
+      0
+     ]
+    ],
+    "5Kf3wBsP_cU": [
+     [
+      "SHORTS",
+      79
+     ],
+     [
+      "YT_SEARCH",
+      19
+     ],
+     [
+      "SUBSCRIBER",
+      1
+     ],
+     [
+      "YT_OTHER_PAGE",
+      1
+     ],
+     [
+      "NO_LINK_OTHER",
+      0
+     ]
+    ],
+    "jQXxUjKHIrg": [
+     [
+      "SHORTS",
+      92
+     ],
+     [
+      "YT_SEARCH",
+      2
+     ],
+     [
+      "NO_LINK_OTHER",
+      0
+     ],
+     [
+      "YT_OTHER_PAGE",
+      0
+     ]
+    ],
+    "sAwVqsooQtk": [
+     [
+      "SHORTS",
+      70
+     ],
+     [
+      "YT_SEARCH",
+      3
+     ],
+     [
+      "YT_OTHER_PAGE",
+      1
+     ],
+     [
+      "NO_LINK_OTHER",
+      0
+     ]
+    ],
+    "d9q09AKLkfk": [
+     [
+      "SHORTS",
+      62
+     ],
+     [
+      "YT_SEARCH",
+      10
+     ],
+     [
+      "YT_OTHER_PAGE",
+      1
+     ],
+     [
+      "NO_LINK_OTHER",
+      0
+     ]
+    ],
+    "GyS6FXG0OCI": [
+     [
+      "SHORTS",
+      44
+     ],
+     [
+      "YT_SEARCH",
+      5
+     ],
+     [
+      "NO_LINK_OTHER",
+      0
+     ]
+    ],
+    "YZslvmhI8Ec": [
+     [
+      "YT_SEARCH",
+      25
+     ],
+     [
+      "SHORTS",
+      12
+     ],
+     [
+      "EXT_URL",
+      2
+     ],
+     [
+      "NO_LINK_OTHER",
+      0
+     ]
+    ],
+    "drlWZm6PBaQ": [
+     [
+      "SHORTS",
+      32
+     ],
+     [
+      "YT_SEARCH",
+      2
+     ],
+     [
+      "NO_LINK_OTHER",
+      0
+     ]
+    ]
+   }
+  },
+  "yugyogii": {
+   "errors": [],
+   "channel": {
+    "id": "UCrCXXY4hrZnEMtEknk4fMYQ",
+    "title": "YugYogii",
+    "viewCount": 18904,
+    "subscriberCount": 51,
+    "videoCount": 53
+   },
+   "last_7d": {
+    "columns": [
+     "views",
+     "engagedViews",
+     "estimatedMinutesWatched",
+     "averageViewDuration",
+     "averageViewPercentage",
+     "likes",
+     "comments",
+     "shares",
+     "subscribersGained",
+     "subscribersLost"
+    ],
+    "rows": [
+     [
+      603,
+      378,
+      512,
+      78,
+      69.75,
+      26,
+      5,
+      3,
+      2,
+      0
+     ]
+    ]
+   },
+   "prior_7d": {
+    "columns": [
+     "views",
+     "engagedViews",
+     "estimatedMinutesWatched",
+     "averageViewDuration",
+     "averageViewPercentage",
+     "likes",
+     "comments",
+     "shares",
+     "subscribersGained",
+     "subscribersLost"
+    ],
+    "rows": [
+     [
+      3317,
+      1788,
+      1943,
+      62,
+      68.6,
+      122,
+      13,
+      4,
+      2,
+      0
+     ]
+    ]
+   },
+   "last_28d": {
+    "columns": [
+     "views",
+     "engagedViews",
+     "estimatedMinutesWatched",
+     "averageViewDuration",
+     "averageViewPercentage",
+     "likes",
+     "comments",
+     "shares",
+     "subscribersGained",
+     "subscribersLost"
+    ],
+    "rows": [
+     [
+      7839,
+      4106,
+      3377,
+      46,
+      61.75000000000001,
+      273,
+      22,
+      11,
+      10,
+      2
+     ]
+    ]
+   },
+   "daily_28d": {
+    "columns": [
+     "day",
+     "views",
+     "engagedViews",
+     "estimatedMinutesWatched",
+     "averageViewDuration",
+     "averageViewPercentage",
+     "likes",
+     "comments",
+     "shares",
+     "subscribersGained",
+     "subscribersLost"
+    ],
+    "rows": [
+     [
+      "2026-11-30",
+      622,
+      316,
+      121,
+      20,
+      46.58,
+      17,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      "2026-12-01",
+      121,
+      60,
+      35,
+      29,
+      65.21,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-02",
+      20,
+      9,
+      7,
+      35,
+      81.56,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-03",
+      22,
+      9,
+      3,
+      23,
+      51.64,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-04",
+      189,
+      95,
+      41,
+      24,
+      48.75,
+      9,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      "2026-12-05",
+      17,
+      3,
+      1,
+      24,
+      54.13,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-06",
+      321,
+      146,
+      54,
+      19,
+      34.5,
+      4,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-07",
+      22,
+      9,
+      10,
+      33,
+      23.97,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-08",
+      14,
+      7,
+      4,
+      33,
+      64.09,
+      3,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-09",
+      1016,
+      511,
+      282,
+      30,
+      51.16,
+      24,
+      0,
+      2,
+      2,
+      1
+     ],
+     [
+      "2026-12-10",
+      120,
+      49,
+      25,
+      25,
+      43.25,
+      11,
+      0,
+      0,
+      2,
+      0
+     ],
+     [
+      "2026-12-11",
+      296,
+      152,
+      70,
+      23,
+      44.28,
+      12,
+      0,
+      2,
+      1,
+      0
+     ],
+     [
+      "2026-12-12",
+      1016,
+      530,
+      240,
+      24,
+      46.86,
+      32,
+      3,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-13",
+      123,
+      44,
+      23,
+      27,
+      60.64000000000001,
+      9,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-14",
+      51,
+      26,
+      10,
+      19,
+      29.87,
+      5,
+      2,
+      0,
+      1,
+      0
+     ],
+     [
+      "2026-12-15",
+      420,
+      167,
+      67,
+      19,
+      48.5,
+      25,
+      2,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-16",
+      147,
+      71,
+      41,
+      32,
+      41.82,
+      11,
+      3,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-17",
+      1109,
+      580,
+      199,
+      17,
+      38.05,
+      26,
+      2,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-18",
+      1130,
+      670,
+      1216,
+      106,
+      83.39,
+      39,
+      2,
+      3,
+      1,
+      0
+     ],
+     [
+      "2026-12-19",
+      228,
+      135,
+      177,
+      71,
+      63.24000000000001,
+      7,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "2026-12-20",
+      232,
+      139,
+      230,
+      98,
+      68.8,
+      9,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      "2026-12-21",
+      46,
+      30,
+      37,
+      71,
+      57.93000000000001,
+      4,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      "2026-12-22",
+      64,
+      35,
+      17,
+      28,
+      39.83,
+      2,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      "2026-12-23",
+      66,
+      36,
+      35,
+      57,
+      54.56999999999999,
+      2,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      "2026-12-24",
+      176,
+      106,
+      109,
+      57,
+      49.87,
+      7,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      "2026-12-25",
+      251,
+      171,
+      313,
+      108,
+      90.11,
+      11,
+      1,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "top_videos_28d": {
+    "columns": [
+     "video",
+     "views",
+     "engagedViews",
+     "estimatedMinutesWatched",
+     "averageViewDuration",
+     "averageViewPercentage",
+     "likes",
+     "comments",
+     "shares",
+     "subscribersGained",
+     "subscribersLost"
+    ],
+    "rows": [
+     [
+      "sKYNpYtFxDQ",
+      1109,
+      605,
+      287,
+      25,
+      47.71,
+      31,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      "X2tP7hYu2ag",
+      1040,
+      537,
+      176,
+      16,
+      37.34,
+      22,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "px5nr9FdlNs",
+      944,
+      629,
+      1327,
+      123,
+      83.01,
+      26,
+      2,
+      2,
+      1,
+      0
+     ],
+     [
+      "GoESMWXOZYw",
+      657,
+      342,
+      179,
+      29,
+      49.49,
+      27,
+      0,
+      2,
+      2,
+      0
+     ],
+     [
+      "X81Ozu0dAwY",
+      612,
+      312,
+      122,
+      20,
+      47.82,
+      14,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "Q4aMQPefSvk",
+      509,
+      233,
+      130,
+      29,
+      49.32,
+      12,
+      0,
+      0,
+      2,
+      0
+     ],
+     [
+      "sF0LztSCHtw",
+      443,
+      179,
+      72,
+      19,
+      51.05,
+      27,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "bAzv_b8kko4",
+      348,
+      154,
+      58,
+      19,
+      34.45,
+      7,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "xWCit29kzQs",
+      315,
+      142,
+      70,
+      26,
+      53.68999999999999,
+      17,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      "1jTTCT9L62U",
+      225,
+      159,
+      303,
+      112,
+      92.59,
+      10,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "4Q35vnRJHmg",
+      197,
+      97,
+      41,
+      23,
+      47.39,
+      10,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "UgcrGmPDTUY",
+      177,
+      111,
+      211,
+      113,
+      68.04,
+      7,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      "g_kOUdgxi70",
+      164,
+      103,
+      108,
+      58,
+      50.17,
+      8,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      "HNqozZM-tck",
+      138,
+      63,
+      32,
+      25,
+      55.65,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "DSMByt9GUVk",
+      136,
+      71,
+      39,
+      31,
+      41.21,
+      4,
+      2,
+      0,
+      0,
+      0
+     ],
+     [
+      "fg8A-rgx4Y0",
+      111,
+      57,
+      29,
+      28,
+      47.58,
+      7,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "ony8XGhjmBM",
+      110,
+      32,
+      13,
+      20,
+      50.73,
+      10,
+      2,
+      0,
+      0,
+      0
+     ],
+     [
+      "yKbHis2HaN8",
+      91,
+      43,
+      23,
+      29,
+      49.87,
+      2,
+      1,
+      3,
+      0,
+      0
+     ],
+     [
+      "eIMtS7psxro",
+      87,
+      44,
+      12,
+      13,
+      31.379999999999995,
+      2,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "2leTLkBw8Ig",
+      86,
+      26,
+      14,
+      27,
+      64.26,
+      4,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "cnp6D4tPgSI",
+      49,
+      30,
+      37,
+      74,
+      57.269999999999996,
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      "_-7mWN5SpCA",
+      48,
+      24,
+      9,
+      18,
+      42.79,
+      5,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      "_KAv-VOB4Uw",
+      43,
+      16,
+      9,
+      28,
+      65.08,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "rL70O_Cf9xc",
+      41,
+      19,
+      14,
+      43,
+      51.59,
+      2,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "RyNNGSxhSJ0",
+      34,
+      20,
+      13,
+      33,
+      67.14,
+      2,
+      0,
+      2,
+      1,
+      0
+     ]
+    ],
+    "video_meta": {
+     "sKYNpYtFxDQ": {
+      "title": "\u0939\u0928\u0941\u092e\u093e\u0928 \u00b7 \u092d\u093e\u0917 3 \u00b7 \u0938\u092c\u0938\u0947 \u092c\u0921\u093c\u093e \u0935\u0930\u0926\u093e\u0928 \u0915\u093f\u0938\u0915\u093e? | Hanuman Boons",
+      "published": "2026-12-11T14:01:29Z",
+      "duration": "PT53S"
+     },
+     "X2tP7hYu2ag": {
+      "title": "\u0939\u0928\u0941\u092e\u093e\u0928 \u091c\u0940 \u0915\u0947 \u092a\u093e\u0901\u091a \u092e\u0941\u0916 \u0915\u094d\u092f\u094b\u0902 \u0939\u0948\u0902? \u092a\u0902\u091a\u092e\u0941\u0916\u0940 \u0939\u0928\u0941\u092e\u093e\u0928 \u0915\u0940 \u0915\u0925\u093e \ud83d\udea9 Panchmukhi Hanuman Story",
+      "published": "2026-12-17T14:00:14Z",
+      "duration": "PT45S"
+     },
+     "px5nr9FdlNs": {
+      "title": "\u092f\u0941\u0927\u093f\u0937\u094d\u0920\u093f\u0930 \u0928\u0947 \u0938\u094d\u0935\u0930\u094d\u0917 \u0915\u093e \u0930\u0925 \u0915\u094d\u092f\u094b\u0902 \u0932\u094c\u091f\u093e \u0926\u093f\u092f\u093e? \u0935\u094b \u0915\u0941\u0924\u094d\u0924\u093e \u0915\u094c\u0928 \u0925\u093e \ud83d\udea9 Mahabharata #shorts",
+      "published": "2026-12-18T13:30:22Z",
+      "duration": "PT2M29S"
+     },
+     "GoESMWXOZYw": {
+      "title": "11 \u0926\u093f\u0938\u0902\u092c\u0930 \u0915\u094b \u0936\u0928\u093f \u092e\u093e\u0930\u094d\u0917\u0940: 3 \u092c\u093e\u0924\u0947\u0902 \u091c\u093e\u0928\u093f\u090f \ud83e\ude94 Shani Margi 2026",
+      "published": "2026-12-10T02:01:38Z",
+      "duration": "PT59S"
+     },
+     "X81Ozu0dAwY": {
+      "title": "\u0930\u093e\u0935\u0923 \u0928\u0947 \u092d\u093e\u0908 \u0915\u0941\u092c\u0947\u0930 \u0915\u0940 \u0932\u0902\u0915\u093e \u0915\u0948\u0938\u0947 \u0932\u0940? | Ravana Kubera Lanka",
+      "published": "2026-11-30T13:59:08Z",
+      "duration": "PT43S"
+     },
+     "Q4aMQPefSvk": {
+      "title": "\u0939\u0928\u0941\u092e\u093e\u0928 \u0928\u093e\u092e \u0915\u0948\u0938\u0947 \u092a\u0921\u093c\u093e? \u0907\u0902\u0926\u094d\u0930 \u0928\u0947 \u0935\u091c\u094d\u0930 \u0915\u094d\u092f\u094b\u0902 \u091a\u0932\u093e\u092f\u093e \ud83d\udea9 Hanuman Name Story #shorts #hanuman",
+      "published": "2026-12-09T14:03:11Z",
+      "duration": "PT59S"
+     },
+     "sF0LztSCHtw": {
+      "title": "\u0936\u0928\u093f \u0926\u0947\u0935 \u092a\u0930 \u0924\u0947\u0932 \u0915\u094d\u092f\u094b\u0902 \u091a\u0922\u093c\u0924\u093e \u0939\u0948? \u0905\u0938\u0932\u0940 \u0935\u091c\u0939 \u0939\u0928\u0941\u092e\u093e\u0928 \u091c\u0940 \u0939\u0948\u0902 \ud83d\udea9 Shani Dev Oil Story",
+      "published": "2026-12-15T14:17:38Z",
+      "duration": "PT39S"
+     },
+     "bAzv_b8kko4": {
+      "title": "\u0930\u093e\u0935\u0923 \u0928\u0947 \u0915\u093f\u0938\u0915\u0947 \u092c\u093e\u0932 \u091b\u0941\u090f? | Vedavati Ravana (\u0905\u0902\u0924\u093f\u092e \u092d\u093e\u0917)",
+      "published": "2026-12-06T13:59:36Z",
+      "duration": "PT56S"
+     },
+     "xWCit29kzQs": {
+      "title": "\u0939\u0928\u0941\u092e\u093e\u0928 \u091c\u0940 \u0906\u091c \u092d\u0940 \u091c\u0940\u0935\u093f\u0924 \u0915\u094d\u092f\u094b\u0902 \u092e\u093e\u0928\u0947 \u091c\u093e\u0924\u0947 \u0939\u0948\u0902? \ud83d\udea9 Hanuman Chiranjeevi Boon",
+      "published": "2026-12-18T02:00:38Z",
+      "duration": "PT49S"
+     },
+     "1jTTCT9L62U": {
+      "title": "\u0936\u094d\u0930\u0940\u0930\u093e\u092e \u0915\u093e \u092c\u093e\u0923 \u0930\u093e\u092e \u0928\u093e\u092e \u0938\u0947 \u0915\u094d\u092f\u094b\u0902 \u0939\u093e\u0930\u093e? \u0939\u0928\u0941\u092e\u093e\u0928 \u091c\u0940 \u0914\u0930 \u0915\u093e\u0936\u0940 \u0915\u0947 \u0930\u093e\u091c\u093e \u0915\u0940 \u0915\u0925\u093e \ud83d\udea9 Ram Naam Story",
+      "published": "2026-12-25T14:00:16Z",
+      "duration": "PT2M2S"
+     },
+     "4Q35vnRJHmg": {
+      "title": "\u0930\u093e\u0935\u0923 \u0928\u0947 \u0915\u0948\u0932\u093e\u0936 \u0909\u0920\u093e\u092f\u093e \u0914\u0930 \u0916\u0941\u0926 \u092b\u0901\u0938 \u0917\u092f\u093e? | Ravana Nandi Curse",
+      "published": "2026-12-04T14:00:16Z",
+      "duration": "PT50S"
+     },
+     "UgcrGmPDTUY": {
+      "title": "\u0905\u0930\u094d\u091c\u0941\u0928 \u0928\u0947 \u0917\u093e\u0902\u0921\u0940\u0935 \u0915\u094d\u092f\u094b\u0902 \u0930\u0916 \u0926\u093f\u092f\u093e? \u0915\u0943\u0937\u094d\u0923 \u0915\u093e \u091c\u0935\u093e\u092c \u0914\u0930 \u0935\u093f\u0936\u094d\u0935\u0930\u0942\u092a \ud83d\udea9 Bhagavad Gita #shorts",
+      "published": "2026-12-20T14:00:16Z",
+      "duration": "PT2M47S"
+     },
+     "g_kOUdgxi70": {
+      "title": "\u0936\u093f\u0935 \u091c\u0940 \u092a\u0930 \u0915\u0947\u0924\u0915\u0940 \u0915\u093e \u092b\u0942\u0932 \u0915\u094d\u092f\u094b\u0902 \u0928\u0939\u0940\u0902 \u091a\u0922\u093c\u0924\u093e? \u092c\u094d\u0930\u0939\u094d\u092e\u093e \u091c\u0940 \u0915\u093e \u091d\u0942\u0920 \u0914\u0930 \u092e\u0939\u093e\u0926\u0947\u0935 \u0915\u093e \u0936\u094d\u0930\u093e\u092a \ud83d\udea9 Shiv Puran",
+      "published": "2026-12-24T14:00:06Z",
+      "duration": "PT1M57S"
+     },
+     "HNqozZM-tck": {
+      "title": "\u0930\u093e\u0935\u0923 \u0928\u0947 \u0928\u094c \u092c\u093e\u0930 \u0938\u093f\u0930 \u0915\u093e\u091f\u093e, \u092b\u093f\u0930 \u0915\u094d\u092f\u093e \u0939\u0941\u0906? | Ravana Brahma Boon",
+      "published": "2026-11-28T14:00:07Z",
+      "duration": "PT46S"
+     },
+     "DSMByt9GUVk": {
+      "title": "\u092a\u0939\u0932\u0940 \u092e\u0941\u0932\u093e\u0915\u093e\u0924 \u092e\u0947\u0902 \u0936\u094d\u0930\u0940\u0930\u093e\u092e \u0928\u0947 \u0939\u0928\u0941\u092e\u093e\u0928 \u091c\u0940 \u0915\u0940 \u0915\u094c\u0928 \u0938\u0940 \u092c\u093e\u0924 \u092a\u0915\u0921\u093c \u0932\u0940? \ud83d\udea9 Ram Hanuman First Meeting",
+      "published": "2026-12-17T02:00:04Z",
+      "duration": "PT1M17S"
+     },
+     "fg8A-rgx4Y0": {
+      "title": "\u0917\u0940\u0924\u093e \u0938\u092c\u0938\u0947 \u092a\u0939\u0932\u0947 \u0905\u0930\u094d\u091c\u0941\u0928 \u0915\u094b \u0928\u0939\u0940\u0902, \u0915\u093f\u0938\u0947 \u0938\u0941\u0928\u093e\u0908 \u0917\u0908? \ud83d\ude4f Gita Jayanti",
+      "published": "2026-12-19T02:00:26Z",
+      "duration": "PT1M"
+     },
+     "ony8XGhjmBM": {
+      "title": "\u0938\u0941\u0930\u0938\u093e \u0915\u0947 \u092e\u0941\u0901\u0939 \u092e\u0947\u0902 \u0939\u0928\u0941\u092e\u093e\u0928 \u091c\u0940 \u0915\u094d\u092f\u094b\u0902 \u0917\u090f? \ud83d\udea9 \u0939\u0928\u0941\u092e\u093e\u0928 \u00b7 \u092d\u093e\u0917 4 | Hanuman Surasa",
+      "published": "2026-12-12T14:21:53Z",
+      "duration": "PT41S"
+     },
+     "yKbHis2HaN8": {
+      "title": "\u0906\u092a\u0915\u093e \u0917\u094b\u0924\u094d\u0930 \u0915\u093f\u0938 \u090b\u0937\u093f \u0915\u093e \u0928\u093e\u092e \u0939\u0948? \u0936\u093e\u0926\u0940 \u0938\u0947 \u092a\u0939\u0932\u0947 \u0915\u094d\u092f\u094b\u0902 \u092a\u0942\u091b\u0924\u0947 \u0939\u0948\u0902 \ud83d\udea9 Gotra Meaning #shorts",
+      "published": "2026-12-22T02:00:13Z",
+      "duration": "PT1M"
+     },
+     "eIMtS7psxro": {
+      "title": "14 \u0926\u093f\u0938\u0902\u092c\u0930 \u0935\u093f\u0935\u093e\u0939 \u092a\u0902\u091a\u092e\u0940: \u0930\u093e\u092e \u0928\u0947 \u0936\u093f\u0935 \u0915\u093e \u0927\u0928\u0941\u0937 \u0915\u0948\u0938\u0947 \u0909\u0920\u093e\u092f\u093e? \ud83d\udea9 Vivah Panchami 2026",
+      "published": "2026-12-13T02:01:05Z",
+      "duration": "PT44S"
+     },
+     "2leTLkBw8Ig": {
+      "title": "\u0939\u0928\u0941\u092e\u093e\u0928 \u091c\u0940 \u0928\u0947 \u0938\u0942\u0930\u094d\u092f \u0915\u094b \u0939\u0940 \u0917\u0941\u0930\u0941 \u0915\u094d\u092f\u094b\u0902 \u092c\u0928\u093e\u092f\u093e? \ud83d\udea9 \u0939\u0928\u0941\u092e\u093e\u0928 \u00b7 \u092d\u093e\u0917 5 | Hanuman Surya",
+      "published": "2026-12-14T02:01:52Z",
+      "duration": "PT43S"
+     },
+     "cnp6D4tPgSI": {
+      "title": "\u092e\u0939\u093e\u0926\u0947\u0935 \u0915\u093e \u092a\u0939\u0932\u093e \u0928\u093e\u092e '\u0930\u0941\u0926\u094d\u0930' \u0915\u094d\u092f\u094b\u0902 \u092a\u0921\u093c\u093e? \u091c\u0928\u094d\u092e \u0932\u0947\u0924\u0947 \u0939\u0940 \u0915\u094d\u092f\u094b\u0902 \u0930\u094b\u090f \ud83d\udea9 Vishnu Purana",
+      "published": "2026-12-23T14:00:23Z",
+      "duration": "PT2M10S"
+     },
+     "_-7mWN5SpCA": {
+      "title": "\u0938\u0942\u0930\u094d\u092f \u0930\u0941\u0915\u0924\u0947 \u0928\u0939\u0940\u0902, \u0924\u094b \u0939\u0928\u0941\u092e\u093e\u0928 \u091c\u0940 \u0928\u0947 \u0909\u0928\u0938\u0947 \u092a\u0922\u093c\u093e\u0908 \u0915\u0948\u0938\u0947 \u0915\u0940? \ud83d\udea9 Hanuman Surya Story",
+      "published": "2026-12-15T02:07:00Z",
+      "duration": "PT44S"
+     },
+     "_KAv-VOB4Uw": {
+      "title": "\u0930\u093e\u0935\u0923 \u0915\u094b \u091c\u0902\u0917\u0932 \u092e\u0947\u0902 \u092e\u093f\u0932\u0940 \u0930\u093e\u0928\u0940 \u0914\u0930 \u0936\u0915\u094d\u0924\u093f\u0936\u093e\u0932\u0940 \u092d\u093e\u0932\u093e? | Ravana Mandodari",
+      "published": "2026-12-03T14:00:13Z",
+      "duration": "PT44S"
+     },
+     "rL70O_Cf9xc": {
+      "title": "\u092c\u094d\u0930\u0939\u094d\u092e\u091a\u093e\u0930\u0940 \u0939\u0928\u0941\u092e\u093e\u0928 \u091c\u0940 \u0915\u093e \u092a\u0941\u0924\u094d\u0930 \u0915\u0948\u0938\u0947 \u0939\u0941\u0906? \u092e\u0915\u0930\u0927\u094d\u0935\u091c \u0915\u0940 \u0915\u0925\u093e \ud83d\udea9 Makardhwaj Story",
+      "published": "2026-12-16T14:00:14Z",
+      "duration": "PT1M24S"
+     },
+     "RyNNGSxhSJ0": {
+      "title": "Ravana,\u0930\u093e\u0935\u0923 \u0915\u093e \u0905\u0938\u0932\u0940 \u0928\u093e\u092e \u0915\u094d\u092f\u093e \u0925\u093e? | Ravana ka asli naam",
+      "published": "2026-11-27T17:25:24Z",
+      "duration": "PT50S"
+     }
+    }
+   },
+   "traffic_sources_28d": {
+    "columns": [
+     "insightTrafficSourceType",
+     "views",
+     "estimatedMinutesWatched"
+    ],
+    "rows": [
+     [
+      "SHORTS",
+      7162,
+      3166
+     ],
+     [
+      "YT_SEARCH",
+      466,
+      95
+     ],
+     [
+      "SUBSCRIBER",
+      103,
+      60
+     ],
+     [
+      "YT_CHANNEL",
+      49,
+      22
+     ],
+     [
+      "YT_OTHER_PAGE",
+      24,
+      9
+     ],
+     [
+      "EXT_URL",
+      21,
+      15
+     ],
+     [
+      "NOTIFICATION",
+      7,
+      3
+     ],
+     [
+      "SOUND_PAGE",
+      2,
+      0
+     ],
+     [
+      "SHORTS_CONTENT_LINKS",
+      2,
+      1
+     ],
+     [
+      "NO_LINK_OTHER",
+      1,
+      0
+     ],
+     [
+      "RELATED_VIDEO",
+      1,
+      0
+     ],
+     [
+      "PLAYLIST",
+      1,
+      0
+     ]
+    ]
+   },
+   "traffic_sources_by_video_28d": {
+    "sKYNpYtFxDQ": [
+     [
+      "SHORTS",
+      1072
+     ],
+     [
+      "YT_SEARCH",
+      29
+     ],
+     [
+      "YT_OTHER_PAGE",
+      4
+     ],
+     [
+      "SUBSCRIBER",
+      2
+     ],
+     [
+      "YT_CHANNEL",
+      2
+     ],
+     [
+      "NO_LINK_OTHER",
+      0
+     ]
+    ],
+    "X2tP7hYu2ag": [
+     [
+      "SHORTS",
+      969
+     ],
+     [
+      "YT_SEARCH",
+      62
+     ],
+     [
+      "SUBSCRIBER",
+      6
+     ],
+     [
+      "YT_OTHER_PAGE",
+      3
+     ],
+     [
+      "NO_LINK_OTHER",
+      0
+     ]
+    ],
+    "px5nr9FdlNs": [
+     [
+      "SHORTS",
+      910
+     ],
+     [
+      "YT_SEARCH",
+      18
+     ],
+     [
+      "SUBSCRIBER",
+      8
+     ],
+     [
+      "YT_OTHER_PAGE",
+      5
+     ],
+     [
+      "YT_CHANNEL",
+      2
+     ],
+     [
+      "NO_LINK_OTHER",
+      1
+     ]
+    ],
+    "GoESMWXOZYw": [
+     [
+      "SHORTS",
+      612
+     ],
+     [
+      "YT_SEARCH",
+      36
+     ],
+     [
+      "YT_OTHER_PAGE",
+      4
+     ],
+     [
+      "SUBSCRIBER",
+      3
+     ],
+     [
+      "YT_CHANNEL",
+      1
+     ],
+     [
+      "EXT_URL",
+      1
+     ],
+     [
+      "NO_LINK_OTHER",
+      0
+     ]
+    ],
+    "X81Ozu0dAwY": [
+     [
+      "SHORTS",
+      558
+     ],
+     [
+      "YT_SEARCH",
+      43
+     ],
+     [
+      "YT_CHANNEL",
+      5
+     ],
+     [
+      "SUBSCRIBER",
+      4
+     ],
+     [
+      "YT_OTHER_PAGE",
+      2
+     ],
+     [
+      "NO_LINK_OTHER",
+      0
+     ]
+    ],
+    "Q4aMQPefSvk": [
+     [
+      "SHORTS",
+      487
+     ],
+     [
+      "YT_SEARCH",
+      15
+     ],
+     [
+      "SUBSCRIBER",
+      3
+     ],
+     [
+      "YT_CHANNEL",
+      2
+     ],
+     [
+      "NOTIFICATION",
+      2
+     ],
+     [
+      "NO_LINK_OTHER",
+      0
+     ]
+    ],
+    "sF0LztSCHtw": [
+     [
+      "SHORTS",
+      411
+     ],
+     [
+      "YT_SEARCH",
+      27
+     ],
+     [
+      "SUBSCRIBER",
+      4
+     ],
+     [
+      "YT_OTHER_PAGE",
+      1
+     ],
+     [
+      "NO_LINK_OTHER",
+      0
+     ]
+    ],
+    "bAzv_b8kko4": [
+     [
+      "SHORTS",
+      304
+     ],
+     [
+      "YT_SEARCH",
+      36
+     ],
+     [
+      "SUBSCRIBER",
+      8
+     ],
+     [
+      "NO_LINK_OTHER",
+      0
+     ]
+    ],
+    "xWCit29kzQs": [
+     [
+      "SHORTS",
+      300
+     ],
+     [
+      "SUBSCRIBER",
+      7
+     ],
+     [
+      "YT_SEARCH",
+      7
+     ],
+     [
+      "YT_CHANNEL",
+      1
+     ],
+     [
+      "NO_LINK_OTHER",
+      0
+     ]
+    ],
+    "1jTTCT9L62U": [
+     [
+      "SHORTS",
+      212
+     ],
+     [
+      "SUBSCRIBER",
+      5
+     ],
+     [
+      "YT_SEARCH",
+      4
+     ],
+     [
+      "EXT_URL",
+      3
+     ],
+     [
+      "YT_OTHER_PAGE",
+      1
+     ],
+     [
+      "NO_LINK_OTHER",
+      0
+     ]
+    ]
+   },
+   "audience": {
+    "errors": [],
+    "last_28d": {
+     "start": "2026-11-30",
+     "end": "2026-12-27",
+     "age_gender": {
+      "columns": [
+       "ageGroup",
+       "gender",
+       "viewerPercentage"
+      ],
+      "rows": [
+       [
+        "age13-17",
+        "female",
+        0.3
+       ],
+       [
+        "age13-17",
+        "male",
+        0.4
+       ],
+       [
+        "age18-24",
+        "female",
+        3.7
+       ],
+       [
+        "age18-24",
+        "male",
+        9.8
+       ],
+       [
+        "age25-34",
+        "female",
+        14.2
+       ],
+       [
+        "age25-34",
+        "male",
+        26.8
+       ],
+       [
+        "age35-44",
+        "female",
+        14.8
+       ],
+       [
+        "age35-44",
+        "male",
+        21.2
+       ],
+       [
+        "age45-54",
+        "female",
+        1.5
+       ],
+       [
+        "age45-54",
+        "male",
+        4.8
+       ],
+       [
+        "age55-64",
+        "female",
+        0.3
+       ],
+       [
+        "age55-64",
+        "male",
+        0.6
+       ],
+       [
+        "age65-",
+        "female",
+        0.6
+       ],
+       [
+        "age65-",
+        "male",
+        0.9
+       ]
+      ]
+     },
+     "age_india": {
+      "columns": [
+       "ageGroup",
+       "viewerPercentage"
+      ],
+      "rows": [
+       [
+        "age13-17",
+        0.8
+       ],
+       [
+        "age18-24",
+        13.5
+       ],
+       [
+        "age25-34",
+        38.5
+       ],
+       [
+        "age35-44",
+        38.3
+       ],
+       [
+        "age45-54",
+        6.2
+       ],
+       [
+        "age55-64",
+        1
+       ],
+       [
+        "age65-",
+        1.7
+       ]
+      ]
+     },
+     "age_by_subscribed": {
+      "columns": [
+       "ageGroup",
+       "subscribedStatus",
+       "viewerPercentage"
+      ],
+      "rows": [
+       [
+        "age13-17",
+        "UNSUBSCRIBED",
+        0.7
+       ],
+       [
+        "age18-24",
+        "UNSUBSCRIBED",
+        13.7
+       ],
+       [
+        "age25-34",
+        "UNSUBSCRIBED",
+        41.3
+       ],
+       [
+        "age35-44",
+        "UNSUBSCRIBED",
+        36.3
+       ],
+       [
+        "age45-54",
+        "UNSUBSCRIBED",
+        6.4
+       ],
+       [
+        "age55-64",
+        "UNSUBSCRIBED",
+        0.9
+       ],
+       [
+        "age65-",
+        "UNSUBSCRIBED",
+        0.7
+       ]
+      ]
+     },
+     "age_by_content_type": {
+      "columns": [
+       "ageGroup",
+       "creatorContentType",
+       "viewerPercentage"
+      ],
+      "rows": [
+       [
+        "age13-17",
+        "shorts",
+        0.7
+       ],
+       [
+        "age18-24",
+        "shorts",
+        13.5
+       ],
+       [
+        "age25-34",
+        "shorts",
+        41
+       ],
+       [
+        "age35-44",
+        "shorts",
+        36
+       ],
+       [
+        "age45-54",
+        "shorts",
+        6.3
+       ],
+       [
+        "age55-64",
+        "shorts",
+        0.9
+       ],
+       [
+        "age65-",
+        "shorts",
+        1.5
+       ]
+      ]
+     },
+     "country": {
+      "columns": [
+       "country",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "IN",
+        6955,
+        3684,
+        3084,
+        47,
+        62.62
+       ],
+       [
+        "NP",
+        161,
+        91,
+        34,
+        20,
+        38.92
+       ],
+       [
+        "BD",
+        68,
+        33,
+        20,
+        31,
+        55.230000000000004
+       ],
+       [
+        "US",
+        56,
+        33,
+        15,
+        26,
+        44.99
+       ]
+      ]
+     },
+     "city": {
+      "columns": [
+       "city",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "Delhi",
+        408,
+        234,
+        274,
+        66,
+        84.48
+       ],
+       [
+        "Indore",
+        224,
+        130,
+        104,
+        47,
+        60.43999999999999
+       ],
+       [
+        "Lucknow",
+        218,
+        105,
+        64,
+        35,
+        52.739999999999995
+       ],
+       [
+        "Pune",
+        215,
+        132,
+        232,
+        104,
+        112.01999999999998
+       ],
+       [
+        "Patna",
+        113,
+        59,
+        35,
+        34,
+        46.16
+       ],
+       [
+        "Ahmedabad",
+        99,
+        54,
+        46,
+        49,
+        56.66
+       ],
+       [
+        "Jaipur",
+        97,
+        51,
+        74,
+        85,
+        97.06
+       ],
+       [
+        "Mumbai",
+        86,
+        54,
+        41,
+        44,
+        47.67
+       ],
+       [
+        "Agra",
+        59,
+        31,
+        12,
+        22,
+        46.01
+       ],
+       [
+        "Bengaluru",
+        37,
+        21,
+        20,
+        54,
+        55.24
+       ],
+       [
+        "Kolkata",
+        30,
+        17,
+        5,
+        18,
+        42.09
+       ],
+       [
+        "Nagpur",
+        28,
+        19,
+        28,
+        88,
+        59.29
+       ],
+       [
+        "Ludhiana",
+        23,
+        12,
+        3,
+        15,
+        35.19
+       ],
+       [
+        "Guwahati",
+        18,
+        12,
+        2,
+        12,
+        28.38
+       ],
+       [
+        "Bhubaneswar",
+        15,
+        11,
+        4,
+        26,
+        49.62
+       ]
+      ]
+     },
+     "device": {
+      "columns": [
+       "deviceType",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "MOBILE",
+        6845,
+        3565,
+        2958,
+        48,
+        62.81
+       ],
+       [
+        "TV",
+        741,
+        407,
+        334,
+        30,
+        52.349999999999994
+       ],
+       [
+        "TABLET",
+        157,
+        72,
+        38,
+        30,
+        49.1
+       ],
+       [
+        "DESKTOP",
+        77,
+        54,
+        29,
+        32,
+        51.62
+       ]
+      ]
+     },
+     "system": {
+      "columns": [
+       "operatingSystem",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "ANDROID",
+        7090,
+        3667,
+        3022,
+        46,
+        62.18
+       ],
+       [
+        "IOS",
+        442,
+        256,
+        200,
+        45,
+        59.11
+       ],
+       [
+        "SMART_TV",
+        83,
+        44,
+        46,
+        35,
+        59.8
+       ],
+       [
+        "WEBOS",
+        70,
+        39,
+        30,
+        27,
+        49.29
+       ],
+       [
+        "WINDOWS",
+        67,
+        45,
+        21,
+        27,
+        46.49
+       ],
+       [
+        "AMAZON_FIREOS",
+        21,
+        13,
+        6,
+        18,
+        37.67
+       ],
+       [
+        "KAIOS",
+        12,
+        12,
+        16,
+        84,
+        69.75
+       ],
+       [
+        "MACINTOSH",
+        7,
+        7,
+        7,
+        66,
+        78.27
+       ],
+       [
+        "PLAYSTATION",
+        2,
+        1,
+        1,
+        41,
+        92.92
+       ],
+       [
+        "APPLE_TVOS",
+        2,
+        1,
+        1,
+        34,
+        58.48
+       ]
+      ]
+     },
+     "content_type": {
+      "columns": [
+       "creatorContentType",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "shorts",
+        7833,
+        4102,
+        3375,
+        46,
+        62.17
+       ],
+       [
+        "videoOnDemand",
+        6,
+        4,
+        2,
+        17,
+        3.16
+       ]
+      ]
+     },
+     "subscribed": {
+      "columns": [
+       "subscribedStatus",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "UNSUBSCRIBED",
+        7637,
+        4012,
+        3259,
+        45,
+        61.49
+       ],
+       [
+        "SUBSCRIBED",
+        202,
+        94,
+        118,
+        62,
+        71.37
+       ]
+      ]
+     },
+     "traffic": {
+      "columns": [
+       "insightTrafficSourceType",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "SHORTS",
+        7162,
+        3799,
+        3166,
+        47,
+        62.77
+       ],
+       [
+        "YT_SEARCH",
+        466,
+        199,
+        95,
+        24,
+        40.88
+       ],
+       [
+        "SUBSCRIBER",
+        103,
+        45,
+        60,
+        68,
+        95.08
+       ],
+       [
+        "YT_CHANNEL",
+        49,
+        26,
+        22,
+        42,
+        47.36
+       ],
+       [
+        "YT_OTHER_PAGE",
+        24,
+        11,
+        9,
+        52,
+        74.79
+       ],
+       [
+        "EXT_URL",
+        21,
+        18,
+        15,
+        52,
+        37.59
+       ],
+       [
+        "NOTIFICATION",
+        7,
+        3,
+        3,
+        76,
+        143.56
+       ],
+       [
+        "SOUND_PAGE",
+        2,
+        1,
+        0,
+        59,
+        116.27000000000001
+       ],
+       [
+        "SHORTS_CONTENT_LINKS",
+        2,
+        1,
+        1,
+        68,
+        137.74
+       ],
+       [
+        "NO_LINK_OTHER",
+        1,
+        1,
+        0,
+        1,
+        1.28
+       ],
+       [
+        "RELATED_VIDEO",
+        1,
+        1,
+        0,
+        1,
+        0.2
+       ],
+       [
+        "PLAYLIST",
+        1,
+        1,
+        0,
+        1,
+        0.24
+       ]
+      ]
+     },
+     "sharing_service": {
+      "columns": [
+       "sharingService",
+       "shares"
+      ],
+      "rows": [
+       [
+        "WHATS_APP",
+        7
+       ],
+       [
+        "OTHER",
+        2
+       ],
+       [
+        "COPY_PASTE",
+        1
+       ],
+       [
+        "INSTAGRAM",
+        1
+       ]
+      ]
+     },
+     "search_terms": {
+      "columns": [
+       "insightTrafficSourceDetail",
+       "views",
+       "estimatedMinutesWatched"
+      ],
+      "rows": [
+       [
+        "shani margi",
+        5,
+        0
+       ],
+       [
+        "gond art",
+        4,
+        0
+       ],
+       [
+        "rumi",
+        4,
+        1
+       ],
+       [
+        "zero roblox tv",
+        4,
+        2
+       ],
+       [
+        "asali naam",
+        3,
+        0
+       ],
+       [
+        "ghar banane wala",
+        3,
+        0
+       ],
+       [
+        "ketki ka phool",
+        3,
+        0
+       ],
+       [
+        "mahabharat episode",
+        3,
+        2
+       ],
+       [
+        "shani margi 2026",
+        3,
+        1
+       ],
+       [
+        "cartoon",
+        2,
+        0
+       ],
+       [
+        "dattrax gaming",
+        2,
+        0
+       ],
+       [
+        "margi shani",
+        2,
+        0
+       ],
+       [
+        "mit pad",
+        2,
+        0
+       ],
+       [
+        "ramayan",
+        2,
+        0
+       ],
+       [
+        "slender man",
+        2,
+        0
+       ],
+       [
+        "tomato ketchup recipe",
+        2,
+        2
+       ],
+       [
+        "tu ful ani mi fulachi pakali song",
+        2,
+        0
+       ],
+       [
+        "uski",
+        2,
+        1
+       ],
+       [
+        "2 shauk sippy gill",
+        1,
+        0
+       ],
+       [
+        "aayu and pihu show",
+        1,
+        0
+       ],
+       [
+        "acche acche shorts",
+        1,
+        0
+       ],
+       [
+        "ace arte",
+        1,
+        0
+       ],
+       [
+        "achcha wala tiktok",
+        1,
+        0
+       ],
+       [
+        "ai sheru bhai video",
+        1,
+        0
+       ],
+       [
+        "arijit singh songs",
+        1,
+        0
+       ]
+      ]
+     },
+     "external_sites": {
+      "columns": [
+       "insightTrafficSourceDetail",
+       "views",
+       "estimatedMinutesWatched"
+      ],
+      "rows": [
+       [
+        "WhatsApp",
+        17,
+        13
+       ],
+       [
+        "Creator Studio",
+        2,
+        0
+       ]
+      ]
+     }
+    },
+    "all_time": {
+     "start": "2020-01-01",
+     "end": "2026-12-27",
+     "age_gender": {
+      "columns": [
+       "ageGroup",
+       "gender",
+       "viewerPercentage"
+      ],
+      "rows": [
+       [
+        "age13-17",
+        "female",
+        0.3
+       ],
+       [
+        "age13-17",
+        "male",
+        1.8
+       ],
+       [
+        "age18-24",
+        "female",
+        4.3
+       ],
+       [
+        "age18-24",
+        "male",
+        13.6
+       ],
+       [
+        "age25-34",
+        "female",
+        14.3
+       ],
+       [
+        "age25-34",
+        "male",
+        26.3
+       ],
+       [
+        "age35-44",
+        "female",
+        12
+       ],
+       [
+        "age35-44",
+        "male",
+        18.7
+       ],
+       [
+        "age45-54",
+        "female",
+        1.6
+       ],
+       [
+        "age45-54",
+        "male",
+        4.5
+       ],
+       [
+        "age55-64",
+        "female",
+        0.6
+       ],
+       [
+        "age55-64",
+        "male",
+        0.8
+       ],
+       [
+        "age65-",
+        "female",
+        0.3
+       ],
+       [
+        "age65-",
+        "male",
+        0.9
+       ]
+      ]
+     },
+     "age_india": {
+      "columns": [
+       "ageGroup",
+       "viewerPercentage"
+      ],
+      "rows": [
+       [
+        "age13-17",
+        2.2
+       ],
+       [
+        "age18-24",
+        18.2
+       ],
+       [
+        "age25-34",
+        39
+       ],
+       [
+        "age35-44",
+        31.8
+       ],
+       [
+        "age45-54",
+        6
+       ],
+       [
+        "age55-64",
+        1.5
+       ],
+       [
+        "age65-",
+        1.3
+       ]
+      ]
+     },
+     "age_by_subscribed": {
+      "columns": [
+       "ageGroup",
+       "subscribedStatus",
+       "viewerPercentage"
+      ],
+      "rows": [
+       [
+        "age13-17",
+        "UNSUBSCRIBED",
+        2.1
+       ],
+       [
+        "age18-24",
+        "UNSUBSCRIBED",
+        18
+       ],
+       [
+        "age25-34",
+        "UNSUBSCRIBED",
+        40.8
+       ],
+       [
+        "age35-44",
+        "UNSUBSCRIBED",
+        30.8
+       ],
+       [
+        "age45-54",
+        "UNSUBSCRIBED",
+        6.1
+       ],
+       [
+        "age55-64",
+        "UNSUBSCRIBED",
+        1.4
+       ],
+       [
+        "age65-",
+        "UNSUBSCRIBED",
+        0.8
+       ]
+      ]
+     },
+     "age_by_content_type": {
+      "columns": [
+       "ageGroup",
+       "creatorContentType",
+       "viewerPercentage"
+      ],
+      "rows": [
+       [
+        "age13-17",
+        "shorts",
+        1.7
+       ],
+       [
+        "age13-17",
+        "videoOnDemand",
+        4.5
+       ],
+       [
+        "age18-24",
+        "shorts",
+        14.2
+       ],
+       [
+        "age18-24",
+        "videoOnDemand",
+        41.9
+       ],
+       [
+        "age25-34",
+        "shorts",
+        40.4
+       ],
+       [
+        "age25-34",
+        "videoOnDemand",
+        42.4
+       ],
+       [
+        "age35-44",
+        "shorts",
+        33.7
+       ],
+       [
+        "age35-44",
+        "videoOnDemand",
+        11.2
+       ],
+       [
+        "age45-54",
+        "shorts",
+        7
+       ],
+       [
+        "age55-64",
+        "shorts",
+        1.6
+       ],
+       [
+        "age65-",
+        "shorts",
+        1.4
+       ]
+      ]
+     },
+     "country": {
+      "columns": [
+       "country",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "IN",
+        14246,
+        8899,
+        9307,
+        61,
+        31.129999999999995
+       ],
+       [
+        "NP",
+        240,
+        136,
+        72,
+        30,
+        28.17
+       ],
+       [
+        "US",
+        84,
+        61,
+        25,
+        24,
+        50.519999999999996
+       ],
+       [
+        "BD",
+        68,
+        33,
+        20,
+        31,
+        55.230000000000004
+       ]
+      ]
+     },
+     "city": {
+      "columns": [
+       "city",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "Delhi",
+        712,
+        441,
+        646,
+        85,
+        56.46
+       ],
+       [
+        "Lucknow",
+        504,
+        279,
+        295,
+        62,
+        29.13
+       ],
+       [
+        "Indore",
+        500,
+        318,
+        278,
+        51,
+        27.35
+       ],
+       [
+        "Patna",
+        477,
+        287,
+        300,
+        61,
+        32.71
+       ],
+       [
+        "Pune",
+        430,
+        301,
+        463,
+        91,
+        43.54
+       ],
+       [
+        "Ahmedabad",
+        327,
+        229,
+        236,
+        61,
+        34.86
+       ],
+       [
+        "Jaipur",
+        273,
+        168,
+        178,
+        62,
+        31.25
+       ],
+       [
+        "Mumbai",
+        200,
+        128,
+        143,
+        65,
+        35.61
+       ],
+       [
+        "Agra",
+        170,
+        101,
+        101,
+        58,
+        27.42
+       ],
+       [
+        "Nagpur",
+        135,
+        107,
+        153,
+        85,
+        29.520000000000003
+       ],
+       [
+        "Bengaluru",
+        104,
+        76,
+        93,
+        72,
+        21
+       ],
+       [
+        "Kolkata",
+        70,
+        47,
+        61,
+        77,
+        40.11
+       ],
+       [
+        "Bhubaneswar",
+        67,
+        49,
+        61,
+        74,
+        21.68
+       ],
+       [
+        "Guwahati",
+        57,
+        40,
+        50,
+        74,
+        26.640000000000004
+       ],
+       [
+        "Hyderabad",
+        49,
+        49,
+        70,
+        86,
+        17.84
+       ],
+       [
+        "Bhopal",
+        25,
+        12,
+        4,
+        20,
+        41.16
+       ],
+       [
+        "Ludhiana",
+        23,
+        12,
+        3,
+        15,
+        35.19
+       ],
+       [
+        "Chennai",
+        21,
+        21,
+        33,
+        96,
+        29.68
+       ],
+       [
+        "Surat",
+        21,
+        11,
+        5,
+        28,
+        61.04999999999999
+       ],
+       [
+        "Kanpur",
+        16,
+        10,
+        3,
+        22,
+        49.14
+       ],
+       [
+        "Sonipat",
+        13,
+        13,
+        39,
+        183,
+        29.25
+       ],
+       [
+        "Durgapur",
+        11,
+        11,
+        40,
+        220,
+        35.14
+       ],
+       [
+        "Vijayawada",
+        0,
+        0,
+        0,
+        0,
+        0
+       ]
+      ]
+     },
+     "device": {
+      "columns": [
+       "deviceType",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "MOBILE",
+        15819,
+        10089,
+        10700,
+        62,
+        31.81
+       ],
+       [
+        "TV",
+        1046,
+        612,
+        562,
+        40,
+        37.45
+       ],
+       [
+        "TABLET",
+        297,
+        160,
+        97,
+        35,
+        26.02
+       ],
+       [
+        "DESKTOP",
+        250,
+        215,
+        381,
+        106,
+        43.82
+       ]
+      ]
+     },
+     "system": {
+      "columns": [
+       "operatingSystem",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "ANDROID",
+        15820,
+        9913,
+        10260,
+        60,
+        31.58
+       ],
+       [
+        "IOS",
+        1021,
+        749,
+        868,
+        69,
+        34.83
+       ],
+       [
+        "WINDOWS",
+        217,
+        187,
+        362,
+        116,
+        48.26
+       ],
+       [
+        "SMART_TV",
+        120,
+        65,
+        72,
+        44,
+        36.73
+       ],
+       [
+        "WEBOS",
+        113,
+        71,
+        71,
+        46,
+        38.62
+       ],
+       [
+        "AMAZON_FIREOS",
+        28,
+        18,
+        10,
+        26,
+        23.94
+       ],
+       [
+        "KAIOS",
+        27,
+        27,
+        65,
+        145,
+        51.31
+       ],
+       [
+        "MACINTOSH",
+        23,
+        20,
+        14,
+        43,
+        20.15
+       ],
+       [
+        "LINUX",
+        4,
+        4,
+        2,
+        42,
+        8.86
+       ],
+       [
+        "TIZEN",
+        3,
+        2,
+        2,
+        69,
+        20.55
+       ],
+       [
+        "PLAYSTATION",
+        2,
+        1,
+        1,
+        41,
+        92.92
+       ],
+       [
+        "APPLE_TVOS",
+        2,
+        1,
+        1,
+        34,
+        58.48
+       ],
+       [
+        "CHROME_OS",
+        1,
+        1,
+        0,
+        1,
+        0.24
+       ],
+       [
+        "XBOX",
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        "ROKUOS",
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        "VIDAA",
+        0,
+        0,
+        0,
+        0,
+        0
+       ]
+      ]
+     },
+     "content_type": {
+      "columns": [
+       "creatorContentType",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "shorts",
+        14383,
+        8035,
+        5141,
+        36,
+        59.19
+       ],
+       [
+        "videoOnDemand",
+        3055,
+        3053,
+        6626,
+        130,
+        24.2
+       ]
+      ]
+     },
+     "subscribed": {
+      "columns": [
+       "subscribedStatus",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "UNSUBSCRIBED",
+        16972,
+        10751,
+        11507,
+        62,
+        32.03
+       ],
+       [
+        "SUBSCRIBED",
+        466,
+        337,
+        260,
+        42,
+        47.74
+       ]
+      ]
+     },
+     "traffic": {
+      "columns": [
+       "insightTrafficSourceType",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "SHORTS",
+        11955,
+        6435,
+        4344,
+        38,
+        59.43000000000001
+       ],
+       [
+        "RELATED_VIDEO",
+        2363,
+        2363,
+        4583,
+        116,
+        21.45
+       ],
+       [
+        "YT_SEARCH",
+        1841,
+        1148,
+        530,
+        26,
+        52.21
+       ],
+       [
+        "SUBSCRIBER",
+        729,
+        663,
+        1680,
+        151,
+        32.75
+       ],
+       [
+        "EXT_URL",
+        200,
+        194,
+        121,
+        37,
+        41.64
+       ],
+       [
+        "YT_CHANNEL",
+        168,
+        132,
+        81,
+        34,
+        48.43
+       ],
+       [
+        "YT_OTHER_PAGE",
+        94,
+        79,
+        254,
+        192,
+        69.17
+       ],
+       [
+        "PLAYLIST",
+        51,
+        43,
+        147,
+        206,
+        47.73
+       ],
+       [
+        "NO_LINK_OTHER",
+        13,
+        13,
+        10,
+        47,
+        10.02
+       ],
+       [
+        "NOTIFICATION",
+        12,
+        8,
+        7,
+        54,
+        106.08999999999999
+       ],
+       [
+        "HASHTAGS",
+        8,
+        8,
+        3,
+        23,
+        48.06
+       ],
+       [
+        "SOUND_PAGE",
+        2,
+        1,
+        0,
+        59,
+        116.27000000000001
+       ],
+       [
+        "SHORTS_CONTENT_LINKS",
+        2,
+        1,
+        1,
+        68,
+        137.74
+       ]
+      ]
+     },
+     "sharing_service": {
+      "columns": [
+       "sharingService",
+       "shares"
+      ],
+      "rows": [
+       [
+        "WHATS_APP",
+        31
+       ],
+       [
+        "OTHER",
+        10
+       ],
+       [
+        "COPY_PASTE",
+        8
+       ],
+       [
+        "GMAIL",
+        1
+       ],
+       [
+        "SHARE_TO_SNAPCHAT_CAMERA",
+        1
+       ],
+       [
+        "INSTAGRAM",
+        1
+       ]
+      ]
+     },
+     "search_terms": {
+      "columns": [
+       "insightTrafficSourceDetail",
+       "views",
+       "estimatedMinutesWatched"
+      ],
+      "rows": [
+       [
+        "king mahabali",
+        40,
+        19
+       ],
+       [
+        "vishwamitra",
+        14,
+        1
+       ],
+       [
+        "matsya avatar",
+        12,
+        5
+       ],
+       [
+        "matsya avatar story",
+        12,
+        3
+       ],
+       [
+        "rishi vishwamitra",
+        8,
+        2
+       ],
+       [
+        "yamraj calling",
+        7,
+        0
+       ],
+       [
+        "dev diwali story",
+        6,
+        0
+       ],
+       [
+        "king mahabali story",
+        5,
+        2
+       ],
+       [
+        "shani margi",
+        5,
+        0
+       ],
+       [
+        "vamana",
+        5,
+        1
+       ],
+       [
+        "gond art",
+        4,
+        0
+       ],
+       [
+        "rumi",
+        4,
+        1
+       ],
+       [
+        "zero roblox tv",
+        4,
+        2
+       ],
+       [
+        "asali naam",
+        3,
+        0
+       ],
+       [
+        "dev deepawali kyu manaya jata hai",
+        3,
+        0
+       ],
+       [
+        "dev deepawali story",
+        3,
+        1
+       ],
+       [
+        "dev dipawali ka kya arth hai",
+        3,
+        0
+       ],
+       [
+        "dev diwali ke bare mein bataiye",
+        3,
+        1
+       ],
+       [
+        "dev diwali kise kahate hain",
+        3,
+        1
+       ],
+       [
+        "dev diwali kyon manate hain",
+        3,
+        1
+       ],
+       [
+        "ghar banane wala",
+        3,
+        0
+       ],
+       [
+        "ketki ka phool",
+        3,
+        0
+       ],
+       [
+        "mahabali seivathu eppadi",
+        3,
+        0
+       ],
+       [
+        "mahabharat episode",
+        3,
+        2
+       ],
+       [
+        "maveli katha",
+        3,
+        1
+       ]
+      ]
+     },
+     "external_sites": {
+      "columns": [
+       "insightTrafficSourceDetail",
+       "views",
+       "estimatedMinutesWatched"
+      ],
+      "rows": [
+       [
+        "WhatsApp",
+        72,
+        54
+       ],
+       [
+        "Creator Studio",
+        60,
+        31
+       ],
+       [
+        "whatsapp.com",
+        60,
+        27
+       ],
+       [
+        "Google Search",
+        1,
+        0
+       ],
+       [
+        "YouTube",
+        1,
+        4
+       ],
+       [
+        "com.miui.securitycenter",
+        1,
+        0
+       ]
+      ]
+     }
+    },
+    "by_video": {
+     "sKYNpYtFxDQ": {
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": [
+        [
+         "age13-17",
+         4.6
+        ],
+        [
+         "age18-24",
+         12.8
+        ],
+        [
+         "age25-34",
+         35.6
+        ],
+        [
+         "age35-44",
+         39.6
+        ],
+        [
+         "age45-54",
+         7.3
+        ]
+       ]
+      },
+      "retention": {
+       "columns": [
+        "elapsedVideoTimeRatio",
+        "audienceWatchRatio",
+        "relativeRetentionPerformance"
+       ],
+       "rows": [
+        [
+         0.01,
+         1.0495999999999999,
+         0.32995
+        ],
+        [
+         0.06,
+         1.0248,
+         0.19785000000000003
+        ],
+        [
+         0.11,
+         0.8726999999999999,
+         0.1854
+        ],
+        [
+         0.16,
+         0.7537,
+         0.18324999999999997
+        ],
+        [
+         0.21,
+         0.6826000000000001,
+         0.18519999999999998
+        ],
+        [
+         0.26,
+         0.6297999999999999,
+         0.1879
+        ],
+        [
+         0.31,
+         0.5934,
+         0.1904
+        ],
+        [
+         0.36,
+         0.5405,
+         0.20030000000000003
+        ],
+        [
+         0.41,
+         0.49420000000000003,
+         0.21015
+        ],
+        [
+         0.46,
+         0.4777,
+         0.21135000000000004
+        ],
+        [
+         0.51,
+         0.4694,
+         0.2041
+        ],
+        [
+         0.56,
+         0.4595,
+         0.19065
+        ],
+        [
+         0.61,
+         0.4397,
+         0.17765000000000003
+        ],
+        [
+         0.66,
+         0.4215,
+         0.1703
+        ],
+        [
+         0.71,
+         0.4,
+         0.17145000000000005
+        ],
+        [
+         0.76,
+         0.34380000000000005,
+         0.16875
+        ],
+        [
+         0.81,
+         0.1686,
+         0.16494999999999999
+        ],
+        [
+         0.86,
+         0.1223,
+         0.16645000000000004
+        ],
+        [
+         0.91,
+         0.1157,
+         0.18514999999999998
+        ],
+        [
+         0.96,
+         0.0975,
+         0.22559999999999997
+        ]
+       ]
+      },
+      "daily_views": {
+       "columns": [
+        "day",
+        "views",
+        "engagedViews"
+       ],
+       "rows": [
+        [
+         "2026-12-11",
+         253,
+         132
+        ],
+        [
+         "2026-12-12",
+         828,
+         460
+        ],
+        [
+         "2026-12-13",
+         21,
+         10
+        ],
+        [
+         "2026-12-14",
+         4,
+         2
+        ],
+        [
+         "2026-12-15",
+         2,
+         0
+        ],
+        [
+         "2026-12-16",
+         1,
+         1
+        ]
+       ]
+      }
+     },
+     "X2tP7hYu2ag": {
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": [
+        [
+         "age18-24",
+         16.5
+        ],
+        [
+         "age25-34",
+         38
+        ],
+        [
+         "age35-44",
+         38.7
+        ],
+        [
+         "age45-54",
+         6.8
+        ]
+       ]
+      },
+      "retention": {
+       "columns": [
+        "elapsedVideoTimeRatio",
+        "audienceWatchRatio",
+        "relativeRetentionPerformance"
+       ],
+       "rows": [
+        [
+         0.01,
+         1.0633,
+         0.3238
+        ],
+        [
+         0.06,
+         1.0334999999999999,
+         0.1724
+        ],
+        [
+         0.11,
+         0.9721,
+         0.14799999999999996
+        ],
+        [
+         0.16,
+         0.635,
+         0.15115
+        ],
+        [
+         0.21,
+         0.47490000000000004,
+         0.1613
+        ],
+        [
+         0.26,
+         0.406,
+         0.1738
+        ],
+        [
+         0.31,
+         0.3594,
+         0.18345
+        ],
+        [
+         0.36,
+         0.32770000000000005,
+         0.18655
+        ],
+        [
+         0.41,
+         0.2942,
+         0.1906
+        ],
+        [
+         0.46,
+         0.2849,
+         0.20594999999999997
+        ],
+        [
+         0.51,
+         0.28309999999999996,
+         0.22999999999999998
+        ],
+        [
+         0.56,
+         0.2793,
+         0.25395
+        ],
+        [
+         0.61,
+         0.2775,
+         0.27235
+        ],
+        [
+         0.66,
+         0.2737,
+         0.2817
+        ],
+        [
+         0.71,
+         0.2682,
+         0.29145
+        ],
+        [
+         0.76,
+         0.25329999999999997,
+         0.31455
+        ],
+        [
+         0.81,
+         0.2011,
+         0.3422
+        ],
+        [
+         0.86,
+         0.16760000000000003,
+         0.3689
+        ],
+        [
+         0.91,
+         0.1359,
+         0.4051
+        ],
+        [
+         0.96,
+         0.08380000000000001,
+         0.4683
+        ]
+       ]
+      },
+      "daily_views": {
+       "columns": [
+        "day",
+        "views",
+        "engagedViews"
+       ],
+       "rows": [
+        [
+         "2026-12-17",
+         991,
+         522
+        ],
+        [
+         "2026-12-18",
+         36,
+         11
+        ],
+        [
+         "2026-12-19",
+         3,
+         1
+        ],
+        [
+         "2026-12-20",
+         3,
+         1
+        ],
+        [
+         "2026-12-21",
+         6,
+         2
+        ],
+        [
+         "2026-12-24",
+         1,
+         0
+        ]
+       ]
+      }
+     },
+     "px5nr9FdlNs": {
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": [
+        [
+         "age18-24",
+         14.4
+        ],
+        [
+         "age25-34",
+         36.1
+        ],
+        [
+         "age35-44",
+         29
+        ],
+        [
+         "age45-54",
+         15.7
+        ],
+        [
+         "age65-",
+         4.7
+        ]
+       ]
+      },
+      "retention": {
+       "columns": [
+        "elapsedVideoTimeRatio",
+        "audienceWatchRatio",
+        "relativeRetentionPerformance"
+       ],
+       "rows": [
+        [
+         0.01,
+         1.318,
+         0.6875
+        ],
+        [
+         0.06,
+         1.1065,
+         0.6374
+        ],
+        [
+         0.11,
+         0.9587,
+         0.6637
+        ],
+        [
+         0.16,
+         0.8983,
+         0.7311
+        ],
+        [
+         0.21,
+         0.8839,
+         0.83265
+        ],
+        [
+         0.26,
+         0.8744,
+         0.9097
+        ],
+        [
+         0.31,
+         0.8633,
+         0.9351499999999999
+        ],
+        [
+         0.36,
+         0.8521,
+         0.9427000000000001
+        ],
+        [
+         0.41,
+         0.8442000000000001,
+         0.9415
+        ],
+        [
+         0.46,
+         0.8458,
+         0.9357
+        ],
+        [
+         0.51,
+         0.8331000000000001,
+         0.9266
+        ],
+        [
+         0.56,
+         0.8299,
+         0.9242
+        ],
+        [
+         0.61,
+         0.8251000000000001,
+         0.9255
+        ],
+        [
+         0.66,
+         0.8219,
+         0.9248
+        ],
+        [
+         0.71,
+         0.8234999999999999,
+         0.91505
+        ],
+        [
+         0.76,
+         0.8234999999999999,
+         0.86235
+        ],
+        [
+         0.81,
+         0.8172,
+         0.68165
+        ],
+        [
+         0.86,
+         0.7997,
+         0.534
+        ],
+        [
+         0.91,
+         0.6518,
+         0.49985
+        ],
+        [
+         0.96,
+         0.5246,
+         0.4987
+        ]
+       ]
+      },
+      "daily_views": {
+       "columns": [
+        "day",
+        "views",
+        "engagedViews"
+       ],
+       "rows": [
+        [
+         "2026-12-18",
+         796,
+         522
+        ],
+        [
+         "2026-12-19",
+         119,
+         83
+        ],
+        [
+         "2026-12-20",
+         19,
+         15
+        ],
+        [
+         "2026-12-21",
+         10,
+         9
+        ]
+       ]
+      }
+     },
+     "GoESMWXOZYw": {
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": [
+        [
+         "age18-24",
+         28.1
+        ],
+        [
+         "age25-34",
+         38.8
+        ],
+        [
+         "age35-44",
+         33.1
+        ]
+       ]
+      },
+      "retention": {
+       "columns": [
+        "elapsedVideoTimeRatio",
+        "audienceWatchRatio",
+        "relativeRetentionPerformance"
+       ],
+       "rows": [
+        [
+         0.01,
+         1.1257,
+         0.48125
+        ],
+        [
+         0.06,
+         1.0759999999999998,
+         0.32120000000000004
+        ],
+        [
+         0.11,
+         0.9094,
+         0.2966
+        ],
+        [
+         0.16,
+         0.7368000000000001,
+         0.2881
+        ],
+        [
+         0.21,
+         0.6404000000000001,
+         0.29800000000000004
+        ],
+        [
+         0.26,
+         0.614,
+         0.32415
+        ],
+        [
+         0.31,
+         0.5906,
+         0.3507
+        ],
+        [
+         0.36,
+         0.5760000000000001,
+         0.37995
+        ],
+        [
+         0.41,
+         0.5409,
+         0.3984
+        ],
+        [
+         0.46,
+         0.5117,
+         0.40255
+        ],
+        [
+         0.51,
+         0.48829999999999996,
+         0.39255
+        ],
+        [
+         0.56,
+         0.46490000000000004,
+         0.37545
+        ],
+        [
+         0.61,
+         0.45030000000000003,
+         0.35625
+        ],
+        [
+         0.66,
+         0.4415,
+         0.3492
+        ],
+        [
+         0.71,
+         0.42979999999999996,
+         0.36445
+        ],
+        [
+         0.76,
+         0.35090000000000005,
+         0.38365
+        ],
+        [
+         0.81,
+         0.21050000000000002,
+         0.403
+        ],
+        [
+         0.86,
+         0.15789999999999998,
+         0.44715
+        ],
+        [
+         0.91,
+         0.1462,
+         0.53715
+        ],
+        [
+         0.96,
+         0.1374,
+         0.6061
+        ]
+       ]
+      },
+      "daily_views": {
+       "columns": [
+        "day",
+        "views",
+        "engagedViews"
+       ],
+       "rows": [
+        [
+         "2026-12-09",
+         560,
+         299
+        ],
+        [
+         "2026-12-10",
+         56,
+         26
+        ],
+        [
+         "2026-12-11",
+         32,
+         16
+        ],
+        [
+         "2026-12-12",
+         4,
+         0
+        ],
+        [
+         "2026-12-13",
+         2,
+         0
+        ],
+        [
+         "2026-12-19",
+         2,
+         1
+        ],
+        [
+         "2026-12-23",
+         1,
+         0
+        ]
+       ]
+      }
+     },
+     "X81Ozu0dAwY": {
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": [
+        [
+         "age18-24",
+         15.2
+        ],
+        [
+         "age25-34",
+         41.5
+        ],
+        [
+         "age35-44",
+         43.3
+        ]
+       ]
+      },
+      "retention": {
+       "columns": [
+        "elapsedVideoTimeRatio",
+        "audienceWatchRatio",
+        "relativeRetentionPerformance"
+       ],
+       "rows": [
+        [
+         0.01,
+         1.0545,
+         0.32915
+        ],
+        [
+         0.06,
+         1.0353,
+         0.18435
+        ],
+        [
+         0.11,
+         0.9647,
+         0.15665
+        ],
+        [
+         0.16,
+         0.7692,
+         0.15289999999999998
+        ],
+        [
+         0.21,
+         0.6635,
+         0.15204999999999996
+        ],
+        [
+         0.26,
+         0.6218,
+         0.15549999999999997
+        ],
+        [
+         0.31,
+         0.5417000000000001,
+         0.16505000000000003
+        ],
+        [
+         0.36,
+         0.4968,
+         0.17604999999999998
+        ],
+        [
+         0.41,
+         0.4487,
+         0.1879
+        ],
+        [
+         0.46,
+         0.4199,
+         0.20500000000000002
+        ],
+        [
+         0.51,
+         0.4103,
+         0.2284
+        ],
+        [
+         0.56,
+         0.39740000000000003,
+         0.2439
+        ],
+        [
+         0.61,
+         0.375,
+         0.24559999999999998
+        ],
+        [
+         0.66,
+         0.359,
+         0.24285
+        ],
+        [
+         0.71,
+         0.3429,
+         0.2273
+        ],
+        [
+         0.76,
+         0.3301,
+         0.21050000000000002
+        ],
+        [
+         0.81,
+         0.3237,
+         0.2056
+        ],
+        [
+         0.86,
+         0.3109,
+         0.21425
+        ],
+        [
+         0.91,
+         0.22440000000000002,
+         0.23035
+        ],
+        [
+         0.96,
+         0.11220000000000001,
+         0.25305
+        ]
+       ]
+      },
+      "daily_views": {
+       "columns": [
+        "day",
+        "views",
+        "engagedViews"
+       ],
+       "rows": [
+        [
+         "2026-11-30",
+         543,
+         273
+        ],
+        [
+         "2026-12-01",
+         53,
+         30
+        ],
+        [
+         "2026-12-02",
+         12,
+         8
+        ],
+        [
+         "2026-12-07",
+         2,
+         1
+        ],
+        [
+         "2026-12-09",
+         2,
+         0
+        ]
+       ]
+      }
+     },
+     "Q4aMQPefSvk": {
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": [
+        [
+         "age25-34",
+         46.1
+        ],
+        [
+         "age35-44",
+         53.9
+        ]
+       ]
+      },
+      "retention": {
+       "columns": [
+        "elapsedVideoTimeRatio",
+        "audienceWatchRatio",
+        "relativeRetentionPerformance"
+       ],
+       "rows": [
+        [
+         0.01,
+         1.1502,
+         0.5269
+        ],
+        [
+         0.06,
+         1.1201999999999999,
+         0.3713
+        ],
+        [
+         0.11,
+         0.8755,
+         0.35545
+        ],
+        [
+         0.16,
+         0.721,
+         0.37270000000000003
+        ],
+        [
+         0.21,
+         0.6437999999999999,
+         0.3941
+        ],
+        [
+         0.26,
+         0.5966,
+         0.4169
+        ],
+        [
+         0.31,
+         0.5579,
+         0.43674999999999997
+        ],
+        [
+         0.36,
+         0.5408,
+         0.4597
+        ],
+        [
+         0.41,
+         0.5107,
+         0.47745
+        ],
+        [
+         0.46,
+         0.5021,
+         0.4849
+        ],
+        [
+         0.51,
+         0.4592,
+         0.4827
+        ],
+        [
+         0.56,
+         0.4506,
+         0.4716
+        ],
+        [
+         0.61,
+         0.4378,
+         0.46055
+        ],
+        [
+         0.66,
+         0.42060000000000003,
+         0.4583
+        ],
+        [
+         0.71,
+         0.41200000000000003,
+         0.4696
+        ],
+        [
+         0.76,
+         0.382,
+         0.48275
+        ],
+        [
+         0.81,
+         0.1888,
+         0.4961
+        ],
+        [
+         0.86,
+         0.17170000000000002,
+         0.50935
+        ],
+        [
+         0.91,
+         0.1545,
+         0.57375
+        ],
+        [
+         0.96,
+         0.1545,
+         0.6271
+        ]
+       ]
+      },
+      "daily_views": {
+       "columns": [
+        "day",
+        "views",
+        "engagedViews"
+       ],
+       "rows": [
+        [
+         "2026-12-09",
+         446,
+         210
+        ],
+        [
+         "2026-12-10",
+         54,
+         19
+        ],
+        [
+         "2026-12-11",
+         7,
+         2
+        ],
+        [
+         "2026-12-12",
+         2,
+         2
+        ]
+       ]
+      }
+     },
+     "sF0LztSCHtw": {
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": [
+        [
+         "age35-44",
+         100
+        ]
+       ]
+      },
+      "retention": {
+       "columns": [
+        "elapsedVideoTimeRatio",
+        "audienceWatchRatio",
+        "relativeRetentionPerformance"
+       ],
+       "rows": [
+        [
+         0.01,
+         1.0837999999999999,
+         0.3765
+        ],
+        [
+         0.06,
+         1.0726,
+         0.24945
+        ],
+        [
+         0.11,
+         1.0503,
+         0.20734999999999998
+        ],
+        [
+         0.16,
+         0.7654000000000001,
+         0.19665
+        ],
+        [
+         0.21,
+         0.6648000000000001,
+         0.1985
+        ],
+        [
+         0.26,
+         0.6145,
+         0.20850000000000002
+        ],
+        [
+         0.31,
+         0.5587,
+         0.2234
+        ],
+        [
+         0.36,
+         0.5251,
+         0.24085
+        ],
+        [
+         0.41,
+         0.486,
+         0.2597
+        ],
+        [
+         0.46,
+         0.486,
+         0.27645
+        ],
+        [
+         0.51,
+         0.4693,
+         0.28815
+        ],
+        [
+         0.56,
+         0.43579999999999997,
+         0.30055
+        ],
+        [
+         0.61,
+         0.4302,
+         0.31995
+        ],
+        [
+         0.66,
+         0.4302,
+         0.3416
+        ],
+        [
+         0.71,
+         0.41340000000000005,
+         0.3578
+        ],
+        [
+         0.76,
+         0.39659999999999995,
+         0.37175
+        ],
+        [
+         0.81,
+         0.3575,
+         0.39395
+        ],
+        [
+         0.86,
+         0.2961,
+         0.42769999999999997
+        ],
+        [
+         0.91,
+         0.21789999999999998,
+         0.4724
+        ],
+        [
+         0.96,
+         0.1229,
+         0.52725
+        ]
+       ]
+      },
+      "daily_views": {
+       "columns": [
+        "day",
+        "views",
+        "engagedViews"
+       ],
+       "rows": [
+        [
+         "2026-12-15",
+         378,
+         151
+        ],
+        [
+         "2026-12-16",
+         53,
+         24
+        ],
+        [
+         "2026-12-17",
+         7,
+         2
+        ],
+        [
+         "2026-12-18",
+         5,
+         2
+        ]
+       ]
+      }
+     },
+     "bAzv_b8kko4": {
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": [
+        [
+         "age25-34",
+         45.9
+        ],
+        [
+         "age35-44",
+         54.1
+        ]
+       ]
+      },
+      "retention": {
+       "columns": [
+        "elapsedVideoTimeRatio",
+        "audienceWatchRatio",
+        "relativeRetentionPerformance"
+       ],
+       "rows": [
+        [
+         0.01,
+         1.0390000000000001,
+         0.29610000000000003
+        ],
+        [
+         0.06,
+         0.9740000000000001,
+         0.13789999999999997
+        ],
+        [
+         0.11,
+         0.7792,
+         0.13055
+        ],
+        [
+         0.16,
+         0.5779,
+         0.13774999999999998
+        ],
+        [
+         0.21,
+         0.40259999999999996,
+         0.14529999999999998
+        ],
+        [
+         0.26,
+         0.33770000000000006,
+         0.15354999999999996
+        ],
+        [
+         0.31,
+         0.31170000000000003,
+         0.1638
+        ],
+        [
+         0.36,
+         0.2857,
+         0.17595
+        ],
+        [
+         0.41,
+         0.2727,
+         0.19635000000000002
+        ],
+        [
+         0.46,
+         0.2597,
+         0.23204999999999998
+        ],
+        [
+         0.51,
+         0.2468,
+         0.2913
+        ],
+        [
+         0.56,
+         0.23379999999999998,
+         0.37595
+        ],
+        [
+         0.61,
+         0.23379999999999998,
+         0.4566
+        ],
+        [
+         0.66,
+         0.23379999999999998,
+         0.507
+        ],
+        [
+         0.71,
+         0.2273,
+         0.525
+        ],
+        [
+         0.76,
+         0.2143,
+         0.5226
+        ],
+        [
+         0.81,
+         0.2143,
+         0.51605
+        ],
+        [
+         0.86,
+         0.20129999999999998,
+         0.5065500000000001
+        ],
+        [
+         0.91,
+         0.16879999999999998,
+         0.49945
+        ],
+        [
+         0.96,
+         0.1364,
+         0.49595
+        ]
+       ]
+      },
+      "daily_views": {
+       "columns": [
+        "day",
+        "views",
+        "engagedViews"
+       ],
+       "rows": [
+        [
+         "2026-12-06",
+         316,
+         145
+        ],
+        [
+         "2026-12-07",
+         10,
+         3
+        ],
+        [
+         "2026-12-08",
+         7,
+         3
+        ],
+        [
+         "2026-12-09",
+         4,
+         0
+        ],
+        [
+         "2026-12-10",
+         2,
+         1
+        ],
+        [
+         "2026-12-11",
+         2,
+         0
+        ],
+        [
+         "2026-12-12",
+         3,
+         0
+        ],
+        [
+         "2026-12-13",
+         2,
+         1
+        ],
+        [
+         "2026-12-15",
+         1,
+         1
+        ],
+        [
+         "2026-12-25",
+         1,
+         0
+        ]
+       ]
+      }
+     },
+     "xWCit29kzQs": {
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": [
+        [
+         "age35-44",
+         100
+        ]
+       ]
+      },
+      "retention": {
+       "columns": [
+        "elapsedVideoTimeRatio",
+        "audienceWatchRatio",
+        "relativeRetentionPerformance"
+       ],
+       "rows": [
+        [
+         0.01,
+         1.0986,
+         0.39065
+        ],
+        [
+         0.06,
+         1.0634000000000001,
+         0.23405000000000004
+        ],
+        [
+         0.11,
+         0.9014,
+         0.19225000000000003
+        ],
+        [
+         0.16,
+         0.7535,
+         0.18969999999999998
+        ],
+        [
+         0.21,
+         0.6408,
+         0.19835000000000003
+        ],
+        [
+         0.26,
+         0.5986,
+         0.2098
+        ],
+        [
+         0.31,
+         0.5563,
+         0.22245000000000004
+        ],
+        [
+         0.36,
+         0.5563,
+         0.24035
+        ],
+        [
+         0.41,
+         0.5282,
+         0.2681
+        ],
+        [
+         0.46,
+         0.5282,
+         0.2987
+        ],
+        [
+         0.51,
+         0.5211,
+         0.31565
+        ],
+        [
+         0.56,
+         0.5211,
+         0.31055
+        ],
+        [
+         0.61,
+         0.5141,
+         0.28969999999999996
+        ],
+        [
+         0.66,
+         0.5,
+         0.26180000000000003
+        ],
+        [
+         0.71,
+         0.4789,
+         0.23935
+        ],
+        [
+         0.76,
+         0.45770000000000005,
+         0.23275
+        ],
+        [
+         0.81,
+         0.4155,
+         0.24245
+        ],
+        [
+         0.86,
+         0.33799999999999997,
+         0.2683
+        ],
+        [
+         0.91,
+         0.2606,
+         0.29295000000000004
+        ],
+        [
+         0.96,
+         0.1408,
+         0.3208
+        ]
+       ]
+      },
+      "daily_views": {
+       "columns": [
+        "day",
+        "views",
+        "engagedViews"
+       ],
+       "rows": [
+        [
+         "2026-12-17",
+         24,
+         12
+        ],
+        [
+         "2026-12-18",
+         238,
+         103
+        ],
+        [
+         "2026-12-19",
+         51,
+         25
+        ],
+        [
+         "2026-12-21",
+         2,
+         2
+        ]
+       ]
+      }
+     },
+     "1jTTCT9L62U": {
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": [
+        [
+         "age25-34",
+         66
+        ],
+        [
+         "age35-44",
+         34
+        ]
+       ]
+      },
+      "retention": {
+       "columns": [
+        "elapsedVideoTimeRatio",
+        "audienceWatchRatio",
+        "relativeRetentionPerformance"
+       ],
+       "rows": [
+        [
+         0.01,
+         1.4591,
+         0.7044
+        ],
+        [
+         0.06,
+         1.3459,
+         0.6454
+        ],
+        [
+         0.11,
+         1.1320999999999999,
+         0.63215
+        ],
+        [
+         0.16,
+         1.0566,
+         0.6408
+        ],
+        [
+         0.21,
+         1.0252,
+         0.67325
+        ],
+        [
+         0.26,
+         0.9937,
+         0.7223999999999999
+        ],
+        [
+         0.31,
+         0.9623,
+         0.7945
+        ],
+        [
+         0.36,
+         0.9497,
+         0.86345
+        ],
+        [
+         0.41,
+         0.9370999999999999,
+         0.90505
+        ],
+        [
+         0.46,
+         0.9308,
+         0.925
+        ],
+        [
+         0.51,
+         0.9308,
+         0.9226
+        ],
+        [
+         0.56,
+         0.9245,
+         0.9043
+        ],
+        [
+         0.61,
+         0.9245,
+         0.8873
+        ],
+        [
+         0.66,
+         0.9245,
+         0.8647
+        ],
+        [
+         0.71,
+         0.9057,
+         0.8167
+        ],
+        [
+         0.76,
+         0.8994,
+         0.71065
+        ],
+        [
+         0.81,
+         0.8679000000000001,
+         0.5697
+        ],
+        [
+         0.86,
+         0.8176000000000001,
+         0.50665
+        ],
+        [
+         0.91,
+         0.7106999999999999,
+         0.49925
+        ],
+        [
+         0.96,
+         0.5912,
+         0.4983
+        ]
+       ]
+      },
+      "daily_views": {
+       "columns": [
+        "day",
+        "views",
+        "engagedViews"
+       ],
+       "rows": [
+        [
+         "2026-12-25",
+         225,
+         159
+        ]
+       ]
+      }
+     },
+     "4Q35vnRJHmg": {
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": [
+        [
+         "age25-34",
+         54.4
+        ],
+        [
+         "age35-44",
+         45.6
+        ]
+       ]
+      },
+      "retention": {
+       "columns": [
+        "elapsedVideoTimeRatio",
+        "audienceWatchRatio",
+        "relativeRetentionPerformance"
+       ],
+       "rows": [
+        [
+         0.01,
+         1.0825,
+         0.46205
+        ],
+        [
+         0.06,
+         1.0412000000000001,
+         0.28815
+        ],
+        [
+         0.11,
+         0.8865999999999999,
+         0.24059999999999998
+        ],
+        [
+         0.16,
+         0.7216,
+         0.23854999999999998
+        ],
+        [
+         0.21,
+         0.6392,
+         0.25755
+        ],
+        [
+         0.26,
+         0.5670000000000001,
+         0.25215
+        ],
+        [
+         0.31,
+         0.4536,
+         0.2127
+        ],
+        [
+         0.36,
+         0.433,
+         0.20655
+        ],
+        [
+         0.41,
+         0.4021,
+         0.23795
+        ],
+        [
+         0.46,
+         0.3814,
+         0.2931
+        ],
+        [
+         0.51,
+         0.3814,
+         0.38075
+        ],
+        [
+         0.56,
+         0.3711,
+         0.4963
+        ],
+        [
+         0.61,
+         0.3814,
+         0.59935
+        ],
+        [
+         0.66,
+         0.3814,
+         0.63115
+        ],
+        [
+         0.71,
+         0.3814,
+         0.6166
+        ],
+        [
+         0.76,
+         0.3608,
+         0.5831500000000001
+        ],
+        [
+         0.81,
+         0.34020000000000006,
+         0.538
+        ],
+        [
+         0.86,
+         0.3196,
+         0.4872
+        ],
+        [
+         0.91,
+         0.2784,
+         0.45635
+        ],
+        [
+         0.96,
+         0.2165,
+         0.43765
+        ]
+       ]
+      },
+      "daily_views": {
+       "columns": [
+        "day",
+        "views",
+        "engagedViews"
+       ],
+       "rows": [
+        [
+         "2026-12-04",
+         186,
+         93
+        ],
+        [
+         "2026-12-05",
+         5,
+         1
+        ],
+        [
+         "2026-12-06",
+         1,
+         0
+        ],
+        [
+         "2026-12-08",
+         3,
+         2
+        ],
+        [
+         "2026-12-10",
+         1,
+         1
+        ],
+        [
+         "2026-12-14",
+         1,
+         0
+        ]
+       ]
+      }
+     },
+     "UgcrGmPDTUY": {
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": []
+      },
+      "retention": {
+       "columns": [
+        "elapsedVideoTimeRatio",
+        "audienceWatchRatio",
+        "relativeRetentionPerformance"
+       ],
+       "rows": [
+        [
+         0.01,
+         1.3063,
+         0.6778500000000001
+        ],
+        [
+         0.06,
+         1.0720999999999998,
+         0.61505
+        ],
+        [
+         0.11,
+         0.9279000000000001,
+         0.6288
+        ],
+        [
+         0.16,
+         0.8378,
+         0.6409
+        ],
+        [
+         0.21,
+         0.7748,
+         0.679
+        ],
+        [
+         0.26,
+         0.7117,
+         0.74655
+        ],
+        [
+         0.31,
+         0.7027,
+         0.8129
+        ],
+        [
+         0.36,
+         0.6937000000000001,
+         0.8501
+        ],
+        [
+         0.41,
+         0.6577,
+         0.8664000000000001
+        ],
+        [
+         0.46,
+         0.6667000000000001,
+         0.8791
+        ],
+        [
+         0.51,
+         0.6486,
+         0.8657999999999999
+        ],
+        [
+         0.56,
+         0.6396000000000001,
+         0.82715
+        ],
+        [
+         0.61,
+         0.6126,
+         0.7939499999999999
+        ],
+        [
+         0.66,
+         0.6036,
+         0.77755
+        ],
+        [
+         0.71,
+         0.5946,
+         0.7671
+        ],
+        [
+         0.76,
+         0.5766,
+         0.767
+        ],
+        [
+         0.81,
+         0.5495,
+         0.7774
+        ],
+        [
+         0.86,
+         0.5405,
+         0.7414499999999999
+        ],
+        [
+         0.91,
+         0.5586,
+         0.66065
+        ],
+        [
+         0.96,
+         0.45049999999999996,
+         0.60445
+        ]
+       ]
+      },
+      "daily_views": {
+       "columns": [
+        "day",
+        "views",
+        "engagedViews"
+       ],
+       "rows": [
+        [
+         "2026-12-20",
+         157,
+         97
+        ],
+        [
+         "2026-12-21",
+         16,
+         11
+        ],
+        [
+         "2026-12-22",
+         4,
+         3
+        ]
+       ]
+      }
+     },
+     "g_kOUdgxi70": {
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": []
+      },
+      "retention": {
+       "columns": [
+        "elapsedVideoTimeRatio",
+        "audienceWatchRatio",
+        "relativeRetentionPerformance"
+       ],
+       "rows": [
+        [
+         0.01,
+         1.1068,
+         0.47415
+        ],
+        [
+         0.06,
+         0.9709,
+         0.28690000000000004
+        ],
+        [
+         0.11,
+         0.6408,
+         0.29545
+        ],
+        [
+         0.16,
+         0.5728,
+         0.2761
+        ],
+        [
+         0.21,
+         0.5437,
+         0.33995
+        ],
+        [
+         0.26,
+         0.534,
+         0.42605
+        ],
+        [
+         0.31,
+         0.4951,
+         0.51515
+        ],
+        [
+         0.36,
+         0.4854,
+         0.6448
+        ],
+        [
+         0.41,
+         0.4951,
+         0.7774
+        ],
+        [
+         0.46,
+         0.5049,
+         0.79695
+        ],
+        [
+         0.51,
+         0.4951,
+         0.78305
+        ],
+        [
+         0.56,
+         0.5146000000000001,
+         0.82195
+        ],
+        [
+         0.61,
+         0.4854,
+         0.7377
+        ],
+        [
+         0.66,
+         0.466,
+         0.6464
+        ],
+        [
+         0.71,
+         0.466,
+         0.6068
+        ],
+        [
+         0.76,
+         0.466,
+         0.5209
+        ],
+        [
+         0.81,
+         0.44659999999999994,
+         0.34845000000000004
+        ],
+        [
+         0.86,
+         0.4175,
+         0.18569999999999998
+        ],
+        [
+         0.91,
+         0.3301,
+         0.12674999999999997
+        ],
+        [
+         0.96,
+         0.1845,
+         0.10944999999999999
+        ]
+       ]
+      },
+      "daily_views": {
+       "columns": [
+        "day",
+        "views",
+        "engagedViews"
+       ],
+       "rows": [
+        [
+         "2026-12-24",
+         155,
+         97
+        ],
+        [
+         "2026-12-25",
+         9,
+         6
+        ]
+       ]
+      }
+     },
+     "HNqozZM-tck": {
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": [
+        [
+         "age13-17",
+         3.7
+        ],
+        [
+         "age18-24",
+         14.9
+        ],
+        [
+         "age25-34",
+         35.4
+        ],
+        [
+         "age35-44",
+         36.4
+        ],
+        [
+         "age45-54",
+         9.6
+        ]
+       ]
+      },
+      "retention": {
+       "columns": [
+        "elapsedVideoTimeRatio",
+        "audienceWatchRatio",
+        "relativeRetentionPerformance"
+       ],
+       "rows": [
+        [
+         0.01,
+         1.0688,
+         0.33475
+        ],
+        [
+         0.06,
+         1.0338,
+         0.17745
+        ],
+        [
+         0.11,
+         0.9795,
+         0.14704999999999996
+        ],
+        [
+         0.16,
+         0.772,
+         0.14270000000000005
+        ],
+        [
+         0.21,
+         0.5573,
+         0.14284999999999998
+        ],
+        [
+         0.26,
+         0.4885,
+         0.14539999999999997
+        ],
+        [
+         0.31,
+         0.456,
+         0.15270000000000006
+        ],
+        [
+         0.36,
+         0.44270000000000004,
+         0.16505000000000003
+        ],
+        [
+         0.41,
+         0.43670000000000003,
+         0.1834
+        ],
+        [
+         0.46,
+         0.41859999999999997,
+         0.21184999999999998
+        ],
+        [
+         0.51,
+         0.4017,
+         0.25095
+        ],
+        [
+         0.56,
+         0.3945,
+         0.2924
+        ],
+        [
+         0.61,
+         0.3848,
+         0.32115
+        ],
+        [
+         0.66,
+         0.38,
+         0.3301
+        ],
+        [
+         0.71,
+         0.3667,
+         0.3177
+        ],
+        [
+         0.76,
+         0.3583,
+         0.29874999999999996
+        ],
+        [
+         0.81,
+         0.35100000000000003,
+         0.28695000000000004
+        ],
+        [
+         0.86,
+         0.3281,
+         0.28625
+        ],
+        [
+         0.91,
+         0.2859,
+         0.2879
+        ],
+        [
+         0.96,
+         0.1725,
+         0.2923
+        ]
+       ]
+      },
+      "daily_views": {
+       "columns": [
+        "day",
+        "views",
+        "engagedViews"
+       ],
+       "rows": [
+        [
+         "2026-11-28",
+         1291,
+         732
+        ],
+        [
+         "2026-11-29",
+         58,
+         34
+        ],
+        [
+         "2026-11-30",
+         71,
+         39
+        ],
+        [
+         "2026-12-01",
+         55,
+         21
+        ],
+        [
+         "2026-12-02",
+         8,
+         1
+        ],
+        [
+         "2026-12-06",
+         1,
+         1
+        ],
+        [
+         "2026-12-07",
+         2,
+         1
+        ],
+        [
+         "2026-12-13",
+         1,
+         0
+        ]
+       ]
+      }
+     },
+     "DSMByt9GUVk": {
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": []
+      },
+      "retention": {
+       "columns": [
+        "elapsedVideoTimeRatio",
+        "audienceWatchRatio",
+        "relativeRetentionPerformance"
+       ],
+       "rows": [
+        [
+         0.01,
+         1.0563,
+         0.33375
+        ],
+        [
+         0.06,
+         1.0141,
+         0.15659999999999996
+        ],
+        [
+         0.11,
+         0.7465,
+         0.16155000000000003
+        ],
+        [
+         0.16,
+         0.5634,
+         0.15885
+        ],
+        [
+         0.21,
+         0.493,
+         0.16064999999999996
+        ],
+        [
+         0.26,
+         0.4366,
+         0.19019999999999998
+        ],
+        [
+         0.31,
+         0.4225,
+         0.24870000000000003
+        ],
+        [
+         0.36,
+         0.40850000000000003,
+         0.31515000000000004
+        ],
+        [
+         0.41,
+         0.3944,
+         0.3641
+        ],
+        [
+         0.46,
+         0.40850000000000003,
+         0.38345
+        ],
+        [
+         0.51,
+         0.3803,
+         0.41015
+        ],
+        [
+         0.56,
+         0.3521,
+         0.4803
+        ],
+        [
+         0.61,
+         0.33799999999999997,
+         0.55745
+        ],
+        [
+         0.66,
+         0.33799999999999997,
+         0.5945
+        ],
+        [
+         0.71,
+         0.33799999999999997,
+         0.5670999999999999
+        ],
+        [
+         0.76,
+         0.33799999999999997,
+         0.46515
+        ],
+        [
+         0.81,
+         0.3239,
+         0.34535
+        ],
+        [
+         0.86,
+         0.3099,
+         0.30345
+        ],
+        [
+         0.91,
+         0.2535,
+         0.34485
+        ],
+        [
+         0.96,
+         0.1972,
+         0.4268
+        ]
+       ]
+      },
+      "daily_views": {
+       "columns": [
+        "day",
+        "views",
+        "engagedViews"
+       ],
+       "rows": [
+        [
+         "2026-12-16",
+         48,
+         24
+        ],
+        [
+         "2026-12-17",
+         71,
+         37
+        ],
+        [
+         "2026-12-18",
+         17,
+         10
+        ]
+       ]
+      }
+     }
+    }
+   },
+   "settings": {
+    "videos": {
+     "6F9qv4OkDzU": {
+      "title": "\u0915\u093e\u0932 \u092d\u0948\u0930\u0935 \u0915\u0947 \u0939\u093e\u0925 \u0938\u0947 \u092c\u094d\u0930\u0939\u094d\u092e\u093e \u091c\u0940 \u0915\u0940 \u0916\u094b\u092a\u0921\u093c\u0940 \u0915\u094d\u092f\u094b\u0902 \u091a\u093f\u092a\u0915 \u0917\u0908? \ud83d\udea9 Kaal Bhairav Kashi Story",
+      "publishedAt": "2026-12-28T02:00:34Z",
+      "tags": null,
+      "categoryId": "24",
+      "defaultLanguage": "hi",
+      "defaultAudioLanguage": "hi",
+      "description_chars": 1138,
+      "hashtags": 11,
+      "duration": "PT2M18S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "10",
+       "likeCount": "1",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "zHvcM2a61o8": {
+      "title": "\u092e\u0930\u0924\u0947 \u0930\u093e\u0935\u0923 \u0928\u0947 \u0932\u0915\u094d\u0937\u094d\u092e\u0923 \u0915\u094b \u0915\u094c\u0928 \u0938\u0940 3 \u092c\u093e\u0924\u0947\u0902 \u0938\u093f\u0916\u093e\u0908\u0902? \u092a\u0939\u0932\u0947 \u091a\u0941\u092a \u0915\u094d\u092f\u094b\u0902 \u0930\u0939\u093e \ud83d\udea9 Ravana Lakshman Story",
+      "publishedAt": "2026-12-27T14:00:11Z",
+      "tags": null,
+      "categoryId": "24",
+      "defaultLanguage": "hi",
+      "defaultAudioLanguage": "hi",
+      "description_chars": 1147,
+      "hashtags": 11,
+      "duration": "PT2M19S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "1107",
+       "likeCount": "38",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "zFSP8PQjDTU": {
+      "title": "\u091c\u091f\u093e\u092f\u0941 \u0915\u0947 \u092d\u093e\u0908 \u0915\u0947 \u092a\u0902\u0916 \u0938\u0942\u0930\u091c \u0928\u0947 \u0915\u094d\u092f\u094b\u0902 \u091c\u0932\u093e\u090f? \u0938\u0902\u092a\u093e\u0924\u0940 \u0915\u0940 \u0915\u0925\u093e \ud83d\udea9 Valmiki Ramayana",
+      "publishedAt": "2026-12-27T02:00:15Z",
+      "tags": null,
+      "categoryId": "24",
+      "defaultLanguage": "hi",
+      "defaultAudioLanguage": "hi",
+      "description_chars": 1145,
+      "hashtags": 11,
+      "duration": "PT2M28S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "63",
+       "likeCount": "3",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "Ph72FnMDIs0": {
+      "title": "\u092e\u0939\u093e\u092d\u093e\u0930\u0924 \u092e\u0947\u0902 \u0926\u094b\u0928\u094b\u0902 \u0938\u0947\u0928\u093e\u0913\u0902 \u0915\u093e \u0916\u093e\u0928\u093e \u0915\u093f\u0938\u0928\u0947 \u092c\u0928\u093e\u092f\u093e? \u0936\u094d\u0930\u0940\u0915\u0943\u0937\u094d\u0923 \u0915\u0940 \u092e\u0942\u0902\u0917\u092b\u0932\u0940 \u0915\u093e \u0930\u0939\u0938\u094d\u092f \ud83d\udea9 Udupi Story",
+      "publishedAt": "2026-12-26T14:00:00Z",
+      "tags": null,
+      "categoryId": "24",
+      "defaultLanguage": "hi",
+      "defaultAudioLanguage": "hi",
+      "description_chars": 1233,
+      "hashtags": 11,
+      "duration": "PT2M6S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "266",
+       "likeCount": "9",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "1jTTCT9L62U": {
+      "title": "\u0936\u094d\u0930\u0940\u0930\u093e\u092e \u0915\u093e \u092c\u093e\u0923 \u0930\u093e\u092e \u0928\u093e\u092e \u0938\u0947 \u0915\u094d\u092f\u094b\u0902 \u0939\u093e\u0930\u093e? \u0939\u0928\u0941\u092e\u093e\u0928 \u091c\u0940 \u0914\u0930 \u0915\u093e\u0936\u0940 \u0915\u0947 \u0930\u093e\u091c\u093e \u0915\u0940 \u0915\u0925\u093e \ud83d\udea9 Ram Naam Story",
+      "publishedAt": "2026-12-25T14:00:16Z",
+      "tags": null,
+      "categoryId": "24",
+      "defaultLanguage": "hi",
+      "defaultAudioLanguage": "hi",
+      "description_chars": 1253,
+      "hashtags": 11,
+      "duration": "PT2M2S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "260",
+       "likeCount": "9",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "g_kOUdgxi70": {
+      "title": "\u0936\u093f\u0935 \u091c\u0940 \u092a\u0930 \u0915\u0947\u0924\u0915\u0940 \u0915\u093e \u092b\u0942\u0932 \u0915\u094d\u092f\u094b\u0902 \u0928\u0939\u0940\u0902 \u091a\u0922\u093c\u0924\u093e? \u092c\u094d\u0930\u0939\u094d\u092e\u093e \u091c\u0940 \u0915\u093e \u091d\u0942\u0920 \u0914\u0930 \u092e\u0939\u093e\u0926\u0947\u0935 \u0915\u093e \u0936\u094d\u0930\u093e\u092a \ud83d\udea9 Shiv Puran",
+      "publishedAt": "2026-12-24T14:00:06Z",
+      "tags": null,
+      "categoryId": "24",
+      "defaultLanguage": "hi",
+      "defaultAudioLanguage": "hi",
+      "description_chars": 1170,
+      "hashtags": 11,
+      "duration": "PT1M57S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "175",
+       "likeCount": "8",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "cnp6D4tPgSI": {
+      "title": "\u092e\u0939\u093e\u0926\u0947\u0935 \u0915\u093e \u092a\u0939\u0932\u093e \u0928\u093e\u092e '\u0930\u0941\u0926\u094d\u0930' \u0915\u094d\u092f\u094b\u0902 \u092a\u0921\u093c\u093e? \u091c\u0928\u094d\u092e \u0932\u0947\u0924\u0947 \u0939\u0940 \u0915\u094d\u092f\u094b\u0902 \u0930\u094b\u090f \ud83d\udea9 Vishnu Purana",
+      "publishedAt": "2026-12-23T14:00:23Z",
+      "tags": null,
+      "categoryId": "24",
+      "defaultLanguage": "hi",
+      "defaultAudioLanguage": "hi",
+      "description_chars": 1185,
+      "hashtags": 11,
+      "duration": "PT2M10S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "56",
+       "likeCount": "1",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "qy4kvt8Un38": {
+      "title": "\u0917\u0940\u0924\u093e \u0915\u0947 3 \u0926\u0930\u0935\u093e\u091c\u093c\u0947, \u091c\u094b \u0939\u092e\u093e\u0930\u0947 \u0918\u0930 \u092e\u0947\u0902 \u0939\u0940 \u0939\u0948\u0902: \u0915\u093e\u092e, \u0915\u094d\u0930\u094b\u0927, \u0932\u094b\u092d \ud83d\udea9 Gita 16.21 #shorts",
+      "publishedAt": "2026-12-22T14:00:06Z",
+      "tags": null,
+      "categoryId": "24",
+      "defaultLanguage": "hi",
+      "defaultAudioLanguage": "hi",
+      "description_chars": 1098,
+      "hashtags": 11,
+      "duration": "PT1M17S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "31",
+       "likeCount": "3",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "yKbHis2HaN8": {
+      "title": "\u0906\u092a\u0915\u093e \u0917\u094b\u0924\u094d\u0930 \u0915\u093f\u0938 \u090b\u0937\u093f \u0915\u093e \u0928\u093e\u092e \u0939\u0948? \u0936\u093e\u0926\u0940 \u0938\u0947 \u092a\u0939\u0932\u0947 \u0915\u094d\u092f\u094b\u0902 \u092a\u0942\u091b\u0924\u0947 \u0939\u0948\u0902 \ud83d\udea9 Gotra Meaning #shorts",
+      "publishedAt": "2026-12-22T02:00:13Z",
+      "tags": null,
+      "categoryId": "24",
+      "defaultLanguage": "hi",
+      "defaultAudioLanguage": "hi",
+      "description_chars": 1188,
+      "hashtags": 11,
+      "duration": "PT1M",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "105",
+       "likeCount": "2",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "UgcrGmPDTUY": {
+      "title": "\u0905\u0930\u094d\u091c\u0941\u0928 \u0928\u0947 \u0917\u093e\u0902\u0921\u0940\u0935 \u0915\u094d\u092f\u094b\u0902 \u0930\u0916 \u0926\u093f\u092f\u093e? \u0915\u0943\u0937\u094d\u0923 \u0915\u093e \u091c\u0935\u093e\u092c \u0914\u0930 \u0935\u093f\u0936\u094d\u0935\u0930\u0942\u092a \ud83d\udea9 Bhagavad Gita #shorts",
+      "publishedAt": "2026-12-20T14:00:16Z",
+      "tags": null,
+      "categoryId": "24",
+      "defaultLanguage": "hi",
+      "defaultAudioLanguage": "hi",
+      "description_chars": 1499,
+      "hashtags": 6,
+      "duration": "PT2M47S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "180",
+       "likeCount": "7",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "fg8A-rgx4Y0": {
+      "title": "\u0917\u0940\u0924\u093e \u0938\u092c\u0938\u0947 \u092a\u0939\u0932\u0947 \u0905\u0930\u094d\u091c\u0941\u0928 \u0915\u094b \u0928\u0939\u0940\u0902, \u0915\u093f\u0938\u0947 \u0938\u0941\u0928\u093e\u0908 \u0917\u0908? \ud83d\ude4f Gita Jayanti",
+      "publishedAt": "2026-12-19T02:00:26Z",
+      "tags": null,
+      "categoryId": "24",
+      "defaultLanguage": "hi",
+      "defaultAudioLanguage": "hi",
+      "description_chars": 477,
+      "hashtags": 5,
+      "duration": "PT1M",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "111",
+       "likeCount": "7",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "px5nr9FdlNs": {
+      "title": "\u092f\u0941\u0927\u093f\u0937\u094d\u0920\u093f\u0930 \u0928\u0947 \u0938\u094d\u0935\u0930\u094d\u0917 \u0915\u093e \u0930\u0925 \u0915\u094d\u092f\u094b\u0902 \u0932\u094c\u091f\u093e \u0926\u093f\u092f\u093e? \u0935\u094b \u0915\u0941\u0924\u094d\u0924\u093e \u0915\u094c\u0928 \u0925\u093e \ud83d\udea9 Mahabharata #shorts",
+      "publishedAt": "2026-12-18T13:30:22Z",
+      "tags": null,
+      "categoryId": "24",
+      "defaultLanguage": "hi",
+      "defaultAudioLanguage": "hi",
+      "description_chars": 1136,
+      "hashtags": 5,
+      "duration": "PT2M29S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "946",
+       "likeCount": "26",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "2"
+      }
+     },
+     "xWCit29kzQs": {
+      "title": "\u0939\u0928\u0941\u092e\u093e\u0928 \u091c\u0940 \u0906\u091c \u092d\u0940 \u091c\u0940\u0935\u093f\u0924 \u0915\u094d\u092f\u094b\u0902 \u092e\u093e\u0928\u0947 \u091c\u093e\u0924\u0947 \u0939\u0948\u0902? \ud83d\udea9 Hanuman Chiranjeevi Boon",
+      "publishedAt": "2026-12-18T02:00:38Z",
+      "tags": null,
+      "categoryId": "24",
+      "defaultLanguage": "hi",
+      "defaultAudioLanguage": "hi",
+      "description_chars": 550,
+      "hashtags": 5,
+      "duration": "PT49S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "316",
+       "likeCount": "17",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "X2tP7hYu2ag": {
+      "title": "\u0939\u0928\u0941\u092e\u093e\u0928 \u091c\u0940 \u0915\u0947 \u092a\u093e\u0901\u091a \u092e\u0941\u0916 \u0915\u094d\u092f\u094b\u0902 \u0939\u0948\u0902? \u092a\u0902\u091a\u092e\u0941\u0916\u0940 \u0939\u0928\u0941\u092e\u093e\u0928 \u0915\u0940 \u0915\u0925\u093e \ud83d\udea9 Panchmukhi Hanuman Story",
+      "publishedAt": "2026-12-17T14:00:14Z",
+      "tags": null,
+      "categoryId": "24",
+      "defaultLanguage": "hi",
+      "defaultAudioLanguage": "hi",
+      "description_chars": 501,
+      "hashtags": 5,
+      "duration": "PT45S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "1041",
+       "likeCount": "22",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "DSMByt9GUVk": {
+      "title": "\u092a\u0939\u0932\u0940 \u092e\u0941\u0932\u093e\u0915\u093e\u0924 \u092e\u0947\u0902 \u0936\u094d\u0930\u0940\u0930\u093e\u092e \u0928\u0947 \u0939\u0928\u0941\u092e\u093e\u0928 \u091c\u0940 \u0915\u0940 \u0915\u094c\u0928 \u0938\u0940 \u092c\u093e\u0924 \u092a\u0915\u0921\u093c \u0932\u0940? \ud83d\udea9 Ram Hanuman First Meeting",
+      "publishedAt": "2026-12-17T02:00:04Z",
+      "tags": null,
+      "categoryId": "24",
+      "defaultLanguage": "hi",
+      "defaultAudioLanguage": "hi",
+      "description_chars": 622,
+      "hashtags": 5,
+      "duration": "PT1M17S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "136",
+       "likeCount": "4",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "2"
+      }
+     },
+     "rL70O_Cf9xc": {
+      "title": "\u092c\u094d\u0930\u0939\u094d\u092e\u091a\u093e\u0930\u0940 \u0939\u0928\u0941\u092e\u093e\u0928 \u091c\u0940 \u0915\u093e \u092a\u0941\u0924\u094d\u0930 \u0915\u0948\u0938\u0947 \u0939\u0941\u0906? \u092e\u0915\u0930\u0927\u094d\u0935\u091c \u0915\u0940 \u0915\u0925\u093e \ud83d\udea9 Makardhwaj Story",
+      "publishedAt": "2026-12-16T14:00:14Z",
+      "tags": null,
+      "categoryId": "24",
+      "defaultLanguage": "hi",
+      "defaultAudioLanguage": "hi",
+      "description_chars": 435,
+      "hashtags": 5,
+      "duration": "PT1M24S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "41",
+       "likeCount": "2",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "GfBxgrxrtLk": {
+      "title": "\u0939\u0928\u0941\u092e\u093e\u0928 \u091c\u0940 \u092a\u0930 \u0938\u093f\u0902\u0926\u0942\u0930 \u0915\u094d\u092f\u094b\u0902 \u091a\u0922\u093c\u0924\u093e \u0939\u0948? \u0938\u0940\u0924\u093e \u091c\u0940 \u0915\u093e \u090f\u0915 \u091c\u0935\u093e\u092c \ud83d\udea9 Hanuman Sindoor Story",
+      "publishedAt": "2026-12-16T02:00:28Z",
+      "tags": null,
+      "categoryId": "24",
+      "defaultLanguage": "hi",
+      "defaultAudioLanguage": "hi",
+      "description_chars": 387,
+      "hashtags": 5,
+      "duration": "PT44S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "32",
+       "likeCount": "3",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "sF0LztSCHtw": {
+      "title": "\u0936\u0928\u093f \u0926\u0947\u0935 \u092a\u0930 \u0924\u0947\u0932 \u0915\u094d\u092f\u094b\u0902 \u091a\u0922\u093c\u0924\u093e \u0939\u0948? \u0905\u0938\u0932\u0940 \u0935\u091c\u0939 \u0939\u0928\u0941\u092e\u093e\u0928 \u091c\u0940 \u0939\u0948\u0902 \ud83d\udea9 Shani Dev Oil Story",
+      "publishedAt": "2026-12-15T14:17:38Z",
+      "tags": null,
+      "categoryId": "24",
+      "defaultLanguage": "hi",
+      "defaultAudioLanguage": "hi",
+      "description_chars": 405,
+      "hashtags": 5,
+      "duration": "PT39S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "443",
+       "likeCount": "27",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "_-7mWN5SpCA": {
+      "title": "\u0938\u0942\u0930\u094d\u092f \u0930\u0941\u0915\u0924\u0947 \u0928\u0939\u0940\u0902, \u0924\u094b \u0939\u0928\u0941\u092e\u093e\u0928 \u091c\u0940 \u0928\u0947 \u0909\u0928\u0938\u0947 \u092a\u0922\u093c\u093e\u0908 \u0915\u0948\u0938\u0947 \u0915\u0940? \ud83d\udea9 Hanuman Surya Story",
+      "publishedAt": "2026-12-15T02:07:00Z",
+      "tags": null,
+      "categoryId": "24",
+      "defaultLanguage": "hi",
+      "defaultAudioLanguage": null,
+      "description_chars": 470,
+      "hashtags": 4,
+      "duration": "PT44S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "48",
+       "likeCount": "5",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "gk_Lz8qqvgk": {
+      "title": "\u092d\u0940\u092e \u090f\u0915 \u092c\u0942\u0922\u093c\u0947 \u0935\u093e\u0928\u0930 \u0915\u0940 \u092a\u0942\u0901\u091b \u0915\u094d\u092f\u094b\u0902 \u0928\u0939\u0940\u0902 \u0939\u093f\u0932\u093e \u092a\u093e\u090f? \ud83d\udea9 Bhima Hanuman Story",
+      "publishedAt": "2026-12-14T14:02:37Z",
+      "tags": null,
+      "categoryId": "24",
+      "defaultLanguage": "hi",
+      "defaultAudioLanguage": null,
+      "description_chars": 446,
+      "hashtags": 4,
+      "duration": "PT1M35S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "21",
+       "likeCount": "4",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "2leTLkBw8Ig": {
+      "title": "\u0939\u0928\u0941\u092e\u093e\u0928 \u091c\u0940 \u0928\u0947 \u0938\u0942\u0930\u094d\u092f \u0915\u094b \u0939\u0940 \u0917\u0941\u0930\u0941 \u0915\u094d\u092f\u094b\u0902 \u092c\u0928\u093e\u092f\u093e? \ud83d\udea9 \u0939\u0928\u0941\u092e\u093e\u0928 \u00b7 \u092d\u093e\u0917 5 | Hanuman Surya",
+      "publishedAt": "2026-12-14T02:01:52Z",
+      "tags": null,
+      "categoryId": "24",
+      "defaultLanguage": "hi",
+      "defaultAudioLanguage": null,
+      "description_chars": 440,
+      "hashtags": 3,
+      "duration": "PT43S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "86",
+       "likeCount": "4",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "eIMtS7psxro": {
+      "title": "14 \u0926\u093f\u0938\u0902\u092c\u0930 \u0935\u093f\u0935\u093e\u0939 \u092a\u0902\u091a\u092e\u0940: \u0930\u093e\u092e \u0928\u0947 \u0936\u093f\u0935 \u0915\u093e \u0927\u0928\u0941\u0937 \u0915\u0948\u0938\u0947 \u0909\u0920\u093e\u092f\u093e? \ud83d\udea9 Vivah Panchami 2026",
+      "publishedAt": "2026-12-13T02:01:05Z",
+      "tags": null,
+      "categoryId": "24",
+      "defaultLanguage": "hi",
+      "defaultAudioLanguage": null,
+      "description_chars": 444,
+      "hashtags": 3,
+      "duration": "PT44S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "87",
+       "likeCount": "2",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "ony8XGhjmBM": {
+      "title": "\u0938\u0941\u0930\u0938\u093e \u0915\u0947 \u092e\u0941\u0901\u0939 \u092e\u0947\u0902 \u0939\u0928\u0941\u092e\u093e\u0928 \u091c\u0940 \u0915\u094d\u092f\u094b\u0902 \u0917\u090f? \ud83d\udea9 \u0939\u0928\u0941\u092e\u093e\u0928 \u00b7 \u092d\u093e\u0917 4 | Hanuman Surasa",
+      "publishedAt": "2026-12-12T14:21:53Z",
+      "tags": null,
+      "categoryId": "24",
+      "defaultLanguage": "hi",
+      "defaultAudioLanguage": null,
+      "description_chars": 367,
+      "hashtags": 3,
+      "duration": "PT41S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "110",
+       "likeCount": "10",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "2"
+      }
+     },
+     "sKYNpYtFxDQ": {
+      "title": "\u0939\u0928\u0941\u092e\u093e\u0928 \u00b7 \u092d\u093e\u0917 3 \u00b7 \u0938\u092c\u0938\u0947 \u092c\u0921\u093c\u093e \u0935\u0930\u0926\u093e\u0928 \u0915\u093f\u0938\u0915\u093e? | Hanuman Boons",
+      "publishedAt": "2026-12-11T14:01:29Z",
+      "tags": null,
+      "categoryId": "24",
+      "defaultLanguage": "hi",
+      "defaultAudioLanguage": null,
+      "description_chars": 414,
+      "hashtags": 3,
+      "duration": "PT53S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "1109",
+       "likeCount": "31",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "uQ73bCQnftQ": {
+      "title": "\u0939\u0928\u0941\u092e\u093e\u0928 \u091c\u0940 \u0905\u092a\u0928\u0940 \u0936\u0915\u094d\u0924\u093f \u0915\u094d\u092f\u094b\u0902 \u092d\u0942\u0932 \u0917\u090f? \ud83d\udea9 Hanuman Story | \u092d\u093e\u0917 2",
+      "publishedAt": "2026-12-10T14:01:39Z",
+      "tags": null,
+      "categoryId": "24",
+      "defaultLanguage": "hi",
+      "defaultAudioLanguage": null,
+      "description_chars": 491,
+      "hashtags": 3,
+      "duration": "PT51S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "8",
+       "likeCount": "2",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "GoESMWXOZYw": {
+      "title": "11 \u0926\u093f\u0938\u0902\u092c\u0930 \u0915\u094b \u0936\u0928\u093f \u092e\u093e\u0930\u094d\u0917\u0940: 3 \u092c\u093e\u0924\u0947\u0902 \u091c\u093e\u0928\u093f\u090f \ud83e\ude94 Shani Margi 2026",
+      "publishedAt": "2026-12-10T02:01:38Z",
+      "tags": null,
+      "categoryId": "24",
+      "defaultLanguage": "hi",
+      "defaultAudioLanguage": null,
+      "description_chars": 466,
+      "hashtags": 3,
+      "duration": "PT59S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "657",
+       "likeCount": "27",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "Q4aMQPefSvk": {
+      "title": "\u0939\u0928\u0941\u092e\u093e\u0928 \u0928\u093e\u092e \u0915\u0948\u0938\u0947 \u092a\u0921\u093c\u093e? \u0907\u0902\u0926\u094d\u0930 \u0928\u0947 \u0935\u091c\u094d\u0930 \u0915\u094d\u092f\u094b\u0902 \u091a\u0932\u093e\u092f\u093e \ud83d\udea9 Hanuman Name Story #shorts #hanuman",
+      "publishedAt": "2026-12-09T14:03:11Z",
+      "tags": null,
+      "categoryId": "24",
+      "defaultLanguage": "hi",
+      "defaultAudioLanguage": null,
+      "description_chars": 322,
+      "hashtags": 3,
+      "duration": "PT59S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "509",
+       "likeCount": "12",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "bAzv_b8kko4": {
+      "title": "\u0930\u093e\u0935\u0923 \u0928\u0947 \u0915\u093f\u0938\u0915\u0947 \u092c\u093e\u0932 \u091b\u0941\u090f? | Vedavati Ravana (\u0905\u0902\u0924\u093f\u092e \u092d\u093e\u0917)",
+      "publishedAt": "2026-12-06T13:59:36Z",
+      "tags": [
+       "yugyogi",
+       "pauranik katha",
+       "hindu mythology hindi",
+       "dashavatar",
+       "vishnu avatar",
+       "mahabharat",
+       "ramayan",
+       "puran",
+       "sanatan dharma",
+       "hindi shorts",
+       "\u092a\u094c\u0930\u093e\u0923\u093f\u0915 \u0915\u0925\u093e",
+       "\u0905\u0935\u0924\u093e\u0930 \u0915\u0925\u093e",
+       "\u0939\u093f\u0902\u0926\u0942 \u092a\u0941\u0930\u093e\u0923",
+       "Ravana",
+       "Vedavati",
+       "Ramayana",
+       "Sita",
+       "Valmiki",
+       "Uttara Kanda",
+       "Hindi mythology",
+       "Sanatan",
+       "Ravana story",
+       "shorts"
+      ],
+      "categoryId": "24",
+      "defaultLanguage": "en",
+      "defaultAudioLanguage": "en-IN",
+      "description_chars": 267,
+      "hashtags": 3,
+      "duration": "PT56S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "348",
+       "likeCount": "7",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "4Q35vnRJHmg": {
+      "title": "\u0930\u093e\u0935\u0923 \u0928\u0947 \u0915\u0948\u0932\u093e\u0936 \u0909\u0920\u093e\u092f\u093e \u0914\u0930 \u0916\u0941\u0926 \u092b\u0901\u0938 \u0917\u092f\u093e? | Ravana Nandi Curse",
+      "publishedAt": "2026-12-04T14:00:16Z",
+      "tags": [
+       "Ravana",
+       "Ravan story",
+       "Nandi curse",
+       "Kailash",
+       "Shiva Ravana",
+       "Chandrahasa",
+       "Ramayana",
+       "Uttara Kanda",
+       "Hindi mythology",
+       "Ravana series"
+      ],
+      "categoryId": "24",
+      "defaultLanguage": "en",
+      "defaultAudioLanguage": "hi",
+      "description_chars": 292,
+      "hashtags": 3,
+      "duration": "PT50S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "197",
+       "likeCount": "10",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "_KAv-VOB4Uw": {
+      "title": "\u0930\u093e\u0935\u0923 \u0915\u094b \u091c\u0902\u0917\u0932 \u092e\u0947\u0902 \u092e\u093f\u0932\u0940 \u0930\u093e\u0928\u0940 \u0914\u0930 \u0936\u0915\u094d\u0924\u093f\u0936\u093e\u0932\u0940 \u092d\u093e\u0932\u093e? | Ravana Mandodari",
+      "publishedAt": "2026-12-03T14:00:13Z",
+      "tags": [
+       "Ravana",
+       "\u0930\u093e\u0935\u0923",
+       "Mandodari",
+       "\u092e\u0902\u0926\u094b\u0926\u0930\u0940",
+       "Meghanada",
+       "\u092e\u0947\u0918\u0928\u093e\u0926",
+       "Maya danava",
+       "Valmiki Ramayana",
+       "Ramayana",
+       "Hindi mythology"
+      ],
+      "categoryId": "24",
+      "defaultLanguage": "en",
+      "defaultAudioLanguage": "hi",
+      "description_chars": 619,
+      "hashtags": 3,
+      "duration": "PT44S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "43",
+       "likeCount": "1",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "X81Ozu0dAwY": {
+      "title": "\u0930\u093e\u0935\u0923 \u0928\u0947 \u092d\u093e\u0908 \u0915\u0941\u092c\u0947\u0930 \u0915\u0940 \u0932\u0902\u0915\u093e \u0915\u0948\u0938\u0947 \u0932\u0940? | Ravana Kubera Lanka",
+      "publishedAt": "2026-11-30T13:59:08Z",
+      "tags": [
+       "yugyogi",
+       "pauranik katha",
+       "hindu mythology hindi",
+       "dashavatar",
+       "vishnu avatar",
+       "mahabharat",
+       "ramayan",
+       "puran",
+       "sanatan dharma",
+       "hindi shorts",
+       "\u092a\u094c\u0930\u093e\u0923\u093f\u0915 \u0915\u0925\u093e",
+       "\u0905\u0935\u0924\u093e\u0930 \u0915\u0925\u093e",
+       "\u0939\u093f\u0902\u0926\u0942 \u092a\u0941\u0930\u093e\u0923"
+      ],
+      "categoryId": "24",
+      "defaultLanguage": "en",
+      "defaultAudioLanguage": "en-IN",
+      "description_chars": 532,
+      "hashtags": 3,
+      "duration": "PT43S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "612",
+       "likeCount": "14",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "HNqozZM-tck": {
+      "title": "\u0930\u093e\u0935\u0923 \u0928\u0947 \u0928\u094c \u092c\u093e\u0930 \u0938\u093f\u0930 \u0915\u093e\u091f\u093e, \u092b\u093f\u0930 \u0915\u094d\u092f\u093e \u0939\u0941\u0906? | Ravana Brahma Boon",
+      "publishedAt": "2026-11-28T14:00:07Z",
+      "tags": [
+       "Ravana",
+       "\u0930\u093e\u0935\u0923",
+       "Brahma boon",
+       "Ravana tapasya",
+       "Gokarna",
+       "Ramayana",
+       "Valmiki Ramayana",
+       "Hindi mythology",
+       "Hindu stories",
+       "Ravana series"
+      ],
+      "categoryId": "24",
+      "defaultLanguage": "hi",
+      "defaultAudioLanguage": "hi",
+      "description_chars": 536,
+      "hashtags": 3,
+      "duration": "PT46S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "1488",
+       "likeCount": "22",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "RyNNGSxhSJ0": {
+      "title": "Ravana,\u0930\u093e\u0935\u0923 \u0915\u093e \u0905\u0938\u0932\u0940 \u0928\u093e\u092e \u0915\u094d\u092f\u093e \u0925\u093e? | Ravana ka asli naam",
+      "publishedAt": "2026-11-27T17:25:24Z",
+      "tags": [
+       "yugyogi",
+       "pauranik katha",
+       "hindu mythology hindi",
+       "dashavatar",
+       "vishnu avatar",
+       "mahabharat",
+       "ramayan",
+       "puran",
+       "sanatan dharma",
+       "hindi shorts",
+       "\u092a\u094c\u0930\u093e\u0923\u093f\u0915 \u0915\u0925\u093e",
+       "\u0905\u0935\u0924\u093e\u0930 \u0915\u0925\u093e",
+       "\u0939\u093f\u0902\u0926\u0942 \u092a\u0941\u0930\u093e\u0923",
+       "Ravana",
+       "\u0930\u093e\u0935\u0923",
+       "Dashagriva",
+       "Ravana real name",
+       "Ramayana",
+       "Valmiki Ramayana",
+       "Kailash",
+       "Shiva",
+       "Hindi mythology",
+       "Hindu stories"
+      ],
+      "categoryId": "22",
+      "defaultLanguage": "en",
+      "defaultAudioLanguage": "hi",
+      "description_chars": 452,
+      "hashtags": 3,
+      "duration": "PT50S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "823",
+       "likeCount": "17",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "IbIPY9JfUEg": {
+      "title": "\u091c\u093f\u0938 \u091a\u093e\u0901\u0926 \u0938\u0947 \u0915\u0932\u0902\u0915 \u0932\u0917\u0924\u093e \u0939\u0948, \u0909\u0938\u0940 \u0915\u0940 \u092a\u0942\u091c\u093e \u0915\u094d\u092f\u094b\u0902? \ud83c\udf15 Sankashti Chaturthi Katha",
+      "publishedAt": "2026-11-26T15:05:26Z",
+      "tags": null,
+      "categoryId": "24",
+      "defaultLanguage": "en",
+      "defaultAudioLanguage": "en-IN",
+      "description_chars": 324,
+      "hashtags": 3,
+      "duration": "PT59S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "64",
+       "likeCount": "8",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "mKTh-aWvEeU": {
+      "title": "\u0939\u092e \u092e\u093e\u0928\u0935 \u0915\u094d\u092f\u094b\u0902 \u0915\u0939\u0932\u093e\u0924\u0947 \u0939\u0948\u0902? \ud83d\udc1f Matsya Avatar Story",
+      "publishedAt": "2026-11-26T14:00:14Z",
+      "tags": [
+       "yugyogi",
+       "pauranik katha",
+       "hindu mythology hindi",
+       "dashavatar",
+       "vishnu avatar",
+       "mahabharat",
+       "ramayan",
+       "puran",
+       "sanatan dharma",
+       "hindi shorts",
+       "\u092a\u094c\u0930\u093e\u0923\u093f\u0915 \u0915\u0925\u093e",
+       "\u0905\u0935\u0924\u093e\u0930 \u0915\u0925\u093e",
+       "\u0939\u093f\u0902\u0926\u0942 \u092a\u0941\u0930\u093e\u0923"
+      ],
+      "categoryId": "24",
+      "defaultLanguage": "en",
+      "defaultAudioLanguage": "en-IN",
+      "description_chars": 212,
+      "hashtags": 3,
+      "duration": "PT45S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "40",
+       "likeCount": "6",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "FiA3W8Wl6Yw": {
+      "title": "\u0932\u0915\u094d\u0937\u094d\u092e\u0940 \u091c\u0940 \u0938\u094d\u0935\u0930\u094d\u0917 \u091b\u094b\u0921\u093c\u0915\u0930 \u0915\u094d\u092f\u094b\u0902 \u0917\u0908\u0902? \ud83e\udeb7 Samudra Manthan Story",
+      "publishedAt": "2026-11-24T14:25:07Z",
+      "tags": [
+       "yugyogi",
+       "pauranik katha",
+       "hindu mythology hindi",
+       "dashavatar",
+       "vishnu avatar",
+       "mahabharat",
+       "ramayan",
+       "puran",
+       "sanatan dharma",
+       "hindi shorts",
+       "\u092a\u094c\u0930\u093e\u0923\u093f\u0915 \u0915\u0925\u093e",
+       "\u0905\u0935\u0924\u093e\u0930 \u0915\u0925\u093e",
+       "\u0939\u093f\u0902\u0926\u0942 \u092a\u0941\u0930\u093e\u0923",
+       "samudra manthan",
+       "lakshmi ji ki katha",
+       "durvasa shrap indra",
+       "lakshmi prakatya",
+       "samudra manthan story",
+       "vishnu lakshmi",
+       "friday lakshmi",
+       "\u0932\u0915\u094d\u0937\u094d\u092e\u0940 \u091c\u0940",
+       "\u0938\u092e\u0941\u0926\u094d\u0930 \u092e\u0902\u0925\u0928",
+       "\u0926\u0941\u0930\u094d\u0935\u093e\u0938\u093e"
+      ],
+      "categoryId": "24",
+      "defaultLanguage": "en",
+      "defaultAudioLanguage": "hi",
+      "description_chars": 204,
+      "hashtags": 3,
+      "duration": "PT47S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "150",
+       "likeCount": "3",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "BXiZt1uToGM": {
+      "title": "\u0939\u0928\u0941\u092e\u093e\u0928 \u091c\u0940 \u0906\u091c \u092d\u0940 \u091c\u0940\u0935\u093f\u0924 \u0939\u0948\u0902, \u0915\u093f\u0938\u0915\u0947 \u0935\u0930\u0926\u093e\u0928 \u0938\u0947? \ud83d\udea9 Hanuman Chiranjeevi",
+      "publishedAt": "2026-11-23T14:40:19Z",
+      "tags": [
+       "hanuman chiranjeevi",
+       "hanuman ji amar kaise",
+       "hanuman ji aaj bhi jivit",
+       "ajar amar gunnidhi",
+       "ashok vatika",
+       "sundarkand",
+       "hanuman story",
+       "\u0939\u0928\u0941\u092e\u093e\u0928 \u091c\u0940",
+       "\u091a\u093f\u0930\u0902\u091c\u0940\u0935\u0940",
+       "\u0930\u093e\u092e \u0915\u0925\u093e"
+      ],
+      "categoryId": "22",
+      "defaultLanguage": "en",
+      "defaultAudioLanguage": "hi",
+      "description_chars": 212,
+      "hashtags": 3,
+      "duration": "PT52S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "588",
+       "likeCount": "75",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "oLCZSQqMJSc": {
+      "title": "\u092c\u094d\u0930\u0939\u094d\u092e\u093e \u091c\u0940 \u0915\u0947 \u092a\u093e\u0901\u091a \u092e\u0941\u0916 \u0925\u0947, \u0905\u092c \u091a\u093e\u0930 \u0915\u094d\u092f\u094b\u0902 \u0939\u0948\u0902? \ud83d\udd31 Kalabhairav Story",
+      "publishedAt": "2026-11-23T02:30:20Z",
+      "tags": [
+       "kalabhairav jayanti",
+       "kaal bhairav",
+       "kalabhairav story",
+       "brahma ke 4 mukh kyon",
+       "brahma ka pancham sir",
+       "bhairav ashtami",
+       "kashi kotwal",
+       "kalashtami",
+       "\u0915\u093e\u0932\u092d\u0948\u0930\u0935",
+       "\u0915\u093e\u0932\u092d\u0948\u0930\u0935 \u091c\u092f\u0902\u0924\u0940"
+      ],
+      "categoryId": "24",
+      "defaultLanguage": "en",
+      "defaultAudioLanguage": "hi",
+      "description_chars": 366,
+      "hashtags": 3,
+      "duration": "PT59S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "30",
+       "likeCount": "4",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "OiIngE82Dwo": {
+      "title": "\u0926\u0947\u0935\u0924\u093e \u0926\u0940\u0935\u093e\u0932\u0940 15 \u0926\u093f\u0928 \u092c\u093e\u0926 \u0915\u094d\u092f\u094b\u0902 \u092e\u0928\u093e\u0924\u0947 \u0939\u0948\u0902? \ud83e\ude94 Dev Deepawali Story",
+      "publishedAt": "2026-11-22T12:45:37Z",
+      "tags": null,
+      "categoryId": "24",
+      "defaultLanguage": "en",
+      "defaultAudioLanguage": "en-IN",
+      "description_chars": 335,
+      "hashtags": 3,
+      "duration": "PT51S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "1585",
+       "likeCount": "60",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "iCCRfxMeiR8": {
+      "title": "Shiv Tandav Strotram",
+      "publishedAt": "2024-05-19T04:00:58Z",
+      "tags": null,
+      "categoryId": "22",
+      "defaultLanguage": "en",
+      "defaultAudioLanguage": "en-IN",
+      "description_chars": 0,
+      "hashtags": 0,
+      "duration": "PT10M28S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "2243",
+       "likeCount": "19",
+       "dislikeCount": "1",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "_adxPZUlx7U": {
+      "title": "Hanuman Chalisa Slow +Reverb",
+      "publishedAt": "2024-02-03T02:43:36Z",
+      "tags": [
+       "Hanuman",
+       "a ram sam sam",
+       "ayodhya ram mandir",
+       "hanuman chalisa",
+       "hanuman movie",
+       "hanuman status",
+       "ram bhajan"
+      ],
+      "categoryId": "22",
+      "defaultLanguage": "en",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 133,
+      "hashtags": 0,
+      "duration": "PT4M53S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "793",
+       "likeCount": "11",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "1"
+      }
+     },
+     "QnV3mBdJ7mI": {
+      "title": "Matsya avatar story #shorts #religion #hindu",
+      "publishedAt": "2023-10-29T15:41:32Z",
+      "tags": [
+       "Matsya avatar story",
+       "Sanatan dharma",
+       "hindu",
+       "lord vishnu",
+       "lord vishnu stories",
+       "matsya avatar story of lord vishnu",
+       "matsya avatar storyof vishnu",
+       "vishnu",
+       "vishnu mantra"
+      ],
+      "categoryId": "22",
+      "defaultLanguage": "en",
+      "defaultAudioLanguage": "en-US",
+      "description_chars": 185,
+      "hashtags": 9,
+      "duration": "PT54S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "90",
+       "likeCount": "8",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "GARmz_mdbCw": {
+      "title": "Matsya Avatar and Manu Meet #vishnu #matsyapuran #shorts #religion #hindu",
+      "publishedAt": "2023-10-11T13:47:21Z",
+      "tags": null,
+      "categoryId": "22",
+      "defaultLanguage": "en",
+      "defaultAudioLanguage": "en-IN",
+      "description_chars": 385,
+      "hashtags": 33,
+      "duration": "PT56S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "59",
+       "likeCount": "3",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "LFa1VbQxfXQ": {
+      "title": "\ud83c\udf0a Matsya Avatar: Vishnu's Epic Tale with Manu  #shorts #sanatandharma #vishnu #hindu",
+      "publishedAt": "2023-10-01T18:19:50Z",
+      "tags": null,
+      "categoryId": "22",
+      "defaultLanguage": "en",
+      "defaultAudioLanguage": null,
+      "description_chars": 634,
+      "hashtags": 4,
+      "duration": "PT56S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "167",
+       "likeCount": "12",
+       "dislikeCount": "1",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "UDTwr2qiDhM": {
+      "title": "\"Vamana's Three Steps: King Mahabali's Ultimate Sacrifice\" #shorts #religion  #vamanavatar",
+      "publishedAt": "2023-10-01T03:37:57Z",
+      "tags": null,
+      "categoryId": "22",
+      "defaultLanguage": "en",
+      "defaultAudioLanguage": null,
+      "description_chars": 300,
+      "hashtags": 6,
+      "duration": "PT38S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "745",
+       "likeCount": "35",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     },
+     "BG0RB-Uhuf8": {
+      "title": "Garud Puran:  Yamraj Calling #shorts #religion #Hindu",
+      "publishedAt": "2023-09-29T17:06:06Z",
+      "tags": null,
+      "categoryId": "22",
+      "defaultLanguage": "en",
+      "defaultAudioLanguage": null,
+      "description_chars": 160,
+      "hashtags": 8,
+      "duration": "PT51S",
+      "caption": "false",
+      "privacy": "public",
+      "made_for_kids": false,
+      "ai_label": null,
+      "stats": {
+       "viewCount": "76",
+       "likeCount": "5",
+       "dislikeCount": "0",
+       "favoriteCount": "0",
+       "commentCount": "0"
+      }
+     }
+    },
+    "playlists": [
+     {
+      "title": "Ravan",
+      "videos": 8
+     }
+    ]
+   },
+   "reach": {
+    "errors": [],
+    "channel_reach_basic_a1": {
+     "job_created": "2026-12-28T06:02:25Z",
+     "days": 28,
+     "from": "2026-11-29T08:00:00Z",
+     "to": "2026-12-27T08:00:00Z",
+     "by_video_id": {
+      "BG0RB-Uhuf8": {
+       "impressions": 19,
+       "ctr": 0.0
+      },
+      "HNqozZM-tck": {
+       "impressions": 132,
+       "ctr": 0.0227
+      },
+      "IbIPY9JfUEg": {
+       "impressions": 33,
+       "ctr": 0.0909
+      },
+      "KgkKoH2D0WE": {
+       "impressions": 7,
+       "ctr": 0.1429
+      },
+      "LFa1VbQxfXQ": {
+       "impressions": 17,
+       "ctr": 0.0
+      },
+      "RyNNGSxhSJ0": {
+       "impressions": 279,
+       "ctr": 0.043
+      },
+      "UDTwr2qiDhM": {
+       "impressions": 15,
+       "ctr": 0.0
+      },
+      "mKTh-aWvEeU": {
+       "impressions": 9,
+       "ctr": 0.0
+      },
+      "BXiZt1uToGM": {
+       "impressions": 14,
+       "ctr": 0.1429
+      },
+      "FiA3W8Wl6Yw": {
+       "impressions": 14,
+       "ctr": 0.0
+      },
+      "OiIngE82Dwo": {
+       "impressions": 39,
+       "ctr": 0.0
+      },
+      "X81Ozu0dAwY": {
+       "impressions": 181,
+       "ctr": 0.0331
+      },
+      "GARmz_mdbCw": {
+       "impressions": 2,
+       "ctr": 0.0
+      },
+      "QnV3mBdJ7mI": {
+       "impressions": 10,
+       "ctr": 0.0
+      },
+      "oLCZSQqMJSc": {
+       "impressions": 12,
+       "ctr": 0.25
+      },
+      "_KAv-VOB4Uw": {
+       "impressions": 247,
+       "ctr": 0.0243
+      },
+      "4Q35vnRJHmg": {
+       "impressions": 252,
+       "ctr": 0.0159
+      },
+      "bAzv_b8kko4": {
+       "impressions": 231,
+       "ctr": 0.0346
+      },
+      "iCCRfxMeiR8": {
+       "impressions": 6,
+       "ctr": 0.1667
+      },
+      "_adxPZUlx7U": {
+       "impressions": 7,
+       "ctr": 0.0
+      },
+      "GoESMWXOZYw": {
+       "impressions": 238,
+       "ctr": 0.0378
+      },
+      "Q4aMQPefSvk": {
+       "impressions": 32,
+       "ctr": 0.0938
+      },
+      "uQ73bCQnftQ": {
+       "impressions": 24,
+       "ctr": 0.0833
+      },
+      "sKYNpYtFxDQ": {
+       "impressions": 51,
+       "ctr": 0.0196
+      },
+      "eIMtS7psxro": {
+       "impressions": 34,
+       "ctr": 0.0294
+      },
+      "ony8XGhjmBM": {
+       "impressions": 37,
+       "ctr": 0.0811
+      },
+      "2leTLkBw8Ig": {
+       "impressions": 39,
+       "ctr": 0.0
+      },
+      "_-7mWN5SpCA": {
+       "impressions": 61,
+       "ctr": 0.0164
+      },
+      "GfBxgrxrtLk": {
+       "impressions": 52,
+       "ctr": 0.0192
+      },
+      "gk_Lz8qqvgk": {
+       "impressions": 25,
+       "ctr": 0.12
+      },
+      "sF0LztSCHtw": {
+       "impressions": 113,
+       "ctr": 0.0265
+      },
+      "DSMByt9GUVk": {
+       "impressions": 32,
+       "ctr": 0.0
+      },
+      "rL70O_Cf9xc": {
+       "impressions": 82,
+       "ctr": 0.0488
+      },
+      "PbtlbNpnN4U": {
+       "impressions": 2,
+       "ctr": 0.0
+      },
+      "X2tP7hYu2ag": {
+       "impressions": 177,
+       "ctr": 0.0169
+      },
+      "xWCit29kzQs": {
+       "impressions": 40,
+       "ctr": 0.05
+      },
+      "fg8A-rgx4Y0": {
+       "impressions": 33,
+       "ctr": 0.1212
+      },
+      "px5nr9FdlNs": {
+       "impressions": 165,
+       "ctr": 0.0364
+      },
+      "jPePn8_08Ws": {
+       "impressions": 5,
+       "ctr": 0.0
+      },
+      "BPKvi3LV3Uk": {
+       "impressions": 1,
+       "ctr": 0.0
+      },
+      "UgcrGmPDTUY": {
+       "impressions": 26,
+       "ctr": 0.0769
+      },
+      "h13w-MiJDxI": {
+       "impressions": 1,
+       "ctr": 0.0
+      },
+      "mhdeqp0IrRY": {
+       "impressions": 1,
+       "ctr": 0.0
+      },
+      "xKsw50Hq7y4": {
+       "impressions": 1,
+       "ctr": 0.0
+      },
+      "yKbHis2HaN8": {
+       "impressions": 484,
+       "ctr": 0.0351
+      },
+      "qy4kvt8Un38": {
+       "impressions": 10,
+       "ctr": 0.1
+      },
+      "cnp6D4tPgSI": {
+       "impressions": 39,
+       "ctr": 0.0769
+      },
+      "g_kOUdgxi70": {
+       "impressions": 25,
+       "ctr": 0.12
+      },
+      "1jTTCT9L62U": {
+       "impressions": 30,
+       "ctr": 0.0333
+      },
+      "Ph72FnMDIs0": {
+       "impressions": 26,
+       "ctr": 0.1154
+      },
+      "zFSP8PQjDTU": {
+       "impressions": 5,
+       "ctr": 0.4
+      }
+     }
+    },
+    "channel_reach_combined_a1": {
+     "job_created": "2026-12-28T06:02:25Z",
+     "days": 28,
+     "from": "2026-11-29T08:00:00Z",
+     "to": "2026-12-27T08:00:00Z",
+     "by_traffic_source_type": {
+      "5": {
+       "impressions": 2970,
+       "ctr": 0.0236
+      },
+      "3": {
+       "impressions": 154,
+       "ctr": 0.3052
+      },
+      "4": {
+       "impressions": 279,
+       "ctr": 0.0358
+      },
+      "18": {
+       "impressions": 7,
+       "ctr": 0.0
+      },
+      "7": {
+       "impressions": 4,
+       "ctr": 0.0
+      },
+      "14": {
+       "impressions": 3,
+       "ctr": 0.0
+      }
+     },
+     "by_device_type": {
+      "104": {
+       "impressions": 3129,
+       "ctr": 0.0323
+      },
+      "102": {
+       "impressions": 209,
+       "ctr": 0.1148
+      },
+      "101": {
+       "impressions": 65,
+       "ctr": 0.0308
+      },
+      "105": {
+       "impressions": 14,
+       "ctr": 0.0
+      }
+     }
+    }
+   }
+  }
+ },
+ "meta": {},
+ "skipped": [
+  "meta mira-noir (no META_PAGE_TOKEN_MIRA)",
+  "meta yugyogii (no META_PAGE_TOKEN_YUGYOGI)"
+ ],
+ "failed": []
+}

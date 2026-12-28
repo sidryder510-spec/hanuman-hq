@@ -1,0 +1,27 @@
+{
+ "episode": "yt-vastu",
+ "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-vastu-puppet.mp4",
+ "sha256": "5fc43735c759be624204a77d0052b07722ecf1223cb5de91ff2729a196f1523d",
+ "checked": "2026-12-28T08:49Z",
+ "faults": {},
+ "words": {
+  "verdict": "PASS",
+  "model": "gemini-3.8-flash",
+  "lines": []
+ },
+ "numbers": {
+  "loudness_lufs": -15.3,
+  "true_peak_dbtp": -0.8,
+  "silent_start_s": 0.0,
+  "silent_end_s": 0.33,
+  "voice_shift_s": 0.0,
+  "voice_level_db": -23.2,
+  "voice_lowest_db": -2.2,
+  "loudest_music_over_voice_db": -1.3,
+  "least_audible_word": 0.54,
+  "median_audible": 0.93,
+  "strongest_click": 0.0009,
+  "flat_tops in the finished sound": 0.0,
+  "flat_tops in the voice take": 0.5
+ }
+}

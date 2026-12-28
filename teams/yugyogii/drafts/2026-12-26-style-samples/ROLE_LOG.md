@@ -86,3 +86,21 @@ Sid: "Find a way to make it 9". New `d-pilot/rig.jsx` + `act.jsx`: whole bodies 
 **Note on the bar:** the daily videos' 9 comes from the channel checklist. On this ruler today's look gets 4 for pictures, so the two numbers don't compare.
 **Sound:** measured, no faults, voice 14 dB above the rest, -14.2 LUFS.
 **Left as is:** the last line is spoken faster than the rest (same voice take as the January version). Nothing uploaded, queued or published.
+
+## 28 Dec 2026: one scene as Indian leather shadow puppets
+**Ask:** Sid: can an installed film plugin get this to 9? Its shadow puppet guide was read as reference (free for our own films, earning ones included); the drawing code in `e-leather/` is our own. Nothing installed or paid.
+**Scene:** first 17 s of the Kaushalya story, same words, voice and sound. Jointed puppets lit from behind, six shots, ten heads in the wide shots.
+**Scores, pictures only, two fresh blind reviewers a round:** 7 and 6.5; 7.5 and 7.5; 7 and 7; final 7 and 7. The same scene of the new-acting version got 5.5 to 6. Both final reviewers expect 8.5 at most: side faces show little feeling.
+**Sound:** measured, no faults, voice 15.1 dB above the rest, -14.8 LUFS.
+**Open faults:** petal over Ram's jaw (8.3-9 s), hand slides over the cradle, colour jump at 14.6 s, opening faces small.
+**Full video:** not built, since 7 isn't close to 9. About ten times this scene's drawing. Video and source are in the shared project folder. Nothing uploaded, queued or published.
+
+## 28 Dec 2026: the whole Kaushalya story as leather shadow puppets
+**Ask:** Sid, 11:06 IST: "Make the full video" = for January's look test, at 7 for this test only. Not a posting OK.
+**Video:** 121.5 s, 59 shots, own code in `e-leather/` (`story.mjs`, `lib2.mjs`; `full.sh` renders it in about 12 minutes, `parts.sh` redoes single parts). Same words, voice and sound as the pilot. New: faces turned to the viewer with real feeling, blue nights, turquoise shore, lilac heaven, own cover.
+**Scores, two fresh blind reviewers a round, beside the big-face version:** round 1: 7 and 7 (big faces 6.5 and 6.5). Ten faults fixed. Round 2: 7 and 7 (big faces 6 and 6). In round 2: look 8.5 to 9, hook 7.5 to 8, text 8, cover 7.5 to 8, pictures 7, acting 7.
+**Fixed after round 2, checked by the maker only, not scored again:** garland no longer crosses her face, Brahma's stopping hand, Ravana's grin in defeat, hidden Sumantra on the shore, Ram's grip on the bow, baby Ram's crown, a loose hand, one caption moved.
+**What stops a 9:** puppets on hinges act less than drawn people, Ravana's pose and ring repeat, and some viewers may find big eyes and block necks old-fashioned.
+**Facts:** both reviewers found nothing against the script; ten heads in full views; baby Ram wears a small crown, not a peacock feather.
+**Sound:** measured on the finished file, no faults, -14.2 LUFS, peak -1.6 dBTP.
+**Work time:** about an hour and a quarter of machine and checking time, with the puppets now reusable. Nothing uploaded, queued or published.
