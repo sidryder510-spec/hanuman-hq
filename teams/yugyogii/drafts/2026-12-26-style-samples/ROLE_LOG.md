@@ -67,4 +67,12 @@ Ask: Sid 27 Dec 14:33 IST "Make the pilot" (a yes to make it, not to post it). L
 **Fact-check:** passes. One must-fix after the last score (Ravana's hand on the front of Kaushalya's shoulder at 41 to 43 s) was moved to her sleeve; that change was checked by the maker only.
 **Work by the clock:** about 1 h 5 min for the whole pilot with its checks (14:34 to 15:09 IST on 27 Dec, 01:32 to 02:00 IST on 28 Dec), script and voice not included. The cast, sea, palace and box can be reused.
 **By the plan's rule** (under 9 after two rounds = no test) the January look test is off unless Sid changes the bar.
-**Not checked:** nobody has listened to the sound (-14.1 LUFS, peak -1.4 dBFS). Nothing uploaded, queued or published.
+**Sound:** checked later on 28 Dec, see below. Nothing uploaded, queued or published.
+
+## Sound check of the pilot (28 Dec 2026, 07:16 to 07:40 IST)
+Sid: "why can't anyone hear do the needful socyou cannhear it". Two free tools now do it for any finished video:
+- `tools/yugyogii/listen_mix.py` (workflow `yugyogii-listen.yml`, push a `listen/<name>` branch): a free Gemini model listens. All 23 lines came through the music as written. It called the voice lively and scored the sound 8.5.
+- `tools/yugyogii/mix_faults.py final.mp4 voice.wav`: measures faults against the bare voice.
+**Tested with a copy that had faults planted:** the AI listen missed the click, the loud music and the two second voice drop, and named sounds that aren't there (a sword, a laugh). The measuring tool found all three. So: faults by measuring, words by the AI listen, and its scores are only an opinion.
+**Fixed:** the hit at 50.4 s covered a word (softened), sea waves now run through both island scenes, one drum hit on "शादी तो हो चुकी". Voice sits 14 dB above the rest, no clicks, -14.2 LUFS. The pictures and the score of 7 are unchanged.
+**Still open:** no person has listened yet.
