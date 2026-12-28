@@ -2,11 +2,12 @@
  "episode": "reel-kuber",
  "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/reel-kuber-puppet.mp4",
  "sha256": "302f5da64a0e2c7b23319d6b86dba86241ef62b59d173bca8572715b5a710cbc",
- "checked": "2026-12-28T08:26Z",
+ "checked": "2026-12-28T08:37Z",
  "faults": {},
  "words": {
-  "verdict": "NOT RUN",
-  "why": "ERROR gemini-3-flash-preview: ReadTimeout"
+  "verdict": "PASS",
+  "model": "gemini-3-flash-preview",
+  "lines": []
  },
  "numbers": {
   "loudness_lufs": -15.0,
