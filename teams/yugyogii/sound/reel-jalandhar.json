@@ -2,11 +2,12 @@
  "episode": "reel-jalandhar",
  "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/reel-jalandhar-puppet.mp4",
  "sha256": "ebf1208f78b1f1a708f4ef079ebe8eeb08f7cbc9938d85a52817b463566ff83d",
- "checked": "2026-12-28T10:03Z",
+ "checked": "2026-12-28T10:05Z",
  "faults": {},
  "words": {
-  "verdict": "NOT RUN",
-  "why": "ERROR gemini-3-flash-preview: ReadTimeout"
+  "verdict": "PASS",
+  "model": "gemini-3-flash-preview",
+  "lines": []
  },
  "numbers": {
   "loudness_lufs": -15.0,
