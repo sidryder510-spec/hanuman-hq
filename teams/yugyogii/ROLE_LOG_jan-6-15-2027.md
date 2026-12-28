@@ -20,3 +20,8 @@ These 10 are NOT among the 20 recipe uploads read on 12 Jan. Per-episode logs: `
 **Editor (5).** Reels are cut by `tools/yugyogii/puppet/reel_cut.py` from `recut.json`: change "seq" and re-run if the 2 Jan length decision changes the length. Kit camera no longer zooms out past the frame (thin black edges).
 **Reviewer (9).** Round 1 on the rendered cuts: 9 of 20 at 9/10; named fixes applied to the other 11, then scored again: all 20 cuts at 9/10. Nobody has listened to the audio yet.
 **Pipeline, on this branch only:** branch renders have their own lane, and `tools/media/host.sh` adds files without downloading the branch and refuses to overwrite someone else's change.
+
+## Sound check, 28 Dec 2026 (Editor)
+Measured on the hosted files: all 20 cuts have no faults (loudness -14.3 to -15.5 LUFS, no clicks, no cut or covered words). Word check: yt-lakshman-neend PASS;
+the other 19 not run yet (free daily limit used up, resets 13:30 IST). Start `yugyogii-sound.yml` on this branch with a few names at a time.
+Sid, 28 Dec: "Hold until 2 January". Nothing queued.
