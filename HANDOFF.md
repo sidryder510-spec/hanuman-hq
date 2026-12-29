@@ -96,7 +96,7 @@ Details in `STATE.md` and the team files.
   now also reads AMM's audience, places, search terms and retention. AMM Instagram numbers are readable through Buffer. Sid, 28 Dec: "Add the sound check": a new
   AMM Short with a sound fault is refused at render (AMM PR #467). Log: `teams/amm/ROLE_LOG_workflow-2026-12-28.md`.
 - **29 Dec ~14:10 IST (Claude Duet thread, Shani self-check reel):** `ig-shani-ghar` (67 s, leather puppets, Instagram + Facebook only) queued in `meta_queue.json` for
-  **Fri 15 Jan 07:30 IST** on Sid's "Do it" (29 Dec 14:02 IST). Scored 8 and 8.3: a one-time exception to his 9 rule. Sound report passed. No yt_description on purpose (YouTube frozen to ~12 Jan).
+  **Sat 9 Jan 07:30 IST** on Sid's "Do it" (29 Dec 14:02 IST), moved from 15 Jan on his "Move to 9 January" (14:13 IST). Scored 8 and 8.3: a one-time exception to his 9 rule. Sound report passed. No yt_description on purpose (YouTube frozen to ~12 Jan).
   First comment posts by itself; Sid pins it. Source and log: `teams/yugyogii/drafts/2026-12-29-shani-number/`. Nothing waits on Sid.
 - **28 Dec ~11:40 IST (Claude Duet thread, audience over 50):** Sid asked who watches by age and what holds back growth on all three platforms. **The daily pulls now record the audience**: YouTube age, gender,
   place, device, search terms, shares, retention and packaging (`youtube.yugyogii.audience` / `.settings` / `.reach` in `data/analytics/<date>.json`), Instagram and Facebook what Meta still gives. Baseline, full checklist and

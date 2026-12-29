@@ -1,4 +1,4 @@
-# Shani self-check reel (made in the leather puppet look 29 Dec 2026; queued Fri 15 Jan 2027 07:30 IST, IG + FB, on Sid's "Do it", 29 Dec)
+# Shani self-check reel (made in the leather puppet look 29 Dec 2026; queued Sat 9 Jan 2027 07:30 IST, IG + FB, on Sid's "Do it" and "Move to 9 January", 29 Dec)
 
 Ask: Sid, 29 Dec 2026, "Write the script" (one Shani self-check script, Instagram + Facebook only, for use after 12 January).
 Idea taken from a reel Sid shared: viewers look something up in their own kundli. Its lines, yogas, art and paid-reading ask are not used.
