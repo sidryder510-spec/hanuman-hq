@@ -97,6 +97,10 @@ Details in `STATE.md` and the team files.
   roles 8-10 in `AGENTS.md`. Starts with the first AMM video after the 17 Jan verdict; the five gift Shorts and that verdict are unchanged. `tools/analytics/pull.py`
   now also reads AMM's audience, places, search terms and retention. AMM Instagram numbers are readable through Buffer. Sid, 28 Dec: "Add the sound check": a new
   AMM Short with a sound fault is refused at render (AMM PR #467). Log: `teams/amm/ROLE_LOG_workflow-2026-12-28.md`.
+- **29 Dec ~16:40 IST (Claude Duet thread, tools audit):** Sid "Start all three". (1) `data/analytics/latest.md` now says how each video holds viewers next to YouTube videos of similar length, for the **2 Jan review**
+  (`hold_scores` in `tools/analytics/pull.py`). (2) From the **11 Jan** Instagram slots each `ig_caption` makes one ask, the send line: team file section "One ask in each Instagram caption", ready texts in
+  `teams/yugyogii/drafts/2026-12-29-one-ask-captions.md`, read 25 Jan. **Whoever queues the 11 to 15 Jan reels uses those captions.** (3) Hindi words, size and story sounds for the look test are in `JANUARY_TEST_PLAN.md`,
+  last section; they wait for Sid's yes to that test after the 12 Jan read. No queue entry, video or live post changed.
 - **29 Dec ~14:10 IST (Claude Duet thread, Shani self-check reel):** `ig-shani-ghar` (67 s, leather puppets, Instagram + Facebook only) queued in `meta_queue.json` for
   **Sat 9 Jan 07:30 IST** on Sid's "Do it" (29 Dec 14:02 IST), moved from 15 Jan on his "Move to 9 January" (14:13 IST). Scored 8 and 8.3: a one-time exception to his 9 rule. Sound report passed. No yt_description on purpose (YouTube frozen to ~12 Jan).
   First comment posts by itself; Sid pins it. Source and log: `teams/yugyogii/drafts/2026-12-29-shani-number/`. Nothing waits on Sid.

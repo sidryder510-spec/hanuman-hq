@@ -276,6 +276,22 @@ def age_shares(report: dict | None) -> dict:
     return out
 
 
+def hold_scores(yt: dict) -> list[tuple[int, str, str, str]]:
+    """[(80, title, '2m29s', '946'), ...] best first: holds viewers better than 80% of YouTube videos of similar length (50 = average)."""
+    vids, out = (yt.get("settings") or {}).get("videos", {}), []
+    for vid, v in ((yt.get("audience") or {}).get("by_video") or {}).items():
+        r = v.get("retention") or {}
+        if "relativeRetentionPerformance" not in r.get("columns", []):
+            continue
+        i = r["columns"].index("relativeRetentionPerformance")
+        rel = [row[i] for row in r.get("rows", []) if row[i] is not None]
+        if rel:
+            s = vids.get(vid, {})
+            out.append((round(100 * sum(rel) / len(rel)), s.get("title", vid), s.get("duration", "?").removeprefix("PT").lower(),
+                        (s.get("stats") or {}).get("viewCount", "?")))
+    return sorted(out, key=lambda x: -x[0])
+
+
 # ---------- Meta (Facebook Page + linked Instagram) ----------
 
 def graph_get(path: str, token: str, **params) -> dict:
@@ -412,6 +428,10 @@ def main() -> int:
             ages = age_shares((d.get("audience") or {}).get(window, {}).get("age_gender"))
             if ages:
                 lines.append(f"  - ages {window} (signed-in viewers only): " + ", ".join(f"{k[3:].replace('65-', '65+')} {v}%" for k, v in ages.items()))
+        holds = hold_scores(d)
+        if holds:  # Sid, 29 Dec 2026: "Start all three" (for the 2 Jan review)
+            lines.append("  - holds viewers better than this % of YouTube videos of similar length (50 = average, whole video, since upload): "
+                         + "; ".join(f"{p}% {t[:45]} ({length}, {n} views)" for p, t, length, n in holds))
     for name, d in result["meta"].items():
         lines.extend(meta_lines(name, d))
     if result["skipped"]:

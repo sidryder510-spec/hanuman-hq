@@ -44,8 +44,20 @@ One ask per video, fitted to each platform. It is separate from the numbered com
   Charon voice take stay as they are (Sid, 12 Dec).
 - Change the wording only if the timing claim stops being true (2 videos a day): then drop "रोज़ सुबह और शाम".
 - **Publisher gate:** no pack goes to Sid without all four (FB line, IG line, YT description line, YT first-comment line) and the end pill.
+  From the 11 Jan 2027 slots the IG line is the send line instead (next section).
 - **Analyst:** judge on FB follows per 1,000 plays (`post_video_followers`), IG follows, YT `subscribersGained` per video, against the
   reels before 16 Dec. AMM and Mira Noir get the same rule after the Fri 18 Dec follower check (Sid, 16 Dec), not before.
+
+## One ask in each Instagram caption (test from the 11 Jan 2027 slots; Sid, 29 Dec 2026: "Start all three")
+Why: our captions ask for a comment, a send and a follow at once. In the 28 Dec 7-day read Instagram reached 2,860 people and 2 opened the profile. Our two best of the last 15 reels had 21 and 11 shares, the rest 0 to 3.
+1. **`ig_caption` makes one ask: the send line, fitted to the story** ("ये कथा उस दोस्त को भेजिए, जिसका मज़ाक कभी-कभी हद पार कर जाता है।"). The opening question stays: it is a hook, not an ask.
+2. **Out of the caption:** the numbered choice with "कमेंट में नंबर लिखिए", and the follow line. Both stay in the video (options card, `फ़ॉलो कीजिए` pill), and the number stays in the first comment,
+   so Sid's 16 Dec rule (every video asks for a like, share, subscribe or follow) still holds. For these reels this also replaces "the follow line" and the numbered choice in debate-hook rule 4.
+3. **Unchanged:** source and AI lines, 5 hashtags, first comment, video, cover, Facebook caption, all of YouTube.
+4. **Which reels:** Instagram slots from Mon 11 Jan, after the 10 Jan Instagram read. Everything already queued (ig-shani-ghar on 9 Jan too) and the 6 to 10 Jan reels keep their captions.
+   Ready captions for 11 to 15 Jan: `teams/yugyogii/drafts/2026-12-29-one-ask-captions.md`.
+5. **Read Mon 25 Jan** (Analyst): median shares and saves per 1,000 views of the reels from 11 to 24 Jan against the 14 reels before them. Clearly lower = the old caption comes back; a draw = keep the
+   shorter one. About 150 views a reel is thin, so call small gaps a draw.
 
 ## Evening slot test: our own takes on the niche's best reels (Sid, 16 Dec 2026: "Start Sun 20 Dec")
 Why: evening reels 15-16 Dec got 120-177 IG views vs 405-1,285 in the morning; Shani Margi (a proven topic) is our best reel.

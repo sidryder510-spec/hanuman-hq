@@ -31,4 +31,9 @@ assert pull.age_shares(None) == {} and pull.age_shares({"columns": [], "rows": [
 R = lambda v, n, c: {"video_id": v, "video_thumbnail_impressions": n, "video_thumbnail_impressions_ctr": c}
 assert pull.sum_reach([R("a", "100", "0.1"), R("a", "300", "0.02"), R("b", "0", "")], "video_id") == {
     "a": {"impressions": 400, "ctr": 0.04}, "b": {"impressions": 0, "ctr": None}}
+
+H = lambda *rel: {"retention": {"columns": ["elapsedVideoTimeRatio", "audienceWatchRatio", "relativeRetentionPerformance"], "rows": [[0.1, 1, x] for x in rel]}}
+assert pull.hold_scores({"settings": {"videos": {"a": {"title": "A", "duration": "PT2M29S", "stats": {"viewCount": "946"}}}},
+                         "audience": {"by_video": {"b": H(0.2, None, 0.4), "a": H(0.7, 0.9), "c": {}, "d": H()}}}) == [(80, "A", "2m29s", "946"), (30, "b", "?", "?")]
+assert pull.hold_scores({}) == []
 print("ok")
