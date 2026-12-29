@@ -83,7 +83,7 @@ Details in `STATE.md` and the team files.
   item 2 (Pacing), in `teams/MAHADEV_YUGYOGII.md`. It starts with scripts written after the ~12 Jan read. The 20 recipe uploads, the ten 6 to 15 Jan videos and the queue are unchanged.
 - **28 Dec ~18:00 IST (Claude Duet thread, Telegram table):** Sid asked for a separate YugYogii table on his Telegram. `tools/yugyogii/telegram_report.py` + `yugyogii-telegram.yml` rebuild it after each
   scheduled daily pull (about 2:15 to 3:20 PM IST) into `data/analytics/yugyogii-telegram.json`; a missing platform is named in the text. On his pick "Use AMM's job", the last step of the AMM repo's `analytics.yml`
-  sends it right after AMM's own message (about 6 to 9 PM IST). **Reading note:** `last_7d` in
+  sends it right after AMM's own message (GitHub starts that job anywhere from about 6 PM to 8 AM IST; after midnight it sends the last finished table). First one: 28 Dec, 10:21 PM. **Reading note:** `last_7d` in
   `data/analytics/<date>.json` undercounts YouTube, because Analytics runs 1-3 days late (28 Dec: 603 there, 2,108 on the live counter). The table compares live counters 7 days apart. No posting or queue changed.
 - **28 Dec 2026, comment replies live (Sid: "Switch them on", to the 54 replies shown to him).** Everyday comments (thanks, praise, chants, one-word answers, emoji) get one
   reply by themselves from the approved set: YugYogii `teams/yugyogii/comments/desk.json` (39 replies, YouTube, Instagram, Facebook), AMM `tools/comments/desk.json` in its
