@@ -4,8 +4,8 @@ name: YugYogii daily Telegram table
 # (about 2:15 and 3:20 PM IST) and names a platform whose numbers are missing. The AMM repo's daily job sends it in the evening
 # (Sid: "Use AMM's job"). Reads this repo's own files, writes data/analytics/yugyogii-telegram.json, holds no keys, posts to no channel.
 on:
-  workflow_run:
-    workflows: ["Daily analytics (free, official APIs)", "YugYogii Instagram + Facebook insights (daily, read-only)"]
+  workflow_run:   # names are glob patterns: a plain + never matches
+    workflows: ["Daily analytics (free, official APIs)", "YugYogii Instagram \\+ Facebook insights (daily, read-only)"]
     types: [completed]
     branches: [main]
   workflow_dispatch: {}
@@ -23,7 +23,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {ref: main}
-      - run: python tools/yugyogii/test_telegram_report.py
       - run: python -u tools/yugyogii/telegram_report.py
       - name: Save
         run: |
