@@ -78,3 +78,5 @@ NOTE: M10 stayed 9% (92 of 969) despite 87% viewed: the opening, not the body, i
 ## 2026-12-28 — Brahma
 HYPOTHESIS: G1 keeps 30%+ past the opening (judge 1 Jan at 48 h; under 100 views = direction only). G2-G5 (stated-surprise openings) scheduled 1-7 Jan 06:00 IST. Bar for the test is YouTube-only (AMM IG unreadable). Verdict 17 Jan.
 NOTE: 7d views 23 vs 1,279 is provisional (YouTube lag). Check Buffer/YouTube read-back for all five before 30 Dec 06:00 IST.
+
+2026-12-29 BRAHMA: YT 7d 10 views vs 1,267; IG (Buffer 22-29 Dec) 3 posts, 50 views, 3.0 s avg watch, 0 follows. Hypothesis unchanged: G1 keeps 30%+ past the opening (judge 1 Jan, <100 views = direction only). IG read route: Buffer get_aggregated_post_metrics. No stop verdict before 17 Jan.
