@@ -1,33 +1,26 @@
 {
  "episode": "ig-shani-ghar",
  "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/ig-shani-ghar-puppet.mp4",
- "sha256": "bdb12691999f6977a246f99b57507e1d967e92c931e423fefd6631fb14620d6f",
- "checked": "2026-12-29T07:43Z",
- "faults": {
-  "voice lost while cutting up the recording": [
-   "line 7, 45.3-49.4 s",
-   "line 8, 49.8-54.3 s",
-   "line 9, 56.5-60.7 s",
-   "line 10, 61.2-65.8 s"
-  ]
- },
+ "sha256": "a4d900663162d2999ab29a85e24b42fc01a69f36ab96cbb7f3293eef7949b1df",
+ "checked": "2026-12-29T08:23Z",
+ "faults": {},
  "words": {
   "verdict": "NOT RUN",
-  "why": "ERROR gemini-3-flash-preview: ReadTimeout"
+  "why": "ERROR gemini-3-flash-preview: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  },
  "numbers": {
-  "loudness_lufs": -13.2,
+  "loudness_lufs": -13.0,
   "true_peak_dbtp": -1.7,
   "silent_start_s": 0.0,
   "silent_end_s": 0.48,
   "voice_shift_s": 0.001,
-  "voice_level_db": -20.7,
+  "voice_level_db": -20.6,
   "voice_lowest_db": -2.7,
-  "loudest_music_over_voice_db": -2.9,
+  "loudest_music_over_voice_db": -3.1,
   "least_audible_word": 0.46,
   "median_audible": 0.85,
   "strongest_click": 0.0028,
   "flat_tops in the finished sound": 0.86,
-  "flat_tops in the voice take": 0.0
+  "flat_tops in the voice take": 0.4
  }
 }
