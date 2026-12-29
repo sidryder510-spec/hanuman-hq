@@ -3,13 +3,13 @@
  "window": "last 7 days to today 00:00",
  "facebook": {
   "page": {
-   "id": "1500039859851414",
    "name": "YugYogii",
-   "fan_count": 141,
    "followers_count": 141,
+   "fan_count": 141,
    "instagram_business_account": {
     "id": "17841465964250799"
-   }
+   },
+   "id": "1500039859851414"
   },
   "last_7d": {
    "page_post_engagements": [
@@ -155,7 +155,7 @@
      "post_video_avg_time_watched": [
       [
        "",
-       2559
+       2562
       ]
      ],
      "post_video_followers": [
@@ -183,19 +183,19 @@
      "blue_reels_play_count": [
       [
        "",
-       217
+       218
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       224
+       226
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       1930
+       2228
       ]
      ],
      "post_video_followers": [
@@ -625,7 +625,7 @@
      "reach": [
       [
        "",
-       106
+       107
       ]
      ],
      "saved": [
@@ -649,13 +649,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       8893
+       8839
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       960488
+       963467
       ]
      ]
     }
@@ -772,7 +772,7 @@
     "id": "18104370893552457",
     "caption": "मरते हुए रावण ने लक्ष्मण जी को कौन सी 3 बातें सिखाईं? 🚩\nराम जी ने लक्ष्मण को उस ",
     "comments_count": 1,
-    "like_count": 6,
+    "like_count": 7,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/DhdF-61Pttx/",
@@ -781,13 +781,13 @@
      "views": [
       [
        "",
-       115
+       119
       ]
      ],
      "reach": [
       [
        "",
-       108
+       109
       ]
      ],
      "saved": [
@@ -805,19 +805,19 @@
      "total_interactions": [
       [
        "",
-       7
+       8
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       17855
+       19626
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1928351
+       2139341
       ]
      ]
     }
@@ -1427,8 +1427,8 @@
    "follower_demographics/city": {},
    "follower_demographics/country": {},
    "reach/followers_or_not": {
-    "FOLLOWER": 4,
-    "NON_FOLLOWER": 3094
+    "NON_FOLLOWER": 3094,
+    "FOLLOWER": 4
    },
    "views/followers_or_not": {
     "NON_FOLLOWER": 3493,
