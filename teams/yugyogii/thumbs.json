@@ -382,8 +382,10 @@
   "match": "राम की बड़ी बहन शांता",
   "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-shanta-puppet-thumb.png",
   "first_comment": "श्रीराम की बड़ी बहन शांता का नाम बहुत कम लोग जानते हैं। क्या आप जानते थे? 1 हाँ 2 नहीं 3 आज पता चला। जो जानते थे, लिखिए कहाँ सुना: दादी-नानी से, कथा में या किताब में। जिन्होंने आज जाना, बस जय सिया राम लिखिए 🚩\nरोज़ नई कथा के लिए चैनल सब्सक्राइब कीजिए 🔔",
-  "done": false,
-  "note": "yt-shanta: YouTube long cut, 2026-12-29T19:30:00+05:30; Sid approved (Sid 23 Dec 07:58 IST: \"Queue all 6\"); reviewer 9/10; YouTube direct upload"
+  "done": true,
+  "note": "yt-shanta: YouTube long cut, 2026-12-29T19:30:00+05:30; Sid approved (Sid 23 Dec 07:58 IST: \"Queue all 6\"); reviewer 9/10; YouTube direct upload",
+  "videoId": "q7kB6iVzp4E",
+  "commented": true
  },
  {
   "match": "गणेश जी का सिर शनि देव",
