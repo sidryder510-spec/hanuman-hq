@@ -1,4 +1,5 @@
-"""Offline test for telegram_report.build on the repo's real 28 Dec 2026 files. Run from the repo root."""
+"""Offline test for telegram_report.build on the repo's real 28 Dec 2026 files. Run from the repo root before changing
+telegram_report.py; the daily job does not run it, so a test can never hold back the table (29 Dec 2026)."""
 import datetime as dt, html, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import telegram_report as tr
@@ -21,8 +22,10 @@ def shape(text):
 text = tr.build(DAY, queue, NOW)
 shape(text)
 assert "⚠️" not in text
-assert re.search(r"^7 days +2108 +3325 +389$", text, re.M) and re.search(r"^Week prior +3294 +2364 +352$", text, re.M), text
-assert "YouTube best: मरते रावण" in text and "small sample" in text and "3 of 20 videos out, 1 past 600" in text
+# The day files are pulled again during their day, so the expected figures come from the files, never typed in here.
+yt, ig = (lambda d: tr.day_file(dt.date(2026, 12, d), "yt")["channel"]["viewCount"]), (lambda d: tr.day_file(dt.date(2026, 12, d), "meta")["instagram"]["last_7d"]["views"])
+assert re.search(rf"^7 days +{yt(28) - yt(21)} +{ig(28)} +\d+$", text, re.M) and re.search(rf"^Week prior +{yt(21) - yt(14)} +{ig(21)} +\d+$", text, re.M), text
+assert "YouTube best: मरते रावण" in text and "small sample" in text and re.search(r"\d of 20 videos out, \d past 600", text)
 
 # One platform's pull missing today: says so, falls back to the last day it has.
 real = tr.day_file
@@ -33,7 +36,7 @@ assert "⚠️ YouTube: today’s numbers are missing, these are from 27 Dec." i
 tr.day_file = lambda d, k: None if k == "meta" else real(d, k)  # nothing at all from Meta
 text = tr.build(DAY, queue, NOW)
 shape(text)
-assert "Instagram and Facebook: no numbers in the last 8 days" in text and re.search(r"^7 days +2108 +- +-$", text, re.M), text
+assert "Instagram and Facebook: no numbers in the last 8 days" in text and re.search(r"^7 days +\d+ +- +-$", text, re.M), text
 tr.day_file = real
 text = tr.build(dt.date(2027, 1, 12), queue, NOW + dt.timedelta(days=15))  # recipe line ends on the read day
 assert "recipe" not in text
