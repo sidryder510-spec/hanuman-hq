@@ -1,4 +1,4 @@
-# Role log: Shani self-check reel (script only, 29 Dec 2026)
+# Role log: Shani self-check reel (29 Dec 2026)
 
 Ask: Sid, 29 Dec, "Write the script". A pick for the script only: not a yes to voice, render, queue or post. Instagram + Facebook, after 12 January; never YouTube (recipe freeze).
 
@@ -11,4 +11,13 @@ Failed and fixed: lagna chart must be named; South/East Indian chart wording (tw
 Not checked: a second Narada Purana edition or the Sanskrit. Another telling sends Surya to Shani's Kumbh house, so a comment or two may say so.
 **9. Independent Reviewer (separate sessions, never the writer).** Round 1: 6 (list read aloud, story too late). Round 2: 7. Round 3: 8. Final: hook 9, pacing 9 (thin: lines 5-6 are how-to), shlokas 9, title and caption 9, comment and CTA 9, sounds like a person 9. **Script and kit text: 9/10.** Visuals, voice and cover can't be scored until they exist.
 
-Next, only on Sid's yes: voice, sound check, render, full 9/10 score, then his posting OK.
+## Making the reel (Sid, 29 Dec 11:45 AM: "Make the reel"; not a posting OK)
+
+**4. Voice.** Gemini Charon, script unchanged, then re-gapped: 66.9 s. Median 3.19 words a second.
+**3. Art Director / 5. Editor.** Leather shadow puppets drawn in code (render/), 2007 frames, 1080x1920. Free tools only.
+**10. Fact-Checker (separate sessions).** First full cut FAIL: table rows overlapped, Ketu missing from the chart, folk-story label not kept to the end of line 4, chariot; fixed, with seven horses. Third column PASS (friend, neutral, enemy: BPHS 3.55 gives the rule, Phaladeepika 2.22 the list; the Narada Purana counts Guru as a friend). "उस दिन दूरी नहीं" PASS because it speaks of one day only. Late words (पिता के घर? या अपने घर?, गिनिए मत, सामान्य for सम, kundli app line) PASS; caption spelling पाराशर fixed.
+**9. Independent Reviewer (new sessions each round, never the maker).** v1 7.8; v2 8.2 and 8.2; v3 8.2 and 8.5; v4 8.3 and 8.5; v5 8.3 and 8.6; v6 8.3 and 8.0. The score has levelled off between 8 and 8.6: under Sid's 9. After v6 the horses, Surya's hand on Shani's shoulder, the table position and a written "कुंडली में श ढूँढिए" were redone; that last version was looked over, not scored again. What still holds it back: stiff puppets, shot by shot (acting and movement 7.5 to 8).
+**Sound check.** The gate caught a real fault: the script that lengthens the pauses (render/voice.py) had cut about a second off the start of lines 8 to 11, because it used times it had already moved. Fixed, and it now stops if any line loses sound. Measured part passes on the final file (-13.0 LUFS, peak -1.7, no voice lost against the original recording). Report: teams/yugyogii/sound/ig-shani-ghar.json.
+**Not done.** Nobody has listened by ear. Not queued, not posted.
+
+Next, only on Sid's yes: queue for Instagram + Facebook (never YouTube before the 12 Jan read).
