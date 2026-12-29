@@ -79,6 +79,8 @@ Details in `STATE.md` and the team files.
 **Mira Noir (Vishnu)** — stopped on 26 Dec. Pages stay up, nothing new is made, Kaggle and LivePortrait tests dropped.
 
 ## Last sessions
+- **29 Dec 2026, ~15:40 IST, link reader fix merged (Sid: "Merge the fix").** An Instagram `/p/` link that mixes pictures and videos now comes back with every slide (before: one video slide only).
+  Video slides still give their cover picture only, no transcript. One file: `tools/linkreader/read_link.py`. Nothing about posting, queues or secrets changed. Nothing waits on Sid.
 - **28 Dec ~18:45 IST (Claude Duet thread, question-chain rule):** the rule Sid approved on 24 Dec ("After the read") had stayed on a side branch; it is now in the 9/10 gate,
   item 2 (Pacing), in `teams/MAHADEV_YUGYOGII.md`. It starts with scripts written after the ~12 Jan read. The 20 recipe uploads, the ten 6 to 15 Jan videos and the queue are unchanged.
 - **28 Dec ~18:00 IST (Claude Duet thread, Telegram table):** Sid asked for a separate YugYogii table on his Telegram. `tools/yugyogii/telegram_report.py` + `yugyogii-telegram.yml` rebuild it after each
