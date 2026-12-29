@@ -1,0 +1,2 @@
+cd "$(dirname "$0")"; rm -rf e; mkdir e; for i in 0 1 2 3; do a=$((2007*i/4)); b=$((2007*(i+1)/4)); ffmpeg -loglevel error -y -threads 1 -ss $(python3 -c "print($a/30)") -i c/v.mp4 -frames:v $((b-a)) -c:v libx264 -preset veryfast -crf 24 -maxrate 14M -bufsize 20M -pix_fmt yuv420p e/$i.mp4 & done; wait
+ls e/?.mp4 | sed "s/e./file /" > e/l.txt; ffmpeg -loglevel error -y -f concat -i e/l.txt -i mix.m4a -map 0:v -map 1:a -c copy -movflags +faststart $1; ls -la $1; ffprobe -v error -show_entries stream=nb_frames,duration -of csv=p=0 $1
