@@ -1,0 +1,67 @@
+{
+ "id": "ig-shani-ghar",
+ "title": "आपके शनि देव किसके घर हैं?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 88.0,
+ "length_arm": "one-off self-check reel, Instagram + Facebook only (Facebook Reels cap 90 s)",
+ "slot_proposed": "not set; suits Makar Sankranti, Fri 15 Jan 2027; needs Sid's posting OK",
+ "platforms": "Instagram + Facebook only, never YouTube",
+ "comp": "leather puppets, not the kit.jsx puppets",
+ "sources": "teams/yugyogii/drafts/2026-12-29-shani-number/ROLE_LOG.md",
+ "cover_text": [
+  "शनि किसके घर?",
+  "एक नंबर बताएगा"
+ ],
+ "status": "SCRIPT 9/10 (Reviewer, 29 Dec). Sid 29 Dec \"Make the reel\". Not a posting OK.",
+ "lines": [
+  {
+   "src": "-",
+   "text": "आपकी कुंडली में शनि देव किसके घर बैठे हैं? एक नंबर बता देगा।"
+  },
+  {
+   "src": "-",
+   "text": "नंबर पाँच निकला, तो वो अपने पिता सूर्य देव के घर में हैं, जिनसे उनकी बनती ही नहीं।"
+  },
+  {
+   "src": "-",
+   "text": "लोक कथा है कि शनि देव जन्म से साँवले थे। पिता ने देखते ही पूछ लिया, ये मेरा ही बेटा है?"
+  },
+  {
+   "src": "-",
+   "text": "ये बात माँ छाया को चुभ गई, और बाप-बेटे में दूरी आ गई। वो दूरी मिटी या नहीं, नंबर दस बताएगा।"
+  },
+  {
+   "src": "-",
+   "text": "पहले अपना नंबर देखिए। लग्न कुंडली में शनि का श ढूँढिए, और उसी खाने में लिखा नंबर पढ़िए।"
+  },
+  {
+   "src": "-",
+   "text": "कौन सा नंबर किसका घर है, सब सामने लिखा है। रोककर देख लीजिए।"
+  },
+  {
+   "src": "-",
+   "text": "अब नंबर दस। ये घर शनि देव का अपना है। यहाँ वो मेहमान नहीं, मालिक हैं।"
+  },
+  {
+   "src": "-",
+   "text": "मान्यता है कि हर मकर संक्रांति पर, सूर्य देव इसी घर आते हैं।"
+  },
+  {
+   "src": "-",
+   "text": "जिस बेटे पर कभी शक किया था, उसी के दरवाज़े पर पिता ख़ुद चलकर आते हैं।"
+  },
+  {
+   "src": "-",
+   "text": "आपके घर में भी किसी से बोलचाल बंद है? तो ये रील उन्हें भेज दीजिए।"
+  },
+  {
+   "src": "-",
+   "text": "और आपका नंबर क्या निकला? कमेंट में लिखिए, और YugYogii को फ़ॉलो कीजिए।"
+  }
+ ]
+}
