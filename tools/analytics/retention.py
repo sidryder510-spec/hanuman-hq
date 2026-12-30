@@ -4,7 +4,8 @@ can't hold up the daily numbers.
 
 pull: the audience retention curve of every public video, all 100 points YouTube gives -> data/analytics/yugyogii-retention.json, and every
       split YouTube gives per video (age, source, device, place, sharing...) -> data/analytics/yugyogii-youtube-videos.json
-map:  each curve against the voice timings in teams/yugyogii/episodes/<id>/audio/timing.json -> data/analytics/yugyogii-retention.md
+map:  each YouTube and Facebook curve against the voice timings in teams/yugyogii/episodes/<id>/audio/timing.json, and Instagram's skip rate
+      -> data/analytics/yugyogii-retention.md
 Usage: python tools/analytics/retention.py [pull|map]   (no argument = both)
 """
 
@@ -35,6 +36,8 @@ THIN = 100  # views under which one viewer moves the curve too much to read
 EARLIER = {"uQ73bCQnftQ": "hanuman-02", "sKYNpYtFxDQ": "hanuman-03-madhur", "ony8XGhjmBM": "hanuman-04", "eIMtS7psxro": "vivah-panchami-2026",
            "2leTLkBw8Ig": "hanuman-05", "gk_Lz8qqvgk": "hanuman-bhima", "_-7mWN5SpCA": "hanuman-06", "px5nr9FdlNs": "long-kutta-dharma",
            "UgcrGmPDTUY": "long-gita-akela"}
+COMPS = {"GoESMWXOZYw": "shani", "Q4aMQPefSvk": "h1p"}  # no voice timings; the lines and times stand in the scene file
+EARLIER_FB = {"1174386721732032": "shani", "1825176068710415": "h1p", "1183130950817807": "hanuman-02", "1184083297391493": "hanuman-03-madhur"}
 PARTS = [("share ask", "भेजिए|भेज दीजिए|शेयर"), ("lesson", "हमारी सीख|^सीख"), ("comment or subscribe ask", "कमेंट|सब्सक्राइब|फ़ॉलो|फॉलो|बताइए|लिखिए"),
          ("source note", "लोक कथा|लोक मान्यता|प्रसंग नहीं|पुराण में|पुराण के|रामायण में|महाभारत में लिखा|ग्रंथ")]
 
@@ -134,11 +137,29 @@ def steps(v: dict, width: float = 5.0, top: int = 3) -> tuple[list, list]:
     return out[0], out[1]
 
 
-def script(vid: str) -> tuple[str | None, list]:
+def script(ep: str | None) -> list:
+    """[{start, end, text}] of an episode: voice timings, or the beats written in its scene file (their captions are English)."""
+    f, comp = EPISODES / (ep or "-") / "audio/timing.json", ROOT / f"tools/yugyogii/puppet/{ep}.jsx"
+    if f.exists():
+        return json.loads(f.read_text(encoding="utf-8"))["lines"]
+    if ep in ("shani", "h1p") and comp.exists():
+        text = comp.read_text(encoding="utf-8")
+        whole = re.search(r"DUR = ([\d.]+)", text)
+        return [{"start": float(a), "end": float(whole[1] if b == "DUR" else b), "text": "".join(x or y for x, y in re.findall(r"'([^']*)'|\"([^\"]*)\"", cap)).strip()}
+                for a, b, cap in re.findall(r"\{t: ([\d.]+), e: ([\d.]+|DUR),.*?cap: \[(.*)\]\}", text)]
+    return []
+
+
+def youtube_episode(vid: str) -> str | None:
     done = {v: k for k, v in json.loads((ROOT / "teams/yugyogii/yt_done.json").read_text(encoding="utf-8")).items()}
-    ep = EARLIER.get(vid) or done.get(vid)
-    f = EPISODES / (ep or "-") / "audio/timing.json"
-    return (ep, json.loads(f.read_text(encoding="utf-8"))["lines"]) if f.exists() else (ep, [])
+    return EARLIER.get(vid) or COMPS.get(vid) or done.get(vid)
+
+
+def facebook_curve(points: dict, length: float) -> list:
+    """Meta's {"0": 1, ... "40": 0.08} as [share of the reel, share watching]. Meta doesn't say where the 41 points sit. Seconds up to 0:30 and ten
+    equal steps from there to the end is our reading: it matches Meta's own 15 s and 30 s view counts and total watch time (30 Dec 2026)."""
+    at = lambda k: k if k <= 30 or length <= 30 else 30 + (k - 30) * (length - 30) / 10
+    return [[min(at(int(k)) / length, 1.0), x] for k, x in sorted(points.items(), key=lambda kv: int(kv[0]))]
 
 
 def part(i: int, n: int, text: str) -> str:
@@ -162,42 +183,81 @@ def clock(s: float) -> str:
     return f"{int(s) // 60}:{int(s) % 60:02d}"
 
 
-def make_map(d: dict) -> str:
-    vids = sorted(d["videos"].items(), key=lambda kv: -kv[1].get("views", 0))
+def one_video(title: str, about: str, v: dict, lines: list) -> list[str]:
+    falls, rises = steps(v)
+    out = [f"### {title[:80]}", about,
+           "Still watching: " + ", ".join(f"{clock(v['seconds'] * k / 100)} {level(v, v['seconds'] * k / 100):.0f}%" for k in (1, 10, 25, 50, 75, 90, 100))]
+    for name, found in (("Falls", falls), ("Watched again", rises)):
+        for a, b, change in found:
+            said = " / ".join(l["text"] for l in lines if l["start"] < b and l["end"] > a)
+            out.append(f"- {name} {clock(a)}-{clock(b)}: {change:+.0f} points" + (f". Said: {said}" if said else ""))
+    return out + [""]
+
+
+def add_parts(parts: dict, vid: str, v: dict, lines: list, views: float) -> None:
+    for l in line_losses(v, lines):
+        p = parts.setdefault(l["part"], {"videos": set(), "watch": 0.0, "left": 0.0})
+        p["videos"].add(vid)
+        p["watch"] += views * l["from"] * (l["b"] - l["a"])
+        p["left"] += views * (l["from"] - l["to"])
+
+
+def make_map(d: dict, meta: dict | None = None) -> str:
     parts: dict = {}
     body = []
-    for vid, v in vids:
-        ep, lines = script(vid)
-        views, thin = v.get("views", 0), v.get("views", 0) < THIN
-        falls, rises = steps(v)
-        body += [f"### {v['title'][:80]}", f"{vid}, {ep or 'no script in the repo'}, {clock(v['seconds'])}, {views} views, average watched {v.get('averageViewPercentage', 0):.0f}%"
-                 + (". **Too thin to read (under 100 views)**" if thin else ""),
-                 "Still watching: " + ", ".join(f"{clock(v['seconds'] * k / 100)} {level(v, v['seconds'] * k / 100):.0f}%" for k in (1, 10, 25, 50, 75, 90, 100))]
-        for name, found in (("Falls", falls), ("Watched again", rises)):
-            for a, b, change in found:
-                said = " / ".join(l["text"] for l in lines if l["start"] < b and l["end"] > a)
-                body.append(f"- {name} {clock(a)}-{clock(b)}: {change:+.0f} points" + (f". Said: {said}" if said else ""))
-        if lines and not thin:
-            for l in line_losses(v, lines):
-                p = parts.setdefault(l["part"], {"videos": set(), "watch": 0.0, "left": 0.0})
-                p["videos"].add(vid)
-                p["watch"] += views * l["from"] * (l["b"] - l["a"])
-                p["left"] += views * (l["from"] - l["to"])
-        body.append("")
+    for vid, v in sorted(d["videos"].items(), key=lambda kv: -kv[1].get("views", 0)):
+        ep, views = youtube_episode(vid), v.get("views", 0)
+        lines = script(ep)
+        body += one_video(v["title"], f"{vid}, {ep or 'no script in the repo'}, {clock(v['seconds'])}, {views} views, average watched "
+                          f"{v.get('averageViewPercentage', 0):.0f}%" + (". **Too thin to read (under 100 views)**" if views < THIN else ""), v, lines)
+        if lines and views >= THIN:
+            add_parts(parts, vid, v, lines, views)
     table = [f"| {k} | {len(p['videos'])} | {100 * p['left'] / p['watch']:.2f}% |" for k, p in sorted(parts.items(), key=lambda kv: -kv[1]["left"] / kv[1]["watch"])]
     none = [f"- {v['title'][:80]} ({vid}, {v['public_views']} views){': ' + v['error'] if v.get('error') else ''}" for vid, v in d["no_curve"].items()]
-    return "\n".join([f"# Where YouTube viewers leave (pulled {d['pulled']} IST)", "",
-                      "Made by tools/analytics/retention.py after the daily pull. YouTube gives 100 points per video, 1-3 days late. Over 100% = watched again.",
-                      f"{len(vids)} videos with a curve, {len(none)} without.", "", "## Which part of the script loses viewers fastest",
-                      f"Videos with a script and {THIN}+ views, weighted by views. Left per second = share of those still watching who go each second.", "",
-                      "| Part | Videos | Left per second |", "|---|---|---|", *table, "", "## No curve from YouTube", *(none or ["None."]), "", "## Each video", *body]) + "\n"
+    out = [f"# Where viewers leave (YouTube pulled {d['pulled']} IST)", "",
+           "Made by tools/analytics/retention.py after the daily pull. YouTube gives 100 points per video, 1-3 days late. Over 100% = watched again.",
+           f"{len(d['videos'])} videos with a curve, {len(none)} without. The reading of it: teams/yugyogii/reviews/2026-12-30-where-viewers-leave.md", "",
+           "## YouTube: which part of the script loses viewers fastest",
+           f"Videos with a script and {THIN}+ views, weighted by views. Left per second = share of those still watching who go each second.", "",
+           "| Part | Videos | Left per second |", "|---|---|---|", *table, "", "## No curve from YouTube", *(none or ["None."]), "", "## Each YouTube video", *body]
+    return "\n".join(out + (meta_map(meta) if meta else [])) + "\n"
+
+
+def meta_map(meta: dict) -> list[str]:
+    queue = json.loads((ROOT / "teams/yugyogii/meta_queue.json").read_text(encoding="utf-8"))
+    fb_ep = {e["done"]["fb"]: e["id"] for e in queue if (e.get("done") or {}).get("fb")} | EARLIER_FB
+    ig_ep = {e["done"]["ig"]: e["id"] for e in queue if (e.get("done") or {}).get("ig")}
+    reels = [v for v in meta["facebook"]["videos"] if v.get("post_video_retention_graph") and v.get("post_video_views")]
+    out = [f"## Facebook reels (pulled {meta['date']})", "Meta's curve counts only plays that got past about the first 2 seconds, so 100% is not all plays.", ""]
+    small: dict = {}
+    weight = 0
+    for v in sorted(reels, key=lambda v: -v["post_video_views"]):
+        ep, n = fb_ep.get(v["id"]), v["post_video_views"]
+        c = {"seconds": v["length"], "curve": facebook_curve(v["post_video_retention_graph"], v["length"])}
+        if n >= THIN:
+            out += one_video(v["title"] or ep or v["id"], f"{v['id']}, {ep or 'no script in the repo'}, {clock(v['length'])}, {v.get('fb_reels_total_plays')} plays, "
+                             f"{n} of 3 seconds or more, average {v['post_video_avg_time_watched'] / 1000:.1f} s", c, script(ep))
+        else:
+            weight += n
+            for t in (3, 5, 10, 15, 30):
+                small[t] = small.get(t, 0) + n * level(c, t)
+    if weight:
+        out += [f"### The other {sum(v['post_video_views'] < THIN for v in reels)} reels together (each under {THIN} views of 3 seconds)",
+                "Still watching: " + ", ".join(f"0:{t:02d} {x / weight:.0f}%" for t, x in small.items()), ""]
+    ig = [m for m in meta["instagram"]["media"] if m.get("reels_skip_rate") is not None and m.get("views")]
+    out += ["## Instagram: who skips in the first 3 seconds", "Instagram gives no curve. Lowest skip first.", "", "| Skipped | Views | Average watched | Opening |", "|---|---|---|---|"]
+    for m in sorted(ig, key=lambda m: m["reels_skip_rate"]):
+        lines = script(ig_ep.get(m["id"]))
+        said = (lines[0]["text"] if lines else m["caption"].split("\n")[0]).replace("|", "/")
+        out.append(f"| {m['reels_skip_rate']:.0f}% | {m['views']} | {m['ig_reels_avg_watch_time'] / 1000:.1f} s | {said[:80]} |")
+    return out
 
 
 def main() -> int:
     todo = sys.argv[1] if len(sys.argv) > 1 else "both"
     d = pull() if todo in ("pull", "both") else json.loads(RAW.read_text(encoding="utf-8"))
     if todo in ("map", "both"):
-        OUT.write_text(make_map(d), encoding="utf-8")
+        OUT.write_text(make_map(d, json.loads(FACEBOOK.read_text(encoding="utf-8")) if FACEBOOK.exists() else None), encoding="utf-8")
     print(f"{len(d['videos'])} curves, {len(d['no_curve'])} without")
     return 0
 

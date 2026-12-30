@@ -106,8 +106,8 @@ def main():
 
     def fb_video(v):
         post = v["post_id"] if "_" in v["post_id"] else f"{PAGE}_{v['post_id']}"
-        a, bad = ask(post, FB_POST)
-        note("fb post", bad)
+        a, bad = ask(post, FB_POST, period="lifetime")  # without it Meta also sends the last two days under the same names
+        note("fb post", bad if a else {f"{post} ({v['created_time'][:10]})": next(iter(bad.values()), "empty")})
         b, bad = ask(v["id"], FB_REEL, "video_insights")
         note("fb reel", bad)
         return {**{k: v.get(k) for k in ("id", "created_time", "length", "views")}, "title": (v.get("title") or v.get("description") or "")[:80], **b, **a}
