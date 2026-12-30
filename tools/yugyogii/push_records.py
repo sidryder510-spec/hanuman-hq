@@ -47,8 +47,8 @@ def main():
         sh("git", "reset", "-q", "--hard", "origin/main")
         changed = []
         for f, (raw, data) in ours.items():
-            try: theirs = json.load(open(f))
-            except FileNotFoundError: theirs = None
+            r = sh("git", "show", f"HEAD:{f}", check=False)  # not the disk: a new file of ours survives the reset there
+            theirs = json.loads(r.stdout) if r.returncode == 0 else None
             new = data if theirs is None else union(base[f], theirs, data)
             if new != theirs:
                 lines = raw.split("\n")

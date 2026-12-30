@@ -79,6 +79,8 @@ Details in `STATE.md` and the team files.
 **Mira Noir (Vishnu)** — stopped on 26 Dec. Pages stay up, nothing new is made, Kaggle and LivePortrait tests dropped.
 
 ## Last sessions
+- **30 Dec ~17:00 IST (Claude Duet thread, ten January videos):** Sid "Put it live": `tools/yugyogii/push_records.py` now saves a brand new file. Before, it said "nothing new" for one, so the sound report of a video rendered for the first time was lost
+  and the queue check then refused that video. Test: `tools/yugyogii/test_push_records.py`. How and where videos post is unchanged. The ten January videos stay unqueued until Sid's posting OK on 2 Jan.
 - **30 Dec ~13:15 IST (Claude Duet thread, every number and where viewers leave):** Sid: "Measure every parameter to ensure we don't miss on any of them", and check where viewers leave in every video. For the **2 Jan review** read:
   `teams/yugyogii/reviews/2026-12-30-where-viewers-leave.md` (falls with the line and the scene, what the ten January videos share, morning against evening, bringing people back) and
   `teams/yugyogii/reviews/2026-12-30-every-metric.md` (all 338 named numbers of YouTube, Facebook and Instagram: 43 collected before, 150 now, the rest refused, empty or retired; Sid's ranked list; what only the apps show).
