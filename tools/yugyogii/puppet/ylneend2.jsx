@@ -117,7 +117,7 @@ const scenes = [
   ({t, k}) => <g><g transform="translate(860 560)"><Moon r={90} /></g><Woods o={0.75} /><Zoom k={k(0, 4)}><At x={520} s={1.35}><Lak arm={1} /></At></Zoom></g>,
   ({t, k}) => <g><Hall c="#6a3a6a" /><SleepU t={t} s={1.05} x={150} /><Zzz x={330} y={1130} t={t} o={k(0.3, 0.8)} /><g opacity={k(2.2, 2.7)}><Tag x={560} y={800} text="उर्मिला" s={1.5} /></g></g>,
   ({t, k}) => <g><g transform="translate(200 580)"><Moon r={70} /></g><Woods /><g transform="translate(0 -205)"><Leaves w={960} /></g><Leaves w={960} /><Lie x={900} y={1150} s={0.92}><Ram /><Shut skin="#4f93b8" /></Lie><Lie x={940} y={1348} s={0.92}><Sita /><Shut skin={LSKIN} /></Lie><Zzz x={330} y={980} t={t} /></g>,
-  ({t, k}) => <g><Woods o={0.6} /><At x={290} s={1.2}><Lak arm={0.6} /></At><g opacity={k(2.6, 3.4)} transform={`translate(0 ${-60 * (1 - k(2.6, 3.6))})`}><At x={790} s={1.25} flip><Nidra t={t} /></At></g></g>,
+  ({t, k}) => <g><Woods o={0.6} /><At x={290} s={1.2}><Lak arm={0.6} /></At><g opacity={k(1.9, 2.6)} transform={`translate(0 ${-60 * (1 - k(1.9, 2.8))})`}><At x={790} s={1.25} flip><Nidra t={t} /></At></g></g>,
   ({t, k}) => <g><Zoom k={k(0, 5)} to={1.06}><At x={660} s={1.2} flip><Nidra t={t} arm={0.7} /></At></Zoom><Bub x={390} y={460} text="सो जाओ, लक्ष्मण" s={1.05} tail={1} o={k(0.6, 1)} /></g>,
   ({t, k}) => <g><At x={810} s={1.05} flip><Nidra t={t} /></At><At x={330} s={1.3}><Lak folded={1} /></At><Num x={560} y={620} n="14" s={1.5} o={k(1.4, 1.9)} /></g>,
   ({t, k}) => <g><At x={700} s={1.3} flip><Nidra t={t} arm={0.9} /></At><g opacity={k(2, 2.6)}><circle cx="270" cy="1000" r="190" fill="#1d1124" opacity="0.6" stroke="#e8e0ff" strokeWidth="6" strokeDasharray="14 14" /><g transform="translate(270 1070)"><Q t={t} s={1.3} /></g></g></g>,

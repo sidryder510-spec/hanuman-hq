@@ -121,8 +121,8 @@ const Cane = ({x, s = 1}) => <g transform={`translate(${x} ${FLOOR}) scale(${s})
 const Big = ({x, y, n, s = 1, o = 1, c = '#f5c542'}) => <text x={x} y={y} opacity={o} textAnchor="middle" fontFamily="Poppins" fontWeight="800" fontSize={150 * s} fill={c} stroke="#1d1124" strokeWidth={12 * s} paintOrder="stroke">{n}</text>;
 const scenes = [
   ({t, k}) => <g><Glow r={640} /><Bl x={480} s={1.45} t={t} sad={k(1.6, 2.2)} /><Tho x={830} y={1400} s={0.95} /></g>,
-  ({t, k}) => <g><g transform="translate(540 760) scale(2.4)"><Cal top="महीना" num="1" /></g><g opacity={k(1.4, 1.9)}><Tho x={540} y={1330} s={1.35} /></g></g>,
-  ({t, k}) => <g><Kailash /><At x={300} s={1.3}><Shiva t={t} arm={0.7} /></At><g opacity={k(2.6, 3.2)}><Bl x={820} s={0.85} t={t} flip walk={1 - k(3, 4)} /></g></g>,
+  ({t, k}) => <g><Bl x={775} s={0.95} t={t} flip /><g transform="translate(225 690) scale(1.55)"><Cal top="महीना" num="1" /></g><g opacity={k(1.4, 1.9)}><Tho x={250} y={1340} s={0.95} /></g></g>,
+  ({t, k}) => <g><Kailash /><At x={300} s={1.3}><Shiva t={t} arm={0.7} /></At><g opacity={k(0.5, 1)}><Bl x={820} s={0.85} t={t} flip walk={1 - k(1.2, 2)} /></g></g>,
   ({t, k}) => <g><At x={250} s={1.2}><Shiva t={t} arm={0.6} /></At><g opacity={k(1.6, 2.1)}><Medal id="n3a" x={760} y={690} r={215}><Oil x={20} y={10} s={1.35} t={t} /></Medal><Tag x={760} y={960} text="रोज़" s={1.2} bg="#2f6a2a" /></g><g opacity={k(3.4, 3.9)}><Medal id="n3b" x={760} y={1210} r={170}><Tho x={0} y={40} s={0.7} /></Medal><Tag x={760} y={1400} text="महीने में 1 बार" s={0.85} /></g></g>,
   ({t, k}) => <g>{[[150, 1.4], [930, 1.5]].map(([x, s]) => <g key={x} transform={`translate(${x} ${FLOOR}) scale(${s})`}><Hut s={0.9} /></g>)}<Bl x={650} s={1.0} t={t} flip />{[[90, '#c8573a', 0], [260, '#3a6a9a', 1], [930, '#6a9e5a', 0]].map(([x, c, l], i) => <At key={x} x={x + (i < 2 ? -90 : 90) * (1 - k(0, 1.2))} s={0.85} y={FLOOR - 12 * Math.abs(Math.sin(t * 7 + i))} flip={i > 1}><Vill c={c} lady={l} arm={0.8} laugh /></At>)}</g>,
   ({t, k}) => <g><Bl x={420} s={1.4} t={t} talk={1} /><g opacity={k(1.6, 2)}><Bub x={560} y={490} text="रोज़ खाओ!" spiky s={1.05} /></g></g>,

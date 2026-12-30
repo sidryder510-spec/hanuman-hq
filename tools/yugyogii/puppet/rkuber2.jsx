@@ -151,7 +151,7 @@ const scenes = [
   ({t, k}) => <g><Glow r={600} o={0.7} /><Medal id="k15a" x={270} y={680} r={210}><g transform="translate(-10 660) scale(1.15)"><Guni arm={0.1} /></g></Medal><g opacity={k(1.6, 2.1)}><Medal id="k15b" x={800} y={780} r={210}><g transform="translate(0 200) scale(1.0)"><Linga leaves={1} /></g></Medal></g><g opacity={k(3.6, 4.1)}><Medal id="k15c" x={480} y={1180} r={230}><g transform="translate(0 90)"><Diya t={t} s={2} /></g></Medal></g></g>,
   ({t, k}) => <g><g transform="translate(0 0)"><River t={t} y={1300} /></g><Glow r={420} o={0.5} /><At x={420} s={1.35}><Skinny /></At><LingaBig x={820} s={1.1} /></g>,
   ({t, k}) => <g><Glow r={640} /><At x={270} s={1.3}><Shiva t={t} arm={0.9} /></At><Coins x={560} s={1.5} /><g opacity={k(1.2, 1.8)}><Coins x={940} s={1.3} /><At x={800} s={1.1} flip><Kuber folded={1} /></At></g><g opacity={k(3.2, 3.7)}><Tag x={790} y={560} text="कुबेर" s={1.4} /></g></g>,
-  ({t, k}) => <g><Glow r={640} /><LingaBig x={700} s={1.7} glow={1} /><g transform="translate(250 1400)"><Diya t={t} s={3} /></g></g>,
+  ({t, k}) => <g><Glow r={640} /><LingaBig x={800} s={1.45} glow={1} /><At x={210} s={1.15}><Guni folded={1} /></At><g transform="translate(480 1400)"><Diya t={t} s={2.4} /></g></g>,
   ({t, L}) => scenes[13]({t, k: () => 1, L}),  // the last story picture stays while the closing line is said
 ];
 const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'rkuber2'});

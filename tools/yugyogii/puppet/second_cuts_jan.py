@@ -19,6 +19,14 @@ SRC={
  'yaduvansh':(2,{'keep_s':[2.30,99],'text':'युद्ध को छत्तीस साल हो चुके थे। एक दिन द्वारका में तीन बड़े ऋषि आए।'},[("P(2, 'महाभारत, मौसल पर्व', 'युद्ध के 36 साल बाद', 2.4)","P(2, 'युद्ध के 36 साल बाद')"),("'The Mausala Parva: 36 years after the war, '","'36 years after the war, '")],'महाभारत, मौसल पर्व'),
  'nandi':(2,{'keep_s':[3.82,99],'text':'महादेव ने एक दिन नंदी को बुलाया।'},[("P(2, 'दक्षिण भारत की लोक कथा')","P(2, 'नंदी को बुलाया')"),("'A folk tale told in South India at Pongal. One day '","'One day '"),(", 'महीने में एक बार खाएँ', 2.8)",")")],'पोंगल की लोक कथा'),
 }
+# pictures: figures arrive in step with the shorter source line, and no story or closing picture stands empty (drop-point review, 30 Dec)
+PIC={
+ 'lakshman-neend':[("<g opacity={k(2.6, 3.4)} transform={`translate(0 ${-60 * (1 - k(2.6, 3.6))})`}>","<g opacity={k(1.9, 2.6)} transform={`translate(0 ${-60 * (1 - k(1.9, 2.8))})`}>")],
+ 'kuber':[("<LingaBig x={700} s={1.7} glow={1} /><g transform=\"translate(250 1400)\"><Diya t={t} s={3} /></g></g>","<LingaBig x={800} s={1.45} glow={1} /><At x={210} s={1.15}><Guni folded={1} /></At><g transform=\"translate(480 1400)\"><Diya t={t} s={2.4} /></g></g>")],
+ 'yaduvansh':[("x={x + 60 * (1 - k(2.4, 3.4))} s={s} o={k(2.2 + i * 0.3, 2.8 + i * 0.3)}","x={x + 60 * (1 - k(0.3, 1.6))} s={s} o={k(0.1 + i * 0.3, 0.6 + i * 0.3)}"),
+   ("<g transform={`translate(0 ${FLOOR - 40}) scale(1 ${Math.max(0.02","<At x={780} s={1.2} o={k(1.8, 2.6)} flip><Krishna /></At><g transform={`translate(0 ${FLOOR - 40}) scale(1 ${Math.max(0.02")],
+ 'nandi':[("<g transform=\"translate(540 760) scale(2.4)\"><Cal top=\"महीना\" num=\"1\" /></g><g opacity={k(1.4, 1.9)}><Tho x={540} y={1330} s={1.35} /></g>","<Bl x={775} s={0.95} t={t} flip /><g transform=\"translate(225 690) scale(1.55)\"><Cal top=\"महीना\" num=\"1\" /></g><g opacity={k(1.4, 1.9)}><Tho x={250} y={1340} s={0.95} /></g>"),
+   ("<g opacity={k(2.6, 3.2)}><Bl x={820} s={0.85} t={t} flip walk={1 - k(3, 4)} /></g>","<g opacity={k(0.5, 1)}><Bl x={820} s={0.85} t={t} flip walk={1 - k(1.2, 2)} /></g>")]}
 def cta():
     d=E+CTA;os.makedirs(d+'/audio',exist_ok=True);b=E+'yt-kuber/audio/';T=json.load(open(b+'timing.json'));l=T['lines'][-1];x=R.load(b+'voice.wav');sr=R.SR
     y=x[int((l['start']+2.57)*sr):int(l['end']*sr)].copy();f=int(.012*sr);y[:f]*=np.linspace(0,1,f);y=np.concatenate([y,np.zeros(int(.1*sr),np.float32)]);R.save(d+'/audio/voice.wav',y)
@@ -46,6 +54,7 @@ def make(e,kind):
     m=re.search(r"\[L\[%d\], \.\.\.\w+\]\];"%(n-1),txt)
     if m: rep.append([', '+m[0],'];'])
     for a,b in LESX.get(e,[]): rep.append([a,b])
+    for a,b in PIC.get(e,[]): rep.append([a,b])
     if e in SRC and SRC[e][0] in lines:
         k=lines.index(SRC[e][0]);b=lines.index(5) if e=='narad-shrap' else k
         for a,z in SRC[e][2]: rep.append([a.replace('P(%d,'%SRC[e][0],'P(%d,'%k),z.replace('P(%d,'%SRC[e][0],'P(%d,'%k)])

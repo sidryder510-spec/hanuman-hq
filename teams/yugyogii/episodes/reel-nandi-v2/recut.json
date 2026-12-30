@@ -78,6 +78,14 @@
     "];"
    ],
    [
+    "<g transform=\"translate(540 760) scale(2.4)\"><Cal top=\"महीना\" num=\"1\" /></g><g opacity={k(1.4, 1.9)}><Tho x={540} y={1330} s={1.35} /></g>",
+    "<Bl x={775} s={0.95} t={t} flip /><g transform=\"translate(225 690) scale(1.55)\"><Cal top=\"महीना\" num=\"1\" /></g><g opacity={k(1.4, 1.9)}><Tho x={250} y={1340} s={0.95} /></g>"
+   ],
+   [
+    "<g opacity={k(2.6, 3.2)}><Bl x={820} s={0.85} t={t} flip walk={1 - k(3, 4)} /></g>",
+    "<g opacity={k(0.5, 1)}><Bl x={820} s={0.85} t={t} flip walk={1 - k(1.2, 2)} /></g>"
+   ],
+   [
     "P(2, 'दक्षिण भारत की लोक कथा')",
     "P(2, 'नंदी को बुलाया')"
    ],

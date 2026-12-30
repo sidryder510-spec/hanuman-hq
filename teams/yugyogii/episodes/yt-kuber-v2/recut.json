@@ -111,6 +111,10 @@
    [
     "'. Tell a Shiva devotee.'",
     "'.'"
+   ],
+   [
+    "<LingaBig x={700} s={1.7} glow={1} /><g transform=\"translate(250 1400)\"><Diya t={t} s={3} /></g></g>",
+    "<LingaBig x={800} s={1.45} glow={1} /><At x={210} s={1.15}><Guni folded={1} /></At><g transform=\"translate(480 1400)\"><Diya t={t} s={2.4} /></g></g>"
    ]
   ]
  },
