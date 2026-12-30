@@ -26,5 +26,5 @@ Ravana's real name and Ravana's boon now point at each other. Swapping the four 
 
 ## Starting numbers, and how to judge it
 - **Direct measure:** traffic source `SHORTS_CONTENT_LINKS` ("views originated from a related video link in the Shorts player") in `data/analytics/yugyogii-youtube-videos.json`, daily. **Start: 2 views on the whole channel, ever** (both on Ravana's real name).
-- The four Shorts that already had a link have 3,345 views between them. We don't know when those links were set, so this is a hint, not a rate: **expect very few taps.**
+- The four Shorts that already had a link have 3,345 views between them (to 29 Dec). We don't know when those links were set, so this is a hint, not a rate: **expect very few taps.**
 - Returning viewers: 13 of about 4,200 (1 to 28 Dec), compared again on 28 Jan. A change there can't be put down to these links without a matching rise in the direct measure.
