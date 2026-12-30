@@ -2,11 +2,12 @@
  "episode": "yt-lakshman-neend-v2",
  "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-lakshman-neend-v2-puppet.mp4",
  "sha256": "a5a74d9b8f671e13addef3cdd7201167ba79fe0311c81504aa6204ddc5c2fe2f",
- "checked": "2026-12-30T07:45Z",
+ "checked": "2026-12-30T08:12Z",
  "faults": {},
  "words": {
-  "verdict": "NOT RUN",
-  "why": "ERROR gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To"
+  "verdict": "PASS",
+  "model": "gemini-flash-latest",
+  "lines": []
  },
  "numbers": {
   "loudness_lufs": -15.3,

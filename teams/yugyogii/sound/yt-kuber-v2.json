@@ -2,11 +2,12 @@
  "episode": "yt-kuber-v2",
  "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-kuber-v2-puppet.mp4",
  "sha256": "995ce5af26ba6bf0f055fcb50cb142e64189fbc92efde4fe1165ba71037f8385",
- "checked": "2026-12-30T07:49Z",
+ "checked": "2026-12-30T08:17Z",
  "faults": {},
  "words": {
-  "verdict": "NOT RUN",
-  "why": "ERROR gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To"
+  "verdict": "PASS",
+  "model": "gemini-3-flash-preview",
+  "lines": []
  },
  "numbers": {
   "loudness_lufs": -15.0,

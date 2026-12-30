@@ -2,11 +2,12 @@
  "episode": "reel-lakshman-neend-v2",
  "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/reel-lakshman-neend-v2-puppet.mp4",
  "sha256": "705103b691c1377a762475ac3cdea800204b9620eab1bb33ef2fb66d0509d056",
- "checked": "2026-12-30T07:44Z",
+ "checked": "2026-12-30T08:13Z",
  "faults": {},
  "words": {
-  "verdict": "NOT RUN",
-  "why": "ERROR gemini-3-flash-preview: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  "verdict": "PASS",
+  "model": "gemini-3-flash-preview",
+  "lines": []
  },
  "numbers": {
   "loudness_lufs": -15.4,

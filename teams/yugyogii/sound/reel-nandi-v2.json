@@ -2,11 +2,12 @@
  "episode": "reel-nandi-v2",
  "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/reel-nandi-v2-puppet.mp4",
  "sha256": "158f4977656b5bf454a3c29f9a56fed0461ff8b1f76164c31c909a921814b97b",
- "checked": "2026-12-30T07:54Z",
+ "checked": "2026-12-30T08:25Z",
  "faults": {},
  "words": {
-  "verdict": "NOT RUN",
-  "why": "ERROR gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To"
+  "verdict": "PASS",
+  "model": "gemini-3.8-flash",
+  "lines": []
  },
  "numbers": {
   "loudness_lufs": -15.2,
