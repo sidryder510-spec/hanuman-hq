@@ -892,16 +892,7 @@
 "blue_reels_play_count": 140,
 "fb_reels_replay_count": 4,
 "fb_reels_total_plays": 144,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 2965,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 1
@@ -910,16 +901,7 @@
 "COMMENT": 1
 },
 "post_media_view": 144,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 139,
 "post_clicks": 1,
 "post_clicks_by_type": {
 "other clicks": 1
@@ -935,65 +917,20 @@
 "like": 1,
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 25,
 "post_video_views_autoplayed": 25,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 24,
-"post_video_views_15s": [
-[
-"2026-12-26",
-5
-],
-[
-"2026-12-27",
-5
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 5,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 2,
 "post_video_complete_views_30s_unique": 2,
 "post_video_complete_views_30s_autoplayed": 2,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 0,
 "post_video_complete_views_organic_unique": 0,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 415185,
+"post_video_view_time_organic": 415185,
 "post_video_length": 65400,
 "post_video_retention_graph": {
 "0": 1,
@@ -1090,42 +1027,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 415185
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 2,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "2490287271717770",
@@ -1136,32 +1043,14 @@
 "blue_reels_play_count": 35,
 "fb_reels_replay_count": 0,
 "fb_reels_total_plays": 35,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 5053,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {},
 "post_video_social_actions": {
 "COMMENT": 1
 },
 "post_media_view": 35,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 35,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {},
@@ -1171,65 +1060,20 @@
 "post_activity_by_action_type_unique": {
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 10,
 "post_video_views_autoplayed": 10,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 10,
-"post_video_views_15s": [
-[
-"2026-12-26",
-3
-],
-[
-"2026-12-27",
-3
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 3,
+"post_video_views_60s_excludes_shorter": 1,
 "post_video_complete_views_30s_organic": 1,
 "post_video_complete_views_30s_unique": 1,
 "post_video_complete_views_30s_autoplayed": 1,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 1,
 "post_video_complete_views_organic_unique": 1,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 176868,
+"post_video_view_time_organic": 176868,
 "post_video_length": 62700,
 "post_video_retention_graph": {
 "0": 1,
@@ -1326,42 +1170,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 176868
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 1,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1068749989640846",
@@ -1372,16 +1186,7 @@
 "blue_reels_play_count": 99,
 "fb_reels_replay_count": 3,
 "fb_reels_total_plays": 102,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 2520,
 "post_video_followers": 1,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 1
@@ -1390,16 +1195,7 @@
 "COMMENT": 1
 },
 "post_media_view": 102,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 97,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {
@@ -1413,65 +1209,20 @@
 "like": 1,
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 24,
 "post_video_views_autoplayed": 24,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 22,
-"post_video_views_15s": [
-[
-"2026-12-26",
-1
-],
-[
-"2026-12-27",
-1
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 1,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 0,
 "post_video_complete_views_30s_unique": 0,
 "post_video_complete_views_30s_autoplayed": 0,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 0,
 "post_video_complete_views_organic_unique": 0,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 249529,
+"post_video_view_time_organic": 249529,
 "post_video_length": 55700,
 "post_video_retention_graph": {
 "0": 1,
@@ -1568,42 +1319,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 249529
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 2,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1829024058394419",
@@ -1614,32 +1335,14 @@
 "blue_reels_play_count": 221,
 "fb_reels_replay_count": 9,
 "fb_reels_total_plays": 230,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 2230,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {},
 "post_video_social_actions": {
 "COMMENT": 1
 },
 "post_media_view": 230,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 221,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {},
@@ -1649,65 +1352,20 @@
 "post_activity_by_action_type_unique": {
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 20,
 "post_video_views_autoplayed": 20,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 19,
-"post_video_views_15s": [
-[
-"2026-12-26",
-4
-],
-[
-"2026-12-27",
-4
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 4,
+"post_video_views_60s_excludes_shorter": 1,
 "post_video_complete_views_30s_organic": 4,
 "post_video_complete_views_30s_unique": 4,
 "post_video_complete_views_30s_autoplayed": 4,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 1,
 "post_video_complete_views_organic_unique": 1,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 493010,
+"post_video_view_time_organic": 493010,
 "post_video_length": 63400,
 "post_video_retention_graph": {
 "0": 1,
@@ -1804,42 +1462,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 493010
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 1,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1699553614988646",
@@ -1850,16 +1478,7 @@
 "blue_reels_play_count": 209,
 "fb_reels_replay_count": 8,
 "fb_reels_total_plays": 217,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 3419,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 2
@@ -1868,16 +1487,7 @@
 "COMMENT": 1
 },
 "post_media_view": 217,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 209,
 "post_clicks": 1,
 "post_clicks_by_type": {
 "other clicks": 1
@@ -1893,65 +1503,20 @@
 "like": 2,
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 42,
 "post_video_views_autoplayed": 41,
 "post_video_views_clicked_to_play": 1,
 "post_video_views_sound_on": 41,
-"post_video_views_15s": [
-[
-"2026-12-26",
-8
-],
-[
-"2026-12-27",
-8
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 8,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 6,
 "post_video_complete_views_30s_unique": 6,
 "post_video_complete_views_30s_autoplayed": 6,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 0,
 "post_video_complete_views_organic_unique": 0,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 714774,
+"post_video_view_time_organic": 714774,
 "post_video_length": 56500,
 "post_video_retention_graph": {
 "0": 1,
@@ -2090,42 +1655,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 714774
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 3,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1041880208344913",
@@ -2143,16 +1678,7 @@
 "blue_reels_play_count": 215,
 "fb_reels_replay_count": 9,
 "fb_reels_total_plays": 224,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 3430,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 2
@@ -2161,16 +1687,7 @@
 "COMMENT": 1
 },
 "post_media_view": 224,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 214,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {
@@ -2184,65 +1701,20 @@
 "like": 2,
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 25,
 "post_video_views_autoplayed": 25,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 24,
-"post_video_views_15s": [
-[
-"2026-12-26",
-8
-],
-[
-"2026-12-27",
-8
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 8,
+"post_video_views_60s_excludes_shorter": 4,
 "post_video_complete_views_30s_organic": 6,
 "post_video_complete_views_30s_unique": 6,
 "post_video_complete_views_30s_autoplayed": 6,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 2,
 "post_video_complete_views_organic_unique": 2,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 737651,
+"post_video_view_time_organic": 737651,
 "post_video_length": 71300,
 "post_video_retention_graph": {
 "0": 1,
@@ -2339,42 +1811,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 737651
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 3,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1792699438460473",
@@ -2385,32 +1827,14 @@
 "blue_reels_play_count": 180,
 "fb_reels_replay_count": 4,
 "fb_reels_total_plays": 184,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-4128
-]
-],
+"post_video_avg_time_watched": 4128,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {},
 "post_video_social_actions": {
 "COMMENT": 1
 },
 "post_media_view": 184,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 180,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {},
@@ -2420,65 +1844,20 @@
 "post_activity_by_action_type_unique": {
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-40
-]
-],
+"post_video_views": 40,
 "post_video_views_autoplayed": 40,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 38,
-"post_video_views_15s": [
-[
-"2026-12-26",
-11
-],
-[
-"2026-12-27",
-11
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 11,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 7,
 "post_video_complete_views_30s_unique": 7,
 "post_video_complete_views_30s_autoplayed": 7,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 0,
 "post_video_complete_views_organic_unique": 0,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-743083
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-743083
-]
-],
+"post_video_view_time": 743083,
+"post_video_view_time_organic": 743083,
 "post_video_length": 60800,
 "post_video_retention_graph": {
 "0": 1,
@@ -2575,42 +1954,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 743083
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-1
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 1,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1926670375162441",
@@ -2621,16 +1970,7 @@
 "blue_reels_play_count": 123,
 "fb_reels_replay_count": 2,
 "fb_reels_total_plays": 125,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-3917
-]
-],
+"post_video_avg_time_watched": 3917,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 2
@@ -2639,16 +1979,7 @@
 "COMMENT": 3
 },
 "post_media_view": 125,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 123,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {
@@ -2662,65 +1993,20 @@
 "like": 2,
 "comment": 2
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-24
-]
-],
+"post_video_views": 24,
 "post_video_views_autoplayed": 24,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 23,
-"post_video_views_15s": [
-[
-"2026-12-26",
-9
-],
-[
-"2026-12-27",
-9
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 9,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 2,
 "post_video_complete_views_30s_unique": 2,
 "post_video_complete_views_30s_autoplayed": 2,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 0,
 "post_video_complete_views_organic_unique": 0,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-481797
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-481797
-]
-],
+"post_video_view_time": 481797,
+"post_video_view_time_organic": 481797,
 "post_video_length": 75800,
 "post_video_retention_graph": {
 "0": 1,
@@ -2817,42 +2103,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 481797
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-3
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 3,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "28806556709019856",
@@ -2863,16 +2119,7 @@
 "blue_reels_play_count": 105,
 "fb_reels_replay_count": 15,
 "fb_reels_total_plays": 120,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-5268
-],
-[
-"2026-12-27",
-2528
-]
-],
+"post_video_avg_time_watched": 5190,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 1
@@ -2881,16 +2128,7 @@
 "COMMENT": 1
 },
 "post_media_view": 120,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 105,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {
@@ -2904,65 +2142,20 @@
 "like": 1,
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-29
-],
-[
-"2026-12-27",
-1
-]
-],
+"post_video_views": 30,
 "post_video_views_autoplayed": 30,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 29,
-"post_video_views_15s": [
-[
-"2026-12-26",
-8
-],
-[
-"2026-12-27",
-8
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 8,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 6,
 "post_video_complete_views_30s_unique": 6,
 "post_video_complete_views_30s_autoplayed": 6,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 2,
 "post_video_complete_views_organic_unique": 2,
-"post_video_view_time": [
-[
-"2026-12-26",
-537428
-],
-[
-"2026-12-27",
-7584
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-537428
-],
-[
-"2026-12-27",
-7584
-]
-],
+"post_video_view_time": 545012,
+"post_video_view_time_organic": 545012,
 "post_video_length": 56500,
 "post_video_retention_graph": {
 "0": 0.9667,
@@ -3059,42 +2252,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 545012
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-2
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 2,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "2665463643971825",
@@ -3105,16 +2268,7 @@
 "blue_reels_play_count": 122,
 "fb_reels_replay_count": 4,
 "fb_reels_total_plays": 126,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-3701
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 3701,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 1
@@ -3123,16 +2277,7 @@
 "COMMENT": 1
 },
 "post_media_view": 126,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 122,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {
@@ -3146,65 +2291,20 @@
 "like": 1,
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-24
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 24,
 "post_video_views_autoplayed": 24,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 24,
-"post_video_views_15s": [
-[
-"2026-12-26",
-5
-],
-[
-"2026-12-27",
-5
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 5,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 4,
 "post_video_complete_views_30s_unique": 4,
 "post_video_complete_views_30s_autoplayed": 4,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 0,
 "post_video_complete_views_organic_unique": 0,
-"post_video_view_time": [
-[
-"2026-12-26",
-451525
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-451525
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 451525,
+"post_video_view_time_organic": 451525,
 "post_video_length": 62000,
 "post_video_retention_graph": {
 "0": 1,
@@ -3301,42 +2401,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 451525
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-2
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 2,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1042048232281347",
@@ -3347,16 +2417,7 @@
 "blue_reels_play_count": 133,
 "fb_reels_replay_count": 3,
 "fb_reels_total_plays": 136,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-10414
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 5667,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 3
@@ -3365,16 +2426,7 @@
 "COMMENT": 1
 },
 "post_media_view": 136,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 132,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {
@@ -3388,65 +2440,20 @@
 "like": 3,
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-8
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 38,
 "post_video_views_autoplayed": 38,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 37,
-"post_video_views_15s": [
-[
-"2026-12-26",
-13
-],
-[
-"2026-12-27",
-13
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-1
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 13,
+"post_video_views_60s_excludes_shorter": 2,
 "post_video_complete_views_30s_organic": 8,
 "post_video_complete_views_30s_unique": 8,
 "post_video_complete_views_30s_autoplayed": 8,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 2,
 "post_video_complete_views_organic_unique": 2,
-"post_video_view_time": [
-[
-"2026-12-26",
-208281
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-208281
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 753825,
+"post_video_view_time_organic": 753825,
 "post_video_length": 66400,
 "post_video_retention_graph": {
 "0": 1,
@@ -3543,42 +2550,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 753825
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-2
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 4,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1840286707090335",
@@ -3589,32 +2566,14 @@
 "blue_reels_play_count": 20,
 "fb_reels_replay_count": 0,
 "fb_reels_total_plays": 20,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 4136,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {},
 "post_video_social_actions": {
 "COMMENT": 1
 },
 "post_media_view": 20,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 20,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {},
@@ -3624,65 +2583,20 @@
 "post_activity_by_action_type_unique": {
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 7,
 "post_video_views_autoplayed": 7,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 6,
-"post_video_views_15s": [
-[
-"2026-12-26",
-1
-],
-[
-"2026-12-27",
-1
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 1,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 0,
 "post_video_complete_views_30s_unique": 0,
 "post_video_complete_views_30s_autoplayed": 0,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 0,
 "post_video_complete_views_organic_unique": 0,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 82732,
+"post_video_view_time_organic": 82732,
 "post_video_length": 59100,
 "post_video_retention_graph": {
 "0": 1,
@@ -3779,42 +2693,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 82732
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 1,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1056414764158580",
@@ -3832,32 +2716,14 @@
 "blue_reels_play_count": 10,
 "fb_reels_replay_count": 0,
 "fb_reels_total_plays": 10,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 3847,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {},
 "post_video_social_actions": {
 "COMMENT": 1
 },
 "post_media_view": 10,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 10,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {},
@@ -3867,65 +2733,20 @@
 "post_activity_by_action_type_unique": {
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 2,
 "post_video_views_autoplayed": 2,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 2,
-"post_video_views_15s": [
-[
-"2026-12-26",
-1
-],
-[
-"2026-12-27",
-1
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 1,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 0,
 "post_video_complete_views_30s_unique": 0,
 "post_video_complete_views_30s_autoplayed": 0,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 0,
 "post_video_complete_views_organic_unique": 0,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 38470,
+"post_video_view_time_organic": 38470,
 "post_video_length": 52200,
 "post_video_retention_graph": {
 "0": 1,
@@ -4022,42 +2843,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 38470
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 1,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1772395494301493",
@@ -4068,32 +2859,14 @@
 "blue_reels_play_count": 14,
 "fb_reels_replay_count": 1,
 "fb_reels_total_plays": 15,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 4299,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {},
 "post_video_social_actions": {
 "COMMENT": 1
 },
 "post_media_view": 15,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 14,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {},
@@ -4103,65 +2876,20 @@
 "post_activity_by_action_type_unique": {
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 4,
 "post_video_views_autoplayed": 4,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 4,
-"post_video_views_15s": [
-[
-"2026-12-26",
-1
-],
-[
-"2026-12-27",
-1
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 1,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 1,
 "post_video_complete_views_30s_unique": 1,
 "post_video_complete_views_30s_autoplayed": 1,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 0,
 "post_video_complete_views_organic_unique": 0,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 60198,
+"post_video_view_time_organic": 60198,
 "post_video_length": 67200,
 "post_video_retention_graph": {
 "0": 1,
@@ -4258,42 +2986,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 60198
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 1,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1886988972323075",
@@ -4304,32 +3002,14 @@
 "blue_reels_play_count": 108,
 "fb_reels_replay_count": 3,
 "fb_reels_total_plays": 111,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 4530,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {},
 "post_video_social_actions": {
 "COMMENT": 1
 },
 "post_media_view": 111,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 107,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {},
@@ -4339,65 +3019,20 @@
 "post_activity_by_action_type_unique": {
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 34,
 "post_video_views_autoplayed": 34,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 33,
-"post_video_views_15s": [
-[
-"2026-12-26",
-4
-],
-[
-"2026-12-27",
-4
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 4,
+"post_video_views_60s_excludes_shorter": 2,
 "post_video_complete_views_30s_organic": 4,
 "post_video_complete_views_30s_unique": 4,
 "post_video_complete_views_30s_autoplayed": 4,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 1,
 "post_video_complete_views_organic_unique": 1,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 489240,
+"post_video_view_time_organic": 489240,
 "post_video_length": 74200,
 "post_video_retention_graph": {
 "0": 1,
@@ -4494,42 +3129,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 489240
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 1,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1771240774615071",
@@ -4540,16 +3145,7 @@
 "blue_reels_play_count": 103,
 "fb_reels_replay_count": 4,
 "fb_reels_total_plays": 107,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 6956,
 "post_video_followers": 1,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 1
@@ -4558,16 +3154,7 @@
 "COMMENT": 1
 },
 "post_media_view": 107,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 102,
 "post_clicks": 1,
 "post_clicks_by_type": {
 "other clicks": 1
@@ -4583,65 +3170,20 @@
 "like": 1,
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 36,
 "post_video_views_autoplayed": 35,
 "post_video_views_clicked_to_play": 1,
 "post_video_views_sound_on": 36,
-"post_video_views_15s": [
-[
-"2026-12-26",
-13
-],
-[
-"2026-12-27",
-13
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 13,
+"post_video_views_60s_excludes_shorter": 2,
 "post_video_complete_views_30s_organic": 7,
 "post_video_complete_views_30s_unique": 7,
 "post_video_complete_views_30s_autoplayed": 7,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 1,
 "post_video_complete_views_organic_unique": 1,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 716498,
+"post_video_view_time_organic": 716498,
 "post_video_length": 76800,
 "post_video_retention_graph": {
 "0": 1,
@@ -4780,42 +3322,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 716498
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 2,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "4604790999742372",
@@ -4826,16 +3338,7 @@
 "blue_reels_play_count": 92,
 "fb_reels_replay_count": 4,
 "fb_reels_total_plays": 96,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 5496,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 1
@@ -4844,16 +3347,7 @@
 "COMMENT": 1
 },
 "post_media_view": 96,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 92,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {
@@ -4867,65 +3361,20 @@
 "like": 1,
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 25,
 "post_video_views_autoplayed": 25,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 25,
-"post_video_views_15s": [
-[
-"2026-12-26",
-7
-],
-[
-"2026-12-27",
-7
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 7,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 6,
 "post_video_complete_views_30s_unique": 6,
 "post_video_complete_views_30s_autoplayed": 6,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 1,
 "post_video_complete_views_organic_unique": 1,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 505650,
+"post_video_view_time_organic": 505650,
 "post_video_length": 58300,
 "post_video_retention_graph": {
 "0": 1,
@@ -5022,42 +3471,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 505650
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 2,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "2616885182109147",
@@ -5068,32 +3487,14 @@
 "blue_reels_play_count": 202,
 "fb_reels_replay_count": 18,
 "fb_reels_total_plays": 220,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 5556,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {},
 "post_video_social_actions": {
 "COMMENT": 1
 },
 "post_media_view": 220,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 202,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {},
@@ -5103,65 +3504,20 @@
 "post_activity_by_action_type_unique": {
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 43,
 "post_video_views_autoplayed": 43,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 43,
-"post_video_views_15s": [
-[
-"2026-12-26",
-15
-],
-[
-"2026-12-27",
-15
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 15,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 11,
 "post_video_complete_views_30s_unique": 11,
 "post_video_complete_views_30s_autoplayed": 11,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 6,
 "post_video_complete_views_organic_unique": 6,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 1122361,
+"post_video_view_time_organic": 1122361,
 "post_video_length": 59800,
 "post_video_retention_graph": {
 "0": 1,
@@ -5258,42 +3614,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 1122361
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 1,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "2393904854764757",
@@ -5304,16 +3630,7 @@
 "blue_reels_play_count": 186,
 "fb_reels_replay_count": 12,
 "fb_reels_total_plays": 198,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 4078,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 2
@@ -5322,16 +3639,7 @@
 "COMMENT": 1
 },
 "post_media_view": 198,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 186,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {
@@ -5345,65 +3653,20 @@
 "like": 2,
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 49,
 "post_video_views_autoplayed": 47,
 "post_video_views_clicked_to_play": 2,
 "post_video_views_sound_on": 48,
-"post_video_views_15s": [
-[
-"2026-12-26",
-8
-],
-[
-"2026-12-27",
-8
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 8,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 7,
 "post_video_complete_views_30s_unique": 7,
 "post_video_complete_views_30s_autoplayed": 6,
 "post_video_complete_views_30s_clicked_to_play": 1,
 "post_video_complete_views_organic": 4,
 "post_video_complete_views_organic_unique": 4,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 758515,
+"post_video_view_time_organic": 758515,
 "post_video_length": 49800,
 "post_video_retention_graph": {
 "0": 1,
@@ -5542,42 +3805,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 758515
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 3,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1484168460494369",
@@ -5588,32 +3821,14 @@
 "blue_reels_play_count": 57,
 "fb_reels_replay_count": 5,
 "fb_reels_total_plays": 62,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 3730,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {},
 "post_video_social_actions": {
 "COMMENT": 1
 },
 "post_media_view": 62,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 57,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {},
@@ -5623,65 +3838,20 @@
 "post_activity_by_action_type_unique": {
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 8,
 "post_video_views_autoplayed": 8,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 8,
-"post_video_views_15s": [
-[
-"2026-12-26",
-2
-],
-[
-"2026-12-27",
-2
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 2,
+"post_video_views_60s_excludes_shorter": 1,
 "post_video_complete_views_30s_organic": 2,
 "post_video_complete_views_30s_unique": 2,
 "post_video_complete_views_30s_autoplayed": 2,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 1,
 "post_video_complete_views_organic_unique": 1,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 212631,
+"post_video_view_time_organic": 212631,
 "post_video_length": 69700,
 "post_video_retention_graph": {
 "0": 1,
@@ -5778,42 +3948,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 212631
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 1,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1807718740332724",
@@ -5824,16 +3964,7 @@
 "blue_reels_play_count": 49,
 "fb_reels_replay_count": 1,
 "fb_reels_total_plays": 50,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 6069,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 1
@@ -5842,16 +3973,7 @@
 "COMMENT": 1
 },
 "post_media_view": 50,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 49,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {
@@ -5865,65 +3987,20 @@
 "like": 1,
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 20,
 "post_video_views_autoplayed": 18,
 "post_video_views_clicked_to_play": 2,
 "post_video_views_sound_on": 19,
-"post_video_views_15s": [
-[
-"2026-12-26",
-3
-],
-[
-"2026-12-27",
-3
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 3,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 2,
 "post_video_complete_views_30s_unique": 2,
 "post_video_complete_views_30s_autoplayed": 2,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 2,
 "post_video_complete_views_organic_unique": 2,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 297395,
+"post_video_view_time_organic": 297395,
 "post_video_length": 57400,
 "post_video_retention_graph": {
 "0": 1,
@@ -6062,42 +4139,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 297395
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 2,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1180158047741529",
@@ -6108,32 +4155,14 @@
 "blue_reels_play_count": 19,
 "fb_reels_replay_count": 1,
 "fb_reels_total_plays": 20,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 4308,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {},
 "post_video_social_actions": {
 "COMMENT": 1
 },
 "post_media_view": 20,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 19,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {},
@@ -6143,65 +4172,20 @@
 "post_activity_by_action_type_unique": {
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 6,
 "post_video_views_autoplayed": 6,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 6,
-"post_video_views_15s": [
-[
-"2026-12-26",
-1
-],
-[
-"2026-12-27",
-1
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 1,
+"post_video_views_60s_excludes_shorter": 1,
 "post_video_complete_views_30s_organic": 1,
 "post_video_complete_views_30s_unique": 1,
 "post_video_complete_views_30s_autoplayed": 1,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 0,
 "post_video_complete_views_organic_unique": 0,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 81856,
+"post_video_view_time_organic": 81856,
 "post_video_length": 82100,
 "post_video_retention_graph": {
 "0": 1,
@@ -6298,42 +4282,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 81856
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 1,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "2372925640211344",
@@ -6344,32 +4298,14 @@
 "blue_reels_play_count": 15,
 "fb_reels_replay_count": 2,
 "fb_reels_total_plays": 17,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 10018,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {},
 "post_video_social_actions": {
 "COMMENT": 1
 },
 "post_media_view": 17,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 15,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {},
@@ -6379,65 +4315,20 @@
 "post_activity_by_action_type_unique": {
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 8,
 "post_video_views_autoplayed": 8,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 8,
-"post_video_views_15s": [
-[
-"2026-12-26",
-3
-],
-[
-"2026-12-27",
-3
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 3,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 1,
 "post_video_complete_views_30s_unique": 1,
 "post_video_complete_views_30s_autoplayed": 1,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 1,
 "post_video_complete_views_organic_unique": 1,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 150273,
+"post_video_view_time_organic": 150273,
 "post_video_length": 59900,
 "post_video_retention_graph": {
 "0": 1,
@@ -6534,42 +4425,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 150273
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 1,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1546347724222901",
@@ -6580,32 +4441,14 @@
 "blue_reels_play_count": 235,
 "fb_reels_replay_count": 12,
 "fb_reels_total_plays": 247,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 2076,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {},
 "post_video_social_actions": {
 "COMMENT": 1
 },
 "post_media_view": 247,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 233,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {},
@@ -6615,65 +4458,20 @@
 "post_activity_by_action_type_unique": {
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 23,
 "post_video_views_autoplayed": 23,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 23,
-"post_video_views_15s": [
-[
-"2026-12-26",
-4
-],
-[
-"2026-12-27",
-4
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 4,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 3,
 "post_video_complete_views_30s_unique": 3,
 "post_video_complete_views_30s_autoplayed": 3,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 2,
 "post_video_complete_views_organic_unique": 2,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 488069,
+"post_video_view_time_organic": 488069,
 "post_video_length": 44300,
 "post_video_retention_graph": {
 "0": 1,
@@ -6770,42 +4568,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 488069
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 1,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1829178275014781",
@@ -6816,16 +4584,7 @@
 "blue_reels_play_count": 194,
 "fb_reels_replay_count": 17,
 "fb_reels_total_plays": 211,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 4515,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 2
@@ -6834,16 +4593,7 @@
 "COMMENT": 3
 },
 "post_media_view": 211,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 194,
 "post_clicks": 1,
 "post_clicks_by_type": {
 "other clicks": 1
@@ -6859,65 +4609,20 @@
 "like": 2,
 "comment": 2
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 44,
 "post_video_views_autoplayed": 44,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 44,
-"post_video_views_15s": [
-[
-"2026-12-26",
-15
-],
-[
-"2026-12-27",
-15
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 15,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 10,
 "post_video_complete_views_30s_unique": 10,
 "post_video_complete_views_30s_autoplayed": 10,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 2,
 "post_video_complete_views_organic_unique": 2,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 876033,
+"post_video_view_time_organic": 876033,
 "post_video_length": 48300,
 "post_video_retention_graph": {
 "0": 1,
@@ -7014,42 +4719,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 876033
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 3,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1153879367532216",
@@ -7060,16 +4735,7 @@
 "blue_reels_play_count": 254,
 "fb_reels_replay_count": 29,
 "fb_reels_total_plays": 283,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 5590,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 8
@@ -7079,16 +4745,7 @@
 "COMMENT": 1
 },
 "post_media_view": 283,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 254,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {
@@ -7104,65 +4761,20 @@
 "like": 7,
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 66,
 "post_video_views_autoplayed": 66,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 66,
-"post_video_views_15s": [
-[
-"2026-12-26",
-24
-],
-[
-"2026-12-27",
-24
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 24,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 19,
 "post_video_complete_views_30s_unique": 19,
 "post_video_complete_views_30s_autoplayed": 19,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 8,
 "post_video_complete_views_organic_unique": 8,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 1419913,
+"post_video_view_time_organic": 1419913,
 "post_video_length": 44500,
 "post_video_retention_graph": {
 "0": 1,
@@ -7261,42 +4873,12 @@
 "page_owned": 1411495,
 "shared": 8418
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 8,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1527682072570604",
@@ -7307,16 +4889,7 @@
 "blue_reels_play_count": 113,
 "fb_reels_replay_count": 7,
 "fb_reels_total_plays": 120,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 3900,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 1
@@ -7325,16 +4898,7 @@
 "COMMENT": 1
 },
 "post_media_view": 120,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 113,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {
@@ -7348,65 +4912,20 @@
 "like": 1,
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 19,
 "post_video_views_autoplayed": 19,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 18,
-"post_video_views_15s": [
-[
-"2026-12-26",
-5
-],
-[
-"2026-12-27",
-5
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 5,
+"post_video_views_60s_excludes_shorter": 1,
 "post_video_complete_views_30s_organic": 4,
 "post_video_complete_views_30s_unique": 4,
 "post_video_complete_views_30s_autoplayed": 4,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 0,
 "post_video_complete_views_organic_unique": 0,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 440799,
+"post_video_view_time_organic": 440799,
 "post_video_length": 76800,
 "post_video_retention_graph": {
 "0": 1,
@@ -7503,42 +5022,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 440799
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 2,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1146524684924044",
@@ -7549,16 +5038,7 @@
 "blue_reels_play_count": 204,
 "fb_reels_replay_count": 4,
 "fb_reels_total_plays": 208,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 3153,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 3
@@ -7567,16 +5047,7 @@
 "COMMENT": 1
 },
 "post_media_view": 208,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 203,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {
@@ -7590,65 +5061,20 @@
 "like": 3,
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 35,
 "post_video_views_autoplayed": 35,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 33,
-"post_video_views_15s": [
-[
-"2026-12-26",
-5
-],
-[
-"2026-12-27",
-5
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 5,
+"post_video_views_60s_excludes_shorter": 2,
 "post_video_complete_views_30s_organic": 5,
 "post_video_complete_views_30s_unique": 4,
 "post_video_complete_views_30s_autoplayed": 5,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 0,
 "post_video_complete_views_organic_unique": 0,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 643330,
+"post_video_view_time_organic": 643330,
 "post_video_length": 83600,
 "post_video_retention_graph": {
 "0": 0.9714,
@@ -7745,42 +5171,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 643330
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 4,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1994410141518208",
@@ -7791,16 +5187,7 @@
 "blue_reels_play_count": 80,
 "fb_reels_replay_count": 2,
 "fb_reels_total_plays": 82,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 3594,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 1
@@ -7809,16 +5196,7 @@
 "COMMENT": 1
 },
 "post_media_view": 82,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 80,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {
@@ -7832,65 +5210,20 @@
 "like": 1,
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 15,
 "post_video_views_autoplayed": 15,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 15,
-"post_video_views_15s": [
-[
-"2026-12-26",
-4
-],
-[
-"2026-12-27",
-4
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 4,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 3,
 "post_video_complete_views_30s_unique": 3,
 "post_video_complete_views_30s_autoplayed": 3,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 0,
 "post_video_complete_views_organic_unique": 0,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 287590,
+"post_video_view_time_organic": 287590,
 "post_video_length": 43600,
 "post_video_retention_graph": {
 "0": 1,
@@ -7987,42 +5320,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 287590
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 2,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1795879468144400",
@@ -8033,16 +5336,7 @@
 "blue_reels_play_count": 202,
 "fb_reels_replay_count": 10,
 "fb_reels_total_plays": 212,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 3995,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 4
@@ -8051,16 +5345,7 @@
 "COMMENT": 1
 },
 "post_media_view": 212,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 201,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {
@@ -8074,65 +5359,20 @@
 "like": 4,
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 40,
 "post_video_views_autoplayed": 39,
 "post_video_views_clicked_to_play": 1,
 "post_video_views_sound_on": 39,
-"post_video_views_15s": [
-[
-"2026-12-26",
-14
-],
-[
-"2026-12-27",
-14
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 14,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 8,
 "post_video_complete_views_30s_unique": 8,
 "post_video_complete_views_30s_autoplayed": 8,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 1,
 "post_video_complete_views_organic_unique": 1,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 807127,
+"post_video_view_time_organic": 807127,
 "post_video_length": 38600,
 "post_video_retention_graph": {
 "0": 1,
@@ -8271,42 +5511,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 807127
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 4,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1118535457839686",
@@ -8317,32 +5527,14 @@
 "blue_reels_play_count": 1,
 "fb_reels_replay_count": 0,
 "fb_reels_total_plays": 1,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 4058,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {},
 "post_video_social_actions": {
 "COMMENT": 1
 },
 "post_media_view": 1,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 1,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {},
@@ -8352,65 +5544,20 @@
 "post_activity_by_action_type_unique": {
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 1,
 "post_video_views_autoplayed": 1,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 1,
-"post_video_views_15s": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 0,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 0,
 "post_video_complete_views_30s_unique": 0,
 "post_video_complete_views_30s_autoplayed": 0,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 0,
 "post_video_complete_views_organic_unique": 0,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 4058,
+"post_video_view_time_organic": 4058,
 "post_video_length": 43200,
 "post_video_retention_graph": {
 "0": 1,
@@ -8507,42 +5654,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 4058
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 1,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1792552772449506",
@@ -8553,32 +5670,14 @@
 "blue_reels_play_count": 1,
 "fb_reels_replay_count": 1,
 "fb_reels_total_plays": 2,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 10318,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {},
 "post_video_social_actions": {
 "COMMENT": 1
 },
 "post_media_view": 2,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 1,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {},
@@ -8588,65 +5687,20 @@
 "post_activity_by_action_type_unique": {
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 1,
 "post_video_views_autoplayed": 1,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 1,
-"post_video_views_15s": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 0,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 0,
 "post_video_complete_views_30s_unique": 0,
 "post_video_complete_views_30s_autoplayed": 0,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 0,
 "post_video_complete_views_organic_unique": 0,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 10318,
+"post_video_view_time_organic": 10318,
 "post_video_length": 94800,
 "post_video_retention_graph": {
 "0": 1,
@@ -8743,42 +5797,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 10318
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 1,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1549358363704903",
@@ -8789,32 +5813,14 @@
 "blue_reels_play_count": 2,
 "fb_reels_replay_count": 1,
 "fb_reels_total_plays": 3,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 3075,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {},
 "post_video_social_actions": {
 "COMMENT": 1
 },
 "post_media_view": 3,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 1,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {},
@@ -8824,65 +5830,20 @@
 "post_activity_by_action_type_unique": {
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 1,
 "post_video_views_autoplayed": 1,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 1,
-"post_video_views_15s": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 0,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 0,
 "post_video_complete_views_30s_unique": 0,
 "post_video_complete_views_30s_autoplayed": 0,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 0,
 "post_video_complete_views_organic_unique": 0,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 6151,
+"post_video_view_time_organic": 6151,
 "post_video_length": 42700,
 "post_video_retention_graph": {
 "0": 1,
@@ -8979,42 +5940,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 6151
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 1,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "2517633995311710",
@@ -9025,32 +5956,14 @@
 "blue_reels_play_count": 1,
 "fb_reels_replay_count": 0,
 "fb_reels_total_plays": 1,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 1946,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {},
 "post_video_social_actions": {
 "COMMENT": 1
 },
 "post_media_view": 1,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 1,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {},
@@ -9060,65 +5973,20 @@
 "post_activity_by_action_type_unique": {
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 0,
 "post_video_views_autoplayed": 0,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 0,
-"post_video_views_15s": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 0,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 0,
 "post_video_complete_views_30s_unique": 0,
 "post_video_complete_views_30s_autoplayed": 0,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 0,
 "post_video_complete_views_organic_unique": 0,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 1946,
+"post_video_view_time_organic": 1946,
 "post_video_length": 43000,
 "post_video_retention_graph": {},
 "post_video_retention_graph_autoplayed": {},
@@ -9129,42 +5997,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 1946
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 1,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "2637536886660414",
@@ -9175,32 +6013,14 @@
 "blue_reels_play_count": 1,
 "fb_reels_replay_count": 0,
 "fb_reels_total_plays": 1,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 1355,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {},
 "post_video_social_actions": {
 "COMMENT": 1
 },
 "post_media_view": 1,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 1,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {},
@@ -9210,65 +6030,20 @@
 "post_activity_by_action_type_unique": {
 "comment": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 0,
 "post_video_views_autoplayed": 0,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 0,
-"post_video_views_15s": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 0,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 0,
 "post_video_complete_views_30s_unique": 0,
 "post_video_complete_views_30s_autoplayed": 0,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 0,
 "post_video_complete_views_organic_unique": 0,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 1355,
+"post_video_view_time_organic": 1355,
 "post_video_length": 40400,
 "post_video_retention_graph": {},
 "post_video_retention_graph_autoplayed": {},
@@ -9279,42 +6054,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 1355
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 1,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1184083297391493",
@@ -9325,32 +6070,14 @@
 "blue_reels_play_count": 228,
 "fb_reels_replay_count": 15,
 "fb_reels_total_plays": 243,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 4039,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 1
 },
 "post_video_social_actions": {},
 "post_media_view": 243,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 227,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {
@@ -9362,65 +6089,20 @@
 "post_activity_by_action_type_unique": {
 "like": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 59,
 "post_video_views_autoplayed": 58,
 "post_video_views_clicked_to_play": 1,
 "post_video_views_sound_on": 59,
-"post_video_views_15s": [
-[
-"2026-12-26",
-13
-],
-[
-"2026-12-27",
-13
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 13,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 9,
 "post_video_complete_views_30s_unique": 9,
 "post_video_complete_views_30s_autoplayed": 9,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 1,
 "post_video_complete_views_organic_unique": 1,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 921027,
+"post_video_view_time_organic": 921027,
 "post_video_length": 52821,
 "post_video_retention_graph": {
 "0": 1,
@@ -9559,42 +6241,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 921027
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 1,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1183130950817807",
@@ -9605,32 +6257,14 @@
 "blue_reels_play_count": 208,
 "fb_reels_replay_count": 16,
 "fb_reels_total_plays": 224,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 4657,
 "post_video_followers": 1,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 3
 },
 "post_video_social_actions": {},
 "post_media_view": 224,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 208,
 "post_clicks": 1,
 "post_clicks_by_type": {
 "other clicks": 1
@@ -9644,65 +6278,20 @@
 "post_activity_by_action_type_unique": {
 "like": 3
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 77,
 "post_video_views_autoplayed": 77,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 76,
-"post_video_views_15s": [
-[
-"2026-12-26",
-10
-],
-[
-"2026-12-27",
-10
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 10,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 7,
 "post_video_complete_views_30s_unique": 7,
 "post_video_complete_views_30s_autoplayed": 7,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 1,
 "post_video_complete_views_organic_unique": 1,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 968837,
+"post_video_view_time_organic": 968837,
 "post_video_length": 50410,
 "post_video_retention_graph": {
 "0": 1,
@@ -9799,42 +6388,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 968837
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 3,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1174386721732032",
@@ -9845,16 +6404,7 @@
 "blue_reels_play_count": 14509,
 "fb_reels_replay_count": 2199,
 "fb_reels_total_plays": 16708,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 14724,
 "post_video_followers": 127,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 461,
@@ -9865,16 +6415,7 @@
 "SHARE": 15
 },
 "post_media_view": 16708,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 14592,
 "post_clicks": 78,
 "post_clicks_by_type": {
 "other clicks": 78
@@ -9893,65 +6434,20 @@
 "like": 454,
 "comment": 7
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 7264,
 "post_video_views_autoplayed": 7230,
 "post_video_views_clicked_to_play": 34,
 "post_video_views_sound_on": 7170,
-"post_video_views_15s": [
-[
-"2026-12-26",
-3984
-],
-[
-"2026-12-27",
-3984
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 3984,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 3140,
 "post_video_complete_views_30s_unique": 3122,
 "post_video_complete_views_30s_autoplayed": 3125,
 "post_video_complete_views_30s_clicked_to_play": 15,
 "post_video_complete_views_organic": 602,
 "post_video_complete_views_organic_unique": 595,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 213633552,
+"post_video_view_time_organic": 213633552,
 "post_video_length": 58510,
 "post_video_retention_graph": {
 "0": 0.9997,
@@ -10204,42 +6700,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 213633552
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 463,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1825176068710415",
@@ -10250,94 +6716,31 @@
 "blue_reels_play_count": 243,
 "fb_reels_replay_count": 3,
 "fb_reels_total_plays": 246,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 2197,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {},
 "post_video_social_actions": {},
 "post_media_view": 246,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 241,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {},
 "post_activity_by_action_type": {},
 "post_activity_by_action_type_unique": {},
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 25,
 "post_video_views_autoplayed": 25,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 25,
-"post_video_views_15s": [
-[
-"2026-12-26",
-5
-],
-[
-"2026-12-27",
-5
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 5,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 4,
 "post_video_complete_views_30s_unique": 4,
 "post_video_complete_views_30s_autoplayed": 4,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 0,
 "post_video_complete_views_organic_unique": 0,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 533935,
+"post_video_view_time_organic": 533935,
 "post_video_length": 58510,
 "post_video_retention_graph": {
 "0": 1,
@@ -10434,42 +6837,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 533935
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 0,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1332274202889488",
@@ -10480,32 +6853,14 @@
 "blue_reels_play_count": 215,
 "fb_reels_replay_count": 15,
 "fb_reels_total_plays": 230,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 7615,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 1
 },
 "post_video_social_actions": {},
 "post_media_view": 230,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 215,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {
@@ -10517,65 +6872,20 @@
 "post_activity_by_action_type_unique": {
 "like": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 106,
 "post_video_views_autoplayed": 105,
 "post_video_views_clicked_to_play": 1,
 "post_video_views_sound_on": 103,
-"post_video_views_15s": [
-[
-"2026-12-26",
-18
-],
-[
-"2026-12-27",
-18
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 18,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 14,
 "post_video_complete_views_30s_unique": 14,
 "post_video_complete_views_30s_autoplayed": 13,
 "post_video_complete_views_30s_clicked_to_play": 1,
 "post_video_complete_views_organic": 6,
 "post_video_complete_views_organic_unique": 6,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 1637275,
+"post_video_view_time_organic": 1637275,
 "post_video_length": 55703,
 "post_video_retention_graph": {
 "0": 1,
@@ -10761,42 +7071,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 1637275
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 1,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1914685636357445",
@@ -10807,32 +7087,14 @@
 "blue_reels_play_count": 202,
 "fb_reels_replay_count": 13,
 "fb_reels_total_plays": 215,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 6458,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 3
 },
 "post_video_social_actions": {},
 "post_media_view": 215,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 201,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {
@@ -10844,65 +7106,20 @@
 "post_activity_by_action_type_unique": {
 "like": 3
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 47,
 "post_video_views_autoplayed": 47,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 47,
-"post_video_views_15s": [
-[
-"2026-12-26",
-23
-],
-[
-"2026-12-27",
-23
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 23,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 16,
 "post_video_complete_views_30s_unique": 16,
 "post_video_complete_views_30s_autoplayed": 16,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 2,
 "post_video_complete_views_organic_unique": 2,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 1304641,
+"post_video_view_time_organic": 1304641,
 "post_video_length": 49896,
 "post_video_retention_graph": {
 "0": 1,
@@ -10999,42 +7216,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 1304641
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 3,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1676878107180023",
@@ -11045,32 +7232,14 @@
 "blue_reels_play_count": 127,
 "fb_reels_replay_count": 9,
 "fb_reels_total_plays": 136,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 4793,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 2
 },
 "post_video_social_actions": {},
 "post_media_view": 136,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 127,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {
@@ -11082,65 +7251,20 @@
 "post_activity_by_action_type_unique": {
 "like": 2
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 45,
 "post_video_views_autoplayed": 45,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 44,
-"post_video_views_15s": [
-[
-"2026-12-26",
-6
-],
-[
-"2026-12-27",
-6
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 6,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 5,
 "post_video_complete_views_30s_unique": 5,
 "post_video_complete_views_30s_autoplayed": 5,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 4,
 "post_video_complete_views_organic_unique": 4,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 608807,
+"post_video_view_time_organic": 608807,
 "post_video_length": 50521,
 "post_video_retention_graph": {
 "0": 1,
@@ -11237,42 +7361,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 608807
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 2,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1770537594012778",
@@ -11283,32 +7377,14 @@
 "blue_reels_play_count": 228,
 "fb_reels_replay_count": 16,
 "fb_reels_total_plays": 244,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 3004,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 8
 },
 "post_video_social_actions": {},
 "post_media_view": 244,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 228,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {
@@ -11320,65 +7396,20 @@
 "post_activity_by_action_type_unique": {
 "like": 8
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 27,
 "post_video_views_autoplayed": 26,
 "post_video_views_clicked_to_play": 1,
 "post_video_views_sound_on": 27,
-"post_video_views_15s": [
-[
-"2026-12-26",
-8
-],
-[
-"2026-12-27",
-8
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 8,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 6,
 "post_video_complete_views_30s_unique": 6,
 "post_video_complete_views_30s_autoplayed": 6,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 4,
 "post_video_complete_views_organic_unique": 4,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 684979,
+"post_video_view_time_organic": 684979,
 "post_video_length": 51021,
 "post_video_retention_graph": {
 "0": 1,
@@ -11517,42 +7548,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 684979
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 8,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1155871693713351",
@@ -11563,94 +7564,31 @@
 "blue_reels_play_count": 51,
 "fb_reels_replay_count": 3,
 "fb_reels_total_plays": 54,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 4468,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {},
 "post_video_social_actions": {},
 "post_media_view": 54,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 51,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {},
 "post_activity_by_action_type": {},
 "post_activity_by_action_type_unique": {},
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 16,
 "post_video_views_autoplayed": 16,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 15,
-"post_video_views_15s": [
-[
-"2026-12-26",
-3
-],
-[
-"2026-12-27",
-3
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 3,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 3,
 "post_video_complete_views_30s_unique": 3,
 "post_video_complete_views_30s_autoplayed": 3,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 0,
 "post_video_complete_views_organic_unique": 0,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 227879,
+"post_video_view_time_organic": 227879,
 "post_video_length": 43763,
 "post_video_retention_graph": {
 "0": 1,
@@ -11747,42 +7685,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 227879
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 0,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "3740823652732131",
@@ -11793,94 +7701,31 @@
 "blue_reels_play_count": 94,
 "fb_reels_replay_count": 9,
 "fb_reels_total_plays": 103,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 9385,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {},
 "post_video_social_actions": {},
 "post_media_view": 103,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 94,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {},
 "post_activity_by_action_type": {},
 "post_activity_by_action_type_unique": {},
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 29,
 "post_video_views_autoplayed": 29,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 29,
-"post_video_views_15s": [
-[
-"2026-12-26",
-18
-],
-[
-"2026-12-27",
-18
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 18,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 18,
 "post_video_complete_views_30s_unique": 18,
 "post_video_complete_views_30s_autoplayed": 18,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 10,
 "post_video_complete_views_organic_unique": 10,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 882255,
+"post_video_view_time_organic": 882255,
 "post_video_length": 42021,
 "post_video_retention_graph": {
 "0": 1,
@@ -11977,42 +7822,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 882255
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 0,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "2133022237321896",
@@ -12023,32 +7838,14 @@
 "blue_reels_play_count": 309,
 "fb_reels_replay_count": 35,
 "fb_reels_total_plays": 344,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 15279,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 2
 },
 "post_video_social_actions": {},
 "post_media_view": 344,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 308,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {
@@ -12060,65 +7857,20 @@
 "post_activity_by_action_type_unique": {
 "like": 2
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 161,
 "post_video_views_autoplayed": 159,
 "post_video_views_clicked_to_play": 2,
 "post_video_views_sound_on": 156,
-"post_video_views_15s": [
-[
-"2026-12-26",
-101
-],
-[
-"2026-12-27",
-101
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 101,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 86,
 "post_video_complete_views_30s_unique": 86,
 "post_video_complete_views_30s_autoplayed": 84,
 "post_video_complete_views_30s_clicked_to_play": 2,
 "post_video_complete_views_organic": 36,
 "post_video_complete_views_organic_unique": 36,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 4721515,
+"post_video_view_time_organic": 4721515,
 "post_video_length": 45227,
 "post_video_retention_graph": {
 "0": 1,
@@ -12345,42 +8097,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 4721515
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 2,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1864904317883088",
@@ -12391,32 +8113,14 @@
 "blue_reels_play_count": 42,
 "fb_reels_replay_count": 2,
 "fb_reels_total_plays": 44,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 10916,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 1
 },
 "post_video_social_actions": {},
 "post_media_view": 44,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 40,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {
@@ -12428,65 +8132,20 @@
 "post_activity_by_action_type_unique": {
 "like": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 19,
 "post_video_views_autoplayed": 19,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 19,
-"post_video_views_15s": [
-[
-"2026-12-26",
-10
-],
-[
-"2026-12-27",
-10
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 10,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 6,
 "post_video_complete_views_30s_unique": 6,
 "post_video_complete_views_30s_autoplayed": 6,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 2,
 "post_video_complete_views_organic_unique": 2,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 458502,
+"post_video_view_time_organic": 458502,
 "post_video_length": 49621,
 "post_video_retention_graph": {
 "0": 1,
@@ -12583,42 +8242,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 458502
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 1,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1786589239099654",
@@ -12629,32 +8258,14 @@
 "blue_reels_play_count": 71,
 "fb_reels_replay_count": 14,
 "fb_reels_total_plays": 85,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 12099,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 2
 },
 "post_video_social_actions": {},
 "post_media_view": 85,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 69,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {
@@ -12666,65 +8277,20 @@
 "post_activity_by_action_type_unique": {
 "like": 2
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 35,
 "post_video_views_autoplayed": 34,
 "post_video_views_clicked_to_play": 1,
 "post_video_views_sound_on": 35,
-"post_video_views_15s": [
-[
-"2026-12-26",
-12
-],
-[
-"2026-12-27",
-12
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 12,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 11,
 "post_video_complete_views_30s_unique": 11,
 "post_video_complete_views_30s_autoplayed": 10,
 "post_video_complete_views_30s_clicked_to_play": 1,
 "post_video_complete_views_organic": 7,
 "post_video_complete_views_organic_unique": 7,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 859037,
+"post_video_view_time_organic": 859037,
 "post_video_length": 58121,
 "post_video_retention_graph": {
 "0": 1,
@@ -12863,42 +8429,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 859037
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 2,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "2289333911845238",
@@ -12909,32 +8445,14 @@
 "blue_reels_play_count": 213,
 "fb_reels_replay_count": 14,
 "fb_reels_total_plays": 227,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 5599,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 1
 },
 "post_video_social_actions": {},
 "post_media_view": 227,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 210,
 "post_clicks": 1,
 "post_clicks_by_type": {
 "other clicks": 1
@@ -12948,65 +8466,20 @@
 "post_activity_by_action_type_unique": {
 "like": 1
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 53,
 "post_video_views_autoplayed": 53,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 52,
-"post_video_views_15s": [
-[
-"2026-12-26",
-18
-],
-[
-"2026-12-27",
-18
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 18,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 14,
 "post_video_complete_views_30s_unique": 14,
 "post_video_complete_views_30s_autoplayed": 14,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 11,
 "post_video_complete_views_organic_unique": 11,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 1192761,
+"post_video_view_time_organic": 1192761,
 "post_video_length": 44721,
 "post_video_retention_graph": {
 "0": 0.9811,
@@ -13103,42 +8576,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 1192761
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 1,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1741515620833248",
@@ -13149,32 +8592,14 @@
 "blue_reels_play_count": 40,
 "fb_reels_replay_count": 5,
 "fb_reels_total_plays": 45,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 9204,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 5
 },
 "post_video_social_actions": {},
 "post_media_view": 45,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 39,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {
@@ -13186,65 +8611,20 @@
 "post_activity_by_action_type_unique": {
 "like": 5
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 18,
 "post_video_views_autoplayed": 18,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 18,
-"post_video_views_15s": [
-[
-"2026-12-26",
-6
-],
-[
-"2026-12-27",
-6
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 6,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 5,
 "post_video_complete_views_30s_unique": 5,
 "post_video_complete_views_30s_autoplayed": 5,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 3,
 "post_video_complete_views_organic_unique": 3,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 368179,
+"post_video_view_time_organic": 368179,
 "post_video_length": 46121,
 "post_video_retention_graph": {
 "0": 1,
@@ -13341,42 +8721,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 368179
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 5,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 },
 {
 "id": "1156929940138638",
@@ -13387,32 +8737,14 @@
 "blue_reels_play_count": 235,
 "fb_reels_replay_count": 30,
 "fb_reels_total_plays": 265,
-"post_video_avg_time_watched": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_avg_time_watched": 6916,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 18
 },
 "post_video_social_actions": {},
 "post_media_view": 265,
-"post_total_media_view_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_total_media_view_unique": 225,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {
@@ -13424,65 +8756,20 @@
 "post_activity_by_action_type_unique": {
 "like": 18
 },
-"post_video_views": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views": 65,
 "post_video_views_autoplayed": 65,
 "post_video_views_clicked_to_play": 0,
 "post_video_views_sound_on": 60,
-"post_video_views_15s": [
-[
-"2026-12-26",
-22
-],
-[
-"2026-12-27",
-22
-]
-],
-"post_video_views_60s_excludes_shorter": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_views_15s": 22,
+"post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 18,
 "post_video_complete_views_30s_unique": 18,
 "post_video_complete_views_30s_autoplayed": 18,
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 15,
 "post_video_complete_views_organic_unique": 15,
-"post_video_view_time": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"post_video_view_time_organic": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
+"post_video_view_time": 1625264,
+"post_video_view_time_organic": 1625264,
 "post_video_length": 58121,
 "post_video_retention_graph": {
 "0": 0.9846,
@@ -13579,42 +8866,12 @@
 "post_video_view_time_by_distribution_type": {
 "page_owned": 1625264
 },
-"post_video_social_actions_count_unique": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-],
-"content_monetization_earnings": [
-[
-"2026-12-26",
-{
+"post_video_social_actions_count_unique": 18,
+"content_monetization_earnings": {
 "currency": "USD",
 "microAmount": 0
-}
-],
-[
-"2026-12-27",
-{
-"currency": "USD",
-"microAmount": 0
-}
-]
-],
-"monetization_approximate_earnings": [
-[
-"2026-12-26",
-0
-],
-[
-"2026-12-27",
-0
-]
-]
+},
+"monetization_approximate_earnings": 0
 }
 ]
 },
@@ -13658,8 +8915,8 @@
 "REEL": 3538
 },
 "views/follow_type": {
-"NON_FOLLOWER": 3516,
-"FOLLOWER": 22
+"FOLLOWER": 22,
+"NON_FOLLOWER": 3516
 },
 "profile_views": 2,
 "website_clicks": 0,
@@ -14783,42 +10040,10 @@
 ]
 },
 "refused": {
-"fb post post_media_view": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_total_media_view_unique": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_clicks": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_clicks_by_type": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_reactions_by_type_total": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_activity_by_action_type": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_activity_by_action_type_unique": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_video_views": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_video_views_autoplayed": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_video_views_clicked_to_play": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_video_views_sound_on": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_video_views_15s": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_video_views_60s_excludes_shorter": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_video_complete_views_30s_organic": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_video_complete_views_30s_unique": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_video_complete_views_30s_autoplayed": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_video_complete_views_30s_clicked_to_play": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_video_complete_views_organic": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_video_complete_views_organic_unique": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_video_avg_time_watched": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_video_view_time": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_video_view_time_organic": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_video_length": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_video_retention_graph": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_video_retention_graph_autoplayed": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_video_retention_graph_clicked_to_play": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_video_view_time_by_age_bucket_and_gender": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_video_view_time_by_region_id": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_video_view_time_by_country_id": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_video_views_by_distribution_type": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_video_view_time_by_distribution_type": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post post_video_social_actions_count_unique": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post content_monetization_earnings": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"fb post monetization_approximate_earnings": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
+"fb post 1500039859851414_3030437484002941 (2026-12-27)": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
+"fb post 1500039859851414_1870340727627887 (2026-12-24)": "Unsupported get request. Object with ID '1500039859851414_1870340727627887' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
+"ig media 17972139413574364 (2024-04-11)": "Invalid parameter",
 "ig media 17976168470533745 (2024-04-11)": "Invalid parameter",
-"ig media 17842836468200609 (2024-04-11)": "Invalid parameter",
-"ig media 17972139413574364 (2024-04-11)": "Invalid parameter"
+"ig media 17842836468200609 (2024-04-11)": "Invalid parameter"
 }
 }
