@@ -1,10 +1,12 @@
 """Keep the YugYogii YouTube playlists as teams/yugyogii/playlists.json says (Sid, 30 Dec 2026).
 
-Per playlist: "title", "description", "videos" (YouTube ids, in story order), "match" (words) and "id" (once it exists).
+Per playlist: "title", "description", "videos" (YouTube ids, in story order), "later" (queue ids, resolved with yt_done.json,
+added after "videos"), "match" (words) and "id" (once it exists). One is created only when it has 3 videos to show.
 - Listed videos are added in that order. A video published on or after "auto_from" joins the first playlist with a match
   word in its title, unless it is listed somewhere or in "skip". Shorts only (up to 3 minutes): YouTube turns a playlist
   into a Shorts series only when every video in it is a Short.
 - Videos published on or after "auto_from" wait until "hold_until", so the 20-upload test (read 12 Jan 2027) stays clean.
+- "hide": old playlists set to private once every playlist that is due exists (Sid can switch them back).
 - Only adds: never removes a video, never deletes a playlist, never edits a video. An existing playlist ("id") gets the
   title and description of the file if they differ. An "id" YouTube no longer has is skipped, never made again.
 - "approved" holds Sid's yes in his words; while it is empty nothing is written.
@@ -15,6 +17,7 @@ import datetime as dt, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from yt_upload import API, call, channel, log, token  # noqa: E402
 
+DONE = "teams/yugyogii/yt_done.json"
 CFG = "teams/yugyogii/playlists.json"
 WRITE = os.environ.get("WRITE") == "1"
 
@@ -65,7 +68,9 @@ def public_videos(H, uploads):
 
 
 def main():
-    cfg = json.load(open(CFG, encoding="utf-8"))
+    cfg, done = json.load(open(CFG, encoding="utf-8")), json.load(open(DONE, encoding="utf-8"))
+    for p in cfg["playlists"]:
+        p["videos"] = p["videos"] + [done[q] for q in p["later"] if q in done]
     write = WRITE and bool(cfg["approved"])
     H = {"Authorization": f"Bearer {token()}", "Content-Type": "application/json"}
     videos = public_videos(H, channel(H))
@@ -88,6 +93,9 @@ def main():
         if pid and pid not in have:
             print(f"::warning::playlist {title} ({pid}) is no longer on the channel; left alone")
             continue
+        if not pid and len(ids) < 3:
+            log("later:", title, f"({len(ids)} of 3 videos)")
+            continue
         snip = {"title": title, "description": p["description"], "defaultLanguage": "hi"}
         old = have[pid]["snippet"] if pid else {}
         if any(old.get(k, "") != snip[k] for k in ("title", "description")):
@@ -104,6 +112,12 @@ def main():
             if write:
                 call(f"{API}/playlistItems?part=snippet", json.dumps({"snippet": {"playlistId": pid, "resourceId": {
                     "kind": "youtube#video", "videoId": v}}}).encode(), H)
+    for i in cfg["hide"]:
+        if i in have and have[i]["status"]["privacyStatus"] == "public":
+            log("hide", i, have[i]["snippet"]["title"])
+            if write:
+                call(f"{API}/playlists?part=snippet,status", json.dumps({"id": i, "status": {"privacyStatus": "private"}, "snippet": {
+                    "title": have[i]["snippet"]["title"], "description": have[i]["snippet"].get("description", "")}}).encode(), H, "PUT")
 
 
 if __name__ == "__main__":
