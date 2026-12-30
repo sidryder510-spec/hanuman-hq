@@ -8,6 +8,6 @@ Sid (30 Dec): "play list creation also to be need". Plan: `teams/yugyogii/playli
 **4. Editor.** No video changed.
 **5. Publisher.** Shorts only, one playlist per video. Left out: 12 Shorts of 2023 and 2 long music tracks (another style), Shani Margi (its date has passed), and three Hanuman and Bhairav Shorts whose story is told again in a stronger or coming video.
 **6. Analyst.** The 20 test uploads (27 Dec to 5 Jan) join on 13 Jan, after the 12 Jan read. Judge by playlist starts (Reporting API, first files about 1 Jan) and returning viewers in Studio, monthly.
-**7. Niche Researcher.** YouTube Help 16590581: a playlist holding only Shorts can get "show features" in Studio, and viewers then swipe from one episode to the next. Whether our channel has that switch is not checked (needs Studio).
+**7. Niche Researcher.** YouTube Help 16590581: a playlist holding only Shorts can get "show features" in Studio, and viewers then swipe from one episode to the next. Tubefilter (24 Sep) says it is for Partner Program channels, so probably not ours yet; not checked in Studio.
 **8. Fact-Checker.** Descriptions only name stories the listed videos tell; no scripture claim made. Not checked by a second person.
 **9. Independent Reviewer.** Not run: no video or script here.
