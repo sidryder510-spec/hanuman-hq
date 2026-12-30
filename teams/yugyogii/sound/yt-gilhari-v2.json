@@ -1,0 +1,29 @@
+{
+ "episode": "yt-gilhari-v2",
+ "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-gilhari-v2-puppet.mp4",
+ "sha256": "faab88787df3f90bbea03b414d69de8e965fdf1edb7ff911af6e6fe459856611",
+ "checked": "2026-12-30T07:48Z",
+ "faults": {},
+ "words": {
+  "verdict": "CHECK",
+  "model": "gemini-3.8-flash",
+  "lines": [
+   "20: CHECK 0.00 | script: और जहाँ-जहाँ उँगलियाँ गईं, वहाँ धारियाँ बन गईं। | heard: "
+  ]
+ },
+ "numbers": {
+  "loudness_lufs": -15.3,
+  "true_peak_dbtp": -0.8,
+  "silent_start_s": 0.0,
+  "silent_end_s": 0.35,
+  "voice_shift_s": 0.0,
+  "voice_level_db": -22.4,
+  "voice_lowest_db": -1.5,
+  "loudest_music_over_voice_db": -2.7,
+  "least_audible_word": 0.57,
+  "median_audible": 0.95,
+  "strongest_click": 0.0007,
+  "flat_tops in the finished sound": 0.29,
+  "flat_tops in the voice take": 0.18
+ }
+}
