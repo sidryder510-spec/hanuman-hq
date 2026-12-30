@@ -62,6 +62,7 @@ jobs:
           GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
           YT_REFRESH_TOKEN_YUGYOGII: ${{ secrets.YT_REFRESH_TOKEN_YUGYOGII }}
       - name: Commit results
+        if: always()  # a fault in the summary must not lose the curves
         run: |
           git config user.name "hanuman-analytics"
           git config user.email "actions@users.noreply.github.com"
