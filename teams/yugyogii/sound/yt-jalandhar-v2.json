@@ -1,0 +1,27 @@
+{
+ "episode": "yt-jalandhar-v2",
+ "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-jalandhar-v2-puppet.mp4",
+ "sha256": "93de091d930c6c79c26db7a6696661e561d3b023bbfa29832e10df4947b297a6",
+ "checked": "2026-12-30T07:51Z",
+ "faults": {},
+ "words": {
+  "verdict": "PASS",
+  "model": "gemini-3-flash-preview",
+  "lines": []
+ },
+ "numbers": {
+  "loudness_lufs": -15.1,
+  "true_peak_dbtp": -0.8,
+  "silent_start_s": 0.0,
+  "silent_end_s": 0.4,
+  "voice_shift_s": 0.0,
+  "voice_level_db": -23.3,
+  "voice_lowest_db": -2.8,
+  "loudest_music_over_voice_db": 0.6,
+  "least_audible_word": 0.6,
+  "median_audible": 0.92,
+  "strongest_click": 0.0032,
+  "flat_tops in the finished sound": 0.0,
+  "flat_tops in the voice take": 0.0
+ }
+}

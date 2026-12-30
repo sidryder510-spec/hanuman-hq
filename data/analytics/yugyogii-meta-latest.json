@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "window": "last 7 days to today 00:00",
  "facebook": {
   "page": {
@@ -13,10 +13,6 @@
   },
   "last_7d": {
    "page_post_engagements": [
-    [
-     "2026-12-23",
-     4
-    ],
     [
      "2026-12-24",
      2
@@ -40,13 +36,13 @@
     [
      "2026-12-29",
      4
+    ],
+    [
+     "2026-12-30",
+     4
     ]
    ],
    "page_video_views": [
-    [
-     "2026-12-23",
-     67
-    ],
     [
      "2026-12-24",
      17
@@ -70,13 +66,13 @@
     [
      "2026-12-29",
      43
+    ],
+    [
+     "2026-12-30",
+     37
     ]
    ],
    "page_follows": [
-    [
-     "2026-12-23",
-     140
-    ],
     [
      "2026-12-24",
      140
@@ -100,13 +96,13 @@
     [
      "2026-12-29",
      141
+    ],
+    [
+     "2026-12-30",
+     141
     ]
    ],
    "page_daily_follows_unique": [
-    [
-     "2026-12-23",
-     1
-    ],
     [
      "2026-12-24",
      0
@@ -130,10 +126,89 @@
     [
      "2026-12-29",
      1
+    ],
+    [
+     "2026-12-30",
+     0
     ]
    ]
   },
   "recent_videos": [
+   {
+    "id": "1469206441594612",
+    "created_time": "2026-12-30T02:01:47+0000",
+    "length": 65.4,
+    "permalink_url": "/reel/1469206441594612/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       144
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       149
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       2992
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
+   {
+    "id": "2490287271717770",
+    "created_time": "2026-12-29T14:02:00+0000",
+    "length": 62.7,
+    "permalink_url": "/reel/2490287271717770/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       35
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       35
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       5053
+      ]
+     ],
+     "post_video_followers": null,
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
    {
     "id": "1068749989640846",
     "created_time": "2026-12-29T02:02:01+0000",
@@ -143,19 +218,19 @@
      "blue_reels_play_count": [
       [
        "",
-       92
+       100
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       95
+       103
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       2562
+       2506
       ]
      ],
      "post_video_followers": [
@@ -183,19 +258,19 @@
      "blue_reels_play_count": [
       [
        "",
-       218
+       221
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       226
+       230
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       2228
+       2230
       ]
      ],
      "post_video_followers": [
@@ -426,100 +501,10 @@
       ]
      ]
     }
-   },
-   {
-    "id": "2665463643971825",
-    "created_time": "2026-12-25T14:02:23+0000",
-    "length": 62,
-    "permalink_url": "/reel/2665463643971825/",
-    "insights": {
-     "blue_reels_play_count": [
-      [
-       "",
-       122
-      ]
-     ],
-     "fb_reels_total_plays": [
-      [
-       "",
-       126
-      ]
-     ],
-     "post_video_avg_time_watched": [
-      [
-       "",
-       3701
-      ]
-     ],
-     "post_video_followers": [
-      [
-       "",
-       0
-      ]
-     ],
-     "post_video_social_actions": [
-      [
-       "",
-       {
-        "COMMENT": 1
-       }
-      ]
-     ]
-    }
-   },
-   {
-    "id": "1042048232281347",
-    "created_time": "2026-12-25T02:02:53+0000",
-    "length": 66.4,
-    "permalink_url": "/reel/1042048232281347/",
-    "insights": {
-     "blue_reels_play_count": [
-      [
-       "",
-       133
-      ]
-     ],
-     "fb_reels_total_plays": [
-      [
-       "",
-       136
-      ]
-     ],
-     "post_video_avg_time_watched": [
-      [
-       "",
-       5667
-      ]
-     ],
-     "post_video_followers": [
-      [
-       "",
-       0
-      ]
-     ],
-     "post_video_social_actions": [
-      [
-       "",
-       {
-        "COMMENT": 1
-       }
-      ]
-     ]
-    }
    }
   ],
   "audience": {
    "views_by_followers_or_not": [
-    {
-     "end_time": "2026-12-23T08:00:00+0000",
-     "is_from_followers": "1",
-     "value": 3
-    },
-    {
-     "end_time": "2026-12-23T08:00:00+0000",
-     "is_from_followers": "0",
-     "value": 199
-    },
     {
      "end_time": "2026-12-24T08:00:00+0000",
      "is_from_followers": "1",
@@ -579,33 +564,150 @@
      "end_time": "2026-12-29T08:00:00+0000",
      "is_from_followers": "0",
      "value": 319
+    },
+    {
+     "end_time": "2026-12-30T08:00:00+0000",
+     "is_from_followers": "1",
+     "value": 1
+    },
+    {
+     "end_time": "2026-12-30T08:00:00+0000",
+     "is_from_followers": "0",
+     "value": 197
     }
    ],
-   "watch_time_by_age_gender": {},
-   "videos_asked": 10
+   "ages": "data/analytics/yugyogii-meta-all-posts.json"
   }
  },
  "instagram": {
   "account": {
    "id": "17841465964250799",
    "followers_count": 6,
-   "media_count": 54,
+   "media_count": 56,
    "username": "yug.yogii"
   },
   "last_7d": {
-   "reach": 3099,
-   "views": 3514,
-   "accounts_engaged": 150,
-   "total_interactions": 217,
-   "likes": 147,
+   "reach": 3178,
+   "views": 3539,
+   "accounts_engaged": 142,
+   "total_interactions": 213,
+   "likes": 145,
    "comments": 14,
-   "shares": 31,
-   "saves": 19,
+   "shares": 28,
+   "saves": 18,
    "follows_and_unfollows": null,
    "profile_views": 2,
    "follower_count_daily": null
   },
   "recent_media": [
+   {
+    "id": "18207401269376855",
+    "caption": "बुधवार, गणेश जी का दिन: क्या उनका सिर शनि देव की नज़र से कटा था? 🚩\nब्रह्मवैवर्त ",
+    "comments_count": 1,
+    "like_count": 7,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/Dhjh9iBuhKQ/",
+    "timestamp": "2026-12-30T02:01:35+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       137
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       122
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       8
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       12666
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       1570697
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18004258059007998",
+    "caption": "श्रीराम की बड़ी बहन शांता के बारे में जानते हैं? 🚩\nवाल्मीकि रामायण में शांता राज",
+    "comments_count": 1,
+    "like_count": 7,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhiPkzISou_/",
+    "timestamp": "2026-12-29T14:01:49+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       213
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       191
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       8
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       12712
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       2453435
+      ]
+     ]
+    }
+   },
    {
     "id": "18117707909623281",
     "caption": "मंगलवार को हनुमान जी के भोग में तुलसी क्यों? 🚩\nपूरी रसोई खाकर भी जो भूख नहीं मिट",
@@ -619,13 +721,13 @@
      "views": [
       [
        "",
-       122
+       129
       ]
      ],
      "reach": [
       [
        "",
-       107
+       114
       ]
      ],
      "saved": [
@@ -649,13 +751,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       8839
+       8400
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       963467
+       982802
       ]
      ]
     }
@@ -664,7 +766,7 @@
     "id": "18202346263399235",
     "caption": "कोई बार बार अपमान करे, तो कितना सहें? 🚩\nश्रीकृष्ण ने शिशुपाल की 100 गालियाँ क्यो",
     "comments_count": 1,
-    "like_count": 6,
+    "like_count": 7,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/Dhfq0f8BqO9/",
@@ -673,13 +775,13 @@
      "views": [
       [
        "",
-       154
+       157
       ]
      ],
      "reach": [
       [
        "",
-       141
+       144
       ]
      ],
      "saved": [
@@ -697,19 +799,19 @@
      "total_interactions": [
       [
        "",
-       8
+       9
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       13493
+       13310
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1943117
+       1956654
       ]
      ]
     }
@@ -727,13 +829,13 @@
      "views": [
       [
        "",
-       585
+       586
       ]
      ],
      "reach": [
       [
        "",
-       546
+       548
       ]
      ],
      "saved": [
@@ -757,13 +859,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       9935
+       9919
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       5424898
+       5426200
       ]
      ]
     }
@@ -1159,19 +1261,19 @@
      "views": [
       [
        "",
-       1211
+       1212
       ]
      ],
      "reach": [
       [
        "",
-       1106
+       1108
       ]
      ],
      "saved": [
       [
        "",
-       10
+       9
       ]
      ],
      "shares": [
@@ -1183,19 +1285,19 @@
      "total_interactions": [
       [
        "",
-       62
+       61
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       10381
+       10373
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       11388051
+       11389791
       ]
      ]
     }
@@ -1307,114 +1409,6 @@
       ]
      ]
     }
-   },
-   {
-    "id": "17922722865518101",
-    "caption": "इनमें से कौन-सा दरवाज़ा आपको सबसे ज़्यादा खींचता है? 🚩 गीता 16.21: काम, क्रोध, ल",
-    "comments_count": 1,
-    "like_count": 8,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/DhQOCNuC6b3/",
-    "timestamp": "2026-12-22T14:01:58+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       122
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       113
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       0
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       1
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       10
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       11483
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       1263155
-      ]
-     ]
-    }
-   },
-   {
-    "id": "17924273322538206",
-    "caption": "दत्त भक्तों को भेजिए 🚩 एक बुलाया, तीन आए: ब्रह्मा, विष्णु, महेश। अत्रि ऋषि की यह",
-    "comments_count": 1,
-    "like_count": 3,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/DhO7l_jJcOC/",
-    "timestamp": "2026-12-22T02:01:31+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       116
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       106
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       0
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       0
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       4
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       12020
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       1262125
-      ]
-     ]
-    }
    }
   ],
   "audience": {
@@ -1427,15 +1421,17 @@
    "follower_demographics/city": {},
    "follower_demographics/country": {},
    "reach/followers_or_not": {
-    "NON_FOLLOWER": 3094,
-    "FOLLOWER": 4
+    "FOLLOWER": 3,
+    "NON_FOLLOWER": 3173
    },
    "views/followers_or_not": {
-    "NON_FOLLOWER": 3493,
-    "FOLLOWER": 21
+    "FOLLOWER": 22,
+    "NON_FOLLOWER": 3517
    }
   }
  },
- "errors": [],
+ "errors": [
+  "2490287271717770/video_insights post_video_followers: {\"error\":{\"message\":\"Page Insights is temporarily rate limited. Please try again later.\",\"type\":\"GraphServiceThrottlingHttp429Exception\",\"is_transient\":true,\"co"
+ ],
  "audience_gaps": []
 }

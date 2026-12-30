@@ -1,0 +1,27 @@
+{
+ "episode": "yt-kuber-v2",
+ "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-kuber-v2-puppet.mp4",
+ "sha256": "995ce5af26ba6bf0f055fcb50cb142e64189fbc92efde4fe1165ba71037f8385",
+ "checked": "2026-12-30T08:17Z",
+ "faults": {},
+ "words": {
+  "verdict": "PASS",
+  "model": "gemini-3-flash-preview",
+  "lines": []
+ },
+ "numbers": {
+  "loudness_lufs": -15.0,
+  "true_peak_dbtp": -0.6,
+  "silent_start_s": 0.0,
+  "silent_end_s": 0.53,
+  "voice_shift_s": 0.0,
+  "voice_level_db": -22.8,
+  "voice_lowest_db": -2.2,
+  "loudest_music_over_voice_db": -0.5,
+  "least_audible_word": 0.52,
+  "median_audible": 0.93,
+  "strongest_click": 0.0016,
+  "flat_tops in the finished sound": 0.0,
+  "flat_tops in the voice take": 0.51
+ }
+}

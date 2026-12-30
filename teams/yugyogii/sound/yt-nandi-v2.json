@@ -1,0 +1,27 @@
+{
+ "episode": "yt-nandi-v2",
+ "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-nandi-v2-puppet.mp4",
+ "sha256": "f51fbb42a06f3d60a02e857f08518351937eece665917023b22279b01276c524",
+ "checked": "2026-12-30T08:23Z",
+ "faults": {},
+ "words": {
+  "verdict": "PASS",
+  "model": "gemini-flash-latest",
+  "lines": []
+ },
+ "numbers": {
+  "loudness_lufs": -15.3,
+  "true_peak_dbtp": -0.8,
+  "silent_start_s": 0.0,
+  "silent_end_s": 0.4,
+  "voice_shift_s": 0.0,
+  "voice_level_db": -21.9,
+  "voice_lowest_db": -0.9,
+  "loudest_music_over_voice_db": -4.2,
+  "least_audible_word": 0.64,
+  "median_audible": 0.96,
+  "strongest_click": 0.0014,
+  "flat_tops in the finished sound": 0.19,
+  "flat_tops in the voice take": 0.8
+ }
+}

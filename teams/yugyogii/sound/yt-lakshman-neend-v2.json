@@ -1,0 +1,27 @@
+{
+ "episode": "yt-lakshman-neend-v2",
+ "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-lakshman-neend-v2-puppet.mp4",
+ "sha256": "a5a74d9b8f671e13addef3cdd7201167ba79fe0311c81504aa6204ddc5c2fe2f",
+ "checked": "2026-12-30T08:12Z",
+ "faults": {},
+ "words": {
+  "verdict": "PASS",
+  "model": "gemini-flash-latest",
+  "lines": []
+ },
+ "numbers": {
+  "loudness_lufs": -15.3,
+  "true_peak_dbtp": -0.8,
+  "silent_start_s": 0.0,
+  "silent_end_s": 0.42,
+  "voice_shift_s": 0.0,
+  "voice_level_db": -23.3,
+  "voice_lowest_db": -1.6,
+  "loudest_music_over_voice_db": -1.0,
+  "least_audible_word": 0.63,
+  "median_audible": 0.94,
+  "strongest_click": 0.0009,
+  "flat_tops in the finished sound": 0.0,
+  "flat_tops in the voice take": 0.0
+ }
+}
