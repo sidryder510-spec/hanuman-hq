@@ -79,8 +79,8 @@ Details in `STATE.md` and the team files.
 **Mira Noir (Vishnu)** — stopped on 26 Dec. Pages stay up, nothing new is made, Kaggle and LivePortrait tests dropped.
 
 ## Last sessions
-- **30 Dec ~17:50 IST (Claude Duet thread, Related video links):** Sid: "Do it if it helps". In YouTube Studio, 6 of the 10 most viewed Shorts now link to a similar story, each read back; the other 4 already had a link and were left alone.
-  Pairs, starting numbers and how to judge it: `teams/yugyogii/reviews/2026-12-30-related-video-links.md`. Judge by the daily traffic source `SHORTS_CONTENT_LINKS` (start: 2 views, whole channel), with returning viewers on 28 Jan. The 20 recipe uploads were not touched or linked to. Swapping the 4 old links waits on Sid.
+- **30 Dec ~17:50 IST (Claude Duet thread, Related video links):** Sid: "Do it if it helps". In YouTube Studio, the 10 most viewed Shorts now each link to a similar story, all read back: 6 new links, 4 older links swapped (Sid: "Swap all four").
+  Pairs, starting numbers and how to judge it: `teams/yugyogii/reviews/2026-12-30-related-video-links.md`. Judge by the daily traffic source `SHORTS_CONTENT_LINKS` (start: 2 views, whole channel), with returning viewers on 28 Jan. The 20 recipe uploads were not touched or linked to.
 - **30 Dec ~17:00 IST (Claude Duet thread, ten January videos):** Sid "Put it live": `tools/yugyogii/push_records.py` now saves a brand new file. Before, it said "nothing new" for one, so the sound report of a video rendered for the first time was lost
   and the queue check then refused that video. Test: `tools/yugyogii/test_push_records.py`. How and where videos post is unchanged. The ten January videos stay unqueued until Sid's posting OK on 2 Jan.
 - **30 Dec ~13:15 IST (Claude Duet thread, every number and where viewers leave):** Sid: "Measure every parameter to ensure we don't miss on any of them", and check where viewers leave in every video. For the **2 Jan review** read:

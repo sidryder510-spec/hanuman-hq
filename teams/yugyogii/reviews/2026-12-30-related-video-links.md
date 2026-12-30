@@ -14,15 +14,13 @@
 | Ravana's real name `RyNNGSxhSJ0` | Ravana's boon from Brahma `HNqozZM-tck` | 823 |
 | Hanuman's name `Q4aMQPefSvk` | Hanuman part 3, boons `sKYNpYtFxDQ` | 509 |
 
-## Already had a link (4, not touched)
-| Short | Links to now | Planned instead | Views to 29 Dec |
+## Swapped (4, all confirmed, about 18:00 IST, Sid: "Swap all four")
+| Short | Linked to before | Links to now | Views to 29 Dec |
 |---|---|---|---|
 | Ravana's boon `HNqozZM-tck` | Ravana's real name | Kubera's Lanka `X81Ozu0dAwY` | 1,488 |
 | Shani Margi `GoESMWXOZYw` | Ravana's real name | Oil for Shani `sF0LztSCHtw` | 657 |
 | Kubera's Lanka `X81Ozu0dAwY` | Ravana's boon | Kailash, Nandi's curse `4Q35vnRJHmg` | 612 |
 | Hanuman chiranjeevi `BXiZt1uToGM` | Brahma's five faces | Panchmukhi `X2tP7hYu2ag` | 588 |
-
-Ravana's real name and Ravana's boon now point at each other. Swapping the four waits on Sid's word.
 
 ## Starting numbers, and how to judge it
 - **Direct measure:** traffic source `SHORTS_CONTENT_LINKS` ("views originated from a related video link in the Shorts player") in `data/analytics/yugyogii-youtube-videos.json`, daily. **Start: 2 views on the whole channel, ever** (both on Ravana's real name).
