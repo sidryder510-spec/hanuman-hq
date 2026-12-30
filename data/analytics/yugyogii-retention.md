@@ -1,13 +1,20 @@
-# Where YouTube viewers leave (pulled 2026-12-30T12:14+05:30 IST)
+# Where YouTube viewers leave (pulled 2026-12-30T12:17+05:30 IST)
 
 Made by tools/analytics/retention.py after the daily pull. YouTube gives 100 points per video, 1-3 days late. Over 100% = watched again.
-1 videos with a curve, 56 without.
+50 videos with a curve, 7 without.
 
 ## Which part of the script loses viewers fastest
 Videos with a script and 100+ views, weighted by views. Left per second = share of those still watching who go each second.
 
 | Part | Videos | Left per second |
 |---|---|---|
+| last line | 10 | 10.78% |
+| source note | 5 | 5.73% |
+| comment or subscribe ask | 13 | 5.60% |
+| lesson | 8 | 3.65% |
+| share ask | 5 | 1.52% |
+| first line | 14 | 1.02% |
+| story | 14 | 0.95% |
 
 ## No curve from YouTube
 - गणेश जी का सिर शनि देव की नज़र से कटा? 🚩 Ganesha Shani Story, Brahma Vaivarta Pu (WysxDfd_JSo, 65 views)
@@ -15,57 +22,8 @@ Videos with a script and 100+ views, weighted by views. Left per second = share 
 - हनुमान जी की भूख एक तुलसी पत्ते से कैसे मिटी? 🚩 Hanuman Lok Katha (ZqR6mw50iiQ, 116 views)
 - श्रीकृष्ण ने शिशुपाल की 100 गालियाँ क्यों सहीं? 🚩 Mahabharata (WGjGPResWaU, 886 views)
 - काल भैरव के हाथ से ब्रह्मा जी की खोपड़ी क्यों चिपक गई? 🚩 Kaal Bhairav Kashi Stor (6F9qv4OkDzU, 28 views)
-- मरते रावण ने लक्ष्मण को कौन सी 3 बातें सिखाईं? पहले चुप क्यों रहा 🚩 Ravana Laksh (zHvcM2a61o8, 1133 views)
-- जटायु के भाई के पंख सूरज ने क्यों जलाए? संपाती की कथा 🚩 Valmiki Ramayana (zFSP8PQjDTU, 105 views)
-- महाभारत में दोनों सेनाओं का खाना किसने बनाया? श्रीकृष्ण की मूंगफली का रहस्य 🚩 Ud (Ph72FnMDIs0, 268 views)
-- श्रीराम का बाण राम नाम से क्यों हारा? हनुमान जी और काशी के राजा की कथा 🚩 Ram Naa (1jTTCT9L62U, 262 views)
-- शिव जी पर केतकी का फूल क्यों नहीं चढ़ता? ब्रह्मा जी का झूठ और महादेव का श्राप 🚩  (g_kOUdgxi70, 177 views)
-- महादेव का पहला नाम 'रुद्र' क्यों पड़ा? जन्म लेते ही क्यों रोए 🚩 Vishnu Purana (cnp6D4tPgSI, 57 views)
-- गीता के 3 दरवाज़े, जो हमारे घर में ही हैं: काम, क्रोध, लोभ 🚩 Gita 16.21 #shorts (qy4kvt8Un38, 31 views)
-- आपका गोत्र किस ऋषि का नाम है? शादी से पहले क्यों पूछते हैं 🚩 Gotra Meaning #shor (yKbHis2HaN8, 121 views)
-- अर्जुन ने गांडीव क्यों रख दिया? कृष्ण का जवाब और विश्वरूप 🚩 Bhagavad Gita #short (UgcrGmPDTUY, 180 views)
-- गीता सबसे पहले अर्जुन को नहीं, किसे सुनाई गई? 🙏 Gita Jayanti (fg8A-rgx4Y0, 111 views)
-- युधिष्ठिर ने स्वर्ग का रथ क्यों लौटा दिया? वो कुत्ता कौन था 🚩 Mahabharata #short (px5nr9FdlNs, 946 views)
-- हनुमान जी आज भी जीवित क्यों माने जाते हैं? 🚩 Hanuman Chiranjeevi Boon (xWCit29kzQs, 316 views)
-- हनुमान जी के पाँच मुख क्यों हैं? पंचमुखी हनुमान की कथा 🚩 Panchmukhi Hanuman Stor (X2tP7hYu2ag, 1041 views)
-- पहली मुलाकात में श्रीराम ने हनुमान जी की कौन सी बात पकड़ ली? 🚩 Ram Hanuman First (DSMByt9GUVk, 136 views)
-- ब्रह्मचारी हनुमान जी का पुत्र कैसे हुआ? मकरध्वज की कथा 🚩 Makardhwaj Story (rL70O_Cf9xc, 41 views)
 - हनुमान जी पर सिंदूर क्यों चढ़ता है? सीता जी का एक जवाब 🚩 Hanuman Sindoor Story (GfBxgrxrtLk, 32 views)
-- शनि देव पर तेल क्यों चढ़ता है? असली वजह हनुमान जी हैं 🚩 Shani Dev Oil Story (sF0LztSCHtw, 443 views)
-- सूर्य रुकते नहीं, तो हनुमान जी ने उनसे पढ़ाई कैसे की? 🚩 Hanuman Surya Story (_-7mWN5SpCA, 48 views)
-- भीम एक बूढ़े वानर की पूँछ क्यों नहीं हिला पाए? 🚩 Bhima Hanuman Story (gk_Lz8qqvgk, 21 views)
-- हनुमान जी ने सूर्य को ही गुरु क्यों बनाया? 🚩 हनुमान · भाग 5 | Hanuman Surya (2leTLkBw8Ig, 86 views)
-- 14 दिसंबर विवाह पंचमी: राम ने शिव का धनुष कैसे उठाया? 🚩 Vivah Panchami 2026 (eIMtS7psxro, 87 views)
-- सुरसा के मुँह में हनुमान जी क्यों गए? 🚩 हनुमान · भाग 4 | Hanuman Surasa (ony8XGhjmBM, 110 views)
-- हनुमान · भाग 3 · सबसे बड़ा वरदान किसका? | Hanuman Boons (sKYNpYtFxDQ, 1109 views)
 - हनुमान जी अपनी शक्ति क्यों भूल गए? 🚩 Hanuman Story | भाग 2 (uQ73bCQnftQ, 8 views)
-- 11 दिसंबर को शनि मार्गी: 3 बातें जानिए 🪔 Shani Margi 2026 (GoESMWXOZYw, 657 views)
-- हनुमान नाम कैसे पड़ा? इंद्र ने वज्र क्यों चलाया 🚩 Hanuman Name Story #shorts #ha (Q4aMQPefSvk, 509 views)
-- रावण ने किसके बाल छुए? | Vedavati Ravana (अंतिम भाग) (bAzv_b8kko4, 348 views)
-- रावण ने कैलाश उठाया और खुद फँस गया? | Ravana Nandi Curse (4Q35vnRJHmg, 197 views)
-- रावण को जंगल में मिली रानी और शक्तिशाली भाला? | Ravana Mandodari (_KAv-VOB4Uw, 43 views)
-- रावण ने भाई कुबेर की लंका कैसे ली? | Ravana Kubera Lanka (X81Ozu0dAwY, 612 views)
-- रावण ने नौ बार सिर काटा, फिर क्या हुआ? | Ravana Brahma Boon (HNqozZM-tck, 1488 views)
-- Ravana,रावण का असली नाम क्या था? | Ravana ka asli naam (RyNNGSxhSJ0, 823 views)
-- जिस चाँद से कलंक लगता है, उसी की पूजा क्यों? 🌕 Sankashti Chaturthi Katha (IbIPY9JfUEg, 64 views)
-- हम मानव क्यों कहलाते हैं? 🐟 Matsya Avatar Story (mKTh-aWvEeU, 40 views)
-- लक्ष्मी जी स्वर्ग छोड़कर क्यों गईं? 🪷 Samudra Manthan Story (FiA3W8Wl6Yw, 150 views)
-- हनुमान जी आज भी जीवित हैं, किसके वरदान से? 🚩 Hanuman Chiranjeevi (BXiZt1uToGM, 588 views)
-- ब्रह्मा जी के पाँच मुख थे, अब चार क्यों हैं? 🔱 Kalabhairav Story (oLCZSQqMJSc, 30 views)
-- देवता दीवाली 15 दिन बाद क्यों मनाते हैं? 🪔 Dev Deepawali Story (OiIngE82Dwo, 1585 views)
-- Hanuman Chalisa Slow +Reverb (_adxPZUlx7U, 793 views)
-- Matsya avatar story #shorts #religion #hindu (QnV3mBdJ7mI, 90 views)
-- Matsya Avatar and Manu Meet #vishnu #matsyapuran #shorts #religion #hindu (GARmz_mdbCw, 59 views)
-- 🌊 Matsya Avatar: Vishnu's Epic Tale with Manu  #shorts #sanatandharma #vishnu #h (LFa1VbQxfXQ, 167 views)
-- "Vamana's Three Steps: King Mahabali's Ultimate Sacrifice" #shorts #religion  #v (UDTwr2qiDhM, 745 views)
-- Garud Puran:  Yamraj Calling #shorts #religion #Hindu (BG0RB-Uhuf8, 76 views)
-- The Mystery of Brahma's Limited Worship #shorts #hindu #religion (xKsw50Hq7y4, 84 views)
-- "From Axe to Bow: Jai Parsuram #shorts #hindu #history (jPePn8_08Ws, 153 views)
-- Who was Rishi Vishwamitra, the man who challenged the Gods!  #shorts#vishwamitra (KgkKoH2D0WE, 181 views)
-- 8 Siddhi's of Bagrang Bali#jaishreeram #jaibajrangbali #sanatandharma#youtubesho (h13w-MiJDxI, 87 views)
-- Ganesh Chaturthi 2023 #ganpatibappamorya #ganeshchaturthi #ganeshutsav #celebrat (BPKvi3LV3Uk, 88 views)
-- The Bhagwat Gita #religion #hinduwisdom #spirituality#bhagwatgeeta  #spiritual#s (PbtlbNpnN4U, 157 views)
-- Karma and reincarnation #religion #hinduwisdom #spirituality #meditation #fact # (mhdeqp0IrRY, 105 views)
 
 ## Each video
 ### Shiv Tandav Strotram
@@ -74,4 +32,352 @@ Still watching: 0:06 94%, 1:02 41%, 2:37 27%, 5:14 18%, 7:51 14%, 9:25 12%, 10:2
 - Falls 0:07-0:12: -19 points
 - Falls 0:12-0:17: -11 points
 - Falls 0:17-0:22: -4 points
+
+### देवता दीवाली 15 दिन बाद क्यों मनाते हैं? 🪔 Dev Deepawali Story
+OiIngE82Dwo, no script in the repo, 0:51, 1585 views, average watched 53%
+Still watching: 0:00 117%, 0:05 103%, 0:12 59%, 0:25 46%, 0:38 39%, 0:45 35%, 0:51 20%
+- Falls 0:00-0:05: -13 points
+- Falls 0:05-0:10: -36 points
+- Falls 0:46-0:51: -14 points
+
+### रावण ने नौ बार सिर काटा, फिर क्या हुआ? | Ravana Brahma Boon
+HNqozZM-tck, no script in the repo, 0:46, 1488 views, average watched 48%
+Still watching: 0:00 107%, 0:04 102%, 0:11 50%, 0:23 41%, 0:34 36%, 0:41 29%, 0:46 9%
+- Falls 0:05-0:10: -45 points
+- Falls 0:10-0:15: -9 points
+- Falls 0:41-0:46: -21 points
+
+### हनुमान · भाग 3 · सबसे बड़ा वरदान किसका? | Hanuman Boons
+sKYNpYtFxDQ, hanuman-03-madhur, 0:53, 1109 views, average watched 48%
+Still watching: 0:00 105%, 0:05 94%, 0:13 64%, 0:26 47%, 0:39 35%, 0:47 12%, 0:53 7%
+- Falls 0:04-0:09: -29 points. Said: ब्रह्मा जी बोले, देवताओं, इस बालक को वर दो। / इंद्र बोले, मेरा वज्र इसे चोट नहीं पहुँचाएगा।
+- Falls 0:09-0:14: -11 points. Said: इंद्र बोले, मेरा वज्र इसे चोट नहीं पहुँचाएगा। / सूर्य ने तेज का सौवाँ भाग दिया, और विद्या का वचन।
+- Falls 0:39-0:44: -23 points. Said: आपकी राय? कमेंट में लिखिए, एक ब्रह्मा, दो इंद्र, तीन सूर्य।
+
+### मरते रावण ने लक्ष्मण को कौन सी 3 बातें सिखाईं? पहले चुप क्यों रहा 🚩 Ravana Laksh
+zHvcM2a61o8, yt-ravan-seekh, 2:19, 1107 views, average watched 67%
+Still watching: 0:01 120%, 0:13 83%, 0:34 72%, 1:09 68%, 1:44 64%, 2:05 56%, 2:19 23%
+- Falls 0:06-0:11: -24 points. Said: ये एक लोक कथा है। वाल्मीकि रामायण में ये प्रसंग नहीं है। / लंका का युद्ध खत्म हो चुका था। श्रीराम का बाण, रावण को लग चुका था।
+- Falls 2:09-2:14: -16 points. Said: झुककर सीखो, तो शत्रु भी गुरु बन जाता है। ये कथा अपनों को भेजिए। / इनमें सबसे बड़ी सीख कौन सी? 1, 2 या 3? कमेंट कीजिए, और YugYogii को सब्सक्राइब कीजिए।
+- Falls 2:14-2:19: -13 points. Said: इनमें सबसे बड़ी सीख कौन सी? 1, 2 या 3? कमेंट कीजिए, और YugYogii को सब्सक्राइब कीजिए।
+
+### हनुमान जी के पाँच मुख क्यों हैं? पंचमुखी हनुमान की कथा 🚩 Panchmukhi Hanuman Stor
+X2tP7hYu2ag, hanuman-panchmukhi, 0:45, 1041 views, average watched 37%
+Still watching: 0:00 106%, 0:04 102%, 0:11 42%, 0:22 28%, 0:33 25%, 0:40 15%, 0:45 7%
+- Falls 0:04-0:09: -53 points. Said: और पाँचों मुख एक साथ क्यों प्रकट हुए? / ये कथा वाल्मीकि रामायण में नहीं, लोक परंपरा में मिलती है। / पाताल का राजा अहिरावण, राम और लक्ष्मण को उठा ले गया।
+- Falls 0:09-0:14: -14 points. Said: पाताल का राजा अहिरावण, राम और लक्ष्मण को उठा ले गया। / उसके प्राण पाँच दीपकों में थे, जो पाँच दिशाओं में जल रहे थे।
+- Falls 0:37-0:42: -10 points. Said: हमारी सीख: संकट हर दिशा से आए, तो सामना भी हर दिशा से। / आपके घर में पंचमुखी हनुमान जी हैं? कमेंट में लिखिए। / ॐ हं हनुमते नमः।
+
+### युधिष्ठिर ने स्वर्ग का रथ क्यों लौटा दिया? वो कुत्ता कौन था 🚩 Mahabharata #short
+px5nr9FdlNs, long-kutta-dharma, 2:29, 946 views, average watched 83%
+Still watching: 0:01 132%, 0:14 99%, 0:37 87%, 1:14 83%, 1:51 82%, 2:14 70%, 2:29 36%
+- Falls 0:06-0:11: -18 points. Said: और ये रथ, ख़ुद देवराज इंद्र लेकर आए थे। / आख़िर वो कुत्ता कौन था? और कुत्ता पालना पाप है या पुण्य?
+- Falls 2:12-2:17: -16 points. Said: हमारी सीख: पाप या पुण्य जानवर में नहीं, हमारे बर्ताव में है। जो आश्रित है, उसे निभाना ही धर्म है।
+- Falls 2:24-2:29: -15 points. Said: आपके घर में कोई पालतू है? 1 कुत्ता, 2 बिल्ली, 3 गाय, या 4 कोई नहीं? कमेंट कीजिए, और ऐसी कथाओं के लिए चैनल सब्सक्राइब कीजिए।
+
+### Ravana,रावण का असली नाम क्या था? | Ravana ka asli naam
+RyNNGSxhSJ0, no script in the repo, 0:50, 823 views, average watched 55%
+Still watching: 0:00 110%, 0:05 102%, 0:12 70%, 0:25 48%, 0:37 42%, 0:45 29%, 0:50 15%
+- Falls 0:04-0:09: -25 points
+- Falls 0:10-0:15: -14 points
+- Falls 0:43-0:48: -17 points
+
+### Hanuman Chalisa Slow +Reverb
+_adxPZUlx7U, no script in the repo, 4:53, 793 views, average watched 38%
+Still watching: 0:02 101%, 0:29 58%, 1:13 48%, 2:26 36%, 3:39 29%, 4:23 26%, 4:53 20%
+- Falls 0:03-0:08: -33 points
+- Falls 0:10-0:15: -7 points
+- Falls 4:48-4:53: -3 points
+- Watched again 0:27-0:32: +3 points
+
+### "Vamana's Three Steps: King Mahabali's Ultimate Sacrifice" #shorts #religion  #v
+UDTwr2qiDhM, no script in the repo, 0:38, 745 views, average watched 62%
+Still watching: 0:00 129%, 0:03 106%, 0:09 75%, 0:19 56%, 0:28 48%, 0:34 41%, 0:38 33%
+- Falls 0:01-0:06: -35 points
+- Falls 0:06-0:11: -19 points
+- Falls 0:11-0:16: -11 points
+
+### 11 दिसंबर को शनि मार्गी: 3 बातें जानिए 🪔 Shani Margi 2026
+GoESMWXOZYw, no script in the repo, 0:59, 657 views, average watched 49%
+Still watching: 0:00 113%, 0:05 96%, 0:14 61%, 0:29 49%, 0:44 42%, 0:53 15%, 0:59 13%
+- Falls 0:05-0:10: -31 points
+- Falls 0:10-0:15: -11 points
+- Falls 0:44-0:49: -23 points
+
+### रावण ने भाई कुबेर की लंका कैसे ली? | Ravana Kubera Lanka
+X81Ozu0dAwY, no script in the repo, 0:43, 612 views, average watched 48%
+Still watching: 0:00 105%, 0:04 103%, 0:10 62%, 0:21 41%, 0:32 34%, 0:38 24%, 0:43 7%
+- Falls 0:04-0:09: -36 points
+- Falls 0:09-0:14: -14 points
+- Falls 0:37-0:42: -23 points
+
+### हनुमान जी आज भी जीवित हैं, किसके वरदान से? 🚩 Hanuman Chiranjeevi
+BXiZt1uToGM, no script in the repo, 0:52, 588 views, average watched 73%
+Still watching: 0:00 138%, 0:05 112%, 0:13 82%, 0:26 69%, 0:39 60%, 0:46 54%, 0:52 23%
+- Falls 0:01-0:06: -27 points
+- Falls 0:06-0:11: -18 points
+- Falls 0:47-0:52: -31 points
+
+### हनुमान नाम कैसे पड़ा? इंद्र ने वज्र क्यों चलाया 🚩 Hanuman Name Story #shorts #ha
+Q4aMQPefSvk, no script in the repo, 0:59, 509 views, average watched 49%
+Still watching: 0:00 115%, 0:05 93%, 0:14 60%, 0:29 46%, 0:44 39%, 0:53 16%, 0:59 15%
+- Falls 0:04-0:09: -39 points
+- Falls 0:09-0:14: -11 points
+- Falls 0:43-0:48: -22 points
+
+### शनि देव पर तेल क्यों चढ़ता है? असली वजह हनुमान जी हैं 🚩 Shani Dev Oil Story
+sF0LztSCHtw, hanuman-shani-tel, 0:39, 443 views, average watched 51%
+Still watching: 0:00 108%, 0:03 106%, 0:09 63%, 0:19 47%, 0:29 40%, 0:35 24%, 0:39 10%
+- Falls 0:04-0:09: -40 points. Said: इसकी असली वजह हनुमान जी से जुड़ी है। / लोक कथा के अनुसार, रावण ने शनि देव को लंका में बंदी बना रखा था।
+- Falls 0:09-0:14: -13 points. Said: लोक कथा के अनुसार, रावण ने शनि देव को लंका में बंदी बना रखा था। / सीता जी को खोजते हुए हनुमान जी लंका पहुँचे, और शनि देव को मुक्त किया।
+- Falls 0:33-0:38: -21 points. Said: हमारी सीख: किसी का दर्द कम करना भी पूजा है। / कमेंट में लिखिए, जय बजरंगबली।
+
+### रावण ने किसके बाल छुए? | Vedavati Ravana (अंतिम भाग)
+bAzv_b8kko4, no script in the repo, 0:56, 348 views, average watched 34%
+Still watching: 0:00 104%, 0:05 84%, 0:14 37%, 0:28 25%, 0:42 21%, 0:50 19%, 0:56 10%
+- Falls 0:00-0:05: -14 points
+- Falls 0:05-0:10: -41 points
+- Falls 0:10-0:15: -15 points
+
+### हनुमान जी आज भी जीवित क्यों माने जाते हैं? 🚩 Hanuman Chiranjeevi Boon
+xWCit29kzQs, hanuman-chiranjeevi, 0:49, 316 views, average watched 54%
+Still watching: 0:00 110%, 0:04 98%, 0:12 60%, 0:24 52%, 0:36 46%, 0:44 29%, 0:49 11%
+- Falls 0:04-0:09: -38 points. Said: और ये वरदान, उन्होंने क्या माँगकर पाया? / वाल्मीकि रामायण के उत्तर कांड में, राज्याभिषेक के बाद, सब वानर श्रीराम से विदा ले रहे थे।
+- Falls 0:36-0:41: -10 points. Said: इसीलिए मान्यता है, जहाँ राम कथा होती है, वहाँ हनुमान जी आते हैं। / हमारी सीख: हनुमान जी ने अमरता नहीं, राम कथा माँगी।
+- Falls 0:41-0:46: -23 points. Said: हमारी सीख: हनुमान जी ने अमरता नहीं, राम कथा माँगी। / ये कथा सुनी, तो कमेंट में लिखिए, जय श्रीराम। / ॐ हं हनुमते नमः।
+
+### महाभारत में दोनों सेनाओं का खाना किसने बनाया? श्रीकृष्ण की मूंगफली का रहस्य 🚩 Ud
+Ph72FnMDIs0, long-udupi-mungfali-v2, 2:06, 266 views, average watched 62%
+Still watching: 0:01 111%, 0:12 84%, 0:31 72%, 1:03 67%, 1:34 49%, 1:53 34%, 2:06 15%
+- Falls 0:02-0:07: -17 points. Said: महाभारत में दोनों सेनाओं का खाना कौन बनाता था? / 18 दिन, लाखों योद्धा, और एक दाना भी बर्बाद क्यों नहीं हुआ?
+- Falls 1:29-1:34: -15 points. Said: ये कथा उसे भेजिए, जिसे खाना बनाना और खिलाना पसंद है। / और राजा, उतने हज़ार लोगों का भोजन कम बना देते।
+- Falls 2:01-2:06: -12 points. Said: आपने कभी उडुपी का खाना खाया है? कमेंट में लिखिए। / जय श्री कृष्ण।
+
+### श्रीराम का बाण राम नाम से क्यों हारा? हनुमान जी और काशी के राजा की कथा 🚩 Ram Naa
+1jTTCT9L62U, long-ramnaam-baan-v2, 2:02, 260 views, average watched 107%
+Still watching: 0:01 182%, 0:12 153%, 0:30 134%, 1:01 128%, 1:31 123%, 1:49 110%, 2:02 84%
+- Falls 0:03-0:08: -12 points. Said: और उस दिन हनुमान जी, अपने ही प्रभु के सामने क्यों खड़े हुए? / ये रामायण से जुड़ी एक लोक कथा है, वाल्मीकि रामायण में नहीं। अलग अलग जगह, इसके रूप थोड़े बदल जाते हैं।
+- Falls 0:08-0:13: -19 points. Said: ये रामायण से जुड़ी एक लोक कथा है, वाल्मीकि रामायण में नहीं। अलग अलग जगह, इसके रूप थोड़े बदल जाते हैं।
+- Falls 1:48-1:53: -12 points. Said: सच्चे मन से लिया गया नाम, सबसे बड़ा कवच है। / ये उसे भेजिए, जो मुश्किल में राम नाम पर भरोसा रखता है।
+
+### रावण ने कैलाश उठाया और खुद फँस गया? | Ravana Nandi Curse
+4Q35vnRJHmg, no script in the repo, 0:50, 197 views, average watched 47%
+Still watching: 0:00 108%, 0:05 94%, 0:12 59%, 0:25 37%, 0:37 36%, 0:45 30%, 0:50 14%
+- Falls 0:04-0:09: -37 points
+- Falls 0:11-0:16: -19 points
+- Falls 0:45-0:50: -15 points
+
+### Who was Rishi Vishwamitra, the man who challenged the Gods!  #shorts#vishwamitra
+KgkKoH2D0WE, no script in the repo, 0:45, 181 views, average watched 60%
+Still watching: 0:00 118%, 0:04 106%, 0:11 74%, 0:22 59%, 0:33 42%, 0:40 34%, 0:45 20%
+- Falls 0:04-0:09: -29 points
+- Falls 0:30-0:35: -12 points
+- Falls 0:40-0:45: -14 points
+
+### अर्जुन ने गांडीव क्यों रख दिया? कृष्ण का जवाब और विश्वरूप 🚩 Bhagavad Gita #short
+UgcrGmPDTUY, long-gita-akela, 2:47, 180 views, average watched 68%
+Still watching: 0:01 131%, 0:16 94%, 0:41 73%, 1:23 66%, 2:05 58%, 2:30 54%, 2:47 38%
+- Falls 0:02-0:07: -12 points. Said: कुरुक्षेत्र में, युद्ध शुरू होने से ठीक पहले, अर्जुन ने अपना धनुष नीचे रख दिया। / पांडवों का सबसे बड़ा धनुर्धर, और उसने साफ़ कह दिया: मैं नहीं लड़ूँगा।
+- Falls 0:07-0:12: -21 points. Said: पांडवों का सबसे बड़ा धनुर्धर, और उसने साफ़ कह दिया: मैं नहीं लड़ूँगा। / क्यों? और श्रीकृष्ण ने ऐसा क्या कहा कि वही अर्जुन फिर उठ खड़ा हुआ?
+- Falls 2:32-2:37: -8 points. Said: हमारी सीख: जब कोई साथ न दे, तो पहला क़दम आपका, और साथ भगवान का। आप अकेले नहीं हैं। / गीता जयंती पर बताइए: 1 मैं ख़ुद उठूँगा, 2 कृष्ण पर भरोसा, या 3 दोनों? कमेंट कीजिए, और रोज़ की कथा के लिए चैनल सब्सक्राइब कीजिए।
+
+### शिव जी पर केतकी का फूल क्यों नहीं चढ़ता? ब्रह्मा जी का झूठ और महादेव का श्राप 🚩 
+g_kOUdgxi70, long-ketaki-shiv-v2, 1:57, 175 views, average watched 51%
+Still watching: 0:01 111%, 0:11 68%, 0:29 54%, 0:58 50%, 1:27 46%, 1:45 35%, 1:57 12%
+- Falls 0:02-0:07: -14 points. Said: शिव जी पर केतकी का फूल क्यों नहीं चढ़ता? / और इसी एक फूल के कारण, ब्रह्मा जी के मंदिर इतने कम क्यों हैं?
+- Falls 0:07-0:12: -30 points. Said: ये कथा शिव पुराण की विद्येश्वर संहिता में आती है। / सृष्टि के आरंभ में, ब्रह्मा जी और विष्णु जी में बहस छिड़ गई।
+- Falls 1:47-1:52: -12 points. Said: ये उसे भेजिए, जो हर सोमवार शिव जी को फूल चढ़ाता है। / आप शिव जी को कौन सा फूल चढ़ाते हैं? कमेंट में लिखिए।
+
+### 🌊 Matsya Avatar: Vishnu's Epic Tale with Manu  #shorts #sanatandharma #vishnu #h
+LFa1VbQxfXQ, no script in the repo, 0:56, 167 views, average watched 51%
+Still watching: 0:00 119%, 0:05 90%, 0:14 60%, 0:28 43%, 0:42 35%, 0:50 30%, 0:56 26%
+- Falls 0:04-0:09: -33 points
+- Falls 0:09-0:14: -14 points
+- Falls 0:21-0:26: -8 points
+
+### The Bhagwat Gita #religion #hinduwisdom #spirituality#bhagwatgeeta  #spiritual#s
+PbtlbNpnN4U, no script in the repo, 0:52, 157 views, average watched 43%
+Still watching: 0:00 113%, 0:05 96%, 0:13 55%, 0:26 35%, 0:39 27%, 0:46 26%, 0:52 24%
+- Falls 0:03-0:08: -37 points
+- Falls 0:10-0:15: -18 points
+- Falls 0:19-0:24: -7 points
+
+### "From Axe to Bow: Jai Parsuram #shorts #hindu #history
+jPePn8_08Ws, no script in the repo, 0:36, 153 views, average watched 55%
+Still watching: 0:00 133%, 0:03 113%, 0:09 66%, 0:18 45%, 0:27 36%, 0:32 34%, 0:36 34%
+- Falls 0:01-0:06: -50 points
+- Falls 0:06-0:11: -25 points
+- Falls 0:11-0:16: -11 points
+
+### लक्ष्मी जी स्वर्ग छोड़कर क्यों गईं? 🪷 Samudra Manthan Story
+FiA3W8Wl6Yw, no script in the repo, 0:47, 150 views, average watched 73%
+Still watching: 0:00 152%, 0:04 137%, 0:11 89%, 0:23 63%, 0:35 59%, 0:42 59%, 0:47 56%
+- Falls 0:04-0:09: -45 points
+- Falls 0:10-0:15: -26 points
+- Falls 0:15-0:20: -4 points
+
+### पहली मुलाकात में श्रीराम ने हनुमान जी की कौन सी बात पकड़ ली? 🚩 Ram Hanuman First
+DSMByt9GUVk, hanuman-07, 1:17, 136 views, average watched 41%
+Still watching: 0:00 106%, 0:07 80%, 0:19 44%, 0:38 38%, 0:57 34%, 1:09 25%, 1:17 10%
+- Falls 0:05-0:10: -33 points. Said: और हनुमान जी उनसे मिलने भेस बदलकर क्यों गए? / वाल्मीकि रामायण के किष्किंधा कांड में, सुग्रीव ने दो धनुर्धारी वीरों को आते देखा, और डर गए।
+- Falls 0:10-0:15: -15 points. Said: वाल्मीकि रामायण के किष्किंधा कांड में, सुग्रीव ने दो धनुर्धारी वीरों को आते देखा, और डर गए। / उन्हें लगा, ये बाली के भेजे हुए हैं।
+- Falls 1:11-1:16: -14 points. Said: कमेंट में लिखिए, जय श्रीराम। / ॐ हं हनुमते नमः।
+
+### गीता सबसे पहले अर्जुन को नहीं, किसे सुनाई गई? 🙏 Gita Jayanti
+fg8A-rgx4Y0, gita-surya, 1:00, 111 views, average watched 48%
+Still watching: 0:00 112%, 0:06 89%, 0:15 56%, 0:30 39%, 0:45 39%, 0:54 30%, 1:00 14%
+- Falls 0:00-0:05: -13 points. Said: गीता सबसे पहले अर्जुन को नहीं, किसे सुनाई गई थी? / और ये बात, खुद श्रीकृष्ण ने गीता में क्यों बताई?
+- Falls 0:05-0:10: -39 points. Said: और ये बात, खुद श्रीकृष्ण ने गीता में क्यों बताई? / कल गीता जयंती है। गीता के चौथे अध्याय में, श्रीकृष्ण कहते हैं,
+- Falls 0:55-1:00: -15 points. Said: कल गीता जयंती पर, कमेंट में लिखिए, जय श्रीकृष्ण। / ॐ नमो भगवते वासुदेवाय।
+
+### सुरसा के मुँह में हनुमान जी क्यों गए? 🚩 हनुमान · भाग 4 | Hanuman Surasa
+ony8XGhjmBM, hanuman-04, 0:41, 110 views, average watched 51%
+Still watching: 0:00 106%, 0:04 103%, 0:10 59%, 0:20 47%, 0:30 41%, 0:36 19%, 0:41 12%
+- Falls 0:04-0:09: -40 points. Said: वाल्मीकि रामायण के अनुसार, देवताओं ने सुरसा को परीक्षा लेने भेजा। / सुरसा बोली, ब्रह्मा के वर से मेरे मुँह में आए बिना कोई आगे नहीं जाता।
+- Falls 0:09-0:14: -16 points. Said: सुरसा बोली, ब्रह्मा के वर से मेरे मुँह में आए बिना कोई आगे नहीं जाता। / हनुमान जी बड़े हुए, उसने मुँह और बड़ा किया।
+- Falls 0:31-0:36: -21 points. Said: हमारी सीख: हर बाधा पर बल नहीं, बुद्धि चलती है। / ऐसी बुद्धि उन्होंने किससे सीखी? अगले भाग में। / कमेंट में लिखिए, जय बजरंगबली।
+
+### आपका गोत्र किस ऋषि का नाम है? शादी से पहले क्यों पूछते हैं 🚩 Gotra Meaning #shor
+yKbHis2HaN8, remake-gotra-v2, 1:00, 105 views, average watched 50%
+Still watching: 0:00 107%, 0:06 76%, 0:15 61%, 0:30 48%, 0:45 43%, 0:54 33%, 1:00 17%
+- Falls 0:02-0:07: -30 points. Said: शादी से पहले गोत्र क्यों पूछा जाता है? / इसका जवाब, हज़ारों साल पुराने एक ऋषि के नाम में छिपा है। / गोत्र का मतलब है: पिता की ओर से आपका वंश, किस ऋषि से चला।
+- Falls 0:14-0:19: -10 points. Said: जैसे कश्यप, भारद्वाज, वसिष्ठ, गौतम, अत्रि। / मान्यता है कि एक गोत्र के सब लोग, एक ही ऋषि की संतान हैं।
+- Falls 0:52-0:57: -20 points. Said: गोत्र याद दिलाता है कि हमारी जड़ें, एक ऋषि तक जाती हैं। / ये बात उसे भेजिए, जिसे अपना गोत्र नहीं पता। / आपके घर में क्या मिलाते हैं?
+- Watched again 0:31-0:36: +2 points. Said: विवाह के लिए वो कन्या श्रेष्ठ, जो पिता के गोत्र की न हो, और माता की सपिंड न हो।
+
+### Karma and reincarnation #religion #hinduwisdom #spirituality #meditation #fact #
+mhdeqp0IrRY, no script in the repo, 0:38, 105 views, average watched 55%
+Still watching: 0:00 119%, 0:03 109%, 0:09 72%, 0:19 47%, 0:28 37%, 0:34 24%, 0:38 23%
+- Falls 0:03-0:08: -35 points
+- Falls 0:08-0:13: -16 points
+- Falls 0:26-0:31: -14 points
+
+### Matsya avatar story #shorts #religion #hindu
+QnV3mBdJ7mI, no script in the repo, 0:54, 90 views, average watched 44%. **Too thin to read (under 100 views)**
+Still watching: 0:00 117%, 0:05 91%, 0:13 57%, 0:27 31%, 0:40 23%, 0:48 22%, 0:54 17%
+- Falls 0:04-0:09: -29 points
+- Falls 0:10-0:15: -18 points
+- Falls 0:15-0:20: -9 points
+
+### Ganesh Chaturthi 2023 #ganpatibappamorya #ganeshchaturthi #ganeshutsav #celebrat
+BPKvi3LV3Uk, no script in the repo, 0:49, 88 views, average watched 59%. **Too thin to read (under 100 views)**
+Still watching: 0:00 131%, 0:04 109%, 0:12 72%, 0:24 49%, 0:36 43%, 0:44 35%, 0:49 35%
+- Falls 0:00-0:05: -23 points
+- Falls 0:05-0:10: -33 points
+- Falls 0:12-0:17: -13 points
+
+### 14 दिसंबर विवाह पंचमी: राम ने शिव का धनुष कैसे उठाया? 🚩 Vivah Panchami 2026
+eIMtS7psxro, vivah-panchami-2026, 0:44, 87 views, average watched 31%. **Too thin to read (under 100 views)**
+Still watching: 0:00 105%, 0:04 105%, 0:11 34%, 0:22 23%, 0:33 16%, 0:39 7%, 0:44 5%
+- Falls 0:04-0:09: -65 points. Said: पाँच हज़ार लोग जिस धनुष को खींच लाए, राम ने उसे कैसे उठाया? / वाल्मीकि रामायण के अनुसार, जनक जी का प्रण था: जो धनुष चढ़ाएगा, उसी को सीता जी मिलेंगी।
+- Falls 0:09-0:14: -13 points. Said: वाल्मीकि रामायण के अनुसार, जनक जी का प्रण था: जो धनुष चढ़ाएगा, उसी को सीता जी मिलेंगी। / विश्वामित्र जी की आज्ञा से राम ने सहजता से डोरी चढ़ा दी।
+- Falls 0:31-0:36: -11 points. Said: हमारी सीख: सामर्थ्य के साथ विनय भी चाहिए। / सबसे प्रिय क्षण कौन-सा? कमेंट में लिखिए, जय सियाराम।
+
+### 8 Siddhi's of Bagrang Bali#jaishreeram #jaibajrangbali #sanatandharma#youtubesho
+h13w-MiJDxI, no script in the repo, 0:56, 87 views, average watched 41%. **Too thin to read (under 100 views)**
+Still watching: 0:00 113%, 0:05 80%, 0:14 48%, 0:28 35%, 0:42 27%, 0:50 24%, 0:56 15%
+- Falls 0:00-0:05: -20 points
+- Falls 0:05-0:10: -41 points
+- Falls 0:11-0:16: -8 points
+
+### हनुमान जी ने सूर्य को ही गुरु क्यों बनाया? 🚩 हनुमान · भाग 5 | Hanuman Surya
+2leTLkBw8Ig, hanuman-05, 0:43, 86 views, average watched 64%. **Too thin to read (under 100 views)**
+Still watching: 0:00 112%, 0:04 104%, 0:10 81%, 0:21 73%, 0:32 46%, 0:38 27%, 0:43 12%
+- Falls 0:02-0:07: -27 points. Said: सूर्य को फल समझकर पकड़ने उछले, फिर उन्हीं को गुरु क्यों बनाया? / वाल्मीकि रामायण के अनुसार, सूर्य की ओर उछले बाल हनुमान को इंद्र का वज्र लगा।
+- Falls 0:28-0:33: -15 points. Said: हमारी सीख: गुरु का वचन मिला, पर सीखने की लगन अपनी थी। / पर सूर्य तो रुकते नहीं, फिर पढ़ाई कैसे हुई? अगले भाग में।
+- Falls 0:37-0:42: -34 points. Said: कमेंट में लिखिए, जय बजरंगबली। / ॐ हं हनुमते नमः।
+
+### The Mystery of Brahma's Limited Worship #shorts #hindu #religion
+xKsw50Hq7y4, no script in the repo, 0:57, 84 views, average watched 47%. **Too thin to read (under 100 views)**
+Still watching: 0:00 118%, 0:05 86%, 0:14 51%, 0:28 42%, 0:42 33%, 0:51 28%, 0:57 22%
+- Falls 0:04-0:09: -40 points
+- Falls 0:09-0:14: -14 points
+- Falls 0:49-0:54: -6 points
+
+### Garud Puran:  Yamraj Calling #shorts #religion #Hindu
+BG0RB-Uhuf8, no script in the repo, 0:51, 76 views, average watched 61%. **Too thin to read (under 100 views)**
+Still watching: 0:00 136%, 0:05 96%, 0:12 64%, 0:25 54%, 0:38 48%, 0:45 45%, 0:51 45%
+- Falls 0:01-0:06: -47 points
+- Falls 0:06-0:11: -24 points
+- Falls 0:16-0:21: -6 points
+
+### जटायु के भाई के पंख सूरज ने क्यों जलाए? संपाती की कथा 🚩 Valmiki Ramayana
+zFSP8PQjDTU, yt-sampati, 2:28, 64 views, average watched 80%. **Too thin to read (under 100 views)**
+Still watching: 0:01 136%, 0:14 100%, 0:37 86%, 1:14 76%, 1:51 71%, 2:13 69%, 2:28 45%
+- Falls 0:09-0:14: -21 points. Said: ये कथा वाल्मीकि रामायण के किष्किंधा कांड में है। / संपाती और जटायु, दो गिद्ध भाई थे। संपाती बड़े थे, जटायु छोटे।
+- Falls 0:15-0:20: -12 points. Said: संपाती और जटायु, दो गिद्ध भाई थे। संपाती बड़े थे, जटायु छोटे। / जवानी के जोश में, दोनों भाइयों ने एक दिन होड़ लगाई, कौन ज़्यादा ऊँचा उड़ेगा।
+- Falls 2:18-2:23: -15 points. Said: आपके लिए हर धूप कौन सहता है? 1 भाई, 2 बहन, या 3 दोस्त? कमेंट कीजिए, और YugYogii को सब्सक्राइब कीजिए।
+
+### जिस चाँद से कलंक लगता है, उसी की पूजा क्यों? 🌕 Sankashti Chaturthi Katha
+IbIPY9JfUEg, no script in the repo, 0:59, 64 views, average watched 65%. **Too thin to read (under 100 views)**
+Still watching: 0:00 131%, 0:05 104%, 0:14 69%, 0:29 58%, 0:44 58%, 0:53 54%, 0:59 38%
+- Falls 0:00-0:05: -13 points
+- Falls 0:05-0:10: -48 points
+- Falls 0:54-0:59: -15 points
+- Watched again 0:42-0:47: +4 points
+
+### Matsya Avatar and Manu Meet #vishnu #matsyapuran #shorts #religion #hindu
+GARmz_mdbCw, no script in the repo, 0:56, 59 views, average watched 47%. **Too thin to read (under 100 views)**
+Still watching: 0:00 122%, 0:05 86%, 0:14 62%, 0:28 41%, 0:42 35%, 0:50 30%, 0:56 27%
+- Falls 0:01-0:06: -37 points
+- Falls 0:06-0:11: -15 points
+- Falls 0:12-0:17: -24 points
+
+### महादेव का पहला नाम 'रुद्र' क्यों पड़ा? जन्म लेते ही क्यों रोए 🚩 Vishnu Purana
+cnp6D4tPgSI, long-rudra-naam-v2, 2:10, 56 views, average watched 54%. **Too thin to read (under 100 views)**
+Still watching: 0:01 122%, 0:13 81%, 0:32 66%, 1:05 56%, 1:37 44%, 1:57 31%, 2:10 16%
+- Falls 0:04-0:09: -33 points. Said: और प्रकट होते ही, वे रोए क्यों? / ये कथा विष्णु पुराण में मिलती है। शिव पुराण में महादेव स्वयंभू हैं, यानी उनका कोई जन्म नहीं।
+- Falls 0:18-0:23: -12 points. Said: उन्होंने ध्यान किया, कि मुझे अपने जैसा एक पुत्र मिले। / तभी उनके सामने, नील-लोहित वर्ण का एक बालक प्रकट हुआ।
+- Falls 2:00-2:05: -12 points. Said: ये उसे भेजिए, जिसका बच्चा बहुत रोता है। / अब आपकी राय: महादेव जन्मे थे, या स्वयंभू हैं? कमेंट में लिखिए।
+- Watched again 1:43-1:48: +2 points. Said: जल, पृथ्वी, अग्नि, वायु, आकाश, सूर्य, चंद्रमा, और यज्ञ। ऐसा कुछ नहीं, जहाँ शिव न हों।
+
+### सूर्य रुकते नहीं, तो हनुमान जी ने उनसे पढ़ाई कैसे की? 🚩 Hanuman Surya Story
+_-7mWN5SpCA, hanuman-06, 0:44, 48 views, average watched 43%. **Too thin to read (under 100 views)**
+Still watching: 0:00 112%, 0:04 104%, 0:11 50%, 0:22 38%, 0:33 33%, 0:39 21%, 0:44 12%
+- Falls 0:04-0:09: -46 points. Said: वाल्मीकि रामायण के उत्तर कांड में, अगस्त्य मुनि श्रीराम को यह कथा सुनाते हैं।
+- Falls 0:10-0:15: -21 points. Said: व्याकरण सीखने के लिए, हनुमान जी सूर्य की ओर मुख करके चले।
+- Falls 0:29-0:34: -12 points. Said: इसीलिए अगस्त्य मुनि पूछते हैं, पराक्रम, बुद्धि और धैर्य में हनुमान जी से बढ़कर कौन है? / हमारी सीख: गुरु रुकते नहीं, तो शिष्य को उनके साथ चलना पड़ता है।
+
+### रावण को जंगल में मिली रानी और शक्तिशाली भाला? | Ravana Mandodari
+_KAv-VOB4Uw, no script in the repo, 0:44, 43 views, average watched 65%. **Too thin to read (under 100 views)**
+Still watching: 0:00 112%, 0:04 106%, 0:11 69%, 0:22 56%, 0:33 56%, 0:39 56%, 0:44 38%
+- Falls 0:02-0:07: -18 points
+- Falls 0:07-0:12: -32 points
+- Falls 0:38-0:43: -19 points
+
+### ब्रह्मचारी हनुमान जी का पुत्र कैसे हुआ? मकरध्वज की कथा 🚩 Makardhwaj Story
+rL70O_Cf9xc, hanuman-makardhwaj, 1:24, 41 views, average watched 52%. **Too thin to read (under 100 views)**
+Still watching: 0:00 116%, 0:08 74%, 0:21 53%, 0:42 47%, 1:03 42%, 1:15 42%, 1:24 21%
+- Falls 0:04-0:09: -46 points. Said: और वो पुत्र अपने ही पिता से युद्ध करने क्यों खड़ा हुआ? / ये कथा वाल्मीकि रामायण में नहीं, रामायण की लोक कथाओं में मिलती है।
+- Falls 0:11-0:16: -16 points. Said: ये कथा वाल्मीकि रामायण में नहीं, रामायण की लोक कथाओं में मिलती है। / लंका जलाने के बाद, हनुमान जी ने अपनी पूँछ की आग समुद्र में बुझाई।
+- Falls 1:19-1:24: -16 points. Said: आप बताइए, मकरध्वज ने सही किया या नहीं? कमेंट में लिखिए। / जय बजरंगबली।
+
+### हम मानव क्यों कहलाते हैं? 🐟 Matsya Avatar Story
+mKTh-aWvEeU, no script in the repo, 0:45, 40 views, average watched 89%. **Too thin to read (under 100 views)**
+Still watching: 0:00 150%, 0:04 130%, 0:11 90%, 0:22 80%, 0:33 80%, 0:40 90%, 0:45 70%
+- Falls 0:04-0:09: -40 points
+- Falls 0:09-0:14: -10 points
+- Falls 0:38-0:43: -20 points
+- Watched again 0:31-0:36: +10 points
+
+### गीता के 3 दरवाज़े, जो हमारे घर में ही हैं: काम, क्रोध, लोभ 🚩 Gita 16.21 #shorts
+qy4kvt8Un38, remake-narak-dwar-v2, 1:17, 31 views, average watched 496%. **Too thin to read (under 100 views)**
+Still watching: 0:00 580%, 0:07 520%, 0:19 510%, 0:38 490%, 0:57 490%, 1:09 480%, 1:17 480%
+- Falls 0:03-0:08: -51 points. Said: जवाब गरुड़ पुराण में नहीं, गीता में है, और तीनों हमारे घर में ही हैं।
+- Falls 0:10-0:15: -10 points. Said: सोलहवाँ अध्याय, इक्कीसवाँ श्लोक: त्रिविधं नरकस्येदं द्वारं नाशनमात्मनः। / श्रीकृष्ण कहते हैं: काम, क्रोध और लोभ, ये तीन नरक के द्वार हैं। इन्हें छोड़ो।
+- Falls 1:04-1:09: -10 points. Said: ये श्लोक उसे भेजिए, जिसे आप खोना नहीं चाहते। / आपके लिए सबसे मुश्किल कौन-सा है?
+
+### ब्रह्मा जी के पाँच मुख थे, अब चार क्यों हैं? 🔱 Kalabhairav Story
+oLCZSQqMJSc, no script in the repo, 0:59, 30 views, average watched 109%. **Too thin to read (under 100 views)**
+Still watching: 0:00 180%, 0:05 140%, 0:14 120%, 0:29 110%, 0:44 90%, 0:53 90%, 0:59 80%
+- Falls 0:01-0:06: -40 points
+- Falls 0:06-0:11: -10 points
+- Falls 0:35-0:40: -15 points
+
+### भीम एक बूढ़े वानर की पूँछ क्यों नहीं हिला पाए? 🚩 Bhima Hanuman Story
+gk_Lz8qqvgk, hanuman-bhima, 1:35, 21 views, average watched 33%. **Too thin to read (under 100 views)**
+Still watching: 0:00 107%, 0:09 43%, 0:23 29%, 0:47 29%, 1:11 29%, 1:25 29%, 1:35 7%
+- Falls 0:03-0:08: -59 points. Said: भीम एक बूढ़े वानर की पूँछ क्यों नहीं हिला पाए? / महाभारत के वन पर्व में, द्रौपदी ने एक दिव्य कमल देखा, हज़ार पंखुड़ियों वाला, सूर्य जैसा चमकता।
+- Falls 0:10-0:15: -7 points. Said: महाभारत के वन पर्व में, द्रौपदी ने एक दिव्य कमल देखा, हज़ार पंखुड़ियों वाला, सूर्य जैसा चमकता। / उन्होंने भीम से कहा, ऐसे और कमल ले आइए। / भीम गंधमादन पर्वत पर चढ़े, और केले के एक विशाल वन में पहुँचे।
+- Falls 1:27-1:32: -15 points. Said: हमारी सीख: बल पर घमंड हो, तो एक पूँछ भी पहाड़ बन जाती है। / कमेंट में लिखिए, जय बजरंगबली। / ॐ हं हनुमते नमः।
 
