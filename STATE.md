@@ -144,3 +144,5 @@ Replaces the 14 Dec pause of both channels, and the AMM and Mira lines of the tr
 - 27 Dec 09:00 IST huddle: Mira stopped; AMM G1 scheduled 30 Dec 06:00 IST (G2-G5 on 1, 3, 5, 7 Jan need Sid's posting OK each). YugYogii: nothing to make, all slots queued (IG/FB to 2 Jan, YT to 5 Jan). Open for Sid: batch 3 topic order, Bhairav wording ("ब्रह्मा के वध", live 28 Dec 07:30), Gita-core YouTube rule proposal. Nothing awaiting Sid's approval of a render.
 
 - 29 Dec 09:05 IST huddle: Mira stopped. AMM: five gift-tax Shorts verified scheduled in Buffer (IG), IG source now Buffer aggregate; no stop verdict before 17 Jan. YugYogii: nothing to make (29 Dec 19:30 Shanta and 30 Dec 07:30 Ganesh-Shani queued); first open IG/FB slot Sun 3 Jan 07:30, YT Wed 6 Jan 07:30: Sid's batch 3 topic order needed by ~1 Jan. Nothing awaiting Sid's approval of a render.
+
+- 30 Dec 09:00 IST huddle: Mira stopped. AMM G1 live 30 Dec (YT 06:00, IG 06:03 IST), G2-G5 scheduled. YugYogii: nothing to make (30 Dec 19:30 and 31 Dec 07:30 queued); first open IG/FB slot Sun 3 Jan 07:30, YT Wed 6 Jan 07:30: Sid picks batch-3 topic order (ledger 30 Dec). Nothing awaiting Sid's approval of a render.
