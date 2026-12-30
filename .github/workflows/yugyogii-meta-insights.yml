@@ -7,7 +7,7 @@ on:
     - cron: "10 2 * * *"
   push:
     branches: [main]
-    paths: ["tools/yugyogii/meta_insights.py", "tools/yugyogii/video_report.py", "tools/yugyogii/profile_pull.py"]
+    paths: ["tools/yugyogii/meta_insights.py", "tools/yugyogii/video_report.py", "tools/yugyogii/profile_pull.py", "tools/yugyogii/meta_all_posts.py"]
 
 permissions:
   contents: write
@@ -38,6 +38,12 @@ jobs:
           GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
           GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
           YT_REFRESH_TOKEN_YUGYOGII: ${{ secrets.YT_REFRESH_TOKEN_YUGYOGII }}
+          META_PUBLISH_TOKEN_YUGYOGI: ${{ secrets.META_PUBLISH_TOKEN_YUGYOGI }}
+      - name: Every number Meta gives, for every post (read-only)
+        continue-on-error: true
+        timeout-minutes: 4
+        run: python -u tools/yugyogii/meta_all_posts.py
+        env:
           META_PUBLISH_TOKEN_YUGYOGI: ${{ secrets.META_PUBLISH_TOKEN_YUGYOGI }}
       - name: Save
         run: |
