@@ -1,4 +1,4 @@
-# Where viewers leave (YouTube pulled 2026-12-30T12:28+05:30 IST)
+# Where viewers leave (YouTube pulled 2026-12-30T12:48+05:30 IST)
 
 Made by tools/analytics/retention.py after the daily pull. YouTube gives 100 points per video, 1-3 days late. Over 100% = watched again.
 50 videos with a curve, 7 without. The reading of it: teams/yugyogii/reviews/2026-12-30-where-viewers-leave.md
@@ -17,9 +17,9 @@ Videos with a script and 100+ views, weighted by views. Left per second = share 
 | first line | 16 | 1.01% |
 
 ## No curve from YouTube
-- गणेश जी का सिर शनि देव की नज़र से कटा? 🚩 Ganesha Shani Story, Brahma Vaivarta Pu (WysxDfd_JSo, 29 views)
-- श्रीराम की बड़ी बहन शांता कौन थीं? 🚩 Ramayana (q7kB6iVzp4E, 176 views)
-- हनुमान जी की भूख एक तुलसी पत्ते से कैसे मिटी? 🚩 Hanuman Lok Katha (ZqR6mw50iiQ, 114 views)
+- गणेश जी का सिर शनि देव की नज़र से कटा? 🚩 Ganesha Shani Story, Brahma Vaivarta Pu (WysxDfd_JSo, 74 views)
+- श्रीराम की बड़ी बहन शांता कौन थीं? 🚩 Ramayana (q7kB6iVzp4E, 182 views)
+- हनुमान जी की भूख एक तुलसी पत्ते से कैसे मिटी? 🚩 Hanuman Lok Katha (ZqR6mw50iiQ, 116 views)
 - श्रीकृष्ण ने शिशुपाल की 100 गालियाँ क्यों सहीं? 🚩 Mahabharata (WGjGPResWaU, 886 views)
 - काल भैरव के हाथ से ब्रह्मा जी की खोपड़ी क्यों चिपक गई? 🚩 Kaal Bhairav Kashi Stor (6F9qv4OkDzU, 28 views)
 - हनुमान जी पर सिंदूर क्यों चढ़ता है? सीता जी का एक जवाब 🚩 Hanuman Sindoor Story (GfBxgrxrtLk, 32 views)
