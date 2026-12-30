@@ -1,0 +1,125 @@
+{
+ "base": "yt-narad-shrap",
+ "inserts": "inserts-2026-12-30-cta",
+ "gap_s": 0.45,
+ "why": "Sid 30 Dec 2026 'Yes, start': one short closing line, no share asks, the viewer question only in the first comment; source shown on screen, not spoken",
+ "source_group": "B on screen",
+ "seq": [
+  {
+   "line": 0
+  },
+  {
+   "line": 1
+  },
+  {
+   "line": 2
+  },
+  {
+   "line": 3
+  },
+  {
+   "line": 4
+  },
+  {
+   "line": 5
+  },
+  {
+   "line": 6,
+   "keep_s": [
+    1.98,
+    99
+   ],
+   "text": "ब्रह्मा जी ग़ुस्से से काँपने लगे।"
+  },
+  {
+   "line": 7
+  },
+  {
+   "line": 8
+  },
+  {
+   "line": 9
+  },
+  {
+   "line": 10
+  },
+  {
+   "line": 11
+  },
+  {
+   "line": 12
+  },
+  {
+   "line": 13
+  },
+  {
+   "line": 14
+  },
+  {
+   "line": 16
+  },
+  {
+   "line": 17
+  },
+  {
+   "line": 18
+  },
+  {
+   "line": 19
+  },
+  {
+   "line": 20
+  },
+  {
+   "line": 21
+  },
+  {
+   "line": 22
+  },
+  {
+   "insert": 0,
+   "scene": 24
+  }
+ ],
+ "comp": {
+  "base": "ynarad",
+  "new": "ynarad2",
+  "replace": [
+   [
+    "{t: L[22], e: DUR + 1, pills: [['कमेंट कीजिए', L[22] + 0.2], ['फ़ॉलो कीजिए', L[22] + 2.6]], cap: ['Whose fault was it? ', {k: 'Comment 1, 2 or 3'}, ', follow and subscribe.']},",
+    "{t: L[22], e: DUR + 1, pills: [['सब्सक्राइब कीजिए', L[22] + 0.1]], cap: ['', {k: 'Follow and subscribe'}, ' to YugYogii.']},"
+   ],
+   [
+    "\n  ({t, k}) => <g><At x={240} s={0.62}><Br /></At><At x={830} s={0.62} flip><Nar /></At></g>,\n];",
+    "\n  ({t, L}) => scenes[21]({t, k: () => 1, L}),  // the last story picture stays while the closing line is said\n];"
+   ],
+   [
+    ", options: ['ब्रह्मा जी की', 'नारद की', 'दोनों की']});",
+    "});"
+   ],
+   [
+    ", [L[22], ...CTA]];",
+    "];"
+   ],
+   [
+    "P(6, 'ब्रह्मवैवर्त पुराण', 'ग़ुस्से से काँपे', 1.8)",
+    "P(6, 'ग़ुस्से से काँपे')"
+   ],
+   [
+    "'The Brahma Vaivarta Purana says Brahma '",
+    "'Brahma '"
+   ],
+   [
+    "voice: 'ynarad2'",
+    "voice: 'ynarad2', bubble: {line: 5, text: 'ब्रह्मवैवर्त पुराण', y: 300}"
+   ]
+  ]
+ },
+ "lines_json": {
+  "platforms": "YouTube",
+  "comp": "ynarad2",
+  "slot_proposed": "2027-01-10T19:30:00+05:30",
+  "options": [],
+  "status": "V2, not queued"
+ }
+}

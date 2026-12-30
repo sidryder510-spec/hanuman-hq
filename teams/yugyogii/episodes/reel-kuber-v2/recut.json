@@ -1,0 +1,97 @@
+{
+ "base": "yt-kuber",
+ "inserts": "inserts-2026-12-30-cta",
+ "gap_s": 0.35,
+ "why": "Sid 30 Dec 2026 'Yes, start': one short closing line, no share asks, the viewer question only in the first comment; source spoken",
+ "source_group": "A spoken",
+ "seq": [
+  {
+   "line": 0
+  },
+  {
+   "line": 2
+  },
+  {
+   "line": 5
+  },
+  {
+   "line": 6
+  },
+  {
+   "line": 7
+  },
+  {
+   "line": 8
+  },
+  {
+   "line": 9
+  },
+  {
+   "line": 11
+  },
+  {
+   "line": 12
+  },
+  {
+   "line": 14
+  },
+  {
+   "line": 15
+  },
+  {
+   "line": 20
+  },
+  {
+   "line": 21
+  },
+  {
+   "line": 23,
+   "keep_s": [
+    0,
+    3.06
+   ],
+   "text": "भूखे चोर का एक दीया भी महादेव ने गिन लिया।"
+  },
+  {
+   "insert": 0,
+   "scene": 24
+  }
+ ],
+ "comp": {
+  "base": "ykuber",
+  "new": "rkuber2",
+  "replace": [
+   [
+    "{t: L[14], e: DUR + 1, pills: [['कमेंट कीजिए', L[14] + 0.2], ['फ़ॉलो कीजिए', L[14] + 3]], cap: ['When do you light a lamp? ', {k: 'Comment 1, 2 or 3'}, ', follow and subscribe.']},",
+    "{t: L[14], e: DUR + 1, pills: [['फ़ॉलो कीजिए', L[14] + 0.1]], cap: ['', {k: 'Follow and subscribe'}, ' to YugYogii.']},"
+   ],
+   [
+    "\n  ({t, k}) => <g><g transform=\"translate(540 1420)\"><Diya t={t} s={2.2} /></g></g>,\n];",
+    "\n  ({t, L}) => scenes[13]({t, k: () => 1, L}),  // the last story picture stays while the closing line is said\n];"
+   ],
+   [
+    ", options: ['सुबह', 'शाम', 'दोनों समय']});",
+    "});"
+   ],
+   [
+    ", [L[14], ...CTA]];",
+    "];"
+   ],
+   [
+    ", 'शिव भक्तों को सुनाइए', 2.6",
+    ""
+   ],
+   [
+    "'. Tell a Shiva devotee.'",
+    "'.'"
+   ]
+  ]
+ },
+ "lines_json": {
+  "platforms": "Instagram + Facebook",
+  "comp": "rkuber2",
+  "slot_proposed": "2027-01-07T19:30:00+05:30",
+  "options": [],
+  "status": "V2, not queued"
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "id": "yt-vastu-v2",
+ "title": "हर घर के नीचे कौन लेटा है? 🚩 Vastu Purush Story, Matsya Purana",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 175.0,
+ "length_arm": "YouTube long cut 120-170 s; the FB/IG reel is cut from the same take (cut 60 = in both reel lengths, cut 85 = only in the 80-90 s one)",
+ "slot_proposed": "2027-01-09T19:30:00+05:30",
+ "platforms": "YouTube",
+ "comp": "yvastu2",
+ "proof_1m": "The Demon Under Every House, Vastu Purusha 3.80M (Mantra Moments, scout 2026-12-26)",
+ "idea_kind": "the viewer's own home",
+ "sources": "Matsya Purana 252 (origin of Vastu: Shiva fights Andhaka, sweat from his forehead falls, a terrible being rises, drinks the blood of the fallen Andhakas, still hungry does tapas, asks Shiva to let him eat the three worlds, Shiva agrees; he falls over the earth and gods, Brahma, Shiva, demons and rakshasas hold him down; he asks how he will live; the gods give him the bali of the vastu rite and at the end of Vaishvadeva, and those who build without his worship; 'because all the gods dwelt there he is called Vastu') and 253 (81-square plan, 45 deities, Brahma in the middle). Head to the north-east, feet to the south-west: the usual vastu mandala (Brihat Samhita 53).",
+ "label": "",
+ "cover_text": [
+  "घर के नीचे कौन?",
+  "वास्तु पुरुष"
+ ],
+ "options": [],
+ "recipe": "YouTube recipe (growth fixes 1-4 + 21 Dec additions); source said inside the story, not as its own line (26 Dec 10k+ comparison).",
+ "status": "V2, not queued",
+ "est_words": 333,
+ "lines": [
+  {
+   "src": "yt-vastu#0",
+   "text": "आपके घर की ज़मीन के नीचे, कोई औंधे मुँह लेटा है।"
+  },
+  {
+   "src": "yt-vastu#1",
+   "text": "उसके ऊपर पैंतालीस देवता बैठे हैं, ताकि वो उठ न जाए।"
+  },
+  {
+   "src": "yt-vastu#2",
+   "text": "बात तब की है जब महादेव और अंधकासुर लड़ रहे थे।"
+  },
+  {
+   "src": "yt-vastu#3",
+   "text": "महादेव के माथे से पसीने की एक बूँद टपकी, और ज़मीन पर गिरी।"
+  },
+  {
+   "src": "yt-vastu#4",
+   "text": "उसी बूँद से एक भयानक जीव उठ खड़ा हुआ। और उठते ही उसे भूख लगी।"
+  },
+  {
+   "src": "yt-vastu#5",
+   "text": "मैदान में जितना ख़ून बहा था, सब पी गया। पेट फिर भी नहीं भरा।"
+  },
+  {
+   "src": "yt-vastu#6",
+   "text": "तो वो महादेव की तपस्या करने लगा। महादेव ने ख़ुश होकर पूछा, क्या चाहिए?"
+  },
+  {
+   "src": "yt-vastu#7",
+   "text": "बोला, मुझे तीनों लोक खाने हैं।"
+  },
+  {
+   "src": "yt-vastu#8",
+   "text": "और महादेव ने कह दिया, ठीक है।"
+  },
+  {
+   "src": "yt-vastu#9",
+   "text": "यानी आकाश, धरती, पाताल, कुछ भी नहीं बचने वाला था।"
+  },
+  {
+   "src": "yt-vastu#10",
+   "text": "अब वो फैलने लगा। आकाश तक फैला, और फिर पूरी धरती पर आ गिरा।"
+  },
+  {
+   "src": "yt-vastu#11",
+   "text": "देवता घबरा गए। असुर भी घबरा गए। और दोनों एक साथ उस पर टूट पड़े।"
+  },
+  {
+   "src": "yt-vastu#12",
+   "text": "जिसके हाथ जो हिस्सा आया, वो उसी को दबाकर बैठ गया। कोई सिर पर, कोई कंधे पर, कोई घुटने पर।"
+  },
+  {
+   "src": "yt-vastu#13",
+   "text": "बीच में ख़ुद ब्रह्मा जी बैठे। अब वो जीव हिल भी नहीं पा रहा था।"
+  },
+  {
+   "src": "yt-vastu#14",
+   "text": "नीचे से आवाज़ आई, आप सब मेरे ऊपर बैठे हैं, और मैं भूखा हूँ। मैं जिऊँगा कैसे?"
+  },
+  {
+   "src": "yt-vastu#15",
+   "text": "बात तो सही थी।"
+  },
+  {
+   "src": "yt-vastu#16",
+   "text": "देवताओं ने कहा, आज से जो भी घर बनाएगा, उसकी पूजा का भोग तुम्हें मिलेगा।"
+  },
+  {
+   "src": "yt-vastu#18",
+   "text": "देवताओं ने उनके शरीर पर वास किया, तो नाम पड़ गया वास्तु।"
+  },
+  {
+   "src": "yt-vastu#19",
+   "text": "वास्तु पूजा में पंडित जी इक्यासी खानों का जो नक़्शा बनाते हैं, वो इन्हीं वास्तु पुरुष का शरीर है।"
+  },
+  {
+   "src": "yt-vastu#20",
+   "text": "उस नक़्शे में उनके पैर दक्षिण-पश्चिम में हैं, और सिर उत्तर-पूर्व के कोने में। आज देखिए, उस कोने में आपने क्या रखा है।"
+  },
+  {
+   "src": "yt-vastu#21",
+   "text": "हर देवता वहीं, जहाँ उस दिन बैठे थे। बीच के नौ खाने ब्रह्मा जी के।"
+  },
+  {
+   "src": "yt-vastu#22",
+   "text": "घर बनाइए, तो एक थाली उनकी भी, जिन पर घर खड़ा है।"
+  },
+  {
+   "src": "inserts-2026-12-30-cta#0",
+   "text": "युग योगी को फ़ॉलो और सब्सक्राइब कीजिए।"
+  }
+ ],
+ "split": {
+  "cuts_s": [
+   4.52,
+   8.95,
+   14.23,
+   18.43,
+   23.98,
+   28.99,
+   35.455,
+   37.915,
+   40.33,
+   44.915,
+   51.145,
+   57.23,
+   63.735,
+   69.425,
+   76.07,
+   77.71,
+   84.285,
+   89.66,
+   94.67,
+   101.32,
+   109.735,
+   115.59,
+   121.385
+  ]
+ },
+ "tempo": 0.92,
+ "pace_by": "voiced",
+ "recut_of": "yt-vastu"
+}

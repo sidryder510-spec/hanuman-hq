@@ -61,7 +61,7 @@ def main(ep):
     spec = json.load(open(os.path.join(ep, "recut.json")))
     c = spec["comp"]
     recut.main(ep)
-    keep = [s["line"] for s in spec["seq"]]
+    keep = [s.get("scene", s.get("line")) for s in spec["seq"]]  # a newly voiced line ("insert") names the scene it is shown with
     src = open(os.path.join(HERE, c["base"] + ".jsx")).read()
     open(os.path.join(HERE, c["new"] + ".jsx"), "w").write(cut_comp(src, keep, c["base"], c["new"], c.get("replace", ())))
     open(os.path.join(ep, "puppet.txt"), "w").write(c["new"] + "\n")

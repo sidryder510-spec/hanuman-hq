@@ -1,0 +1,122 @@
+{
+ "base": "yt-lakshman-neend",
+ "inserts": "inserts-2026-12-30-cta",
+ "gap_s": 0.45,
+ "why": "Sid 30 Dec 2026 'Yes, start': one short closing line, no share asks, the viewer question only in the first comment; source shown on screen, not spoken",
+ "source_group": "B on screen",
+ "seq": [
+  {
+   "line": 0
+  },
+  {
+   "line": 1
+  },
+  {
+   "line": 2
+  },
+  {
+   "line": 3,
+   "cut_s": [
+    1.8,
+    4.3
+   ],
+   "text": "लक्ष्मण धनुष लेकर जागते रहे। तभी उनके सामने निद्रा देवी आईं।"
+  },
+  {
+   "line": 4
+  },
+  {
+   "line": 5
+  },
+  {
+   "line": 6
+  },
+  {
+   "line": 7
+  },
+  {
+   "line": 8
+  },
+  {
+   "line": 9
+  },
+  {
+   "line": 10
+  },
+  {
+   "line": 11
+  },
+  {
+   "line": 13
+  },
+  {
+   "line": 14
+  },
+  {
+   "line": 15
+  },
+  {
+   "line": 16
+  },
+  {
+   "line": 17
+  },
+  {
+   "line": 18
+  },
+  {
+   "line": 19
+  },
+  {
+   "line": 20
+  },
+  {
+   "line": 21
+  },
+  {
+   "insert": 0,
+   "scene": 23
+  }
+ ],
+ "comp": {
+  "base": "ylneend",
+  "new": "ylneend2",
+  "replace": [
+   [
+    "{t: L[21], e: DUR + 1, pills: [['कमेंट कीजिए', L[21] + 0.2], ['फ़ॉलो कीजिए', L[21] + 3]], cap: ['Whose sacrifice was greater? ', {k: 'Comment 1, 2 or 3'}, ', follow and subscribe.']},",
+    "{t: L[21], e: DUR + 1, pills: [['सब्सक्राइब कीजिए', L[21] + 0.1]], cap: ['', {k: 'Follow and subscribe'}, ' to YugYogii.']},"
+   ],
+   [
+    "\n  ({t, k}) => <g><At x={250} s={0.62}><Lak bow={0} /></At><At x={830} s={0.62} flip><Urm /></At></g>,\n];",
+    "\n  ({t, L}) => scenes[20]({t, k: () => 1, L}),  // the last story picture stays while the closing line is said\n];"
+   ],
+   [
+    ", options: ['लक्ष्मण का', 'उर्मिला का', 'दोनों का']});",
+    "});"
+   ],
+   [
+    ", [L[21], ...CTA]];",
+    "];"
+   ],
+   [
+    "P(3, 'लोक कथा', 'निद्रा देवी आईं', 2.6)",
+    "P(3, 'लक्ष्मण जागते रहे', 'निद्रा देवी आईं', 1.8)"
+   ],
+   [
+    "Lakshmana stayed awake. A folk tale says ', {k: 'the goddess of sleep'}, ' came to him.'",
+    "Lakshmana stayed awake. Then ', {k: 'the goddess of sleep'}, ' came to him.'"
+   ],
+   [
+    "voice: 'ylneend2'",
+    "voice: 'ylneend2', bubble: {line: 3, text: 'ये लोक कथा है', y: 390}"
+   ]
+  ]
+ },
+ "lines_json": {
+  "platforms": "YouTube",
+  "comp": "ylneend2",
+  "slot_proposed": "2027-01-06T19:30:00+05:30",
+  "options": [],
+  "status": "V2, not queued"
+ }
+}

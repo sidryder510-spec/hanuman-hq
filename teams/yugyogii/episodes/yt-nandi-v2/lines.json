@@ -1,0 +1,147 @@
+{
+ "id": "yt-nandi-v2",
+ "title": "नंदी की कौन सी ग़लती से हम रोज़ खाना खाते हैं? 🚩 Nandi Mistake Story, Mattu Pongal",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 175.0,
+ "length_arm": "YouTube long cut 120-170 s; the FB/IG reel is cut from the same take (cut 60 = in both reel lengths, cut 85 = only in the 80-90 s one)",
+ "slot_proposed": "2027-01-15T19:30:00+05:30",
+ "platforms": "YouTube",
+ "comp": "ynandi2",
+ "proof_1m": "Nandi's mistake, why we eat three times a day 2.8M (The Sacred Echoes, 49 s; niche study 26 Dec 2026)",
+ "idea_kind": "the viewer's own daily life + a date (Pongal 15 Jan, Mattu Pongal 16 Jan 2027)",
+ "sources": "लोक कथा of South India told at Mattu Pongal: Shiva sends his bull Basava (Nandi) to tell people to take an oil bath every day and eat once a month; he says eat every day and take an oil bath once a month; Shiva sends him to earth to pull the plough and grow the extra food. Mattu Pongal is the day after Pongal: cattle are bathed, horns painted, garlanded and fed pongal. 2027: Makar Sankranti and Pongal 15 Jan, Mattu Pongal 16 Jan (samvat.in, read 26 Dec 2026).",
+ "label": "लोक कथा",
+ "cover_text": [
+  "रोज़ खाना क्यों?",
+  "नंदी की ग़लती"
+ ],
+ "options": [],
+ "recipe": "YouTube recipe (growth fixes 1-4 + 21 Dec additions); source said inside the story, not as its own line (26 Dec 10k+ comparison).",
+ "status": "V2, not queued",
+ "est_words": 319,
+ "lines": [
+  {
+   "src": "yt-nandi#0",
+   "text": "हम रोज़ खाना खाते हैं, क्योंकि नंदी से एक ग़लती हो गई थी।"
+  },
+  {
+   "src": "yt-nandi#1",
+   "text": "महादेव ने तो कहलवाया था, महीने में एक ही बार खाना।"
+  },
+  {
+   "src": "yt-nandi#2",
+   "text": "महादेव ने एक दिन नंदी को बुलाया।"
+  },
+  {
+   "src": "yt-nandi#3",
+   "text": "बोले, धरती पर जाकर लोगों से कहो, रोज़ तेल लगाकर नहाएँ, और महीने में एक बार खाएँ।"
+  },
+  {
+   "src": "yt-nandi#4",
+   "text": "संदेश छोटा सा था। नंदी ने सिर हिलाया, और चल दिए।"
+  },
+  {
+   "src": "yt-nandi#5",
+   "text": "गाँव पहुँचे, तो सब दौड़े आए। महादेव का संदेश आया है!"
+  },
+  {
+   "src": "yt-nandi#6",
+   "text": "नंदी बोले, सुनो सब लोग। रोज़ खाओ, और महीने में एक बार तेल लगाकर नहाओ।"
+  },
+  {
+   "src": "yt-nandi#7",
+   "text": "बात उलट गई थी। पर लोगों को बहुत पसंद आई। किसी ने चूल्हा जलाया, किसी ने चावल चढ़ा दिए।"
+  },
+  {
+   "src": "yt-nandi#8",
+   "text": "अब ऐसे आदेश पर सवाल कौन पूछे?"
+  },
+  {
+   "src": "yt-nandi#9",
+   "text": "नंदी ख़ुशी-ख़ुशी कैलाश लौटे। महादेव ने पूछा, क्या कह आए?"
+  },
+  {
+   "src": "yt-nandi#10",
+   "text": "नंदी ने जो कहा था, वो सुना दिया।"
+  },
+  {
+   "src": "yt-nandi#11",
+   "text": "महादेव नाराज़ हो गए। अब ये सब रोज़ खाएँगे। इतना अनाज उगाएगा कौन?"
+  },
+  {
+   "src": "yt-nandi#12",
+   "text": "साल में बारह बार पकना था। अब तीन सौ पैंसठ बार पकेगा।"
+  },
+  {
+   "src": "yt-nandi#13",
+   "text": "नंदी चुप। अब समझ आया कि क्या बोल आए हैं।"
+  },
+  {
+   "src": "yt-nandi#14",
+   "text": "महादेव ने कहा, ग़लती तुम्हारी है, तो मेहनत भी तुम करोगे। जाओ, और किसानों का हल खींचो।"
+  },
+  {
+   "src": "yt-nandi#15",
+   "text": "कथा कहती है, तभी से बैल खेत जोत रहा है।"
+  },
+  {
+   "src": "yt-nandi#17",
+   "text": "ट्रैक्टर तो अभी आया है। उससे पहले हमारी हर रोटी के पीछे एक बैल चलता था।"
+  },
+  {
+   "src": "yt-nandi#18",
+   "text": "इसीलिए तमिलनाडु में पोंगल के अगले दिन मट्टू पोंगल मनाते हैं, इस बार सोलह जनवरी को। मट्टू यानी गाय-बैल।"
+  },
+  {
+   "src": "yt-nandi#19",
+   "text": "उस दिन बैल की छुट्टी। उसे नहलाते हैं, सींग रंगते हैं, गले में माला और घंटियाँ डालते हैं।"
+  },
+  {
+   "src": "yt-nandi#20",
+   "text": "फिर पोंगल की खिचड़ी बनाकर उसे भी खिलाते हैं, और गाँव में घुमाते हैं।"
+  },
+  {
+   "src": "yt-nandi#21",
+   "text": "साल में एक दिन के लिए, नंदी की सज़ा माफ़।"
+  },
+  {
+   "src": "inserts-2026-12-30-cta#0",
+   "text": "युग योगी को फ़ॉलो और सब्सक्राइब कीजिए।"
+  }
+ ],
+ "split": {
+  "cuts_s": [
+   3.91,
+   7.79,
+   14.195,
+   21.08,
+   25.475,
+   30.08,
+   36.37,
+   43.375,
+   45.895,
+   51.485,
+   53.875,
+   59.725,
+   64.27,
+   69.2,
+   77.895,
+   82.235,
+   86.86,
+   92.92,
+   101.995,
+   108.62,
+   113.06,
+   116.69,
+   122.41
+  ]
+ },
+ "tempo": 0.97,
+ "pace_by": "voiced",
+ "recut_of": "yt-nandi"
+}

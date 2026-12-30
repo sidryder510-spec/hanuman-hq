@@ -462,7 +462,7 @@ export const makeRemake = ({TIMING, BEATS, SKY, scenes, options, optionsLine, bu
             })}
           </svg>
           {bubble && (() => {
-            const b = vis(t, L[bubble.line] + 0.3, nx(bubble.line), 0.3);
+            const b = vis(t, L[bubble.line] + 0.3, nx(bubble.to ?? bubble.line), 0.3);
             return b > 0 ? (
               <div style={{position: 'absolute', top: bubble.y || 640, width: W, display: 'flex', justifyContent: 'center', opacity: b, transform: `scale(${0.85 + 0.15 * b})`}}>
                 <div style={{fontFamily: FONT, fontWeight: 800, fontSize: 76, color: '#a3241a', background: '#fff7e6', border: '6px solid #7a1d12', borderRadius: 30, padding: '22px 46px'}}>{bubble.text}</div>

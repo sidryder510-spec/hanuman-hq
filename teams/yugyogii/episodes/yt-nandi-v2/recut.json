@@ -1,0 +1,126 @@
+{
+ "base": "yt-nandi",
+ "inserts": "inserts-2026-12-30-cta",
+ "gap_s": 0.45,
+ "why": "Sid 30 Dec 2026 'Yes, start': one short closing line, no share asks, the viewer question only in the first comment; source shown on screen, not spoken",
+ "source_group": "B on screen",
+ "seq": [
+  {
+   "line": 0
+  },
+  {
+   "line": 1
+  },
+  {
+   "line": 2,
+   "keep_s": [
+    3.82,
+    99
+   ],
+   "text": "महादेव ने एक दिन नंदी को बुलाया।"
+  },
+  {
+   "line": 3
+  },
+  {
+   "line": 4
+  },
+  {
+   "line": 5
+  },
+  {
+   "line": 6
+  },
+  {
+   "line": 7
+  },
+  {
+   "line": 8
+  },
+  {
+   "line": 9
+  },
+  {
+   "line": 10
+  },
+  {
+   "line": 11
+  },
+  {
+   "line": 12
+  },
+  {
+   "line": 13
+  },
+  {
+   "line": 14
+  },
+  {
+   "line": 15
+  },
+  {
+   "line": 17
+  },
+  {
+   "line": 18
+  },
+  {
+   "line": 19
+  },
+  {
+   "line": 20
+  },
+  {
+   "line": 21
+  },
+  {
+   "insert": 0,
+   "scene": 23
+  }
+ ],
+ "comp": {
+  "base": "ynandi",
+  "new": "ynandi2",
+  "replace": [
+   [
+    "{t: L[21], e: DUR + 1, pills: [['कमेंट कीजिए', L[21] + 0.2], ['फ़ॉलो कीजिए', L[21] + 3]], cap: ['Did Nandi deserve a punishment? ', {k: 'Comment 1, 2 or 3'}, ', follow and subscribe.']},",
+    "{t: L[21], e: DUR + 1, pills: [['सब्सक्राइब कीजिए', L[21] + 0.1]], cap: ['', {k: 'Follow and subscribe'}, ' to YugYogii.']},"
+   ],
+   [
+    "\n  ({t, k}) => <g><Bl x={500} s={0.78} t={t} /></g>,\n];",
+    "\n  ({t, L}) => scenes[20]({t, k: () => 1, L}),  // the last story picture stays while the closing line is said\n];"
+   ],
+   [
+    ", options: ['हाँ', 'नहीं', 'पता नहीं']});",
+    "});"
+   ],
+   [
+    ", [L[21], ...CTA]];",
+    "];"
+   ],
+   [
+    "P(2, 'दक्षिण भारत की लोक कथा')",
+    "P(2, 'नंदी को बुलाया')"
+   ],
+   [
+    "'A folk tale told in South India at Pongal. One day '",
+    "'One day '"
+   ],
+   [
+    ", 'महीने में एक बार खाएँ', 2.8)",
+    ")"
+   ],
+   [
+    "voice: 'ynandi2'",
+    "voice: 'ynandi2', bubble: {line: 2, text: 'पोंगल की लोक कथा', y: 300, to: 3}"
+   ]
+  ]
+ },
+ "lines_json": {
+  "platforms": "YouTube",
+  "comp": "ynandi2",
+  "slot_proposed": "2027-01-15T19:30:00+05:30",
+  "options": [],
+  "status": "V2, not queued"
+ }
+}

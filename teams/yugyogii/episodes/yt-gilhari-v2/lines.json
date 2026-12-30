@@ -1,0 +1,122 @@
+{
+ "id": "yt-gilhari-v2",
+ "title": "गिलहरी की पीठ पर 3 धारियाँ किसने बनाईं? 🚩 Squirrel Ram Setu Story, Ramayana",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 175.0,
+ "length_arm": "YouTube long cut 120-170 s; the FB/IG reel is cut from the same take (cut 60 = in both reel lengths, cut 85 = only in the 80-90 s one)",
+ "slot_proposed": "2027-01-08T19:30:00+05:30",
+ "platforms": "YouTube",
+ "comp": "ygilhari2",
+ "proof_1m": "The squirrel's three stripes 4.93M (Veiled Cosmic luna, 24 s; scout 2026-12-26)",
+ "idea_kind": "hidden fact about something everyone has seen",
+ "sources": "लोक कथा; not in Valmiki (his bridge: five days, 100 yojanas, Yuddha 22). Old witness: Thondaradippodi Alvar, Tirumalai 27 (Tamil, about 8th-9th century), the squirrel that rolled in water and sand to help fill the sea; the stripes from Rama's fingers are from folk tellings (also linked to the Telugu Ranganatha Ramayanam).",
+ "label": "लोक कथा",
+ "cover_text": [
+  "ये 3 धारियाँ किसकी?",
+  "गिलहरी"
+ ],
+ "options": [],
+ "recipe": "YouTube recipe (growth fixes 1-4 + 21 Dec additions); source said inside the story, not as its own line (26 Dec 10k+ comparison).",
+ "status": "V2, not queued",
+ "est_words": 330,
+ "lines": [
+  {
+   "src": "yt-gilhari#0",
+   "text": "कहते हैं, गिलहरी की पीठ पर श्रीराम की उँगलियों के निशान हैं।"
+  },
+  {
+   "src": "yt-gilhari#1",
+   "text": "लंका जाने के लिए समुद्र पर पुल बन रहा था। वानर पूरे-पूरे पहाड़ उठाकर ला रहे थे।"
+  },
+  {
+   "src": "yt-gilhari#2",
+   "text": "और उन्हीं के पैरों के बीच, एक छोटी सी गिलहरी दौड़ रही थी।"
+  },
+  {
+   "src": "yt-gilhari#3",
+   "text": "पानी में भीगती, रेत में लोटती, और पत्थरों के बीच जाकर सारी रेत झाड़ आती।"
+  },
+  {
+   "src": "yt-gilhari#4",
+   "text": "फिर पानी, फिर रेत, फिर पुल। पूँछ से पानी टपकता, और मूँछों में रेत लगी रहती।"
+  },
+  {
+   "src": "yt-gilhari#5",
+   "text": "ये लोक कथा है। हज़ार साल पहले एक तमिल संत ने भी ऐसी गिलहरियों पर गाया था।"
+  },
+  {
+   "src": "yt-gilhari#6",
+   "text": "एक वानर ने उसे देखा, तो हँस पड़ा। अरे, तू यहाँ क्या कर रही है?"
+  },
+  {
+   "src": "yt-gilhari#7",
+   "text": "गिलहरी बोली, पुल बना रही हूँ।"
+  },
+  {
+   "src": "yt-gilhari#8",
+   "text": "अब तो आसपास के सब वानर हँसने लगे। किसी ने कहा, हट जा, पत्थर के नीचे आ जाएगी।"
+  },
+  {
+   "src": "yt-gilhari#9",
+   "text": "वो नहीं हटी। बोली, पहाड़ मुझसे उठता नहीं। जितना उठता है, उतना ला रही हूँ।"
+  },
+  {
+   "src": "yt-gilhari#10",
+   "text": "एक वानर को ग़ुस्सा आ गया। उसने गिलहरी को पकड़ा, और दूर उछाल दिया।"
+  },
+  {
+   "src": "yt-gilhari#11",
+   "text": "और वो सीधी जाकर गिरी, श्रीराम की हथेली पर।"
+  },
+  {
+   "src": "yt-gilhari#12",
+   "text": "डर से काँप रही थी। पूरी पीठ पर अब भी रेत चिपकी थी।"
+  },
+  {
+   "src": "yt-gilhari#13",
+   "text": "राम ने उसे सीने से लगा लिया।"
+  },
+  {
+   "src": "yt-gilhari#14",
+   "text": "राम वानरों से बोले, ज़रा पास जाकर देखो। इन बड़े पत्थरों के बीच की दरारें किसने भरी हैं?"
+  },
+  {
+   "src": "yt-gilhari#15",
+   "text": "वानर झुके। हर दरार में रेत थी।"
+  },
+  {
+   "src": "yt-gilhari#16",
+   "text": "पहाड़ वानरों ने रखे थे, पर उन्हें जोड़ रखा था गिलहरी की रेत ने।"
+  },
+  {
+   "src": "yt-gilhari#18",
+   "text": "जिस वानर ने उसे फेंका था, अब वो नज़र नहीं उठा पा रहा था।"
+  },
+  {
+   "src": "yt-gilhari#19",
+   "text": "राम ने पूछा, थक गई? गिलहरी ने झट से सिर हिला दिया, नहीं।"
+  },
+  {
+   "src": "yt-gilhari#20",
+   "text": "राम ने बड़े प्यार से गिलहरी की पीठ पर तीन उँगलियाँ फेरीं।"
+  },
+  {
+   "src": "yt-gilhari#21",
+   "text": "और जहाँ-जहाँ उँगलियाँ गईं, वहाँ धारियाँ बन गईं।"
+  },
+  {
+   "src": "yt-gilhari#22",
+   "text": "कहते हैं, तब से हर गिलहरी राम का वो प्यार पीठ पर लेकर घूमती है।"
+  },
+  {
+   "src": "inserts-2026-12-30-cta#0",
+   "text": "युग योगी को फ़ॉलो और सब्सक्राइब कीजिए।"
+  }
+ ],
+ "recut_of": "yt-gilhari"
+}

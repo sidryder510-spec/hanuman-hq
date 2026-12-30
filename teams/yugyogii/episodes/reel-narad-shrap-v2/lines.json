@@ -1,0 +1,116 @@
+{
+ "id": "reel-narad-shrap-v2",
+ "title": "नारद ने अपने पिता ब्रह्मा को श्राप क्यों दिया? 🚩 Narada Brahma Curse Story",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.45,
+ "max_total_s": 175.0,
+ "length_arm": "YouTube long cut 120-170 s; the FB/IG reel is cut from the same take (cut 60 = in both reel lengths, cut 85 = only in the 80-90 s one)",
+ "slot_proposed": "2027-01-10T19:30:00+05:30",
+ "platforms": "Instagram + Facebook",
+ "comp": "rnarad2",
+ "proof_1m": "When Narada Cursed His Own Father, Brahma 2.21M (Dharam Vani, 98 s; read 26 Dec 2026)",
+ "idea_kind": "hidden fact about a figure everyone knows",
+ "sources": "Brahma Vaivarta Purana, Brahma Khanda 8 (Brahma asks his sons to marry and people the world; Sanaka and brothers go to tapas; Narada refuses, wants Krishna's name; Brahma curses him: knowledge lost, a gandharva, husband of fifty wives, then a maidservant's son; Narada weeps, says a father may curse a son who goes astray, why a devotee; asks to keep Krishna-bhakti and memory; curses Brahma: no worship for three kalpas) (8.40-68). The maidservant's son who serves sages, loses his mother and goes to the forest: Bhagavata 1.5-1.6. Kalpa = 4.32 billion years, a day of Brahma. Other reason for few Brahma temples: Shiva Purana Vidyeshvara 8 (Ketaki; our 24 Dec video). The fig tree, the glimpse and the voice: Bhagavata 1.6.15-24.",
+ "label": "",
+ "cover_text": [
+  "पिता को ही श्राप?",
+  "नारद और ब्रह्मा"
+ ],
+ "options": [],
+ "recipe": "YouTube recipe (growth fixes 1-4 + 21 Dec additions); source said inside the story, not as its own line (26 Dec 10k+ comparison).",
+ "status": "V2, not queued",
+ "est_words": 322,
+ "lines": [
+  {
+   "src": "yt-narad-shrap#0",
+   "text": "नारद ने अपने ही पिता, ब्रह्मा जी को श्राप दे दिया था।"
+  },
+  {
+   "src": "yt-narad-shrap#1",
+   "text": "श्राप ये कि दुनिया में कोई आपको नहीं पूजेगा।"
+  },
+  {
+   "src": "yt-narad-shrap#2",
+   "text": "सृष्टि नई-नई बनी थी। ब्रह्मा जी ने अपने बेटों से कहा, विवाह करो, दुनिया बसाओ।"
+  },
+  {
+   "src": "yt-narad-shrap#4",
+   "text": "नारद की बारी आई, तो उन्होंने साफ़ मना कर दिया।"
+  },
+  {
+   "src": "yt-narad-shrap#5",
+   "text": "बोले, पिताजी, मुझे श्रीकृष्ण का नाम लेना है। ये गृहस्थी मेरे लिए ज़हर जैसी है।"
+  },
+  {
+   "src": "yt-narad-shrap#7",
+   "text": "पिता ने श्राप दे दिया, जा, तेरा सारा ज्ञान चला जाएगा। तू गंधर्व बनेगा, और पचास स्त्रियों का पति होगा।"
+  },
+  {
+   "src": "yt-narad-shrap#10",
+   "text": "नारद रोने लगे।"
+  },
+  {
+   "src": "yt-narad-shrap#11",
+   "text": "बोले, बेटा ग़लत रास्ते पर जाए, तब श्राप दीजिए। मैं तो भगवान का नाम लेने जा रहा था।"
+  },
+  {
+   "src": "yt-narad-shrap#12",
+   "text": "फिर नारद ने भी श्राप दे दिया। अब तीन कल्प तक कोई आपको नहीं पूजेगा।"
+  },
+  {
+   "src": "yt-narad-shrap#16",
+   "text": "नारद सच में गंधर्व बने। वीणा बजाते, और अपनी पत्नियों में खोए रहते।"
+  },
+  {
+   "src": "yt-narad-shrap#17",
+   "text": "फिर एक दासी के घर जन्मे। वहाँ साधुओं की सेवा की, और उन्हीं से कृष्ण का नाम वापस मिला।"
+  },
+  {
+   "src": "yt-narad-shrap#20",
+   "text": "अगले जन्म में वो दोबारा नारद बने।"
+  },
+  {
+   "src": "yt-narad-shrap#22",
+   "text": "और ब्रह्मा जी? आज भी उनके मंदिर गिनती के हैं। पुष्कर वाला सबसे मशहूर है।"
+  },
+  {
+   "src": "inserts-2026-12-30-cta#0",
+   "text": "युग योगी को फ़ॉलो और सब्सक्राइब कीजिए।"
+  }
+ ],
+ "split": {
+  "cuts_s": [
+   3.47,
+   7.765,
+   13.765,
+   17.09,
+   20.775,
+   26.26,
+   30.745,
+   38.405,
+   41.9,
+   45.295,
+   47.045,
+   53.18,
+   58.47,
+   62.46,
+   69.295,
+   74.625,
+   79.76,
+   86.15,
+   91.3,
+   99.45,
+   101.995,
+   105.35,
+   111.705,
+   116.415
+  ]
+ },
+ "tempo": 0.91,
+ "pace_by": "voiced",
+ "recut_of": "yt-narad-shrap"
+}

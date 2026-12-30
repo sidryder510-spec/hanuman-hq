@@ -1,0 +1,98 @@
+{
+ "base": "yt-yaduvansh",
+ "inserts": "inserts-2026-12-30-cta",
+ "gap_s": 0.35,
+ "why": "Sid 30 Dec 2026 'Yes, start': one short closing line, no share asks, the viewer question only in the first comment; source shown on screen, not spoken",
+ "source_group": "B on screen",
+ "seq": [
+  {
+   "line": 0
+  },
+  {
+   "line": 1
+  },
+  {
+   "line": 2,
+   "keep_s": [
+    2.3,
+    99
+   ],
+   "text": "युद्ध को छत्तीस साल हो चुके थे। एक दिन द्वारका में तीन बड़े ऋषि आए।"
+  },
+  {
+   "line": 3
+  },
+  {
+   "line": 4
+  },
+  {
+   "line": 5
+  },
+  {
+   "line": 6
+  },
+  {
+   "line": 7
+  },
+  {
+   "line": 12
+  },
+  {
+   "line": 13
+  },
+  {
+   "line": 14
+  },
+  {
+   "line": 15
+  },
+  {
+   "line": 16
+  },
+  {
+   "insert": 0,
+   "scene": 22
+  }
+ ],
+ "comp": {
+  "base": "yyadu",
+  "new": "ryadu2",
+  "replace": [
+   [
+    "{t: L[13], e: DUR + 1, pills: [['कमेंट कीजिए', L[13] + 0.2], ['फ़ॉलो कीजिए', L[13] + 2.6]], cap: ['Did you know this story? ', {k: 'Comment 1, 2 or 3'}, ', follow and subscribe.']},",
+    "{t: L[13], e: DUR + 1, pills: [['फ़ॉलो कीजिए', L[13] + 0.1]], cap: ['', {k: 'Follow and subscribe'}, ' to YugYogii.']},"
+   ],
+   [
+    "\n  ({t, k}) => <g><At x={250} s={0.62}><Krishna /></At><Musal x={840} y={1270} rot={14} s={0.8} /></g>,\n];",
+    "\n  ({t, L}) => scenes[12]({t, k: () => 1, L}),  // the last story picture stays while the closing line is said\n];"
+   ],
+   [
+    ", options: ['हाँ, पूरी', 'थोड़ी-सी', 'बिल्कुल नहीं']});",
+    "});"
+   ],
+   [
+    ", [L[13], ...CTA]];",
+    "];"
+   ],
+   [
+    "P(2, 'महाभारत, मौसल पर्व', 'युद्ध के 36 साल बाद', 2.4)",
+    "P(2, 'युद्ध के 36 साल बाद')"
+   ],
+   [
+    "'The Mausala Parva: 36 years after the war, '",
+    "'36 years after the war, '"
+   ],
+   [
+    "voice: 'ryadu2'",
+    "voice: 'ryadu2', bubble: {line: 2, text: 'महाभारत, मौसल पर्व', y: 300}"
+   ]
+  ]
+ },
+ "lines_json": {
+  "platforms": "Instagram + Facebook",
+  "comp": "ryadu2",
+  "slot_proposed": "2027-01-13T19:30:00+05:30",
+  "options": [],
+  "status": "V2, not queued"
+ }
+}

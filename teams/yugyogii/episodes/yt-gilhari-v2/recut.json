@@ -1,0 +1,108 @@
+{
+ "base": "yt-gilhari",
+ "inserts": "inserts-2026-12-30-cta",
+ "gap_s": 0.45,
+ "why": "Sid 30 Dec 2026 'Yes, start': one short closing line, no share asks, the viewer question only in the first comment; source spoken",
+ "source_group": "A spoken",
+ "seq": [
+  {
+   "line": 0
+  },
+  {
+   "line": 1
+  },
+  {
+   "line": 2
+  },
+  {
+   "line": 3
+  },
+  {
+   "line": 4
+  },
+  {
+   "line": 5
+  },
+  {
+   "line": 6
+  },
+  {
+   "line": 7
+  },
+  {
+   "line": 8
+  },
+  {
+   "line": 9
+  },
+  {
+   "line": 10
+  },
+  {
+   "line": 11
+  },
+  {
+   "line": 12
+  },
+  {
+   "line": 13
+  },
+  {
+   "line": 14
+  },
+  {
+   "line": 15
+  },
+  {
+   "line": 16
+  },
+  {
+   "line": 18
+  },
+  {
+   "line": 19
+  },
+  {
+   "line": 20
+  },
+  {
+   "line": 21
+  },
+  {
+   "line": 22
+  },
+  {
+   "insert": 0,
+   "scene": 24
+  }
+ ],
+ "comp": {
+  "base": "ygilhari",
+  "new": "ygilhari2",
+  "replace": [
+   [
+    "{t: L[22], e: DUR + 1, pills: [['कमेंट कीजिए', L[22] + 0.2], ['फ़ॉलो कीजिए', L[22] + 3]], cap: ['Where did you hear this story? ', {k: 'Comment 1, 2 or 3'}, ', follow and subscribe.']},",
+    "{t: L[22], e: DUR + 1, pills: [['सब्सक्राइब कीजिए', L[22] + 0.1]], cap: ['', {k: 'Follow and subscribe'}, ' to YugYogii.']},"
+   ],
+   [
+    "\n  ({t, k}) => <g><G x={540} s={1.35} t={t} stripes={1} /></g>,\n];",
+    "\n  ({t, L}) => scenes[21]({t, k: () => 1, L}),  // the last story picture stays while the closing line is said\n];"
+   ],
+   [
+    ", options: ['दादी-नानी से', 'किताब से', 'आज यहीं से']});",
+    "});"
+   ],
+   [
+    ", [L[22], ...CTA]];",
+    "];"
+   ]
+  ]
+ },
+ "lines_json": {
+  "platforms": "YouTube",
+  "comp": "ygilhari2",
+  "slot_proposed": "2027-01-08T19:30:00+05:30",
+  "options": [],
+  "status": "V2, not queued"
+ }
+}
