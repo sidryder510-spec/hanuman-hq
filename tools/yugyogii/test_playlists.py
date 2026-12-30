@@ -18,4 +18,20 @@ real = json.load(open(P.CFG, encoding="utf-8"))
 P.wanted(real, [], "2027-01-21")  # no video listed twice
 for p in real["playlists"]:
     assert 0 < len(p["title"]) <= 100 and len(p["description"]) <= 1000 and not set("<>") & set(p["title"] + p["description"]), p["title"]
+# add(): a 409 is tried again, unless the video got in after all; any other refusal stops at once
+tries, got = [], []
+P.time.sleep, P.pages = (lambda s: None), (lambda H, url: got)
+def fake(url, *a):
+    tries.append(1)
+    if len(tries) < 3:
+        raise RuntimeError(f"POST {url} -> {code} no")
+P.call, code = fake, 409
+P.add({}, "p", "v"); assert len(tries) == 3
+tries.clear(); got.append({"snippet": {"resourceId": {"videoId": "v"}}})
+P.add({}, "p", "v"); assert len(tries) == 1
+tries.clear(); code = 403
+try:
+    P.add({}, "p", "v"); raise SystemExit("403 was tried again")
+except RuntimeError:
+    assert len(tries) == 1
 print("ok")

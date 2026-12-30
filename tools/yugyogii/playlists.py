@@ -12,7 +12,7 @@ added after "videos"), "match" (words) and "id" (once it exists). One is created
 - "approved" holds Sid's yes in his words; while it is empty nothing is written.
 Dry run (prints the plan and what each playlist holds now) unless WRITE=1; the workflow sets that only on main.
 Secrets: GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, YT_WRITE_TOKEN_YUGYOGII (youtube.force-ssl covers playlists)."""
-import datetime as dt, json, os, re, sys
+import datetime as dt, json, os, re, sys, time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from yt_upload import API, call, channel, log, token  # noqa: E402
@@ -67,6 +67,22 @@ def public_videos(H, uploads):
     return sorted(out, key=lambda v: v["published"])
 
 
+def add(H, pid, vid):
+    """Add one video. YouTube answers 409 or 5xx now and then when adds follow each other (seen 30 Dec 2026): wait, look
+    whether the video got in after all, and try again."""
+    body = json.dumps({"snippet": {"playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": vid}}}).encode()
+    for wait in (5, 15, 30, 0):
+        try:
+            return call(f"{API}/playlistItems?part=snippet", body, H)
+        except RuntimeError as err:
+            if not wait or not re.search(r" -> (409|5\d\d) ", str(err)):
+                raise
+            log("   try again in", wait, "s")
+            time.sleep(wait)
+            if vid in [x["snippet"]["resourceId"]["videoId"] for x in pages(H, f"{API}/playlistItems?part=snippet&maxResults=50&playlistId={pid}")]:
+                return
+
+
 def main():
     cfg, done = json.load(open(CFG, encoding="utf-8")), json.load(open(DONE, encoding="utf-8"))
     for p in cfg["playlists"]:
@@ -110,8 +126,7 @@ def main():
                 continue
             log("  add", v, "to", title)
             if write:
-                call(f"{API}/playlistItems?part=snippet", json.dumps({"snippet": {"playlistId": pid, "resourceId": {
-                    "kind": "youtube#video", "videoId": v}}}).encode(), H)
+                add(H, pid, v)
     for i in cfg["hide"]:
         if i in have and have[i]["status"]["privacyStatus"] == "public":
             log("hide", i, have[i]["snippet"]["title"])
