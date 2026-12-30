@@ -15,6 +15,7 @@ Words used below: **data** = we measured it, **outside** = someone else measured
 - **YouTube has no "50+" group.** It has 45-54, 55-64 and 65+. So the honest range is: **2.4% are surely over 50 (55+), and at most 8.7% could be (45+).**
 - **Facebook (30 Dec): 45+ is 32% of the time watched, 55+ is 13%**, on the one big reel (Shani Margi, 16,708 plays, women 39%). Two small reels: 20% and 47% from 45+. So older viewers do come to us on Facebook. It counts minutes, YouTube counts views, so the two are not exactly alike.
 - **YouTube's newest long story (30 Dec): Ravana lessons, 1,107 views, 29% are 45+ and 12.5% are 55+.** Three times the channel's share.
+- **The channel on YouTube, 28 days to 29 Dec: 45+ 13.7%, 55+ 4.3%** (two days earlier 8.7% and 2.4%). The Ravana story moved it, so one video, not a trend yet.
 - Instagram gives no age split for this account. There we only have outside figures.
 - It is not getting worse: 45+ was 9.5% for 22 Nov-10 Dec and 10.9% for 11-27 Dec. The 2023-24 music videos showed no 45+ at all.
 
