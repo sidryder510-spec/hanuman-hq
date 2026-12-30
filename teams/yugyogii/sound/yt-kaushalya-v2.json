@@ -1,0 +1,27 @@
+{
+ "episode": "yt-kaushalya-v2",
+ "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-kaushalya-v2-puppet.mp4",
+ "sha256": "b05eb1af1b30decae33d3c6d1e00a92eb03b64c3f9e773f2bf275a40e6f4758d",
+ "checked": "2026-12-30T07:52Z",
+ "faults": {},
+ "words": {
+  "verdict": "PASS",
+  "model": "gemini-3-flash-preview",
+  "lines": []
+ },
+ "numbers": {
+  "loudness_lufs": -14.8,
+  "true_peak_dbtp": -0.5,
+  "silent_start_s": 0.0,
+  "silent_end_s": 0.52,
+  "voice_shift_s": 0.0,
+  "voice_level_db": -21.9,
+  "voice_lowest_db": -2.9,
+  "loudest_music_over_voice_db": -1.1,
+  "least_audible_word": 0.62,
+  "median_audible": 0.95,
+  "strongest_click": 0.0007,
+  "flat_tops in the finished sound": 0.0,
+  "flat_tops in the voice take": 0.51
+ }
+}
