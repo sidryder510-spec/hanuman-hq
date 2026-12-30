@@ -1,6 +1,7 @@
 # Role log: story playlists on YouTube (30 Dec 2026)
 
-Sid (30 Dec): "play list creation also to be need". Plan: `teams/yugyogii/playlists.json`. Tool: `tools/yugyogii/playlists.py`, workflow `yugyogii-playlists.yml`. **Nothing is created, renamed or hidden until Sid's yes is in `approved`.**
+Sid (30 Dec): "play list creation also to be need". Plan: `teams/yugyogii/playlists.json`. Tool: `tools/yugyogii/playlists.py`, workflow `yugyogii-playlists.yml`. Sid, 30 Dec, 17:30 IST: "Yes, create them". **Live since 17:35 IST:** five public playlists, 29 videos; "Ravan" private.
+Creating them took two runs (52745612200, 52746065389): YouTube refuses the first add to a playlist it has just made, so the tool now waits, looks and tries again.
 
 **1. Scout.** All 57 public videos and the one playlist read from the YouTube API (dry run 52745084511). "Ravan" plays newest first, so it opens on the last part, and 2 of its 8 places are videos YouTube no longer has. Playlists brought 1 of about 8,600 views in 28 days, and 51 over the channel's life.
 **2. Hook & Script Writer.** Names: the figure first in Hindi, then English for search. No "भाग N".

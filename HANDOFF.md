@@ -79,6 +79,9 @@ Details in `STATE.md` and the team files.
 **Mira Noir (Vishnu)** — stopped on 26 Dec. Pages stay up, nothing new is made, Kaggle and LivePortrait tests dropped.
 
 ## Last sessions
+- **30 Dec ~17:40 IST (Claude Duet thread, YouTube playlists):** Sid "Yes, create them": five public story playlists on YugYogii (Ravana, Hanuman, Mahabharata and Gita, Mahadev, puja and tradition), each video in one, Shorts only.
+  Plan and ids: `teams/yugyogii/playlists.json`; code `tools/yugyogii/playlists.py` + `yugyogii-playlists.yml`. The old "Ravan" playlist is private, not deleted. **By itself on 13 Jan:** the 20 test uploads join and two more open (Ramayana, Vishnu and Jagannath).
+  **New Shorts:** a daily run (~20:50 IST, GitHub may start it late) adds each public Short to the first playlist with a match word in its title; "no playlist for" in the run's log means its title fits none. It only adds, never edits a video. How and where videos post is unchanged; no new key. Log: `teams/yugyogii/ROLE_LOG_playlists-2026-12-30.md`.
 - **30 Dec ~17:00 IST (Claude Duet thread, ten January videos):** Sid "Put it live": `tools/yugyogii/push_records.py` now saves a brand new file. Before, it said "nothing new" for one, so the sound report of a video rendered for the first time was lost
   and the queue check then refused that video. Test: `tools/yugyogii/test_push_records.py`. How and where videos post is unchanged. The ten January videos stay unqueued until Sid's posting OK on 2 Jan.
 - **30 Dec ~13:15 IST (Claude Duet thread, every number and where viewers leave):** Sid: "Measure every parameter to ensure we don't miss on any of them", and check where viewers leave in every video. For the **2 Jan review** read:
