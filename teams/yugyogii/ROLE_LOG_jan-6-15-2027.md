@@ -46,3 +46,6 @@ Why: YouTube Studio and our own curves (`reviews/2026-12-30-where-viewers-leave.
 
 Nine of the ten YouTube cuts are now under the 120 s minimum: accepted, the cut seconds are the asks Sid approved removing. Reels of 11, 14 and 15 Jan did not get shorter: lines had to go back in so the story joins (independent check).
 The 15 Jan story says Mattu Pongal is "this time on 16 January": don't post it after that day.
+
+**Reviewer, second versions (30 Dec).** Round 1: 16 of 20 cuts at 9/10; held: vastu x2 (card over the trident), jalandhar reel (body out of frame), kuber YouTube (not rendered yet). Fixed, all 20 rendered again with the last picture held. Round 2: all 20 at 9 for script, video and kit. Nobody has listened to the audio.
+**Pipeline, on this branch only:** `kit.jsx` has `hold` (last picture stays under the closing line) and `bubble.to`; `reel_cut.py` takes a newly voiced line's scene; `push_records.py` now records a brand new report file (on main it says "nothing new", so a new video's sound report is lost there: needs the same fix before new videos are queued).
