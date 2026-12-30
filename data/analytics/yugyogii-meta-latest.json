@@ -143,19 +143,19 @@
      "blue_reels_play_count": [
       [
        "",
-       140
+       144
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       144
+       149
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       2965
+       2992
       ]
      ],
      "post_video_followers": [
@@ -198,12 +198,7 @@
        5053
       ]
      ],
-     "post_video_followers": [
-      [
-       "",
-       0
-      ]
-     ],
+     "post_video_followers": null,
      "post_video_social_actions": [
       [
        "",
@@ -578,7 +573,7 @@
     {
      "end_time": "2026-12-30T08:00:00+0000",
      "is_from_followers": "0",
-     "value": 196
+     "value": 197
     }
    ],
    "ages": "data/analytics/yugyogii-meta-all-posts.json"
@@ -593,7 +588,7 @@
   },
   "last_7d": {
    "reach": 3178,
-   "views": 3538,
+   "views": 3539,
    "accounts_engaged": 142,
    "total_interactions": 213,
    "likes": 145,
@@ -618,13 +613,13 @@
      "views": [
       [
        "",
-       135
+       137
       ]
      ],
      "reach": [
       [
        "",
-       120
+       122
       ]
      ],
      "saved": [
@@ -648,13 +643,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       12760
+       12666
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1556826
+       1570697
       ]
      ]
     }
@@ -672,13 +667,13 @@
      "views": [
       [
        "",
-       211
+       213
       ]
      ],
      "reach": [
       [
        "",
-       189
+       191
       ]
      ],
      "saved": [
@@ -702,13 +697,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       12677
+       12712
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       2421415
+       2453435
       ]
      ]
     }
@@ -1431,10 +1426,12 @@
    },
    "views/followers_or_not": {
     "FOLLOWER": 22,
-    "NON_FOLLOWER": 3516
+    "NON_FOLLOWER": 3517
    }
   }
  },
- "errors": [],
+ "errors": [
+  "2490287271717770/video_insights post_video_followers: {\"error\":{\"message\":\"Page Insights is temporarily rate limited. Please try again later.\",\"type\":\"GraphServiceThrottlingHttp429Exception\",\"is_transient\":true,\"co"
+ ],
  "audience_gaps": []
 }
