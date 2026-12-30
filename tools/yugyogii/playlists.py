@@ -78,6 +78,9 @@ def main():
             log("  video", v["id"], v["published"], v["seconds"], "s", v["views"], "views |", v["title"])
         for i, p in have.items():
             log("  playlist", i, p["status"]["privacyStatus"], "|", p["snippet"]["title"], "|", p["snippet"].get("description"), "|", inside[i])
+        other = [v for i in inside for v in inside[i] if v not in {x["id"] for x in videos}]
+        for v in call(f"{API}/videos?part=snippet,status&id={','.join(other[:50])}", headers=H)["items"] if other else []:
+            log("  in a playlist, not one of our public videos:", v["id"], v["status"]["privacyStatus"], v["snippet"]["channelTitle"], "|", v["snippet"]["title"])
     today = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=5.5)).strftime("%Y-%m-%d")
     for title, ids in wanted(cfg, videos, today).items():
         p = next(p for p in cfg["playlists"] if p["title"] == title)
