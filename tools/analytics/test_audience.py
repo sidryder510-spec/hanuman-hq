@@ -8,7 +8,7 @@ calls = []
 
 def fake(token, start, end, metrics, **extra):
     calls.append((start, extra.get("dimensions"), extra.get("filters")))
-    if extra["dimensions"] == "city":
+    if extra.get("dimensions") == "city":
         raise RuntimeError("query is not supported")
     return {"columns": ["ageGroup", "gender", "viewerPercentage"], "rows": [["age45-54", "female", 4.0], ["age45-54", "male", 6.5], ["age65-", "male", 1.0]]}
 
@@ -31,6 +31,9 @@ assert pull.age_shares(None) == {} and pull.age_shares({"columns": [], "rows": [
 R = lambda v, n, c: {"video_id": v, "video_thumbnail_impressions": n, "video_thumbnail_impressions_ctr": c}
 assert pull.sum_reach([R("a", "100", "0.1"), R("a", "300", "0.02"), R("b", "0", "")], "video_id") == {
     "a": {"impressions": 400, "ctr": 0.04}, "b": {"impressions": 0, "ctr": None}}
+
+assert pull.sum_rows([{"k": "hi", "views": "2", "x": ""}, {"k": "hi", "views": "3.5"}, {"k": "", "views": "1"}], ["k"], ["views", "x"]) == {
+    "hi": {"views": 5.5, "x": 0.0}, "": {"views": 1.0, "x": 0.0}}
 
 H = lambda *rel: {"retention": {"columns": ["elapsedVideoTimeRatio", "audienceWatchRatio", "relativeRetentionPerformance"], "rows": [[0.1, 1, x] for x in rel]}}
 assert pull.hold_scores({"settings": {"videos": {"a": {"title": "A", "duration": "PT2M29S", "stats": {"viewCount": "946"}}}},

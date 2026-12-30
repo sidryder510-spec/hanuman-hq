@@ -7,10 +7,16 @@ This file holds today's picture and the full checklist. **It changes nothing**: 
 read. The ranked changes are decided in the 2 Jan review and each one needs Sid's yes. Numbers are to 27 Dec from the official APIs unless marked.
 Words used below: **data** = we measured it, **outside** = someone else measured it (link given), **judgement** = our reading, not proven.
 
+> **Corrected 30 Dec 2026.** This file said Facebook gives no ages and no drop-off curve. **That was wrong:** I had asked for the video-level names, which are empty; the same numbers answer when asked on the post.
+> Facebook gives age, gender, state, country, sound, and a curve per reel. The rows below are corrected and marked (30 Dec). Every number on offer: `2026-12-30-every-metric.md`. Where viewers leave: `2026-12-30-where-viewers-leave.md`.
+
 ## 1. The answer
 - **Sid is right.** In the last 28 days 77% of YouTube views (signed-in viewers) came from ages 25 to 44. YouTube's own groups don't start at 24 or stop at 45.
 - **YouTube has no "50+" group.** It has 45-54, 55-64 and 65+. So the honest range is: **2.4% are surely over 50 (55+), and at most 8.7% could be (45+).**
-- Instagram and Facebook give no age split for this account at all. For those two we only have outside figures.
+- **Facebook (30 Dec): 45+ is 32% of the time watched, 55+ is 13%**, on the one big reel (Shani Margi, 16,708 plays, women 39%). Two small reels: 20% and 47% from 45+. So older viewers do come to us on Facebook. It counts minutes, YouTube counts views, so the two are not exactly alike.
+- **YouTube's newest long story (30 Dec): Ravana lessons, 1,107 views, 29% are 45+ and 12.5% are 55+.** Three times the channel's share.
+- **The channel on YouTube, 28 days to 29 Dec: 45+ 13.7%, 55+ 4.3%** (two days earlier 8.7% and 2.4%). The Ravana story moved it, so one video, not a trend yet.
+- Instagram gives no age split for this account. There we only have outside figures.
 - It is not getting worse: 45+ was 9.5% for 22 Nov-10 Dec and 10.9% for 11-27 Dec. The 2023-24 music videos showed no 45+ at all.
 
 | YouTube, signed-in viewers | 13-17 | 18-24 | 25-34 | 35-44 | 45-54 | 55-64 | 65+ | 45+ | 55+ |
@@ -69,8 +75,7 @@ Data unless marked.
 - **The leak is after the view:** 2,860 people reached and 2 opened the profile.
 
 ## 5. Facebook
-- **No age split either.** Meta has retired the Page's age, city and country fields (answer: "invalid metric"). The per-reel age field still exists but came back empty for all 49 reels,
-  even the one with 16,696 plays. Our permissions are complete. Nothing to add.
+- **Ages: yes (corrected 30 Dec).** The Page's own age and city fields are retired, but each reel's post gives age and gender, state and country by time watched, once it has about 100 real views. Three reels have it so far; see section 1.
 - **Best other evidence (outside, not ours):** in India 12.9% of Facebook users are 45+, 5.6% are 55+: the oldest crowd of the three. Judgement: **if 50+ is the target, Facebook deserves the first test.**
 - **Data:** 140 followers. 70-430 views a day, 99% from non-followers. 43 reels: typical 125 plays, 4.3 s watched.
 - **One reel made the Page:** Shani Margi (10 Dec, dated astrology) got 16,696 plays and 127 of the 129 follows all reels ever brought. It was timely, personal and dated. No other topic comes near.
@@ -103,17 +108,19 @@ How sure: **High** = our data, enough of it. **Medium** = our data but small or 
 | **Audience** | | | | |
 | Age | Y | 25-44 77%, 45+ 8.7%, 55+ 2.4% | Pull `audience.last_28d.age_gender` | High for 25-44, medium for 55+ |
 | Age | I | Can't be measured (6 followers, under Meta's limit) | Meta `instagram.audience` | High that it's hidden |
-| Age | F | Can't be measured (Page field retired, reel field empty) | Meta `facebook.audience` | High that it's hidden |
+| Age | F | (30 Dec) 45+ 32%, 55+ 13% of time watched on Shani Margi; 3 reels have it | `yugyogii-meta-all-posts.json` | Medium: one big reel |
 | Gender | Y | Men 64.5%, women 35.4% | Pull `age_gender` | High |
-| Gender | I, F | Can't be measured, same reasons | Meta | High |
+| Gender | I | Can't be measured, same reason | Meta | High |
+| Gender | F | (30 Dec) Women 39% of time watched on Shani Margi | `yugyogii-meta-all-posts.json` | Medium |
 | Country and city | Y | India 89%; Delhi, Indore, Lucknow, Pune lead; no Indian states | Pull `country`, `city` | High |
-| Country and city | I, F | Can't be measured, same reasons | Meta | High |
+| Country and city | I | Can't be measured, same reason | Meta | High |
+| Country and state | F | (30 Dec) India 84%; West Bengal, Maharashtra, Uttar Pradesh lead on Shani Margi | `yugyogii-meta-all-posts.json` | Medium |
 | Language of the viewer | all | Can't be measured by API; India and Nepal lead, so Hindi fits | Pull `country` | Medium |
 | Device | Y | Phone 87.5%, TV 9.5% and growing | Pull `device`, `system` | High |
 | Device | I, F | Can't be measured | none | |
 | Followers or strangers | Y | 97% not subscribed | Pull `subscribed` | High |
 | Followers or strangers | I, F | 99% strangers on both | Meta `audience` | High |
-| New or returning viewers | all | Can't be measured by API | none | |
+| New or returning viewers | Y | (30 Dec) Not in the API. Studio: 4,203 new, 13 returning, 0 regular | Studio, pasted by Sid | High |
 | Hour the audience is online | Y, I | Can't be measured: YouTube's API has no hours, Instagram's field is empty | Meta | |
 | **Reach** | | | | |
 | Where views come from | Y | Shorts feed 91%, search 6%, suggested about 0 | Pull `traffic` | High |
@@ -122,8 +129,8 @@ How sure: **High** = our data, enough of it. **Medium** = our data but small or 
 | Views per video | I | Typical 157, best 1,577 | Meta `recent_media`, video report | High |
 | Views per video | F | Typical 125, best 16,696 | video report | High |
 | How long a video keeps getting views | Y | About 97% in the first 2 days | Pull `by_video.*.daily_views` | High |
-| Cover impressions and click rate | Y | Not measured yet: needs one switch, see section 9 | Pull `reach` | |
-| Viewed or swiped away | Y | API doesn't give it; nearest is engaged views over views: 52% in 28 days | Pull `last_28d` | Medium |
+| Cover impressions and click rate | Y | (30 Dec) 4,096 shown in 28 days, 3.3% clicked; on TV 11% | Pull `reach` | High |
+| Viewed or swiped away | Y | API doesn't give it; nearest is engaged views over views: 52% in 28 days. (30 Dec) Studio gives it: 74% for 110 s and longer, 50% for 60 s and shorter | Pull `last_28d` | Medium |
 | Posting hour | Y | Morning typical 95 (10 videos), evening 188 (24); YouTube says the hour doesn't matter for Shorts | video report, section 2 link | Low |
 | Posting hour | I | Morning 14.5 saves and shares per 1,000, evening 4.3; topics differ | video report | Low |
 | Posts a day | Y | Typical 348 at about one a day, 110 at two; other things changed too | video report | Medium |
@@ -133,13 +140,15 @@ How sure: **High** = our data, enough of it. **Medium** = our data but small or 
 | First seconds | I | 11.6 s typically watched | Meta | Medium |
 | First seconds | F | 4.3 s typically watched: the weakest of the three | Meta | High |
 | Drop-off point | Y | Dog story: 82% at three quarters, 65% at nine tenths | Pull `retention` | Medium |
-| Drop-off point | I, F | No curve in the API, only the average | none | |
+| Drop-off point | F | (30 Dec) Curve per reel: half are gone by 0:05 | `yugyogii-retention.md` | Medium |
+| Drop-off point | I | (30 Dec) No curve, but the share who skip in 3 seconds: 29% to 64% | `yugyogii-retention.md` | High |
 | Length and staying | Y | 110 s and longer: 63% stay; 60 s and shorter: 42-47% | one-off ages file, video report | Medium |
 | Length and 45+ | Y | 2 minutes and longer 17.7%, under 100 s 7.6% | one-off ages file | Low (1,559 views) |
 | Topic and 45+ | Y | Mahabharata and Gita 20.4%, dated days 10.7%, Hanuman 6.7%, Ravana 5.5% | one-off ages file | Low |
 | Watched to the end or replayed | Y | Dog story is replayed: its start is watched 1.32 times per view | Pull `retention` | Medium |
 | **English running captions** | all | 76 of 77 puppet videos; chosen 8 Dec from a reel Sid liked, "may switch to Hindi" left open; before/after mixed | video files, `STATE.md` | High that they're English, low on effect |
-| Whether captions are read, or sound is off | all | Can't be measured by API | none | |
+| Whether captions are read | all | Can't be measured by API | none | |
+| Sound on or off | F | (30 Dec) 99% of real views had sound on (Shani Margi) | `yugyogii-meta-all-posts.json` | Medium |
 | Caption size | all | 46 px on a 1080 px wide screen, about 4% of the width; contrast is strong (16:1) | video files | High on size, low on effect |
 | Size of the figures | all | Small under a wide empty sky | video frames | Medium |
 | Voice speed | all | Mostly 153-160 words a minute, normal talking speed | voice files | High |
@@ -168,7 +177,7 @@ How sure: **High** = our data, enough of it. **Medium** = our data but small or 
 | Category | Y | Entertainment | Pull `settings` | Low effect |
 | Subtitle file | Y | None uploaded; the search engine gets no clean Hindi text | Pull `settings` | Medium |
 | Language setting | Y | Hindi, sound language blank on 9 of 27 | Pull `settings` | High on fact, low on effect |
-| Covers | all | Made for all; click rate not measured yet | Pull `reach` once on | |
+| Covers | all | Made for all; click rate on YouTube 3.3% (30 Dec) | Pull `reach` | High on fact |
 | Playlists | Y | Only one ("Ravan", 8 videos) | Pull `settings` | High |
 | Chapters, end screens | Y | Not possible on Shorts, which is all we make now | | High |
 | Caption text under the post | I | Own story-style text since Part 5; effect mixed with topic | video report | Low |
@@ -208,7 +217,7 @@ Not worth effort now: tags, category, hashtags, day of the week, profile text.
 | What | Adds | Helps the 50+ question? | Cost |
 |---|---|---|---|
 | **YouTube Reporting API** (one switch) | How often covers are shown and how often they're clicked | Only indirectly: it has no ages | Free |
-| Instagram, Facebook | Nothing: our permissions are complete, Meta doesn't share it | No | |
+| Instagram, Facebook | Nothing to add: our permissions are complete. Facebook's ages came without any new access (30 Dec) | Yes, already in | Free |
 | Google Trends API | By application only, not needed | No | |
 
 Steps on a phone: 1) open console.cloud.google.com in the browser, signed in with the Google account that owns the project, 2) pick the project **hanuman-analytics** at the top, 3) menu, APIs & Services, Library, 4) search **YouTube Reporting API**,

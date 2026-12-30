@@ -79,6 +79,12 @@ Details in `STATE.md` and the team files.
 **Mira Noir (Vishnu)** — stopped on 26 Dec. Pages stay up, nothing new is made, Kaggle and LivePortrait tests dropped.
 
 ## Last sessions
+- **30 Dec ~13:15 IST (Claude Duet thread, every number and where viewers leave):** Sid: "Measure every parameter to ensure we don't miss on any of them", and check where viewers leave in every video. For the **2 Jan review** read:
+  `teams/yugyogii/reviews/2026-12-30-where-viewers-leave.md` (falls with the line and the scene, what the ten January videos share, morning against evening, bringing people back) and
+  `teams/yugyogii/reviews/2026-12-30-every-metric.md` (all 338 named numbers of YouTube, Facebook and Instagram: 43 collected before, 150 now, the rest refused, empty or retired; Sid's ranked list; what only the apps show).
+  **Correction: Facebook does give ages** (45+ is 32%, 55+ 13% of time watched on Shani Margi) and a curve per reel; the 28 Dec baseline is corrected. The long Ravana Short has 29% of viewers aged 45+.
+  New daily files: `data/analytics/yugyogii-retention.md` and `.json`, `yugyogii-youtube-videos.json`, `yugyogii-meta-all-posts.json`. The YouTube curves run in their own job after the daily pull. Code: `tools/analytics/retention.py`, `tools/yugyogii/meta_all_posts.py`.
+  Four more YouTube daily reports asked for (subtitles, end screens, cards, playlist), first files about 1 Jan. No new permission or key. Nothing posted, queued or changed on any channel; nothing here waits on Sid.
 - **29 Dec 2026, ~15:40 IST, link reader fix merged (Sid: "Merge the fix").** An Instagram `/p/` link that mixes pictures and videos now comes back with every slide (before: one video slide only).
   Video slides still give their cover picture only, no transcript. One file: `tools/linkreader/read_link.py`. Nothing about posting, queues or secrets changed. Nothing waits on Sid.
 - **28 Dec ~18:45 IST (Claude Duet thread, question-chain rule):** the rule Sid approved on 24 Dec ("After the read") had stayed on a side branch; it is now in the 9/10 gate,
@@ -106,7 +112,7 @@ Details in `STATE.md` and the team files.
   First comment posts by itself; Sid pins it. Source and log: `teams/yugyogii/drafts/2026-12-29-shani-number/`. Nothing waits on Sid.
 - **28 Dec ~11:40 IST (Claude Duet thread, audience over 50):** Sid asked who watches by age and what holds back growth on all three platforms. **The daily pulls now record the audience**: YouTube age, gender,
   place, device, search terms, shares, retention and packaging (`youtube.yugyogii.audience` / `.settings` / `.reach` in `data/analytics/<date>.json`), Instagram and Facebook what Meta still gives. Baseline, full checklist and
-  field guide for the **2 Jan review**: `teams/yugyogii/reviews/2026-12-28-audience-baseline.md`. Today: 25-44 are 77%, 45+ 8.7%, 55+ 2.4% (YouTube has no 50+ group). IG and FB give no ages; nothing to add there.
+  field guide for the **2 Jan review**: `teams/yugyogii/reviews/2026-12-28-audience-baseline.md`. Today: 25-44 are 77%, 45+ 8.7%, 55+ 2.4% (YouTube has no 50+ group). IG gives no ages. (30 Dec: FB does; see the entry of that day.)
   Nothing on any channel changed. Sid switched on the free YouTube Reporting API ~11:30 IST; cover impressions and click rate (`reach`) start about 30 Dec. Nothing waits on Sid.
 - **28 Dec ~09:55 IST (Claude Duet thread, sound check):** Sid "Sound hearing check sud be deeply implanted for all videos for channel". Live on main: `tools/yugyogii/sound_check.py`,
   `sound_gate.py`, workflow `yugyogii-sound.yml`, a step in the puppet render. **New videos (the ten for 6 to 15 Jan too) need a passed report** in `teams/yugyogii/sound/` before Reviewer, Sid or queue:
