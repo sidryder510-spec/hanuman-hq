@@ -25,3 +25,24 @@ These 10 are NOT among the 20 recipe uploads read on 12 Jan. Per-episode logs: `
 Measured on the hosted files: all 20 cuts have no faults (loudness -14.3 to -15.5 LUFS, no clicks, no cut or covered words). Word check: all 20 PASS (finished 15:35 IST).
 The branch copy of `asr_check.py` waits 4 minutes for a slow answer and reads clip numbers written like a clock (00:24); the 0.80 match limit is unchanged.
 Sid, 28 Dec: "Hold until 2 January". Nothing queued.
+
+## Second versions, 30 Dec 2026 (Sid "Yes, start"; NOT QUEUED)
+Why: YouTube Studio and our own curves (`reviews/2026-12-30-where-viewers-leave.md`) show viewers leaving when the closing asks start. In all ten, both cuts: one short closing line ("युगयोगी को फ़ॉलो और सब्सक्राइब कीजिए") right after the last story beat with the story picture still up, no share asks, no spoken question or 1-2-3 card (the question is in the captions and first comment). Old versions stay untouched beside them. Folders `yt-<story>-v2` and `reel-<story>-v2`; all made by `tools/yugyogii/puppet/second_cuts_jan.py`, no new voice request.
+
+**Source test, groups set before any numbers.** Shown on screen: 6, 9, 10, 13, 15 Jan. Spoken: 7, 8, 11, 12, 14 Jan. In 8, 10 and 12 Jan the source only comes after 0:23, too late to change the opening, so **compare 6, 9, 13, 15 (shown) with 7, 11, 14 (spoken)** and leave 8, 10, 12 out. Look at who is still watching at 0:04 to 0:16, videos with 100+ views, curves 3 days after posting. Seven videos is a hint, not proof.
+
+| Slot | Story | Source | YouTube before -> now | Reel before -> now |
+|---|---|---|---|---|
+| Wed 6 Jan | lakshman-neend | shown | 127.6 -> 111.0s | 71.4 -> 65.3s |
+| Thu 7 Jan | kuber | spoken | 131.2 -> 121.8s | 83.2 -> 78.5s |
+| Fri 8 Jan | gilhari | spoken, comes late: left out | 123.7 -> 110.1s | 76.6 -> 74.4s |
+| Sat 9 Jan | vastu | shown | 123.2 -> 111.8s | 85.4 -> 79.9s |
+| Sun 10 Jan | narad-shrap | shown, comes late: left out | 121.8 -> 106.1s | 74.3 -> 66.3s |
+| Mon 11 Jan | jalandhar | spoken | 124.9 -> 111.0s | 81.9 -> 83.0s |
+| Tue 12 Jan | hanuman-dhwaj | spoken, comes late: left out | 132.5 -> 117.6s | 85.2 -> 75.1s |
+| Wed 13 Jan | yaduvansh | shown | 123.2 -> 107.2s | 77.9 -> 67.3s |
+| Thu 14 Jan | kaushalya | spoken | 122.1 -> 109.0s | 87.5 -> 86.8s |
+| Fri 15 Jan | nandi | shown | 121.5 -> 105.6s | 77.3 -> 77.2s |
+
+Nine of the ten YouTube cuts are now under the 120 s minimum: accepted, the cut seconds are the asks Sid approved removing. Reels of 11, 14 and 15 Jan did not get shorter: lines had to go back in so the story joins (independent check).
+The 15 Jan story says Mattu Pongal is "this time on 16 January": don't post it after that day.

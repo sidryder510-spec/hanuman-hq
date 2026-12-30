@@ -79,6 +79,9 @@ Details in `STATE.md` and the team files.
 **Mira Noir (Vishnu)** — stopped on 26 Dec. Pages stay up, nothing new is made, Kaggle and LivePortrait tests dropped.
 
 ## Last sessions
+- **30 Dec ~14:00 IST (Claude Duet thread, ten January videos):** Sid "Yes, start": the ten held 6 to 15 Jan videos have **second versions** (`yt-<story>-v2`, `reel-<story>-v2`, on branch `claude/project-thread-grgtdn`): one short closing line,
+  no share asks, the question only in captions and first comment, story picture up to the end. Use these, not the first versions, once Sid gives his posting OK. **NOT QUEUED: "Hold until 2 January" stands.** Source test: shown on screen 6, 9, 13, 15 Jan
+  against spoken 7, 11, 14 Jan; leave 8, 10, 12 Jan out (their source comes after 0:23). Lengths, groups and how to judge: `teams/yugyogii/ROLE_LOG_jan-6-15-2027.md`. The 15 Jan story must not go out after 16 Jan.
 - **30 Dec ~13:15 IST (Claude Duet thread, every number and where viewers leave):** Sid: "Measure every parameter to ensure we don't miss on any of them", and check where viewers leave in every video. For the **2 Jan review** read:
   `teams/yugyogii/reviews/2026-12-30-where-viewers-leave.md` (falls with the line and the scene, what the ten January videos share, morning against evening, bringing people back) and
   `teams/yugyogii/reviews/2026-12-30-every-metric.md` (all 338 named numbers of YouTube, Facebook and Instagram: 43 collected before, 150 now, the rest refused, empty or retired; Sid's ranked list; what only the apps show).
