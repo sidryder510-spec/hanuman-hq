@@ -22,7 +22,8 @@ SPLITS = ROOT / "data/analytics/yugyogii-youtube-videos.json"
 FACEBOOK = ROOT / "data/analytics/yugyogii-meta-all-posts.json"  # made by tools/yugyogii/meta_all_posts.py, any earlier day will do
 OUT = ROOT / "data/analytics/yugyogii-retention.md"
 EPISODES = ROOT / "teams/yugyogii/episodes"
-METRICS = ["audienceWatchRatio", "relativeRetentionPerformance", "startedWatching", "stoppedWatching", "totalSegmentImpressions"]
+METRICS = ["audienceWatchRatio", "relativeRetentionPerformance"]
+COUNTS = ["startedWatching", "stoppedWatching", "totalSegmentImpressions"]  # empty for all but the biggest video, and empties the two above if asked together
 BASE = ["views", "engagedViews", "estimatedMinutesWatched"]
 PER_VIDEO = {"age_gender": (["viewerPercentage"], "ageGroup,gender"), "traffic": (BASE, "insightTrafficSourceType"), "device": (BASE, "deviceType"),
              "subscribed": (BASE, "subscribedStatus"), "country": (BASE, "country"), "city": (BASE, "city"), "sharing": (["shares"], "sharingService"),
@@ -67,7 +68,7 @@ def pull() -> dict:
     videos = [v for i in range(0, len(ids), 50) for v in get("videos", part="snippet,contentDetails,status,statistics", id=",".join(ids[i:i + 50]))["items"]
               if v["status"]["privacyStatus"] == "public"]
     end = (dt.datetime.now(IST).date() - dt.timedelta(days=1)).isoformat()
-    out: dict = {"pulled": dt.datetime.now(IST).isoformat(timespec="minutes"), "asked_to": end, "columns": ["at", *METRICS], "videos": {}, "no_curve": {}}
+    out: dict = {"pulled": dt.datetime.now(IST).isoformat(timespec="minutes"), "asked_to": end, "columns": ["at", *METRICS, *COUNTS], "videos": {}, "no_curve": {}}
     why = lambda e: (getattr(getattr(e, "response", None), "text", "") or str(e))[:200]
 
     def curve(v: dict) -> tuple[str, dict]:
@@ -78,6 +79,8 @@ def pull() -> dict:
             d.update(zip(t["columns"], t["rows"][0] if t["rows"] else []))
             c = yt_report(token, "2020-01-01", end, METRICS, dimensions="elapsedVideoTimeRatio", filters=f"video=={vid}")
             d["curve"] = [[round(x, 4) if isinstance(x, float) else x for x in row] for row in c["rows"]]
+            more = {row[0]: row[1:] for row in yt_report(token, "2020-01-01", end, COUNTS, dimensions="elapsedVideoTimeRatio", filters=f"video=={vid}")["rows"]}
+            d["curve"] = [row + more.get(row[0], []) for row in d["curve"]]
         except Exception as e:  # one refused video must not lose the rest
             d["error"] = why(e)
         return vid, d
