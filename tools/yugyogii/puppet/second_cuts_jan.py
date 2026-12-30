@@ -1,6 +1,6 @@
-# v2.py [ep...]: the second versions (Sid 30 Dec 2026 "Yes, start"): short ending, no share asks, source on screen in five
+# second_cuts_jan.py [story...]: makes the second versions of the ten 6-15 Jan 2027 videos (Sid 30 Dec 2026 "Yes, start"): short ending, no share asks, source on screen in five
 import json,os,re,sys,subprocess
-H='/home/user/hanuman-hq/';E=H+'teams/yugyogii/episodes/';P=H+'tools/yugyogii/puppet/';sys.path.insert(0,P)
+H=os.path.abspath(os.path.dirname(os.path.abspath(__file__))+'/../../..')+'/';E=H+'teams/yugyogii/episodes/';P=H+'tools/yugyogii/puppet/';sys.path.insert(0,P)
 import numpy as np, recut as R, reel_cut as C
 CTA='inserts-2026-12-30-cta'
 MID={'lakshman-neend':12,'kuber':16,'gilhari':17,'vastu':17,'narad-shrap':15,'jalandhar':16,'hanuman-dhwaj':13,'yaduvansh':10,'kaushalya':13,'nandi':16}
