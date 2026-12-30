@@ -1,0 +1,175 @@
+{
+ "about": "Playlists on the YugYogii YouTube channel, read by tools/yugyogii/playlists.py. videos = YouTube ids in order; later = queue ids of the 20 test uploads, which join after hold_until. Nothing is written while approved is empty.",
+ "approved": "Sid, 30 Dec 2026 17:30 IST: \"Yes, create them\"",
+ "auto_from": "2026-12-27",
+ "hold_until": "2027-01-13",
+ "hide": [
+  "PLJK9K2yWzH68"
+ ],
+ "playlists": [
+  {
+   "id": null,
+   "title": "रावण की अनसुनी कथाएँ | Ravana Stories in Hindi",
+   "description": "रावण का असली नाम, ब्रह्मा जी का वरदान और वो गलतियाँ जिनसे उसका अंत लिखा गया। शुरुआत पहली कथा से कीजिए। नई कथा के लिए YugYogii सब्सक्राइब कीजिए 🔔",
+   "videos": [
+    "RyNNGSxhSJ0",
+    "HNqozZM-tck",
+    "X81Ozu0dAwY",
+    "_KAv-VOB4Uw",
+    "4Q35vnRJHmg",
+    "bAzv_b8kko4"
+   ],
+   "later": [
+    "yt-ravan-seekh"
+   ],
+   "match": [
+    "रावण",
+    "Ravana"
+   ]
+  },
+  {
+   "id": null,
+   "title": "हनुमान जी की अनसुनी कथाएँ | Hanuman Stories in Hindi",
+   "description": "नाम कैसे पड़ा, शक्ति क्यों भूले, पाँच मुख क्यों हैं: हनुमान जी की छोटी-छोटी कथाएँ, बचपन से शुरू। नई कथा के लिए YugYogii सब्सक्राइब कीजिए 🔔",
+   "videos": [
+    "Q4aMQPefSvk",
+    "uQ73bCQnftQ",
+    "sKYNpYtFxDQ",
+    "ony8XGhjmBM",
+    "2leTLkBw8Ig",
+    "_-7mWN5SpCA",
+    "DSMByt9GUVk",
+    "X2tP7hYu2ag",
+    "1jTTCT9L62U",
+    "BXiZt1uToGM",
+    "gk_Lz8qqvgk"
+   ],
+   "later": [
+    "yt-tulsi",
+    "yt-govardhan",
+    "yt-hanuman-seena",
+    "yt-makardhwaj"
+   ],
+   "match": [
+    "हनुमान",
+    "Hanuman"
+   ]
+  },
+  {
+   "id": null,
+   "title": "महाभारत और गीता की कथाएँ | Mahabharata Stories in Hindi",
+   "description": "युधिष्ठिर, अर्जुन और श्रीकृष्ण की वो कथाएँ जो कम सुनाई जाती हैं। नई कथा के लिए YugYogii सब्सक्राइब कीजिए 🔔",
+   "videos": [
+    "px5nr9FdlNs",
+    "Ph72FnMDIs0",
+    "UgcrGmPDTUY",
+    "fg8A-rgx4Y0",
+    "qy4kvt8Un38"
+   ],
+   "later": [
+    "yt-shishupal",
+    "yt-vidur",
+    "yt-bhishma-baan"
+   ],
+   "match": [
+    "महाभारत",
+    "Mahabharata",
+    "गीता",
+    "Gita",
+    "कृष्ण",
+    "Krishna"
+   ]
+  },
+  {
+   "id": null,
+   "title": "महादेव की अनसुनी कथाएँ | Shiv Stories in Hindi",
+   "description": "देव दीपावली, केतकी का फूल और रुद्र नाम: महादेव और उनके परिवार की कथाएँ। नई कथा के लिए YugYogii सब्सक्राइब कीजिए 🔔",
+   "videos": [
+    "OiIngE82Dwo",
+    "g_kOUdgxi70",
+    "cnp6D4tPgSI"
+   ],
+   "later": [
+    "yt-bhairav-v2",
+    "yt-ganesh-shani",
+    "yt-anusuya"
+   ],
+   "match": [
+    "शिव",
+    "Shiv",
+    "महादेव",
+    "Mahadev",
+    "भैरव",
+    "नंदी",
+    "गणेश",
+    "Ganesh"
+   ]
+  },
+  {
+   "id": null,
+   "title": "ऐसा क्यों करते हैं? पूजा और परंपरा | Hindu Traditions in Hindi",
+   "description": "शनि देव पर तेल, हनुमान जी को सिंदूर, शादी से पहले गोत्र: जो हम करते हैं, उसके पीछे की कथा। नई कथा के लिए YugYogii सब्सक्राइब कीजिए 🔔",
+   "videos": [
+    "sF0LztSCHtw",
+    "GfBxgrxrtLk",
+    "yKbHis2HaN8",
+    "IbIPY9JfUEg"
+   ],
+   "later": [
+    "yt-kalawa"
+   ],
+   "match": [
+    "वास्तु",
+    "Vastu",
+    "कलावा",
+    "शनि",
+    "Shani",
+    "व्रत",
+    "पूजा"
+   ]
+  },
+  {
+   "id": null,
+   "title": "रामायण की अनसुनी कथाएँ | Ramayana Stories in Hindi",
+   "description": "श्रीराम, सीता जी और उन पात्रों की कथाएँ जिनका नाम कम लिया जाता है। नई कथा के लिए YugYogii सब्सक्राइब कीजिए 🔔",
+   "videos": [
+    "eIMtS7psxro"
+   ],
+   "later": [
+    "yt-shanta",
+    "yt-lakshman-rekha",
+    "yt-jatayu",
+    "yt-sampati"
+   ],
+   "match": [
+    "रामायण",
+    "Ramayana",
+    "श्रीराम",
+    "लक्ष्मण"
+   ]
+  },
+  {
+   "id": null,
+   "title": "भगवान विष्णु और जगन्नाथ जी की कथाएँ | Vishnu Stories in Hindi",
+   "description": "समुद्र मंथन, अवतार और पुरी के जगन्नाथ मंदिर की कथाएँ। नई कथा के लिए YugYogii सब्सक्राइब कीजिए 🔔",
+   "videos": [
+    "FiA3W8Wl6Yw",
+    "mKTh-aWvEeU"
+   ],
+   "later": [
+    "yt-jagannath",
+    "yt-jagannath-hriday",
+    "yt-puri-ekadashi",
+    "yt-manav-varaha"
+   ],
+   "match": [
+    "विष्णु",
+    "Vishnu",
+    "जगन्नाथ",
+    "नारद",
+    "Jagannath",
+    "एकादशी"
+   ]
+  }
+ ]
+}
