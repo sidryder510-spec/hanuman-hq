@@ -10,12 +10,4 @@
 
 Skipped (secret not set): meta mira-noir (no META_PAGE_TOKEN_MIRA); meta yugyogii (no META_PAGE_TOKEN_YUGYOGI)
 
-Metric errors: youtube/yugyogii: playlist_basic_a2: 429 {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Free requests' and limit 'Free requests per minute' of service 'youtubereporting.googleapis.com' for consumer 'project_number:101123365238'.",
-    "status": "RESOURCE_EXHAUSTED",
-    "details": [
-
-
 AMM Instagram: read it from Buffer (list_posts with metrics); not in this pull.

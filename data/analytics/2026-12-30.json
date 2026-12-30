@@ -1154,10 +1154,10 @@
     "last_28d": {
      "start": "2026-12-02",
      "end": "2026-12-29",
-     "age_by_content_type": {
+     "age_gender": {
       "columns": [
        "ageGroup",
-       "creatorContentType",
+       "gender",
        "viewerPercentage"
       ],
       "rows": []
@@ -1169,10 +1169,10 @@
       ],
       "rows": []
      },
-     "age_gender": {
+     "age_by_content_type": {
       "columns": [
        "ageGroup",
-       "gender",
+       "creatorContentType",
        "viewerPercentage"
       ],
       "rows": []
@@ -1202,106 +1202,6 @@
         110,
         23,
         69.51
-       ]
-      ]
-     },
-     "content_type": {
-      "columns": [
-       "creatorContentType",
-       "views",
-       "engagedViews",
-       "estimatedMinutesWatched",
-       "averageViewDuration",
-       "averageViewPercentage"
-      ],
-      "rows": [
-       [
-        "shorts",
-        1778,
-        300,
-        159,
-        25,
-        73.46
-       ],
-       [
-        "videoOnDemand",
-        19,
-        6,
-        10,
-        63,
-        18.75
-       ]
-      ]
-     },
-     "subscribed": {
-      "columns": [
-       "subscribedStatus",
-       "views",
-       "engagedViews",
-       "estimatedMinutesWatched",
-       "averageViewDuration",
-       "averageViewPercentage"
-      ],
-      "rows": [
-       [
-        "UNSUBSCRIBED",
-        1797,
-        306,
-        169,
-        26,
-        64.66
-       ],
-       [
-        "SUBSCRIBED",
-        0,
-        0,
-        0,
-        0,
-        0
-       ]
-      ]
-     },
-     "device": {
-      "columns": [
-       "deviceType",
-       "views",
-       "engagedViews",
-       "estimatedMinutesWatched",
-       "averageViewDuration",
-       "averageViewPercentage"
-      ],
-      "rows": [
-       [
-        "MOBILE",
-        1381,
-        196,
-        87,
-        20,
-        49.44
-       ],
-       [
-        "TABLET",
-        183,
-        36,
-        12,
-        17,
-        46.97
-       ],
-       [
-        "DESKTOP",
-        157,
-        46,
-        34,
-        42,
-        128.52
-       ],
-       [
-        "TV",
-        74,
-        27,
-        34,
-        53,
-        103.2
        ]
       ]
      },
@@ -1421,6 +1321,158 @@
        ]
       ]
      },
+     "city": {
+      "columns": [
+       "city",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "Seattle",
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        "Houston",
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        "Dallas",
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        "Chicago",
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        "Charlotte",
+        0,
+        0,
+        0,
+        0,
+        0
+       ]
+      ]
+     },
+     "content_type": {
+      "columns": [
+       "creatorContentType",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "shorts",
+        1778,
+        300,
+        159,
+        25,
+        73.46
+       ],
+       [
+        "videoOnDemand",
+        19,
+        6,
+        10,
+        63,
+        18.75
+       ]
+      ]
+     },
+     "subscribed": {
+      "columns": [
+       "subscribedStatus",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "UNSUBSCRIBED",
+        1797,
+        306,
+        169,
+        26,
+        64.66
+       ],
+       [
+        "SUBSCRIBED",
+        0,
+        0,
+        0,
+        0,
+        0
+       ]
+      ]
+     },
+     "device": {
+      "columns": [
+       "deviceType",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "MOBILE",
+        1381,
+        196,
+        87,
+        20,
+        49.44
+       ],
+       [
+        "TABLET",
+        183,
+        36,
+        12,
+        17,
+        46.97
+       ],
+       [
+        "DESKTOP",
+        157,
+        46,
+        34,
+        42,
+        128.52
+       ],
+       [
+        "TV",
+        74,
+        27,
+        34,
+        53,
+        103.2
+       ]
+      ]
+     },
      "traffic": {
       "columns": [
        "insightTrafficSourceType",
@@ -1497,65 +1549,6 @@
        ]
       ]
      },
-     "city": {
-      "columns": [
-       "city",
-       "views",
-       "engagedViews",
-       "estimatedMinutesWatched",
-       "averageViewDuration",
-       "averageViewPercentage"
-      ],
-      "rows": [
-       [
-        "Seattle",
-        0,
-        0,
-        0,
-        0,
-        0
-       ],
-       [
-        "Houston",
-        0,
-        0,
-        0,
-        0,
-        0
-       ],
-       [
-        "Dallas",
-        0,
-        0,
-        0,
-        0,
-        0
-       ],
-       [
-        "Chicago",
-        0,
-        0,
-        0,
-        0,
-        0
-       ],
-       [
-        "Charlotte",
-        0,
-        0,
-        0,
-        0,
-        0
-       ]
-      ]
-     },
-     "sharing_service": {
-      "columns": [
-       "sharingService",
-       "shares"
-      ],
-      "rows": []
-     },
      "playback_location": {
       "columns": [
        "insightPlaybackLocationType",
@@ -1584,68 +1577,12 @@
        ]
       ]
      },
-     "youtube_app": {
+     "sharing_service": {
       "columns": [
-       "youtubeProduct",
-       "views",
-       "engagedViews",
-       "estimatedMinutesWatched",
-       "averageViewDuration",
-       "averageViewPercentage"
+       "sharingService",
+       "shares"
       ],
-      "rows": [
-       [
-        "CORE",
-        1797,
-        306,
-        169,
-        26,
-        64.66
-       ]
-      ]
-     },
-     "suggested_beside": {
-      "columns": [
-       "insightTrafficSourceDetail",
-       "views"
-      ],
-      "rows": [
-       [
-        "Lcprl7hjZvI",
-        2
-       ]
-      ]
-     },
-     "home_and_feeds": {
-      "columns": [
-       "insightTrafficSourceDetail",
-       "views"
-      ],
-      "rows": [
-       [
-        "what-to-watch",
-        1
-       ]
-      ]
-     },
-     "external_sites": {
-      "columns": [
-       "insightTrafficSourceDetail",
-       "views",
-       "estimatedMinutesWatched"
-      ],
-      "rows": [
-       [
-        "Creator Studio",
-        2,
-        0
-       ],
-       [
-        "Google Search",
-        2,
-        1
-       ]
-      ]
+      "rows": []
      },
      "search_terms": {
       "columns": [
@@ -1696,6 +1633,69 @@
        ]
       ]
      },
+     "external_sites": {
+      "columns": [
+       "insightTrafficSourceDetail",
+       "views",
+       "estimatedMinutesWatched"
+      ],
+      "rows": [
+       [
+        "Creator Studio",
+        2,
+        0
+       ],
+       [
+        "Google Search",
+        2,
+        1
+       ]
+      ]
+     },
+     "youtube_app": {
+      "columns": [
+       "youtubeProduct",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "CORE",
+        1797,
+        306,
+        169,
+        26,
+        64.66
+       ]
+      ]
+     },
+     "suggested_beside": {
+      "columns": [
+       "insightTrafficSourceDetail",
+       "views"
+      ],
+      "rows": [
+       [
+        "Lcprl7hjZvI",
+        2
+       ]
+      ]
+     },
+     "home_and_feeds": {
+      "columns": [
+       "insightTrafficSourceDetail",
+       "views"
+      ],
+      "rows": [
+       [
+        "what-to-watch",
+        1
+       ]
+      ]
+     },
      "other_youtube_pages": {
       "columns": [
        "insightTrafficSourceDetail",
@@ -1715,14 +1715,14 @@
        ]
       ]
      },
-     "hashtag_pages": {
+     "sound_pages": {
       "columns": [
        "insightTrafficSourceDetail",
        "views"
       ],
       "rows": []
      },
-     "sound_pages": {
+     "hashtag_pages": {
       "columns": [
        "insightTrafficSourceDetail",
        "views"
@@ -1779,13 +1779,6 @@
     "all_time": {
      "start": "2020-01-01",
      "end": "2026-12-29",
-     "age_us": {
-      "columns": [
-       "ageGroup",
-       "viewerPercentage"
-      ],
-      "rows": []
-     },
      "age_gender": {
       "columns": [
        "ageGroup",
@@ -1804,6 +1797,13 @@
         100
        ]
       ]
+     },
+     "age_us": {
+      "columns": [
+       "ageGroup",
+       "viewerPercentage"
+      ],
+      "rows": []
      },
      "age_by_content_type": {
       "columns": [
@@ -1997,6 +1997,102 @@
        ]
       ]
      },
+     "sharing_service": {
+      "columns": [
+       "sharingService",
+       "shares"
+      ],
+      "rows": [
+       [
+        "COPY_PASTE",
+        2
+       ]
+      ]
+     },
+     "traffic": {
+      "columns": [
+       "insightTrafficSourceType",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "SHORTS",
+        2283,
+        358,
+        207,
+        28,
+        73.2
+       ],
+       [
+        "YT_SEARCH",
+        299,
+        95,
+        124,
+        72,
+        65.26
+       ],
+       [
+        "YT_OTHER_PAGE",
+        36,
+        8,
+        2,
+        12,
+        7.95
+       ],
+       [
+        "EXT_URL",
+        20,
+        17,
+        6,
+        24,
+        10.35
+       ],
+       [
+        "YT_CHANNEL",
+        9,
+        6,
+        11,
+        108,
+        27.029999999999998
+       ],
+       [
+        "NO_LINK_OTHER",
+        6,
+        6,
+        2,
+        29,
+        6.2
+       ],
+       [
+        "RELATED_VIDEO",
+        5,
+        4,
+        7,
+        68,
+        14.93
+       ],
+       [
+        "SUBSCRIBER",
+        4,
+        2,
+        0,
+        3,
+        1.28
+       ],
+       [
+        "SHORTS_CONTENT_LINKS",
+        1,
+        1,
+        9,
+        572,
+        99.94
+       ]
+      ]
+     },
      "device": {
       "columns": [
        "deviceType",
@@ -2038,6 +2134,40 @@
         46,
         57,
         63.6
+       ]
+      ]
+     },
+     "playback_location": {
+      "columns": [
+       "insightPlaybackLocationType",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched"
+      ],
+      "rows": [
+       [
+        "WATCH",
+        148,
+        49,
+        97
+       ],
+       [
+        "EMBEDDED",
+        2,
+        1,
+        1
+       ],
+       [
+        "BROWSE",
+        2,
+        0,
+        0
+       ],
+       [
+        "SHORTS_FEED",
+        2511,
+        447,
+        274
        ]
       ]
      },
@@ -2157,18 +2287,6 @@
        ]
       ]
      },
-     "sharing_service": {
-      "columns": [
-       "sharingService",
-       "shares"
-      ],
-      "rows": [
-       [
-        "COPY_PASTE",
-        2
-       ]
-      ]
-     },
      "subscribed": {
       "columns": [
        "subscribedStatus",
@@ -2197,9 +2315,9 @@
        ]
       ]
      },
-     "traffic": {
+     "youtube_app": {
       "columns": [
-       "insightTrafficSourceType",
+       "youtubeProduct",
        "views",
        "engagedViews",
        "estimatedMinutesWatched",
@@ -2208,76 +2326,24 @@
       ],
       "rows": [
        [
-        "SHORTS",
-        2283,
-        358,
-        207,
-        28,
-        73.2
-       ],
+        "CORE",
+        2663,
+        497,
+        373,
+        39,
+        50.88
+       ]
+      ]
+     },
+     "home_and_feeds": {
+      "columns": [
+       "insightTrafficSourceDetail",
+       "views"
+      ],
+      "rows": [
        [
-        "YT_SEARCH",
-        299,
-        95,
-        124,
-        72,
-        65.26
-       ],
-       [
-        "YT_OTHER_PAGE",
-        36,
-        8,
-        2,
-        12,
-        7.95
-       ],
-       [
-        "EXT_URL",
-        20,
-        17,
-        6,
-        24,
-        10.35
-       ],
-       [
-        "YT_CHANNEL",
-        9,
-        6,
-        11,
-        108,
-        27.029999999999998
-       ],
-       [
-        "NO_LINK_OTHER",
-        6,
-        6,
-        2,
-        29,
-        6.2
-       ],
-       [
-        "RELATED_VIDEO",
-        5,
-        4,
-        7,
-        68,
-        14.93
-       ],
-       [
-        "SUBSCRIBER",
-        4,
-        2,
-        0,
-        3,
-        1.28
-       ],
-       [
-        "SHORTS_CONTENT_LINKS",
-        1,
-        1,
-        9,
-        572,
-        99.94
+        "what-to-watch",
+        4
        ]
       ]
      },
@@ -2400,6 +2466,33 @@
        ]
       ]
      },
+     "suggested_beside": {
+      "columns": [
+       "insightTrafficSourceDetail",
+       "views"
+      ],
+      "rows": [
+       [
+        "3rByk_8mDGU",
+        2
+       ],
+       [
+        "Lcprl7hjZvI",
+        2
+       ],
+       [
+        "4cD6jOYp43c",
+        1
+       ]
+      ]
+     },
+     "hashtag_pages": {
+      "columns": [
+       "insightTrafficSourceDetail",
+       "views"
+      ],
+      "rows": []
+     },
      "external_sites": {
       "columns": [
        "insightTrafficSourceDetail",
@@ -2429,85 +2522,24 @@
        ]
       ]
      },
-     "home_and_feeds": {
-      "columns": [
-       "insightTrafficSourceDetail",
-       "views"
-      ],
-      "rows": [
-       [
-        "what-to-watch",
-        4
-       ]
-      ]
-     },
-     "playback_location": {
-      "columns": [
-       "insightPlaybackLocationType",
-       "views",
-       "engagedViews",
-       "estimatedMinutesWatched"
-      ],
-      "rows": [
-       [
-        "WATCH",
-        148,
-        49,
-        97
-       ],
-       [
-        "EMBEDDED",
-        2,
-        1,
-        1
-       ],
-       [
-        "BROWSE",
-        2,
-        0,
-        0
-       ],
-       [
-        "SHORTS_FEED",
-        2511,
-        447,
-        274
-       ]
-      ]
-     },
-     "youtube_app": {
-      "columns": [
-       "youtubeProduct",
-       "views",
-       "engagedViews",
-       "estimatedMinutesWatched",
-       "averageViewDuration",
-       "averageViewPercentage"
-      ],
-      "rows": [
-       [
-        "CORE",
-        2663,
-        497,
-        373,
-        39,
-        50.88
-       ]
-      ]
-     },
-     "hashtag_pages": {
-      "columns": [
-       "insightTrafficSourceDetail",
-       "views"
-      ],
-      "rows": []
-     },
      "sound_pages": {
       "columns": [
        "insightTrafficSourceDetail",
        "views"
       ],
       "rows": []
+     },
+     "channel_pages": {
+      "columns": [
+       "insightTrafficSourceDetail",
+       "views"
+      ],
+      "rows": [
+       [
+        "UC_ILuW6FQjMfUMZhH2H3HDw",
+        9
+       ]
+      ]
      },
      "totals": {
       "columns": [
@@ -2555,55 +2587,16 @@
        ]
       ]
      },
-     "channel_pages": {
-      "columns": [
-       "insightTrafficSourceDetail",
-       "views"
-      ],
-      "rows": [
-       [
-        "UC_ILuW6FQjMfUMZhH2H3HDw",
-        9
-       ]
-      ]
-     },
      "other_youtube_pages": {
       "columns": [
        "insightTrafficSourceDetail",
        "views"
       ],
       "rows": []
-     },
-     "suggested_beside": {
-      "columns": [
-       "insightTrafficSourceDetail",
-       "views"
-      ],
-      "rows": [
-       [
-        "3rByk_8mDGU",
-        2
-       ],
-       [
-        "Lcprl7hjZvI",
-        2
-       ],
-       [
-        "4cD6jOYp43c",
-        1
-       ]
-      ]
      }
     },
     "by_video": {
      "mEWDtsx0BeA": {
-      "age": {
-       "columns": [
-        "ageGroup",
-        "viewerPercentage"
-       ],
-       "rows": []
-      },
       "daily_views": {
        "columns": [
         "day",
@@ -2741,9 +2734,62 @@
          0.7616499999999999
         ]
        ]
+      },
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": []
       }
      },
      "-QgI63WCoss": {
+      "daily_views": {
+       "columns": [
+        "day",
+        "views",
+        "engagedViews"
+       ],
+       "rows": [
+        [
+         "2026-12-19",
+         130,
+         17
+        ],
+        [
+         "2026-12-20",
+         9,
+         2
+        ],
+        [
+         "2026-12-21",
+         2,
+         0
+        ],
+        [
+         "2026-12-23",
+         1,
+         0
+        ],
+        [
+         "2026-12-26",
+         2,
+         1
+        ],
+        [
+         "2026-12-27",
+         3,
+         2
+        ]
+       ]
+      },
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": []
+      },
       "retention": {
        "columns": [
         "elapsedVideoTimeRatio",
@@ -2852,7 +2898,9 @@
          0.4676
         ]
        ]
-      },
+      }
+     },
+     "A-Fr7J9yOUA": {
       "daily_views": {
        "columns": [
         "day",
@@ -2861,46 +2909,27 @@
        ],
        "rows": [
         [
-         "2026-12-19",
-         130,
-         17
+         "2026-12-04",
+         116,
+         26
         ],
         [
-         "2026-12-20",
-         9,
+         "2026-12-05",
+         16,
          2
         ],
         [
-         "2026-12-21",
-         2,
+         "2026-12-06",
+         5,
          0
         ],
         [
-         "2026-12-23",
+         "2026-12-13",
          1,
          0
-        ],
-        [
-         "2026-12-26",
-         2,
-         1
-        ],
-        [
-         "2026-12-27",
-         3,
-         2
         ]
        ]
       },
-      "age": {
-       "columns": [
-        "ageGroup",
-        "viewerPercentage"
-       ],
-       "rows": []
-      }
-     },
-     "A-Fr7J9yOUA": {
       "retention": {
        "columns": [
         "elapsedVideoTimeRatio",
@@ -3010,35 +3039,6 @@
         ]
        ]
       },
-      "daily_views": {
-       "columns": [
-        "day",
-        "views",
-        "engagedViews"
-       ],
-       "rows": [
-        [
-         "2026-12-04",
-         116,
-         26
-        ],
-        [
-         "2026-12-05",
-         16,
-         2
-        ],
-        [
-         "2026-12-06",
-         5,
-         0
-        ],
-        [
-         "2026-12-13",
-         1,
-         0
-        ]
-       ]
-      },
       "age": {
        "columns": [
         "ageGroup",
@@ -3048,12 +3048,29 @@
       }
      },
      "5Kf3wBsP_cU": {
-      "age": {
+      "daily_views": {
        "columns": [
-        "ageGroup",
-        "viewerPercentage"
+        "day",
+        "views",
+        "engagedViews"
        ],
-       "rows": []
+       "rows": [
+        [
+         "2026-12-06",
+         82,
+         25
+        ],
+        [
+         "2026-12-07",
+         17,
+         6
+        ],
+        [
+         "2026-12-10",
+         1,
+         0
+        ]
+       ]
       },
       "retention": {
        "columns": [
@@ -3164,39 +3181,15 @@
         ]
        ]
       },
-      "daily_views": {
-       "columns": [
-        "day",
-        "views",
-        "engagedViews"
-       ],
-       "rows": [
-        [
-         "2026-12-06",
-         82,
-         25
-        ],
-        [
-         "2026-12-07",
-         17,
-         6
-        ],
-        [
-         "2026-12-10",
-         1,
-         0
-        ]
-       ]
-      }
-     },
-     "jQXxUjKHIrg": {
       "age": {
        "columns": [
         "ageGroup",
         "viewerPercentage"
        ],
        "rows": []
-      },
+      }
+     },
+     "jQXxUjKHIrg": {
       "daily_views": {
        "columns": [
         "day",
@@ -3215,6 +3208,13 @@
          1
         ]
        ]
+      },
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": []
       },
       "retention": {
        "columns": [
@@ -3750,6 +3750,45 @@
        ],
        "rows": []
       },
+      "daily_views": {
+       "columns": [
+        "day",
+        "views",
+        "engagedViews"
+       ],
+       "rows": [
+        [
+         "2026-12-14",
+         16,
+         7
+        ],
+        [
+         "2026-12-15",
+         12,
+         6
+        ],
+        [
+         "2026-12-16",
+         5,
+         1
+        ],
+        [
+         "2026-12-17",
+         4,
+         3
+        ],
+        [
+         "2026-12-20",
+         1,
+         1
+        ],
+        [
+         "2026-12-21",
+         1,
+         1
+        ]
+       ]
+      },
       "retention": {
        "columns": [
         "elapsedVideoTimeRatio",
@@ -3858,53 +3897,13 @@
          0.7704500000000001
         ]
        ]
-      },
-      "daily_views": {
-       "columns": [
-        "day",
-        "views",
-        "engagedViews"
-       ],
-       "rows": [
-        [
-         "2026-12-14",
-         16,
-         7
-        ],
-        [
-         "2026-12-15",
-         12,
-         6
-        ],
-        [
-         "2026-12-16",
-         5,
-         1
-        ],
-        [
-         "2026-12-17",
-         4,
-         3
-        ],
-        [
-         "2026-12-20",
-         1,
-         1
-        ],
-        [
-         "2026-12-21",
-         1,
-         1
-        ]
-       ]
       }
      },
      "drlWZm6PBaQ": {
-      "retention": {
+      "age": {
        "columns": [
-        "elapsedVideoTimeRatio",
-        "audienceWatchRatio",
-        "relativeRetentionPerformance"
+        "ageGroup",
+        "viewerPercentage"
        ],
        "rows": []
       },
@@ -3932,10 +3931,11 @@
         ]
        ]
       },
-      "age": {
+      "retention": {
        "columns": [
-        "ageGroup",
-        "viewerPercentage"
+        "elapsedVideoTimeRatio",
+        "audienceWatchRatio",
+        "relativeRetentionPerformance"
        ],
        "rows": []
       }
@@ -3994,6 +3994,14 @@
        ],
        "rows": []
       },
+      "retention": {
+       "columns": [
+        "elapsedVideoTimeRatio",
+        "audienceWatchRatio",
+        "relativeRetentionPerformance"
+       ],
+       "rows": []
+      },
       "daily_views": {
        "columns": [
         "day",
@@ -4012,17 +4020,85 @@
          1
         ]
        ]
-      },
-      "retention": {
-       "columns": [
-        "elapsedVideoTimeRatio",
-        "audienceWatchRatio",
-        "relativeRetentionPerformance"
-       ],
-       "rows": []
       }
      },
      "hkskKMGLbCo": {
+      "daily_views": {
+       "columns": [
+        "day",
+        "views",
+        "engagedViews"
+       ],
+       "rows": [
+        [
+         "2026-11-18",
+         20,
+         1
+        ],
+        [
+         "2026-11-19",
+         15,
+         3
+        ],
+        [
+         "2026-11-20",
+         4,
+         0
+        ],
+        [
+         "2026-11-22",
+         4,
+         1
+        ],
+        [
+         "2026-11-23",
+         3,
+         2
+        ],
+        [
+         "2026-11-25",
+         2,
+         0
+        ],
+        [
+         "2026-12-04",
+         2,
+         1
+        ],
+        [
+         "2026-12-11",
+         6,
+         1
+        ],
+        [
+         "2026-12-12",
+         1,
+         0
+        ],
+        [
+         "2026-12-15",
+         1,
+         0
+        ],
+        [
+         "2026-12-20",
+         2,
+         1
+        ],
+        [
+         "2026-12-22",
+         1,
+         1
+        ]
+       ]
+      },
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": []
+      },
       "retention": {
        "columns": [
         "elapsedVideoTimeRatio",
@@ -4131,82 +4207,6 @@
          0.9395
         ]
        ]
-      },
-      "daily_views": {
-       "columns": [
-        "day",
-        "views",
-        "engagedViews"
-       ],
-       "rows": [
-        [
-         "2026-11-18",
-         20,
-         1
-        ],
-        [
-         "2026-11-19",
-         15,
-         3
-        ],
-        [
-         "2026-11-20",
-         4,
-         0
-        ],
-        [
-         "2026-11-22",
-         4,
-         1
-        ],
-        [
-         "2026-11-23",
-         3,
-         2
-        ],
-        [
-         "2026-11-25",
-         2,
-         0
-        ],
-        [
-         "2026-12-04",
-         2,
-         1
-        ],
-        [
-         "2026-12-11",
-         6,
-         1
-        ],
-        [
-         "2026-12-12",
-         1,
-         0
-        ],
-        [
-         "2026-12-15",
-         1,
-         0
-        ],
-        [
-         "2026-12-20",
-         2,
-         1
-        ],
-        [
-         "2026-12-22",
-         1,
-         1
-        ]
-       ]
-      },
-      "age": {
-       "columns": [
-        "ageGroup",
-        "viewerPercentage"
-       ],
-       "rows": []
       }
      },
      "FHQ18xuCcBI": {
@@ -4214,14 +4214,6 @@
        "columns": [
         "ageGroup",
         "viewerPercentage"
-       ],
-       "rows": []
-      },
-      "retention": {
-       "columns": [
-        "elapsedVideoTimeRatio",
-        "audienceWatchRatio",
-        "relativeRetentionPerformance"
        ],
        "rows": []
       },
@@ -4258,6 +4250,14 @@
          1
         ]
        ]
+      },
+      "retention": {
+       "columns": [
+        "elapsedVideoTimeRatio",
+        "audienceWatchRatio",
+        "relativeRetentionPerformance"
+       ],
+       "rows": []
       }
      },
      "W5ZJX4M6FS8": {
@@ -6616,135 +6616,39 @@
     "last_28d": {
      "start": "2026-12-02",
      "end": "2026-12-29",
-     "age_by_subscribed": {
+     "age_india": {
       "columns": [
        "ageGroup",
-       "subscribedStatus",
        "viewerPercentage"
       ],
       "rows": [
        [
         "age13-17",
-        "UNSUBSCRIBED",
-        0.6
+        0.7
        ],
        [
         "age18-24",
-        "UNSUBSCRIBED",
-        13.7
+        13.8
        ],
        [
         "age25-34",
-        "UNSUBSCRIBED",
-        39.6
+        37.1
        ],
        [
         "age35-44",
-        "UNSUBSCRIBED",
-        33
+        34.5
        ],
        [
         "age45-54",
-        "UNSUBSCRIBED",
-        9.5
+        9.1
        ],
        [
         "age55-64",
-        "UNSUBSCRIBED",
-        2.3
+        2.6
        ],
        [
         "age65-",
-        "UNSUBSCRIBED",
-        1.3
-       ]
-      ]
-     },
-     "age_by_content_type": {
-      "columns": [
-       "ageGroup",
-       "creatorContentType",
-       "viewerPercentage"
-      ],
-      "rows": [
-       [
-        "age13-17",
-        "shorts",
-        0.6
-       ],
-       [
-        "age18-24",
-        "shorts",
-        13.6
-       ],
-       [
-        "age25-34",
-        "shorts",
-        39.3
-       ],
-       [
-        "age35-44",
-        "shorts",
-        32.8
-       ],
-       [
-        "age45-54",
-        "shorts",
-        9.4
-       ],
-       [
-        "age55-64",
-        "shorts",
-        2.3
-       ],
-       [
-        "age65-",
-        "shorts",
-        2
-       ]
-      ]
-     },
-     "country": {
-      "columns": [
-       "country",
-       "views",
-       "engagedViews",
-       "estimatedMinutesWatched",
-       "averageViewDuration",
-       "averageViewPercentage"
-      ],
-      "rows": [
-       [
-        "IN",
-        7711,
-        4257,
-        4464,
-        60,
-        65.88
-       ],
-       [
-        "NP",
-        161,
-        91,
-        34,
-        20,
-        38.92
-       ],
-       [
-        "BD",
-        68,
-        33,
-        20,
-        31,
-        55.230000000000004
-       ],
-       [
-        "US",
-        56,
-        33,
-        15,
-        26,
-        44.99
+        2.2
        ]
       ]
      },
@@ -6827,45 +6731,97 @@
        ]
       ]
      },
-     "age_india": {
+     "age_by_content_type": {
       "columns": [
        "ageGroup",
+       "creatorContentType",
        "viewerPercentage"
       ],
       "rows": [
        [
         "age13-17",
-        0.7
+        "shorts",
+        0.6
        ],
        [
         "age18-24",
-        13.8
+        "shorts",
+        13.6
        ],
        [
         "age25-34",
-        37.1
+        "shorts",
+        39.3
        ],
        [
         "age35-44",
-        34.5
+        "shorts",
+        32.8
        ],
        [
         "age45-54",
-        9.1
+        "shorts",
+        9.4
        ],
        [
         "age55-64",
-        2.6
+        "shorts",
+        2.3
        ],
        [
         "age65-",
-        2.2
+        "shorts",
+        2
        ]
       ]
      },
-     "content_type": {
+     "age_by_subscribed": {
       "columns": [
-       "creatorContentType",
+       "ageGroup",
+       "subscribedStatus",
+       "viewerPercentage"
+      ],
+      "rows": [
+       [
+        "age13-17",
+        "UNSUBSCRIBED",
+        0.6
+       ],
+       [
+        "age18-24",
+        "UNSUBSCRIBED",
+        13.7
+       ],
+       [
+        "age25-34",
+        "UNSUBSCRIBED",
+        39.6
+       ],
+       [
+        "age35-44",
+        "UNSUBSCRIBED",
+        33
+       ],
+       [
+        "age45-54",
+        "UNSUBSCRIBED",
+        9.5
+       ],
+       [
+        "age55-64",
+        "UNSUBSCRIBED",
+        2.3
+       ],
+       [
+        "age65-",
+        "UNSUBSCRIBED",
+        1.3
+       ]
+      ]
+     },
+     "system": {
+      "columns": [
+       "operatingSystem",
        "views",
        "engagedViews",
        "estimatedMinutesWatched",
@@ -6874,20 +6830,128 @@
       ],
       "rows": [
        [
-        "shorts",
-        8624,
-        4704,
-        4836,
-        58,
-        65.7
+        "ANDROID",
+        7822,
+        4225,
+        4377,
+        59,
+        65.98
        ],
        [
-        "videoOnDemand",
-        6,
+        "IOS",
+        510,
+        303,
+        289,
+        56,
+        61.14999999999999
+       ],
+       [
+        "SMART_TV",
+        78,
+        41,
+        49,
+        39,
+        62.86999999999999
+       ],
+       [
+        "WEBOS",
+        69,
+        38,
+        36,
+        32,
+        51.25999999999999
+       ],
+       [
+        "WINDOWS",
+        64,
+        41,
+        21,
+        30,
+        48.38
+       ],
+       [
+        "KAIOS",
+        22,
+        22,
+        29,
+        80,
+        63.77
+       ],
+       [
+        "AMAZON_FIREOS",
+        19,
+        12,
         4,
+        15,
+        29.84
+       ],
+       [
+        "MACINTOSH",
+        7,
+        7,
+        7,
+        66,
+        78.27
+       ],
+       [
+        "PLAYSTATION",
         2,
-        17,
-        3.16
+        1,
+        1,
+        41,
+        92.92
+       ],
+       [
+        "APPLE_TVOS",
+        2,
+        1,
+        1,
+        34,
+        58.48
+       ]
+      ]
+     },
+     "device": {
+      "columns": [
+       "deviceType",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "MOBILE",
+        7684,
+        4190,
+        4401,
+        61,
+        66.49
+       ],
+       [
+        "TV",
+        708,
+        392,
+        346,
+        33,
+        51.53
+       ],
+       [
+        "TABLET",
+        151,
+        71,
+        45,
+        37,
+        52.33
+       ],
+       [
+        "DESKTOP",
+        72,
+        49,
+        29,
+        34,
+        53.18999999999999
        ]
       ]
      },
@@ -7047,9 +7111,9 @@
        ]
       ]
      },
-     "device": {
+     "content_type": {
       "columns": [
-       "deviceType",
+       "creatorContentType",
        "views",
        "engagedViews",
        "estimatedMinutesWatched",
@@ -7058,128 +7122,44 @@
       ],
       "rows": [
        [
-        "MOBILE",
-        7684,
-        4190,
-        4401,
-        61,
-        66.49
+        "shorts",
+        8624,
+        4704,
+        4836,
+        58,
+        65.7
        ],
        [
-        "TV",
-        708,
-        392,
-        346,
-        33,
-        51.53
-       ],
-       [
-        "TABLET",
-        151,
-        71,
-        45,
-        37,
-        52.33
-       ],
-       [
-        "DESKTOP",
-        72,
-        49,
-        29,
-        34,
-        53.18999999999999
+        "videoOnDemand",
+        6,
+        4,
+        2,
+        17,
+        3.16
        ]
       ]
      },
-     "system": {
+     "sharing_service": {
       "columns": [
-       "operatingSystem",
-       "views",
-       "engagedViews",
-       "estimatedMinutesWatched",
-       "averageViewDuration",
-       "averageViewPercentage"
+       "sharingService",
+       "shares"
       ],
       "rows": [
        [
-        "ANDROID",
-        7822,
-        4225,
-        4377,
-        59,
-        65.98
+        "WHATS_APP",
+        8
        ],
        [
-        "IOS",
-        510,
-        303,
-        289,
-        56,
-        61.14999999999999
+        "OTHER",
+        2
        ],
        [
-        "SMART_TV",
-        78,
-        41,
-        49,
-        39,
-        62.86999999999999
+        "COPY_PASTE",
+        1
        ],
        [
-        "WEBOS",
-        69,
-        38,
-        36,
-        32,
-        51.25999999999999
-       ],
-       [
-        "WINDOWS",
-        64,
-        41,
-        21,
-        30,
-        48.38
-       ],
-       [
-        "KAIOS",
-        22,
-        22,
-        29,
-        80,
-        63.77
-       ],
-       [
-        "AMAZON_FIREOS",
-        19,
-        12,
-        4,
-        15,
-        29.84
-       ],
-       [
-        "MACINTOSH",
-        7,
-        7,
-        7,
-        66,
-        78.27
-       ],
-       [
-        "PLAYSTATION",
-        2,
-        1,
-        1,
-        41,
-        92.92
-       ],
-       [
-        "APPLE_TVOS",
-        2,
-        1,
-        1,
-        34,
-        58.48
+        "INSTAGRAM",
+        1
        ]
       ]
      },
@@ -7308,49 +7288,6 @@
         0,
         1,
         0.24
-       ]
-      ]
-     },
-     "external_sites": {
-      "columns": [
-       "insightTrafficSourceDetail",
-       "views",
-       "estimatedMinutesWatched"
-      ],
-      "rows": [
-       [
-        "WhatsApp",
-        28,
-        21
-       ],
-       [
-        "Creator Studio",
-        2,
-        0
-       ]
-      ]
-     },
-     "sharing_service": {
-      "columns": [
-       "sharingService",
-       "shares"
-      ],
-      "rows": [
-       [
-        "WHATS_APP",
-        8
-       ],
-       [
-        "OTHER",
-        2
-       ],
-       [
-        "COPY_PASTE",
-        1
-       ],
-       [
-        "INSTAGRAM",
-        1
        ]
       ]
      },
@@ -7488,6 +7425,37 @@
        ]
       ]
      },
+     "external_sites": {
+      "columns": [
+       "insightTrafficSourceDetail",
+       "views",
+       "estimatedMinutesWatched"
+      ],
+      "rows": [
+       [
+        "WhatsApp",
+        28,
+        21
+       ],
+       [
+        "Creator Studio",
+        2,
+        0
+       ]
+      ]
+     },
+     "suggested_beside": {
+      "columns": [
+       "insightTrafficSourceDetail",
+       "views"
+      ],
+      "rows": [
+       [
+        "_adxPZUlx7U",
+        1
+       ]
+      ]
+     },
      "playback_location": {
       "columns": [
        "insightPlaybackLocationType",
@@ -7516,6 +7484,26 @@
        ]
       ]
      },
+     "home_and_feeds": {
+      "columns": [
+       "insightTrafficSourceDetail",
+       "views"
+      ],
+      "rows": [
+       [
+        "what-to-watch",
+        106
+       ],
+       [
+        "/my_subscriptions",
+        3
+       ],
+       [
+        "my-history",
+        1
+       ]
+      ]
+     },
      "youtube_app": {
       "columns": [
        "youtubeProduct",
@@ -7533,18 +7521,6 @@
         4838,
         58,
         65.38
-       ]
-      ]
-     },
-     "suggested_beside": {
-      "columns": [
-       "insightTrafficSourceDetail",
-       "views"
-      ],
-      "rows": [
-       [
-        "_adxPZUlx7U",
-        1
        ]
       ]
      },
@@ -7571,34 +7547,14 @@
       ],
       "rows": []
      },
-     "home_and_feeds": {
-      "columns": [
-       "insightTrafficSourceDetail",
-       "views"
-      ],
-      "rows": [
-       [
-        "what-to-watch",
-        106
-       ],
-       [
-        "/my_subscriptions",
-        3
-       ],
-       [
-        "my-history",
-        1
-       ]
-      ]
-     },
-     "sound_pages": {
+     "hashtag_pages": {
       "columns": [
        "insightTrafficSourceDetail",
        "views"
       ],
       "rows": []
      },
-     "hashtag_pages": {
+     "sound_pages": {
       "columns": [
        "insightTrafficSourceDetail",
        "views"
@@ -7650,47 +7606,55 @@
         0
        ]
       ]
+     },
+     "country": {
+      "columns": [
+       "country",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "IN",
+        7711,
+        4257,
+        4464,
+        60,
+        65.88
+       ],
+       [
+        "NP",
+        161,
+        91,
+        34,
+        20,
+        38.92
+       ],
+       [
+        "BD",
+        68,
+        33,
+        20,
+        31,
+        55.230000000000004
+       ],
+       [
+        "US",
+        56,
+        33,
+        15,
+        26,
+        44.99
+       ]
+      ]
      }
     },
     "all_time": {
      "start": "2020-01-01",
      "end": "2026-12-29",
-     "age_india": {
-      "columns": [
-       "ageGroup",
-       "viewerPercentage"
-      ],
-      "rows": [
-       [
-        "age13-17",
-        1.9
-       ],
-       [
-        "age18-24",
-        17.8
-       ],
-       [
-        "age25-34",
-        38.3
-       ],
-       [
-        "age35-44",
-        31
-       ],
-       [
-        "age45-54",
-        7.3
-       ],
-       [
-        "age55-64",
-        2.1
-       ],
-       [
-        "age65-",
-        1.5
-       ]
-      ]
-     },
      "age_gender": {
       "columns": [
        "ageGroup",
@@ -7767,6 +7731,42 @@
         "age65-",
         "male",
         1.2
+       ]
+      ]
+     },
+     "age_india": {
+      "columns": [
+       "ageGroup",
+       "viewerPercentage"
+      ],
+      "rows": [
+       [
+        "age13-17",
+        1.9
+       ],
+       [
+        "age18-24",
+        17.8
+       ],
+       [
+        "age25-34",
+        38.3
+       ],
+       [
+        "age35-44",
+        31
+       ],
+       [
+        "age45-54",
+        7.3
+       ],
+       [
+        "age55-64",
+        2.1
+       ],
+       [
+        "age65-",
+        1.5
        ]
       ]
      },
@@ -8154,6 +8154,50 @@
        ]
       ]
      },
+     "device": {
+      "columns": [
+       "deviceType",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "MOBILE",
+        17302,
+        11038,
+        12266,
+        65,
+        34.27
+       ],
+       [
+        "TV",
+        1085,
+        634,
+        603,
+        41,
+        37.98
+       ],
+       [
+        "TABLET",
+        305,
+        166,
+        107,
+        37,
+        27.500000000000004
+       ],
+       [
+        "DESKTOP",
+        254,
+        216,
+        382,
+        106,
+        43.89
+       ]
+      ]
+     },
      "subscribed": {
       "columns": [
        "subscribedStatus",
@@ -8182,137 +8226,151 @@
        ]
       ]
      },
-     "search_terms": {
+     "sharing_service": {
       "columns": [
-       "insightTrafficSourceDetail",
-       "views",
-       "estimatedMinutesWatched"
+       "sharingService",
+       "shares"
       ],
       "rows": [
        [
-        "king mahabali",
-        40,
-        19
+        "WHATS_APP",
+        32
        ],
        [
-        "vishwamitra",
-        14,
+        "OTHER",
+        10
+       ],
+       [
+        "COPY_PASTE",
+        8
+       ],
+       [
+        "GMAIL",
         1
        ],
        [
-        "matsya avatar",
-        12,
-        5
+        "SHARE_TO_SNAPCHAT_CAMERA",
+        1
        ],
        [
-        "matsya avatar story",
-        12,
-        3
+        "INSTAGRAM",
+        1
+       ]
+      ]
+     },
+     "traffic": {
+      "columns": [
+       "insightTrafficSourceType",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "SHORTS",
+        13356,
+        7356,
+        5780,
+        44,
+        61.28
        ],
        [
-        "rishi vishwamitra",
+        "RELATED_VIDEO",
+        2363,
+        2363,
+        4583,
+        116,
+        21.45
+       ],
+       [
+        "YT_SEARCH",
+        1912,
+        1179,
+        547,
+        26,
+        50.5
+       ],
+       [
+        "SUBSCRIBER",
+        744,
+        671,
+        1695,
+        150,
+        32.94
+       ],
+       [
+        "EXT_URL",
+        211,
+        203,
+        129,
+        38,
+        41.35
+       ],
+       [
+        "YT_CHANNEL",
+        203,
+        141,
+        222,
+        92,
+        123.54
+       ],
+       [
+        "YT_OTHER_PAGE",
+        95,
+        79,
+        255,
+        193,
+        69.18
+       ],
+       [
+        "PLAYLIST",
+        51,
+        43,
+        147,
+        206,
+        47.73
+       ],
+       [
+        "NO_LINK_OTHER",
+        13,
+        13,
+        10,
+        47,
+        10.02
+       ],
+       [
+        "NOTIFICATION",
+        12,
         8,
-        2
-       ],
-       [
-        "yamraj calling",
         7,
-        0
+        54,
+        106.08999999999999
        ],
        [
-        "dev diwali story",
-        6,
-        0
-       ],
-       [
-        "king mahabali story",
-        5,
-        2
-       ],
-       [
-        "shani margi",
-        5,
-        0
-       ],
-       [
-        "vamana",
-        5,
-        1
-       ],
-       [
-        "gond art",
-        4,
-        0
-       ],
-       [
-        "rumi",
-        4,
-        1
-       ],
-       [
-        "zero roblox tv",
-        4,
-        2
-       ],
-       [
-        "asali naam",
+        "HASHTAGS",
+        8,
+        8,
         3,
-        0
+        23,
+        48.06
        ],
        [
-        "dev deepawali kyu manaya jata hai",
-        3,
-        0
+        "SOUND_PAGE",
+        2,
+        1,
+        0,
+        59,
+        116.27000000000001
        ],
        [
-        "dev deepawali story",
-        3,
-        1
-       ],
-       [
-        "dev dipawali ka kya arth hai",
-        3,
-        0
-       ],
-       [
-        "dev diwali ke bare mein bataiye",
-        3,
-        1
-       ],
-       [
-        "dev diwali kise kahate hain",
-        3,
-        1
-       ],
-       [
-        "dev diwali kyon manate hain",
-        3,
-        1
-       ],
-       [
-        "ghar banane wala",
-        3,
-        0
-       ],
-       [
-        "ketki ka phool",
-        3,
-        0
-       ],
-       [
-        "mahabali seivathu eppadi",
-        3,
-        0
-       ],
-       [
-        "mahabharat episode",
-        3,
-        2
-       ],
-       [
-        "maveli katha",
-        3,
-        1
+        "SHORTS_CONTENT_LINKS",
+        2,
+        1,
+        1,
+        68,
+        137.74
        ]
       ]
      },
@@ -8456,6 +8514,214 @@
        ]
       ]
      },
+     "playback_location": {
+      "columns": [
+       "insightPlaybackLocationType",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched"
+      ],
+      "rows": [
+       [
+        "WATCH",
+        3162,
+        3018,
+        6579
+       ],
+       [
+        "EMBEDDED",
+        61,
+        61,
+        27
+       ],
+       [
+        "BROWSE",
+        80,
+        69,
+        63
+       ],
+       [
+        "SHORTS_FEED",
+        15669,
+        8918,
+        6714
+       ]
+      ]
+     },
+     "youtube_app": {
+      "columns": [
+       "youtubeProduct",
+       "views",
+       "engagedViews",
+       "estimatedMinutesWatched",
+       "averageViewDuration",
+       "averageViewPercentage"
+      ],
+      "rows": [
+       [
+        "CORE",
+        18970,
+        12064,
+        13380,
+        64,
+        34.58
+       ],
+       [
+        "MUSIC",
+        2,
+        2,
+        4,
+        145,
+        23.11
+       ]
+      ]
+     },
+     "search_terms": {
+      "columns": [
+       "insightTrafficSourceDetail",
+       "views",
+       "estimatedMinutesWatched"
+      ],
+      "rows": [
+       [
+        "king mahabali",
+        40,
+        19
+       ],
+       [
+        "vishwamitra",
+        14,
+        1
+       ],
+       [
+        "matsya avatar",
+        12,
+        5
+       ],
+       [
+        "matsya avatar story",
+        12,
+        3
+       ],
+       [
+        "rishi vishwamitra",
+        8,
+        2
+       ],
+       [
+        "yamraj calling",
+        7,
+        0
+       ],
+       [
+        "dev diwali story",
+        6,
+        0
+       ],
+       [
+        "king mahabali story",
+        5,
+        2
+       ],
+       [
+        "shani margi",
+        5,
+        0
+       ],
+       [
+        "vamana",
+        5,
+        1
+       ],
+       [
+        "gond art",
+        4,
+        0
+       ],
+       [
+        "rumi",
+        4,
+        1
+       ],
+       [
+        "zero roblox tv",
+        4,
+        2
+       ],
+       [
+        "asali naam",
+        3,
+        0
+       ],
+       [
+        "dev deepawali kyu manaya jata hai",
+        3,
+        0
+       ],
+       [
+        "dev deepawali story",
+        3,
+        1
+       ],
+       [
+        "dev dipawali ka kya arth hai",
+        3,
+        0
+       ],
+       [
+        "dev diwali ke bare mein bataiye",
+        3,
+        1
+       ],
+       [
+        "dev diwali kise kahate hain",
+        3,
+        1
+       ],
+       [
+        "dev diwali kyon manate hain",
+        3,
+        1
+       ],
+       [
+        "ghar banane wala",
+        3,
+        0
+       ],
+       [
+        "ketki ka phool",
+        3,
+        0
+       ],
+       [
+        "mahabali seivathu eppadi",
+        3,
+        0
+       ],
+       [
+        "mahabharat episode",
+        3,
+        2
+       ],
+       [
+        "maveli katha",
+        3,
+        1
+       ]
+      ]
+     },
+     "other_youtube_pages": {
+      "columns": [
+       "insightTrafficSourceDetail",
+       "views"
+      ],
+      "rows": [
+       [
+        "offline",
+        33
+       ]
+      ]
+     },
      "external_sites": {
       "columns": [
        "insightTrafficSourceDetail",
@@ -8492,198 +8758,6 @@
         "com.miui.securitycenter",
         1,
         0
-       ]
-      ]
-     },
-     "sharing_service": {
-      "columns": [
-       "sharingService",
-       "shares"
-      ],
-      "rows": [
-       [
-        "WHATS_APP",
-        32
-       ],
-       [
-        "OTHER",
-        10
-       ],
-       [
-        "COPY_PASTE",
-        8
-       ],
-       [
-        "GMAIL",
-        1
-       ],
-       [
-        "SHARE_TO_SNAPCHAT_CAMERA",
-        1
-       ],
-       [
-        "INSTAGRAM",
-        1
-       ]
-      ]
-     },
-     "device": {
-      "columns": [
-       "deviceType",
-       "views",
-       "engagedViews",
-       "estimatedMinutesWatched",
-       "averageViewDuration",
-       "averageViewPercentage"
-      ],
-      "rows": [
-       [
-        "MOBILE",
-        17302,
-        11038,
-        12266,
-        65,
-        34.27
-       ],
-       [
-        "TV",
-        1085,
-        634,
-        603,
-        41,
-        37.98
-       ],
-       [
-        "TABLET",
-        305,
-        166,
-        107,
-        37,
-        27.500000000000004
-       ],
-       [
-        "DESKTOP",
-        254,
-        216,
-        382,
-        106,
-        43.89
-       ]
-      ]
-     },
-     "traffic": {
-      "columns": [
-       "insightTrafficSourceType",
-       "views",
-       "engagedViews",
-       "estimatedMinutesWatched",
-       "averageViewDuration",
-       "averageViewPercentage"
-      ],
-      "rows": [
-       [
-        "SHORTS",
-        13356,
-        7356,
-        5780,
-        44,
-        61.28
-       ],
-       [
-        "RELATED_VIDEO",
-        2363,
-        2363,
-        4583,
-        116,
-        21.45
-       ],
-       [
-        "YT_SEARCH",
-        1912,
-        1179,
-        547,
-        26,
-        50.5
-       ],
-       [
-        "SUBSCRIBER",
-        744,
-        671,
-        1695,
-        150,
-        32.94
-       ],
-       [
-        "EXT_URL",
-        211,
-        203,
-        129,
-        38,
-        41.35
-       ],
-       [
-        "YT_CHANNEL",
-        203,
-        141,
-        222,
-        92,
-        123.54
-       ],
-       [
-        "YT_OTHER_PAGE",
-        95,
-        79,
-        255,
-        193,
-        69.18
-       ],
-       [
-        "PLAYLIST",
-        51,
-        43,
-        147,
-        206,
-        47.73
-       ],
-       [
-        "NO_LINK_OTHER",
-        13,
-        13,
-        10,
-        47,
-        10.02
-       ],
-       [
-        "NOTIFICATION",
-        12,
-        8,
-        7,
-        54,
-        106.08999999999999
-       ],
-       [
-        "HASHTAGS",
-        8,
-        8,
-        3,
-        23,
-        48.06
-       ],
-       [
-        "SOUND_PAGE",
-        2,
-        1,
-        0,
-        59,
-        116.27000000000001
-       ],
-       [
-        "SHORTS_CONTENT_LINKS",
-        2,
-        1,
-        1,
-        68,
-        137.74
        ]
       ]
      },
@@ -8795,102 +8869,6 @@
        ]
       ]
      },
-     "channel_pages": {
-      "columns": [
-       "insightTrafficSourceDetail",
-       "views"
-      ],
-      "rows": [
-       [
-        "UCrCXXY4hrZnEMtEknk4fMYQ",
-        197
-       ],
-       [
-        "UCTsQMjiLEuHsGDzCqjO4P8g",
-        1
-       ],
-       [
-        "UCeZtM8yyARY7rU0zgnuWmFQ",
-        1
-       ]
-      ]
-     },
-     "youtube_app": {
-      "columns": [
-       "youtubeProduct",
-       "views",
-       "engagedViews",
-       "estimatedMinutesWatched",
-       "averageViewDuration",
-       "averageViewPercentage"
-      ],
-      "rows": [
-       [
-        "CORE",
-        18970,
-        12064,
-        13380,
-        64,
-        34.58
-       ],
-       [
-        "MUSIC",
-        2,
-        2,
-        4,
-        145,
-        23.11
-       ]
-      ]
-     },
-     "playback_location": {
-      "columns": [
-       "insightPlaybackLocationType",
-       "views",
-       "engagedViews",
-       "estimatedMinutesWatched"
-      ],
-      "rows": [
-       [
-        "WATCH",
-        3162,
-        3018,
-        6579
-       ],
-       [
-        "EMBEDDED",
-        61,
-        61,
-        27
-       ],
-       [
-        "BROWSE",
-        80,
-        69,
-        63
-       ],
-       [
-        "SHORTS_FEED",
-        15669,
-        8918,
-        6714
-       ]
-      ]
-     },
-     "hashtag_pages": {
-      "columns": [
-       "insightTrafficSourceDetail",
-       "views"
-      ],
-      "rows": []
-     },
-     "sound_pages": {
-      "columns": [
-       "insightTrafficSourceDetail",
-       "views"
-      ],
-      "rows": []
-     },
      "totals": {
       "columns": [
        "views",
@@ -8937,6 +8915,40 @@
        ]
       ]
      },
+     "sound_pages": {
+      "columns": [
+       "insightTrafficSourceDetail",
+       "views"
+      ],
+      "rows": []
+     },
+     "hashtag_pages": {
+      "columns": [
+       "insightTrafficSourceDetail",
+       "views"
+      ],
+      "rows": []
+     },
+     "channel_pages": {
+      "columns": [
+       "insightTrafficSourceDetail",
+       "views"
+      ],
+      "rows": [
+       [
+        "UCrCXXY4hrZnEMtEknk4fMYQ",
+        197
+       ],
+       [
+        "UCTsQMjiLEuHsGDzCqjO4P8g",
+        1
+       ],
+       [
+        "UCeZtM8yyARY7rU0zgnuWmFQ",
+        1
+       ]
+      ]
+     },
      "home_and_feeds": {
       "columns": [
        "insightTrafficSourceDetail",
@@ -8964,22 +8976,38 @@
         2
        ]
       ]
-     },
-     "other_youtube_pages": {
-      "columns": [
-       "insightTrafficSourceDetail",
-       "views"
-      ],
-      "rows": [
-       [
-        "offline",
-        33
-       ]
-      ]
      }
     },
     "by_video": {
      "sKYNpYtFxDQ": {
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": [
+        [
+         "age13-17",
+         4.6
+        ],
+        [
+         "age18-24",
+         12.8
+        ],
+        [
+         "age25-34",
+         35.6
+        ],
+        [
+         "age35-44",
+         39.6
+        ],
+        [
+         "age45-54",
+         7.3
+        ]
+       ]
+      },
       "retention": {
        "columns": [
         "elapsedVideoTimeRatio",
@@ -9125,34 +9153,6 @@
          "2026-12-16",
          1,
          1
-        ]
-       ]
-      },
-      "age": {
-       "columns": [
-        "ageGroup",
-        "viewerPercentage"
-       ],
-       "rows": [
-        [
-         "age13-17",
-         4.6
-        ],
-        [
-         "age18-24",
-         12.8
-        ],
-        [
-         "age25-34",
-         35.6
-        ],
-        [
-         "age35-44",
-         39.6
-        ],
-        [
-         "age45-54",
-         7.3
         ]
        ]
       }
@@ -9315,30 +9315,6 @@
       }
      },
      "X2tP7hYu2ag": {
-      "age": {
-       "columns": [
-        "ageGroup",
-        "viewerPercentage"
-       ],
-       "rows": [
-        [
-         "age18-24",
-         16.5
-        ],
-        [
-         "age25-34",
-         38
-        ],
-        [
-         "age35-44",
-         38.7
-        ],
-        [
-         "age45-54",
-         6.8
-        ]
-       ]
-      },
       "retention": {
        "columns": [
         "elapsedVideoTimeRatio",
@@ -9491,9 +9467,61 @@
          0
         ]
        ]
+      },
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": [
+        [
+         "age18-24",
+         16.5
+        ],
+        [
+         "age25-34",
+         38
+        ],
+        [
+         "age35-44",
+         38.7
+        ],
+        [
+         "age45-54",
+         6.8
+        ]
+       ]
       }
      },
      "px5nr9FdlNs": {
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": [
+        [
+         "age18-24",
+         14.4
+        ],
+        [
+         "age25-34",
+         36.1
+        ],
+        [
+         "age35-44",
+         29
+        ],
+        [
+         "age45-54",
+         15.7
+        ],
+        [
+         "age65-",
+         4.7
+        ]
+       ]
+      },
       "retention": {
        "columns": [
         "elapsedVideoTimeRatio",
@@ -9641,7 +9669,9 @@
          0
         ]
        ]
-      },
+      }
+     },
+     "GoESMWXOZYw": {
       "age": {
        "columns": [
         "ageGroup",
@@ -9650,28 +9680,18 @@
        "rows": [
         [
          "age18-24",
-         14.4
+         28.1
         ],
         [
          "age25-34",
-         36.1
+         38.8
         ],
         [
          "age35-44",
-         29
-        ],
-        [
-         "age45-54",
-         15.7
-        ],
-        [
-         "age65-",
-         4.7
+         33.1
         ]
        ]
-      }
-     },
-     "GoESMWXOZYw": {
+      },
       "retention": {
        "columns": [
         "elapsedVideoTimeRatio",
@@ -9824,7 +9844,9 @@
          0
         ]
        ]
-      },
+      }
+     },
+     "Q4aMQPefSvk": {
       "age": {
        "columns": [
         "ageGroup",
@@ -9832,21 +9854,44 @@
        ],
        "rows": [
         [
-         "age18-24",
-         28.1
-        ],
-        [
          "age25-34",
-         38.8
+         46.1
         ],
         [
          "age35-44",
-         33.1
+         53.9
         ]
        ]
-      }
-     },
-     "Q4aMQPefSvk": {
+      },
+      "daily_views": {
+       "columns": [
+        "day",
+        "views",
+        "engagedViews"
+       ],
+       "rows": [
+        [
+         "2026-12-09",
+         446,
+         210
+        ],
+        [
+         "2026-12-10",
+         54,
+         19
+        ],
+        [
+         "2026-12-11",
+         7,
+         2
+        ],
+        [
+         "2026-12-12",
+         2,
+         2
+        ]
+       ]
+      },
       "retention": {
        "columns": [
         "elapsedVideoTimeRatio",
@@ -9955,51 +10000,6 @@
          0.6271
         ]
        ]
-      },
-      "daily_views": {
-       "columns": [
-        "day",
-        "views",
-        "engagedViews"
-       ],
-       "rows": [
-        [
-         "2026-12-09",
-         446,
-         210
-        ],
-        [
-         "2026-12-10",
-         54,
-         19
-        ],
-        [
-         "2026-12-11",
-         7,
-         2
-        ],
-        [
-         "2026-12-12",
-         2,
-         2
-        ]
-       ]
-      },
-      "age": {
-       "columns": [
-        "ageGroup",
-        "viewerPercentage"
-       ],
-       "rows": [
-        [
-         "age25-34",
-         46.1
-        ],
-        [
-         "age35-44",
-         53.9
-        ]
-       ]
       }
      },
      "sF0LztSCHtw": {
@@ -10012,6 +10012,35 @@
         [
          "age35-44",
          100
+        ]
+       ]
+      },
+      "daily_views": {
+       "columns": [
+        "day",
+        "views",
+        "engagedViews"
+       ],
+       "rows": [
+        [
+         "2026-12-15",
+         378,
+         151
+        ],
+        [
+         "2026-12-16",
+         53,
+         24
+        ],
+        [
+         "2026-12-17",
+         7,
+         2
+        ],
+        [
+         "2026-12-18",
+         5,
+         2
         ]
        ]
       },
@@ -10123,6 +10152,24 @@
          0.52725
         ]
        ]
+      }
+     },
+     "bAzv_b8kko4": {
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": [
+        [
+         "age25-34",
+         45.9
+        ],
+        [
+         "age35-44",
+         54.1
+        ]
+       ]
       },
       "daily_views": {
        "columns": [
@@ -10132,29 +10179,57 @@
        ],
        "rows": [
         [
-         "2026-12-15",
-         378,
-         151
+         "2026-12-06",
+         316,
+         145
         ],
         [
-         "2026-12-16",
-         53,
-         24
+         "2026-12-07",
+         10,
+         3
         ],
         [
-         "2026-12-17",
+         "2026-12-08",
          7,
-         2
+         3
         ],
         [
-         "2026-12-18",
-         5,
-         2
+         "2026-12-09",
+         4,
+         0
+        ],
+        [
+         "2026-12-10",
+         2,
+         1
+        ],
+        [
+         "2026-12-11",
+         2,
+         0
+        ],
+        [
+         "2026-12-12",
+         3,
+         0
+        ],
+        [
+         "2026-12-13",
+         2,
+         1
+        ],
+        [
+         "2026-12-15",
+         1,
+         1
+        ],
+        [
+         "2026-12-25",
+         1,
+         0
         ]
        ]
-      }
-     },
-     "bAzv_b8kko4": {
+      },
       "retention": {
        "columns": [
         "elapsedVideoTimeRatio",
@@ -10263,7 +10338,9 @@
          0.49595
         ]
        ]
-      },
+      }
+     },
+     "xWCit29kzQs": {
       "daily_views": {
        "columns": [
         "day",
@@ -10272,75 +10349,32 @@
        ],
        "rows": [
         [
-         "2026-12-06",
-         316,
-         145
+         "2026-12-17",
+         24,
+         12
         ],
         [
-         "2026-12-07",
-         10,
-         3
+         "2026-12-18",
+         238,
+         103
         ],
         [
-         "2026-12-08",
-         7,
-         3
+         "2026-12-19",
+         51,
+         25
         ],
         [
-         "2026-12-09",
-         4,
-         0
-        ],
-        [
-         "2026-12-10",
+         "2026-12-21",
          2,
-         1
+         2
         ],
         [
-         "2026-12-11",
-         2,
-         0
-        ],
-        [
-         "2026-12-12",
-         3,
-         0
-        ],
-        [
-         "2026-12-13",
-         2,
-         1
-        ],
-        [
-         "2026-12-15",
-         1,
-         1
-        ],
-        [
-         "2026-12-25",
+         "2026-12-27",
          1,
          0
         ]
        ]
       },
-      "age": {
-       "columns": [
-        "ageGroup",
-        "viewerPercentage"
-       ],
-       "rows": [
-        [
-         "age25-34",
-         45.9
-        ],
-        [
-         "age35-44",
-         54.1
-        ]
-       ]
-      }
-     },
-     "xWCit29kzQs": {
       "age": {
        "columns": [
         "ageGroup",
@@ -10459,40 +10493,6 @@
          0.96,
          0.1408,
          0.3208
-        ]
-       ]
-      },
-      "daily_views": {
-       "columns": [
-        "day",
-        "views",
-        "engagedViews"
-       ],
-       "rows": [
-        [
-         "2026-12-17",
-         24,
-         12
-        ],
-        [
-         "2026-12-18",
-         238,
-         103
-        ],
-        [
-         "2026-12-19",
-         51,
-         25
-        ],
-        [
-         "2026-12-21",
-         2,
-         2
-        ],
-        [
-         "2026-12-27",
-         1,
-         0
         ]
        ]
       }
@@ -10664,6 +10664,30 @@
         ]
        ]
       },
+      "daily_views": {
+       "columns": [
+        "day",
+        "views",
+        "engagedViews"
+       ],
+       "rows": [
+        [
+         "2026-12-25",
+         225,
+         159
+        ],
+        [
+         "2026-12-26",
+         22,
+         17
+        ],
+        [
+         "2026-12-27",
+         13,
+         3
+        ]
+       ]
+      },
       "retention": {
        "columns": [
         "elapsedVideoTimeRatio",
@@ -10772,6 +10796,24 @@
          0.49875
         ]
        ]
+      }
+     },
+     "4Q35vnRJHmg": {
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": [
+        [
+         "age25-34",
+         54.4
+        ],
+        [
+         "age35-44",
+         45.6
+        ]
+       ]
       },
       "daily_views": {
        "columns": [
@@ -10781,24 +10823,37 @@
        ],
        "rows": [
         [
-         "2026-12-25",
-         225,
-         159
+         "2026-12-04",
+         186,
+         93
         ],
         [
-         "2026-12-26",
-         22,
-         17
+         "2026-12-05",
+         5,
+         1
         ],
         [
-         "2026-12-27",
-         13,
-         3
+         "2026-12-06",
+         1,
+         0
+        ],
+        [
+         "2026-12-08",
+         3,
+         2
+        ],
+        [
+         "2026-12-10",
+         1,
+         1
+        ],
+        [
+         "2026-12-14",
+         1,
+         0
         ]
        ]
-      }
-     },
-     "4Q35vnRJHmg": {
+      },
       "retention": {
        "columns": [
         "elapsedVideoTimeRatio",
@@ -10907,61 +10962,6 @@
          0.43765
         ]
        ]
-      },
-      "daily_views": {
-       "columns": [
-        "day",
-        "views",
-        "engagedViews"
-       ],
-       "rows": [
-        [
-         "2026-12-04",
-         186,
-         93
-        ],
-        [
-         "2026-12-05",
-         5,
-         1
-        ],
-        [
-         "2026-12-06",
-         1,
-         0
-        ],
-        [
-         "2026-12-08",
-         3,
-         2
-        ],
-        [
-         "2026-12-10",
-         1,
-         1
-        ],
-        [
-         "2026-12-14",
-         1,
-         0
-        ]
-       ]
-      },
-      "age": {
-       "columns": [
-        "ageGroup",
-        "viewerPercentage"
-       ],
-       "rows": [
-        [
-         "age25-34",
-         54.4
-        ],
-        [
-         "age35-44",
-         45.6
-        ]
-       ]
       }
      },
      "UgcrGmPDTUY": {
@@ -10971,6 +10971,40 @@
         "viewerPercentage"
        ],
        "rows": []
+      },
+      "daily_views": {
+       "columns": [
+        "day",
+        "views",
+        "engagedViews"
+       ],
+       "rows": [
+        [
+         "2026-12-20",
+         157,
+         97
+        ],
+        [
+         "2026-12-21",
+         16,
+         11
+        ],
+        [
+         "2026-12-22",
+         4,
+         3
+        ],
+        [
+         "2026-12-26",
+         1,
+         0
+        ],
+        [
+         "2026-12-27",
+         2,
+         0
+        ]
+       ]
       },
       "retention": {
        "columns": [
@@ -11080,79 +11114,9 @@
          0.60445
         ]
        ]
-      },
-      "daily_views": {
-       "columns": [
-        "day",
-        "views",
-        "engagedViews"
-       ],
-       "rows": [
-        [
-         "2026-12-20",
-         157,
-         97
-        ],
-        [
-         "2026-12-21",
-         16,
-         11
-        ],
-        [
-         "2026-12-22",
-         4,
-         3
-        ],
-        [
-         "2026-12-26",
-         1,
-         0
-        ],
-        [
-         "2026-12-27",
-         2,
-         0
-        ]
-       ]
       }
      },
      "g_kOUdgxi70": {
-      "age": {
-       "columns": [
-        "ageGroup",
-        "viewerPercentage"
-       ],
-       "rows": []
-      },
-      "daily_views": {
-       "columns": [
-        "day",
-        "views",
-        "engagedViews"
-       ],
-       "rows": [
-        [
-         "2026-12-24",
-         155,
-         97
-        ],
-        [
-         "2026-12-25",
-         9,
-         6
-        ],
-        [
-         "2026-12-26",
-         9,
-         5
-        ],
-        [
-         "2026-12-27",
-         2,
-         0
-        ]
-       ]
-      },
       "retention": {
        "columns": [
         "elapsedVideoTimeRatio",
@@ -11261,6 +11225,42 @@
          0.10969999999999996
         ]
        ]
+      },
+      "daily_views": {
+       "columns": [
+        "day",
+        "views",
+        "engagedViews"
+       ],
+       "rows": [
+        [
+         "2026-12-24",
+         155,
+         97
+        ],
+        [
+         "2026-12-25",
+         9,
+         6
+        ],
+        [
+         "2026-12-26",
+         9,
+         5
+        ],
+        [
+         "2026-12-27",
+         2,
+         0
+        ]
+       ]
+      },
+      "age": {
+       "columns": [
+        "ageGroup",
+        "viewerPercentage"
+       ],
+       "rows": []
       }
      },
      "DSMByt9GUVk": {
@@ -11424,8 +11424,8 @@
       "made_for_kids": false,
       "ai_label": null,
       "stats": {
-       "viewCount": "29",
-       "likeCount": "1",
+       "viewCount": "79",
+       "likeCount": "5",
        "dislikeCount": "0",
        "favoriteCount": "0",
        "commentCount": "1"
@@ -11446,7 +11446,7 @@
       "made_for_kids": false,
       "ai_label": null,
       "stats": {
-       "viewCount": "176",
+       "viewCount": "182",
        "likeCount": "5",
        "dislikeCount": "0",
        "favoriteCount": "0",
@@ -11468,7 +11468,7 @@
       "made_for_kids": false,
       "ai_label": null,
       "stats": {
-       "viewCount": "114",
+       "viewCount": "116",
        "likeCount": "3",
        "dislikeCount": "0",
        "favoriteCount": "0",
@@ -12603,9 +12603,7 @@
     ]
    },
    "reach": {
-    "errors": [
-     "playlist_basic_a2: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Free requests' and limit 'Free requests per minute' of service 'youtubereporting.googleapis.com' for consumer 'project_number:101123365238'.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n"
-    ],
+    "errors": [],
     "channel_reach_basic_a1": {
      "job_created": "2026-12-28T06:02:25Z",
      "days": 28,
@@ -12885,25 +12883,32 @@
      }
     },
     "channel_subtitles_a3": {
-     "job_created": "2026-12-30T06:51:20.744310Z",
+     "job_created": "2026-12-30T06:51:20Z",
      "days": 0,
      "from": null,
      "to": null,
      "by_language/auto_translated": {}
     },
     "channel_end_screens_a1": {
-     "job_created": "2026-12-30T06:51:21.006187Z",
+     "job_created": "2026-12-30T06:51:21Z",
      "days": 0,
      "from": null,
      "to": null,
      "by_element": {}
     },
     "channel_cards_a1": {
-     "job_created": "2026-12-30T06:51:21.235580Z",
+     "job_created": "2026-12-30T06:51:21Z",
      "days": 0,
      "from": null,
      "to": null,
      "by_card": {}
+    },
+    "playlist_basic_a2": {
+     "job_created": "2026-12-30T06:58:17.086492Z",
+     "days": 0,
+     "from": null,
+     "to": null,
+     "by_playlist": {}
     }
    }
   }
