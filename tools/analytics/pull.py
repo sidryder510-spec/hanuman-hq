@@ -1,7 +1,7 @@
 """Free daily analytics for the Tridev channels, straight from the official APIs.
 
 Replaces paid connectors (Windsor) for: YouTube (AMM, YugYogii), Facebook Pages and
-linked Instagram accounts (Mira Noir, YugYogi). AMM's Instagram stays on FavStash.
+linked Instagram accounts (Mira Noir, YugYogi). AMM's Instagram is read from Buffer.
 
 Every source is optional: a missing secret skips that source, and a failing metric is
 recorded in `errors` instead of stopping the run. Output:
@@ -33,9 +33,10 @@ YTR = "https://youtubereporting.googleapis.com/v1"
 YTD = "https://www.googleapis.com/youtube/v3"
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 TIMEOUT = 60
-AUDIENCE_SECONDS = 120  # the job is killed at 5 min and saves at the end: a slow YouTube must not cost the main numbers
+AUDIENCE_SECONDS = 120  # per channel; the job is killed at 10 min and saves at the end: a slow YouTube must not cost the main numbers
 
 YOUTUBE = {"amm": "YT_REFRESH_TOKEN_AMM", "yugyogii": "YT_REFRESH_TOKEN_YUGYOGII"}
+HOME = {"amm": ("us", "US"), "yugyogii": ("india", "IN")}  # the country each channel is made for
 META = {"mira-noir": "META_PAGE_TOKEN_MIRA", "yugyogii": "META_PAGE_TOKEN_YUGYOGI"}
 
 YT_METRICS = [
@@ -136,13 +137,14 @@ def pull_youtube(refresh_token: str, today: dt.date) -> dict:
     return out
 
 
-def audience_queries() -> dict:
+def audience_queries(channel: str = "yugyogii") -> dict:
     """Who watches: name -> (metrics, params). YouTube has no 50+ group (45-54, 55-64, 65-) and gives states only for the US."""
+    home, code = HOME[channel]
     base = ["views", "engagedViews", "estimatedMinutesWatched", "averageViewDuration", "averageViewPercentage"]
     detail = {"dimensions": "insightTrafficSourceDetail", "sort": "-views", "maxResults": "25"}
     return {
         "age_gender": (["viewerPercentage"], {"dimensions": "ageGroup,gender"}),
-        "age_india": (["viewerPercentage"], {"dimensions": "ageGroup", "filters": "country==IN"}),
+        f"age_{home}": (["viewerPercentage"], {"dimensions": "ageGroup", "filters": f"country=={code}"}),
         "age_by_subscribed": (["viewerPercentage"], {"dimensions": "ageGroup,subscribedStatus"}),
         "age_by_content_type": (["viewerPercentage"], {"dimensions": "ageGroup,creatorContentType"}),
         "country": (base, {"dimensions": "country", "sort": "-views", "maxResults": "25"}),
@@ -158,7 +160,7 @@ def audience_queries() -> dict:
     }
 
 
-def pull_audience(token: str, today: dt.date, top_ids: list[str]) -> dict:
+def pull_audience(token: str, today: dt.date, top_ids: list[str], channel: str = "yugyogii") -> dict:
     """Audience breakdowns for the last 28 days and since the channel began. Each query fails on its own into `errors`."""
     out: dict = {"errors": []}
     end = (today - dt.timedelta(days=1)).isoformat()
@@ -176,7 +178,7 @@ def pull_audience(token: str, today: dt.date, top_ids: list[str]) -> dict:
 
     for window, start in (("last_28d", (today - dt.timedelta(days=28)).isoformat()), ("all_time", "2020-01-01")):
         out[window] = {"start": start, "end": end}
-        for name, (metrics, extra) in audience_queries().items():
+        for name, (metrics, extra) in audience_queries(channel).items():
             ask(out[window], name, start, metrics, extra)
     out["by_video"] = {}
     for vid in top_ids[:15]:  # one video per query is an API rule
@@ -272,6 +274,22 @@ def age_shares(report: dict | None) -> dict:
     for row in r.get("rows", []):
         out[row[a]] = round(out.get(row[a], 0) + row[p], 1)
     return out
+
+
+def hold_scores(yt: dict) -> list[tuple[int, str, str, str]]:
+    """[(80, title, '2m29s', '946'), ...] best first: holds viewers better than 80% of YouTube videos of similar length (50 = average)."""
+    vids, out = (yt.get("settings") or {}).get("videos", {}), []
+    for vid, v in ((yt.get("audience") or {}).get("by_video") or {}).items():
+        r = v.get("retention") or {}
+        if "relativeRetentionPerformance" not in r.get("columns", []):
+            continue
+        i = r["columns"].index("relativeRetentionPerformance")
+        rel = [row[i] for row in r.get("rows", []) if row[i] is not None]
+        if rel:
+            s = vids.get(vid, {})
+            out.append((round(100 * sum(rel) / len(rel)), s.get("title", vid), s.get("duration", "?").removeprefix("PT").lower(),
+                        (s.get("stats") or {}).get("viewCount", "?")))
+    return sorted(out, key=lambda x: -x[0])
 
 
 # ---------- Meta (Facebook Page + linked Instagram) ----------
@@ -374,15 +392,18 @@ def main() -> int:
             continue
         try:
             d = result["youtube"][name] = pull_youtube(tok, today)
-            if name == "yugyogii":  # audience by age, place, device, search term (Sid, 28 Dec 2026)
-                ids = [r[0] for r in (d.get("top_videos_28d") or {}).get("rows", [])]
-                token = google_access_token(tok)
-                d["audience"] = pull_audience(token, today, ids)
-                for part, pull_part in (("settings", pull_settings), ("reach", pull_reach)):
-                    try:
-                        d[part] = pull_part(token)
-                    except Exception as e:
-                        d["audience"]["errors"].append(f"{part}: {e}"[:300])
+            # audience by age, place, device, search term (Sid, 28 Dec 2026: YugYogii, then AMM "as well")
+            ids = [r[0] for r in (d.get("top_videos_28d") or {}).get("rows", [])]
+            token = google_access_token(tok)
+            d["audience"] = pull_audience(token, today, ids, name)
+            parts = [("settings", pull_settings)]
+            if name == "yugyogii":  # AMM's cover impressions come from its own repo's daily report
+                parts.append(("reach", pull_reach))
+            for part, pull_part in parts:
+                try:
+                    d[part] = pull_part(token)
+                except Exception as e:
+                    d["audience"]["errors"].append(f"{part}: {e}"[:300])
         except Exception as e:  # keep going for the other channels
             result["failed"].append(f"youtube {name}: {e}")
 
@@ -407,6 +428,10 @@ def main() -> int:
             ages = age_shares((d.get("audience") or {}).get(window, {}).get("age_gender"))
             if ages:
                 lines.append(f"  - ages {window} (signed-in viewers only): " + ", ".join(f"{k[3:].replace('65-', '65+')} {v}%" for k, v in ages.items()))
+        holds = hold_scores(d)
+        if holds:  # Sid, 29 Dec 2026: "Start all three" (for the 2 Jan review)
+            lines.append("  - holds viewers better than this % of YouTube videos of similar length (50 = average, whole video, since upload): "
+                         + "; ".join(f"{p}% {t[:45]} ({length}, {n} views)" for p, t, length, n in holds))
     for name, d in result["meta"].items():
         lines.extend(meta_lines(name, d))
     if result["skipped"]:
@@ -417,7 +442,7 @@ def main() -> int:
             + (d.get("reach") or {}).get("errors", [])]
     if errs:
         lines += ["", "Metric errors: " + "; ".join(errs[:15])]
-    lines += ["", "AMM Instagram: use FavStash (not in this pull)."]
+    lines += ["", "AMM Instagram: read it from Buffer (list_posts with metrics); not in this pull."]
     (out_dir / "latest.md").write_text("\n".join(lines) + "\n")
     print("\n".join(lines))
     # A failed source is reported, not fatal; the huddle falls back to Windsor/FavStash for it.

@@ -28,3 +28,14 @@ Builds on the six-pair outline in the doc "AMM and YugYogii against 10k+ view Sh
 **Instagram and Facebook** are not part of the test; their length follows the 2 Jan decision.
 **Cost.** Free tools only. New voice takes: one Charon request per story.
 **Known faults to fix in the pilot:** Ram's forearms look detached (12 to 13 s of sample A).
+
+## Words, size and sound (added 29 Dec 2026, Sid: "Start all three")
+**Only if Sid agrees to this test after the 12 Jan read.** Until then nothing is made, changed or queued because of this section.
+Checked on ten frames of the leather reel `ig-shani-ghar`: the Hindi is already big and the faces already fill the frame. What still slips is place: some words reach about y 1,520 and x 910 of 1080 x 1920.
+1. **New look, words (Designer):** Hindi only, no English box. 2 to 5 words at a time, letters 70 px or bigger, timed to the spoken line. Every word inside x 70 to 850 and y 270 to 1400, off the faces.
+   The box is our working estimate of what the app's buttons and title leave clear: look at one uploaded private video on a phone before the first pair goes out.
+2. **New look, size (Designer):** in the first two seconds one face is at least a third of the frame's height. No shot leaves the top half empty.
+3. **Both looks, sound (Editor):** 3 to 6 story sounds a video (bell, water, a blow, a door), each starting on the frame where it happens, the same number in both halves of a pair. If only the new look
+   had them, we couldn't tell picture from sound. Free CC0 files: `.claude/skills/sound-effects/sfx/`. Timing check: `sfx-sync.mjs` in the FavStash edit-video skill. Kaushalya keeps its own finished sound, and its partner gets the same number.
+4. **Gate:** the usual passed sound report, then the Reviewer. No pass, no upload.
+**What this test then answers:** does the whole new look (big picture and big Hindi words together) keep more viewers. It can't say which of the two did it.

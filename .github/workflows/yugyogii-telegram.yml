@@ -1,0 +1,33 @@
+name: YugYogii daily Telegram table
+
+# Sid, 28 Dec 2026: "separate analysis update for yugyogii as well in a tabular format". Rebuilds the text after each scheduled daily pull
+# (about 2:15 and 3:20 PM IST) and names a platform whose numbers are missing. The AMM repo's daily job sends it in the evening
+# (Sid: "Use AMM's job"). Reads this repo's own files, writes data/analytics/yugyogii-telegram.json, holds no keys, posts to no channel.
+on:
+  workflow_run:   # names are glob patterns: a plain + never matches
+    workflows: ["Daily analytics (free, official APIs)", "YugYogii Instagram \\+ Facebook insights (daily, read-only)"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency: {group: yugyogii-telegram, cancel-in-progress: false}
+
+jobs:
+  report:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.event == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - run: python -u tools/yugyogii/telegram_report.py
+      - name: Save
+        run: |
+          git add data/analytics/yugyogii-telegram.json
+          git diff --cached --quiet && exit 0
+          git config user.name hanuman && git config user.email hanuman@users.noreply.github.com
+          git commit -qm "yugyogii: telegram table"
+          for i in 1 2 3 4 5 6; do git fetch -q --depth=1 origin main && git rebase -q --onto FETCH_HEAD HEAD~1 && git push -q origin HEAD:main && exit 0; sleep $((i * 4)); done; exit 1

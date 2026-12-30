@@ -1,11 +1,11 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "window": "last 7 days to today 00:00",
  "facebook": {
   "page": {
    "name": "YugYogii",
-   "followers_count": 140,
-   "fan_count": 140,
+   "followers_count": 141,
+   "fan_count": 141,
    "instagram_business_account": {
     "id": "17841465964250799"
    },
@@ -13,10 +13,6 @@
   },
   "last_7d": {
    "page_post_engagements": [
-    [
-     "2026-12-22",
-     3
-    ],
     [
      "2026-12-23",
      4
@@ -40,13 +36,13 @@
     [
      "2026-12-28",
      7
+    ],
+    [
+     "2026-12-29",
+     4
     ]
    ],
    "page_video_views": [
-    [
-     "2026-12-22",
-     76
-    ],
     [
      "2026-12-23",
      67
@@ -70,13 +66,13 @@
     [
      "2026-12-28",
      66
+    ],
+    [
+     "2026-12-29",
+     43
     ]
    ],
    "page_follows": [
-    [
-     "2026-12-22",
-     139
-    ],
     [
      "2026-12-23",
      140
@@ -100,13 +96,13 @@
     [
      "2026-12-28",
      140
+    ],
+    [
+     "2026-12-29",
+     141
     ]
    ],
    "page_daily_follows_unique": [
-    [
-     "2026-12-22",
-     0
-    ],
     [
      "2026-12-23",
      1
@@ -130,10 +126,94 @@
     [
      "2026-12-28",
      0
+    ],
+    [
+     "2026-12-29",
+     1
     ]
    ]
   },
   "recent_videos": [
+   {
+    "id": "1068749989640846",
+    "created_time": "2026-12-29T02:02:01+0000",
+    "length": 55.7,
+    "permalink_url": "/reel/1068749989640846/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       92
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       95
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       2562
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       1
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
+   {
+    "id": "1829024058394419",
+    "created_time": "2026-12-28T14:02:16+0000",
+    "length": 63.4,
+    "permalink_url": "/reel/1829024058394419/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       218
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       226
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       2228
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
    {
     "id": "1699553614988646",
     "created_time": "2026-12-28T02:01:59+0000",
@@ -143,19 +223,19 @@
      "blue_reels_play_count": [
       [
        "",
-       207
+       209
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       215
+       217
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       3446
+       3419
       ]
      ],
      "post_video_followers": [
@@ -196,19 +276,19 @@
      "blue_reels_play_count": [
       [
        "",
-       213
+       215
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       222
+       224
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       3458
+       3430
       ]
      ],
      "post_video_followers": [
@@ -301,7 +381,7 @@
       [
        "",
        {
-        "COMMENT": 2
+        "COMMENT": 3
        }
       ]
      ]
@@ -426,73 +506,10 @@
       ]
      ]
     }
-   },
-   {
-    "id": "1840286707090335",
-    "created_time": "2026-12-24T14:02:16+0000",
-    "length": 59.1,
-    "permalink_url": "/reel/1840286707090335/",
-    "insights": {
-     "blue_reels_play_count": [
-      [
-       "",
-       20
-      ]
-     ],
-     "fb_reels_total_plays": [
-      [
-       "",
-       20
-      ]
-     ],
-     "post_video_avg_time_watched": [
-      [
-       "",
-       4136
-      ]
-     ],
-     "post_video_followers": [
-      [
-       "",
-       0
-      ]
-     ],
-     "post_video_social_actions": [
-      [
-       "",
-       {
-        "COMMENT": 1
-       }
-      ]
-     ]
-    }
-   },
-   {
-    "id": "1056414764158580",
-    "created_time": "2026-12-24T06:22:33+0000",
-    "length": 15.018,
-    "permalink_url": "/122116272753561434/videos/1056414764158580",
-    "insights": {
-     "blue_reels_play_count": null,
-     "fb_reels_total_plays": null,
-     "post_video_avg_time_watched": null,
-     "post_video_followers": null,
-     "post_video_social_actions": null
-    }
    }
   ],
   "audience": {
    "views_by_followers_or_not": [
-    {
-     "end_time": "2026-12-22T08:00:00+0000",
-     "is_from_followers": "1",
-     "value": 1
-    },
-    {
-     "end_time": "2026-12-22T08:00:00+0000",
-     "is_from_followers": "0",
-     "value": 348
-    },
     {
      "end_time": "2026-12-23T08:00:00+0000",
      "is_from_followers": "1",
@@ -551,7 +568,17 @@
     {
      "end_time": "2026-12-28T08:00:00+0000",
      "is_from_followers": "0",
-     "value": 435
+     "value": 436
+    },
+    {
+     "end_time": "2026-12-29T08:00:00+0000",
+     "is_from_followers": "1",
+     "value": 2
+    },
+    {
+     "end_time": "2026-12-29T08:00:00+0000",
+     "is_from_followers": "0",
+     "value": 319
     }
    ],
    "watch_time_by_age_gender": {},
@@ -562,91 +589,37 @@
   "account": {
    "id": "17841465964250799",
    "followers_count": 6,
-   "media_count": 52,
+   "media_count": 54,
    "username": "yug.yogii"
   },
   "last_7d": {
-   "reach": 2875,
-   "views": 3325,
-   "accounts_engaged": 133,
-   "total_interactions": 201,
-   "likes": 121,
+   "reach": 3099,
+   "views": 3514,
+   "accounts_engaged": 150,
+   "total_interactions": 217,
+   "likes": 147,
    "comments": 14,
-   "shares": 39,
-   "saves": 21,
+   "shares": 31,
+   "saves": 19,
    "follows_and_unfollows": null,
    "profile_views": 2,
    "follower_count_daily": null
   },
   "recent_media": [
    {
-    "id": "18666203107036591",
-    "caption": "सोमवार, महादेव का दिन: काल भैरव के हाथ से खोपड़ी क्यों चिपक गई थी? 🚩\nब्रह्मा जी ",
+    "id": "18117707909623281",
+    "caption": "मंगलवार को हनुमान जी के भोग में तुलसी क्यों? 🚩\nपूरी रसोई खाकर भी जो भूख नहीं मिट",
     "comments_count": 1,
-    "like_count": 13,
+    "like_count": 11,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/DheYYJQyIvN/",
-    "timestamp": "2026-12-28T02:01:47+0000",
+    "permalink": "https://www.instagram.com/reel/Dhg9MoLtYuq/",
+    "timestamp": "2026-12-29T02:01:51+0000",
     "insights": {
      "views": [
       [
        "",
-       216
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       192
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       1
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       0
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       16
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       10819
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       2077387
-      ]
-     ]
-    }
-   },
-   {
-    "id": "18104370893552457",
-    "caption": "मरते हुए रावण ने लक्ष्मण जी को कौन सी 3 बातें सिखाईं? 🚩\nराम जी ने लक्ष्मण को उस ",
-    "comments_count": 1,
-    "like_count": 6,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/DhdF-61Pttx/",
-    "timestamp": "2026-12-27T14:01:49+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       114
+       122
       ]
      ],
      "reach": [
@@ -670,19 +643,181 @@
      "total_interactions": [
       [
        "",
-       7
+       12
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       18131
+       8839
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1921986
+       963467
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18202346263399235",
+    "caption": "कोई बार बार अपमान करे, तो कितना सहें? 🚩\nश्रीकृष्ण ने शिशुपाल की 100 गालियाँ क्यो",
+    "comments_count": 1,
+    "like_count": 6,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/Dhfq0f8BqO9/",
+    "timestamp": "2026-12-28T14:02:04+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       154
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       141
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       1
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       8
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       13493
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       1943117
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18666203107036591",
+    "caption": "सोमवार, महादेव का दिन: काल भैरव के हाथ से खोपड़ी क्यों चिपक गई थी? 🚩\nब्रह्मा जी ",
+    "comments_count": 1,
+    "like_count": 28,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DheYYJQyIvN/",
+    "timestamp": "2026-12-28T02:01:47+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       585
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       546
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       2
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       2
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       34
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       9935
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       5424898
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18104370893552457",
+    "caption": "मरते हुए रावण ने लक्ष्मण जी को कौन सी 3 बातें सिखाईं? 🚩\nराम जी ने लक्ष्मण को उस ",
+    "comments_count": 1,
+    "like_count": 7,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhdF-61Pttx/",
+    "timestamp": "2026-12-27T14:01:49+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       119
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       109
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       8
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       19626
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       2139341
       ]
      ]
     }
@@ -754,13 +889,13 @@
      "views": [
       [
        "",
-       140
+       142
       ]
      ],
      "reach": [
       [
        "",
-       129
+       130
       ]
      ],
      "saved": [
@@ -784,13 +919,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       13515
+       13369
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1797624
+       1804824
       ]
      ]
     }
@@ -892,13 +1027,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       10558
+       10492
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1583827
+       1584360
       ]
      ]
     }
@@ -907,7 +1042,7 @@
     "id": "18408799555163947",
     "caption": "अपने परिवार को भेजिए 🚩 लक्ष्मी जी ने खुद बताया था, वे किस घर में नहीं रहतीं। महा",
     "comments_count": 1,
-    "like_count": 6,
+    "like_count": 7,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/DhWqG2Yzfav/",
@@ -916,13 +1051,13 @@
      "views": [
       [
        "",
-       40
+       42
       ]
      ],
      "reach": [
       [
        "",
-       35
+       36
       ]
      ],
      "saved": [
@@ -940,19 +1075,19 @@
      "total_interactions": [
       [
        "",
-       8
+       9
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       6135
+       7678
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       233130
+       299450
       ]
      ]
     }
@@ -1024,13 +1159,13 @@
      "views": [
       [
        "",
-       1210
+       1211
       ]
      ],
      "reach": [
       [
        "",
-       1105
+       1106
       ]
      ],
      "saved": [
@@ -1054,13 +1189,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       10389
+       10381
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       11387297
+       11388051
       ]
      ]
     }
@@ -1280,114 +1415,6 @@
       ]
      ]
     }
-   },
-   {
-    "id": "18137962213689816",
-    "caption": "जिसकी शादी की बात चल रही है, उसे भेजिए 🚩 आपका गोत्र किस ऋषि का नाम है, पता है? म",
-    "comments_count": 1,
-    "like_count": 11,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/DhNpN11qX-Y/",
-    "timestamp": "2026-12-21T14:01:49+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       487
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       436
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       4
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       11
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       27
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       13561
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       5763502
-      ]
-     ]
-    }
-   },
-   {
-    "id": "18130415581927872",
-    "caption": "महादेव के भक्तों को भेजिए 🚩 नीलकंठ का नीला निशान, भागवत उसे गहना कहता है। क्यों?",
-    "comments_count": 1,
-    "like_count": 15,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/DhMW0owSPyw/",
-    "timestamp": "2026-12-21T02:01:31+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       139
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       125
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       0
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       0
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       16
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       7499
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       989886
-      ]
-     ]
-    }
    }
   ],
   "audience": {
@@ -1400,12 +1427,12 @@
    "follower_demographics/city": {},
    "follower_demographics/country": {},
    "reach/followers_or_not": {
-    "NON_FOLLOWER": 2871,
-    "FOLLOWER": 5
+    "NON_FOLLOWER": 3094,
+    "FOLLOWER": 4
    },
    "views/followers_or_not": {
-    "NON_FOLLOWER": 3302,
-    "FOLLOWER": 23
+    "NON_FOLLOWER": 3493,
+    "FOLLOWER": 21
    }
   }
  },

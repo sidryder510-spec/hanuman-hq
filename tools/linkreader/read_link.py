@@ -278,11 +278,14 @@ def download(url: str, work: pathlib.Path) -> tuple[dict, pathlib.Path | None, s
     notes: list[str] = []
     info, err = ytdlp(url, work)
     video = video_file(work)
+    host = (urllib.parse.urlparse(url).hostname or "").lower()
     if video:
         notes.append("route: yt-dlp download")
-        return info, video, "", notes
-    notes.append(f"yt-dlp download refused: {err[:200]}")
-    host = (urllib.parse.urlparse(url).hostname or "").lower()
+        # A mixed carousel "succeeds" with one video slide only, so /p/ links still ask Graph for all slides.
+        if not ("instagram.com" in host and "/p/" in url):
+            return info, video, "", notes
+    else:
+        notes.append(f"yt-dlp download refused: {err[:200]}")
     if "instagram.com" in host:
         if not info:
             info, _ = ytdlp(url, work, meta_only=True)
@@ -319,6 +322,8 @@ def download(url: str, work: pathlib.Path) -> tuple[dict, pathlib.Path | None, s
                 notes.append("Graph API: no match (no usable Meta token, personal account, or post older than ~150 posts)")
         else:
             notes.append("account name unknown, Graph API skipped")
+        if video:
+            return info, video, "", notes
         if not src and code:
             src = ig_embed_video(code)
             notes.append("embed page: " + ("video found" if src else "no video"))

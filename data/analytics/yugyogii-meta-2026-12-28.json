@@ -301,7 +301,7 @@
       [
        "",
        {
-        "COMMENT": 2
+        "COMMENT": 3
        }
       ]
      ]
@@ -567,7 +567,7 @@
   },
   "last_7d": {
    "reach": 2875,
-   "views": 3325,
+   "views": 3326,
    "accounts_engaged": 133,
    "total_interactions": 201,
    "likes": 121,
@@ -583,7 +583,7 @@
     "id": "18666203107036591",
     "caption": "सोमवार, महादेव का दिन: काल भैरव के हाथ से खोपड़ी क्यों चिपक गई थी? 🚩\nब्रह्मा जी ",
     "comments_count": 1,
-    "like_count": 13,
+    "like_count": 17,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/DheYYJQyIvN/",
@@ -592,13 +592,13 @@
      "views": [
       [
        "",
-       216
+       255
       ]
      ],
      "reach": [
       [
        "",
-       192
+       236
       ]
      ],
      "saved": [
@@ -616,19 +616,19 @@
      "total_interactions": [
       [
        "",
-       16
+       20
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       10819
+       10798
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       2077387
+       2483736
       ]
      ]
     }
@@ -646,13 +646,13 @@
      "views": [
       [
        "",
-       114
+       115
       ]
      ],
      "reach": [
       [
        "",
-       107
+       108
       ]
      ],
      "saved": [
@@ -676,13 +676,13 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       18131
+       18007
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1921986
+       1926769
       ]
      ]
     }
@@ -907,7 +907,7 @@
     "id": "18408799555163947",
     "caption": "अपने परिवार को भेजिए 🚩 लक्ष्मी जी ने खुद बताया था, वे किस घर में नहीं रहतीं। महा",
     "comments_count": 1,
-    "like_count": 6,
+    "like_count": 7,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/DhWqG2Yzfav/",
@@ -916,13 +916,13 @@
      "views": [
       [
        "",
-       40
+       42
       ]
      ],
      "reach": [
       [
        "",
-       35
+       36
       ]
      ],
      "saved": [
@@ -940,19 +940,19 @@
      "total_interactions": [
       [
        "",
-       8
+       9
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       6135
+       7678
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       233130
+       299450
       ]
      ]
     }
@@ -1400,11 +1400,11 @@
    "follower_demographics/city": {},
    "follower_demographics/country": {},
    "reach/followers_or_not": {
-    "NON_FOLLOWER": 2871,
-    "FOLLOWER": 5
+    "FOLLOWER": 5,
+    "NON_FOLLOWER": 2871
    },
    "views/followers_or_not": {
-    "NON_FOLLOWER": 3302,
+    "NON_FOLLOWER": 3303,
     "FOLLOWER": 23
    }
   }

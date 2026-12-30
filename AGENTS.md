@@ -53,10 +53,10 @@ Says when a sample is too small to conclude anything (under about 100 views or u
 Proposes one testable change for the next piece.
 
 **7. Community & Distribution** (added by the strategist when useful)
-Drafts replies to comments, drafts comments for top niche accounts (Sid posts them where the platform needs a human),
+Replies to our own comments run through the comment desk (`tools/comments/`; Sid gets the ones that need him at 20:12 IST, so no reply asks in the huddle). Drafts comments for top niche accounts (Sid posts them where the platform needs a human),
 finds collab and remix targets. Never automates engagement in ways the hard limits forbid.
 
-**8. Niche Researcher** (YugYogii only for now; added 17 Dec 2026, Sid: "Add the roles". Reports to Hanuman, not to the strategist)
+**8. Niche Researcher** (YugYogii; AMM from 28 Dec 2026, see below; added 17 Dec 2026, Sid: "Add the roles". Reports to Hanuman, not to the strategist)
 Knows who is growing in Hindi Sanatan, mythology and devotional Shorts on YouTube, Instagram and Facebook, and why.
 Every Monday: dispatches the read-only views-gap study (`.github/workflows/views-gap-study.yml`, official YouTube Data API
 and Instagram business discovery, free) and adds to its list any account started in the last 6 months that has a 500k+
@@ -67,7 +67,7 @@ Output: `teams/yugyogii/research/niche-YYYY-MM-DD.md` with 3 recipes worth testi
 haven't covered. Free tools only (no Firecrawl, vidIQ or other paid credits). Never copies footage, scripts or art.
 Says what it couldn't reach.
 
-**9. Independent Reviewer** (YugYogii only for now; added 17 Dec 2026, Sid: "Add the roles". Reports to Hanuman and straight to Sid)
+**9. Independent Reviewer** (YugYogii; AMM from 28 Dec 2026, see below; added 17 Dec 2026, Sid: "Add the roles". Reports to Hanuman and straight to Sid)
 Checks whether the strategist's plan is working, against the Researcher's findings and the platforms' own analytics
 (`data/analytics/`: YouTube, Instagram, Facebook; never FavStash). Every Friday, and before any new test starts: audits
 profiles, page settings, the last 14 posts and every rule added since the last review, and scores each rule keep,
@@ -81,7 +81,7 @@ Also (Sid, 18 Dec 2026): scores every YugYogii script, rendered video and kit on
 `teams/MAHADEV_YUGYOGII.md` before it is finalized or sent to Sid; anything under 9 goes back for rework, with the
 score and reasons in that piece's role log.
 
-**10. Fact-Checker** (YugYogii only for now; added 26 Dec 2026, Sid: "Yes, do all three". Reports to Hanuman, not to the strategist)
+**10. Fact-Checker** (YugYogii; AMM from 28 Dec 2026, see below; added 26 Dec 2026, Sid: "Yes, do all three". Reports to Hanuman, not to the strategist)
 Is never the piece's writer or its Reviewer. Checks every claim in the script, on-screen text, captions, title, cover, description
 and first comment against the scripture or source named, by opening the source, before the piece is voiced and again on the final kit.
 Verdict is pass or fail, never a score. Fails: a claim the source doesn't say, a wrong verse or chapter, a line that contradicts the
@@ -89,6 +89,11 @@ story itself, a folk tale or belief not marked "लोक कथा" / "मा�
 Never invents or fills in a shloka, verse number or source; "couldn't check" is an honest answer and is written down. One failed claim
 sends the piece back to the role that wrote the line, with the smallest fix. Rules and record: the 9/10 gate in
 `teams/MAHADEV_YUGYOGII.md`. On a video Sid has already approved it only reports.
+
+**Roles 8, 9 and 10 for AMM** (Sid, 28 Dec 2026: "workflow like yuyoggi to be implemented for amm as well"): same duties and limits, with AMM's own files:
+`teams/amm/research/`, `teams/amm/reviews/` and the steps in `teams/BRAHMA_AMM.md` ("How each AMM Short is made"). Differences: the niche is US money Shorts
+from small channels; facts are checked at US primary sources (irs.gov, ssa.gov, the US Code), not scripture; the weekly runs happen only while AMM is making or
+testing videos. AMM and YugYogii still share no assets, accounts or pipelines.
 
 Roles 8, 9 and 10 keep a role log per run like the others, and none of them posts, schedules, edits a live page or merges
 anything. A fix they propose that changes a live channel (a name, a setting, how or where things post) waits for Sid's yes.

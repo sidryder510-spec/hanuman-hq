@@ -1,7 +1,7 @@
 # STATE — where we left off (read this first in every new chat)
 
 Updated at the end of every Hanuman chat and every huddle. Current state only; history is in `reports/` and `ledgers/`.
-Last updated: 2026-12-26 IST (Mira stopped; AMM on one last five-Short test).
+Last updated: 2026-12-28 IST (Mira stopped; AMM on one last five-Short test, with YugYogii's workflow ready for any video after it).
 
 ## Standing rules (from Sid)
 - Sid talks only to Hanuman. Team work happens in team folders; the chat gets huddle minutes, decisions, escalations,
@@ -39,6 +39,7 @@ Replaces the 14 Dec pause of both channels, and the AMM and Mira lines of the tr
 - **AMM (Brahma): one last test.** Five native Shorts on gifts and US taxes, one every other day from about 30 Dec, repeating the 19 Dec gift tax
   Short's recipe. No new long videos; the long-video Shorts cutter is dropped. Bar: one of the five passes 1,000 views with 30% staying past the
   opening, else Hanuman recommends stopping AMM. Verdict read Sun 17 Jan 2027. Each Short still needs Sid's posting OK.
+  28 Dec: all five are scheduled (30 Dec, 1, 3, 5, 7 Jan, 6:00 AM IST). Workflow for any later AMM video: `teams/BRAHMA_AMM.md`, "How each AMM Short is made".
 - YugYogii (Mahadev) is unchanged and keeps the effort.
 
 ## Goal: monetize YugYogii by end Jan 2027 (Sid, 12 Dec 08:34 IST)
@@ -86,8 +87,8 @@ Replaces the 14 Dec pause of both channels, and the AMM and Mira lines of the tr
   `video_report.py` -> teams/yugyogii/video-reports/<date>.md (every recent video on YT/IG/FB, 48 h and 7 d flags, part vs
   part, last 26 h viewer comments without names or our own first comments). YT/IG/FB rows join by queue id; YT stay%,
   avg s and % viewed come from Analytics (fixed 24 Dec: the report read the wrong key and always fell back to live counts).
-- 08:13 IST huddle (scheduled task "Hanuman morning huddle"), CHECKPOINT 6: lessons -> ledgers/yugyogii.md, comment-reply
-  drafts, next part's script (teams/yugyogii/HANUMAN_SERIES_RULES.md), voice workflow, h<NN>p.jsx scene, GitHub render
+- 08:13 IST huddle (scheduled task "Hanuman morning huddle"), CHECKPOINT 6: lessons -> ledgers/yugyogii.md, a count of
+  comments waiting (`teams/yugyogii/comments/waiting.json`; no reply drafts or reply asks: Sid gets that list at 20:12 IST), next part's script (teams/yugyogii/HANUMAN_SERIES_RULES.md), voice workflow, h<NN>p.jsx scene, GitHub render
   (`yugyogii-puppet.yml`, commit puppet.txt), then the MP4 + thumbnail sent to Sid with "Reply approve Part NN".
 - ON SID'S "approve Part NN" (any Hanuman chat session does this, same day):
   1. Buffer (org 6b06526af4f825225feeab7a): upload_asset the media-branch MP4, create_post on YugYogi YouTube channel
@@ -97,7 +98,8 @@ Replaces the 14 Dec pause of both channels, and the AMM and Mira lines of the tr
      teams/yugyogii/thumbs.json and push (sets the thumbnail and posts the channel's first comment on YouTube).
   3. Append {"id", "at" (slot, +05:30), "video", "cover", "title", "caption", "first_comment", and from Part 5 "ig_caption" (Instagram-only caption)} to teams/yugyogii/meta_queue.json
      and push (IG Reel + FB Page post go out at the slot; Facebook always on, Sid's rule).
-  4. Post approved comment replies (YT via force-ssl token job not built yet: Sid replies by hand until then).
+  4. Comment replies: `yugyogii-comments.yml` answers everyday comments by itself (28 Dec). For the rest read `teams/yugyogii/comments/waiting.json`; the main
+     chat brings that list to Sid once a day, so the huddle only counts it. On his OK an entry goes in `approved.json` beside it and the job posts it.
   5. Tell Sid: queued. No pinning (Sid 11 Dec: no manual pins; no API can pin): the channel's own first comment goes out
      automatically on YouTube, Instagram and Facebook.
 
@@ -140,3 +142,7 @@ Replaces the 14 Dec pause of both channels, and the AMM and Mira lines of the tr
 - 26 Dec 08:55 IST huddle: Brahma/Vishnu paused. Nothing new made (slots to 2 Jan queued; batch 3 awaits Sid: 5 of 6 topics overlap queued items). IG +33% is one reel (Annapurna). Nothing awaiting Sid approval of a render.
 
 - 27 Dec 09:00 IST huddle: Mira stopped; AMM G1 scheduled 30 Dec 06:00 IST (G2-G5 on 1, 3, 5, 7 Jan need Sid's posting OK each). YugYogii: nothing to make, all slots queued (IG/FB to 2 Jan, YT to 5 Jan). Open for Sid: batch 3 topic order, Bhairav wording ("ब्रह्मा के वध", live 28 Dec 07:30), Gita-core YouTube rule proposal. Nothing awaiting Sid's approval of a render.
+
+- 29 Dec 09:05 IST huddle: Mira stopped. AMM: five gift-tax Shorts verified scheduled in Buffer (IG), IG source now Buffer aggregate; no stop verdict before 17 Jan. YugYogii: nothing to make (29 Dec 19:30 Shanta and 30 Dec 07:30 Ganesh-Shani queued); first open IG/FB slot Sun 3 Jan 07:30, YT Wed 6 Jan 07:30: Sid's batch 3 topic order needed by ~1 Jan. Nothing awaiting Sid's approval of a render.
+
+- 30 Dec 09:00 IST huddle: Mira stopped. AMM G1 live 30 Dec (YT 06:00, IG 06:03 IST), G2-G5 scheduled. YugYogii: nothing to make (30 Dec 19:30 and 31 Dec 07:30 queued); first open IG/FB slot Sun 3 Jan 07:30, YT Wed 6 Jan 07:30: Sid picks batch-3 topic order (ledger 30 Dec). Nothing awaiting Sid's approval of a render.

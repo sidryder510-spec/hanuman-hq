@@ -20,6 +20,8 @@ for w in ("last_28d", "all_time"):
     assert set(a[w]) == {"start", "end"} | (set(pull.audience_queries()) - {"city"}), a[w].keys()
 assert a["last_28d"]["start"] == "2026-11-30" and a["last_28d"]["end"] == "2026-12-27"
 assert len(a["by_video"]) == 12 and all(set(v) == {"age", "retention", "daily_views"} for v in a["by_video"].values())
+us = pull.pull_audience("T", dt.date(2026, 12, 28), [], "amm")  # AMM is made for the US, YugYogii for India
+assert "age_us" in us["all_time"] and "age_india" not in us["all_time"] and "age_india" in a["all_time"]
 pull.AUDIENCE_SECONDS = -1  # out of time: nothing asked, everything noted, no crash
 late = pull.pull_audience("T", dt.date(2026, 12, 28), ["v"])
 assert late["by_video"] == {"v": {}} and all("skipped" in e for e in late["errors"]) and len(late["errors"]) == 2 * len(pull.audience_queries()) + 3
@@ -29,4 +31,9 @@ assert pull.age_shares(None) == {} and pull.age_shares({"columns": [], "rows": [
 R = lambda v, n, c: {"video_id": v, "video_thumbnail_impressions": n, "video_thumbnail_impressions_ctr": c}
 assert pull.sum_reach([R("a", "100", "0.1"), R("a", "300", "0.02"), R("b", "0", "")], "video_id") == {
     "a": {"impressions": 400, "ctr": 0.04}, "b": {"impressions": 0, "ctr": None}}
+
+H = lambda *rel: {"retention": {"columns": ["elapsedVideoTimeRatio", "audienceWatchRatio", "relativeRetentionPerformance"], "rows": [[0.1, 1, x] for x in rel]}}
+assert pull.hold_scores({"settings": {"videos": {"a": {"title": "A", "duration": "PT2M29S", "stats": {"viewCount": "946"}}}},
+                         "audience": {"by_video": {"b": H(0.2, None, 0.4), "a": H(0.7, 0.9), "c": {}, "d": H()}}}) == [(80, "A", "2m29s", "946"), (30, "b", "?", "?")]
+assert pull.hold_scores({}) == []
 print("ok")

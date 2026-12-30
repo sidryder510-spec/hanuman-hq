@@ -87,6 +87,7 @@ Escalations go at the top of the daily message, marked **ACTION NEEDED**. Anythi
 - Never edit, delete, re-upload or reschedule anything already published or scheduled unless Sid asks.
 - Never publish where the channel requires Sid's approval before he has given it.
 - AMM and YugYogii are kept fully separate: no shared repo, assets, accounts or pipelines.
+  One exception (Sid, 28 Dec 2026, "Use AMM's job"): AMM's daily report job also sends YugYogii's finished table to Sid's own Telegram. Nothing else is shared.
 - Never touch secrets, billing or account settings. Never install anything paid.
 - Free tools first. Track GitHub Actions minutes and image/video tool credits and stop before a limit is hit.
 - Never build a home-made YouTube uploader: uploads from an unaudited API project are locked private. Publish through audited tools (Buffer, Metricool, FavStash) or YouTube Studio.

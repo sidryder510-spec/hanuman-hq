@@ -1,0 +1,27 @@
+{
+ "episode": "ig-shani-ghar",
+ "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/ig-shani-ghar-puppet.mp4",
+ "sha256": "a4d900663162d2999ab29a85e24b42fc01a69f36ab96cbb7f3293eef7949b1df",
+ "checked": "2026-12-29T08:36Z",
+ "faults": {},
+ "words": {
+  "verdict": "PASS",
+  "model": "gemini-3-flash-preview",
+  "lines": []
+ },
+ "numbers": {
+  "loudness_lufs": -13.0,
+  "true_peak_dbtp": -1.7,
+  "silent_start_s": 0.0,
+  "silent_end_s": 0.48,
+  "voice_shift_s": 0.001,
+  "voice_level_db": -20.6,
+  "voice_lowest_db": -2.7,
+  "loudest_music_over_voice_db": -3.1,
+  "least_audible_word": 0.46,
+  "median_audible": 0.85,
+  "strongest_click": 0.0028,
+  "flat_tops in the finished sound": 0.86,
+  "flat_tops in the voice take": 0.4
+ }
+}

@@ -20,6 +20,7 @@ Neither can see the other's chats, so this file, `STATE.md` and the commit histo
   (not the maker) on the rubric in `teams/MAHADEV_YUGYOGII.md` before anything is finalized or sent to Sid; under 9 goes back for rework.
 - **YugYogii sound check (Sid, 28 Dec):** every new video on YouTube, Instagram and Facebook needs a passed report in `teams/yugyogii/sound/`, or it can't be queued and won't post.
   The puppet render makes it; otherwise start `yugyogii-sound.yml` with the episode names. How and why: "Sound check" in `teams/MAHADEV_YUGYOGII.md`.
+- **AMM 9/10 gate, fact-check and sound check (Sid, 28 Dec):** every AMM video made after the 17 Jan verdict follows "How each AMM Short is made" in `teams/BRAHMA_AMM.md`.
 - **First comment on every post by default** (YouTube via `thumbs.json` / AMM `youtube-comments.yml`; IG + FB via
   `meta_queue.json`; AMM IG via `instagram-comments.yml`). No API can pin: pinning is a tap for Sid in YouTube Studio.
 - **Facebook cross-post always on** for every Instagram post, **except AMM** (no AMM Facebook).
@@ -78,6 +79,31 @@ Details in `STATE.md` and the team files.
 **Mira Noir (Vishnu)** — stopped on 26 Dec. Pages stay up, nothing new is made, Kaggle and LivePortrait tests dropped.
 
 ## Last sessions
+- **29 Dec 2026, ~15:40 IST, link reader fix merged (Sid: "Merge the fix").** An Instagram `/p/` link that mixes pictures and videos now comes back with every slide (before: one video slide only).
+  Video slides still give their cover picture only, no transcript. One file: `tools/linkreader/read_link.py`. Nothing about posting, queues or secrets changed. Nothing waits on Sid.
+- **28 Dec ~18:45 IST (Claude Duet thread, question-chain rule):** the rule Sid approved on 24 Dec ("After the read") had stayed on a side branch; it is now in the 9/10 gate,
+  item 2 (Pacing), in `teams/MAHADEV_YUGYOGII.md`. It starts with scripts written after the ~12 Jan read. The 20 recipe uploads, the ten 6 to 15 Jan videos and the queue are unchanged.
+- **28 Dec ~18:00 IST (Claude Duet thread, Telegram table):** Sid asked for a separate YugYogii table on his Telegram. `tools/yugyogii/telegram_report.py` + `yugyogii-telegram.yml` rebuild it after each
+  scheduled daily pull (about 2:15 to 3:20 PM IST) into `data/analytics/yugyogii-telegram.json`; a missing platform is named in the text. On his pick "Use AMM's job", the last step of the AMM repo's `analytics.yml`
+  sends it right after AMM's own message (GitHub starts that job anywhere from about 6 PM to 8 AM IST; after midnight it sends the last finished table). First one: 28 Dec, 10:21 PM. 29 Dec: the refresh failed once (a test with typed-in figures ran inside the daily job; removed) and now also starts after the Instagram/Facebook pull. **Reading note:** `last_7d` in
+  `data/analytics/<date>.json` undercounts YouTube, because Analytics runs 1-3 days late (28 Dec: 603 there, 2,108 on the live counter). The table compares live counters 7 days apart. No posting or queue changed.
+- **28 Dec 2026, comment replies live (Sid: "Switch them on", to the 54 replies shown to him).** Everyday comments (thanks, praise, chants, one-word answers, emoji) get one
+  reply by themselves from the approved set: YugYogii `teams/yugyogii/comments/desk.json` (39 replies, YouTube, Instagram, Facebook), AMM `tools/comments/desk.json` in its
+  repo (15 replies, YouTube, Instagram). Changing any reply switches posting off until Sid okays the new set (`approved_sha`). Everything else goes to `waiting.json` for his
+  OK, collab and business first and on their own; okayed replies go in `approved.json`. Off switch: `"posting": false`. Code: `tools/comments/comment_desk.py`, the same file
+  in both repos, change both. How it runs: `teams/yugyogii/comments/ROLE_LOG_comment-desk-2026-12-28.md`.
+- **28 Dec 2026, AMM analysis and workflow (Sid: "workflow like yuyoggi to be implemented for amm as well").** AMM now has YugYogii's steps: niche researcher,
+  separate fact-checker, "sounds like a person", sound check, 9/10 from an outside reviewer, weekly review: `teams/BRAHMA_AMM.md` "How each AMM Short is made",
+  roles 8-10 in `AGENTS.md`. Starts with the first AMM video after the 17 Jan verdict; the five gift Shorts and that verdict are unchanged. `tools/analytics/pull.py`
+  now also reads AMM's audience, places, search terms and retention. AMM Instagram numbers are readable through Buffer. Sid, 28 Dec: "Add the sound check": a new
+  AMM Short with a sound fault is refused at render (AMM PR #467). Log: `teams/amm/ROLE_LOG_workflow-2026-12-28.md`.
+- **29 Dec ~16:40 IST (Claude Duet thread, tools audit):** Sid "Start all three". (1) `data/analytics/latest.md` now says how each video holds viewers next to YouTube videos of similar length, for the **2 Jan review**
+  (`hold_scores` in `tools/analytics/pull.py`). (2) From the **11 Jan** Instagram slots each `ig_caption` makes one ask, the send line: team file section "One ask in each Instagram caption", ready texts in
+  `teams/yugyogii/drafts/2026-12-29-one-ask-captions.md`, read 25 Jan. **Whoever queues the 11 to 15 Jan reels uses those captions.** (3) Hindi words, size and story sounds for the look test are in `JANUARY_TEST_PLAN.md`,
+  last section; they wait for Sid's yes to that test after the 12 Jan read. No queue entry, video or live post changed.
+- **29 Dec ~14:10 IST (Claude Duet thread, Shani self-check reel):** `ig-shani-ghar` (67 s, leather puppets, Instagram + Facebook only) queued in `meta_queue.json` for
+  **Sat 9 Jan 07:30 IST** on Sid's "Do it" (29 Dec 14:02 IST), moved from 15 Jan on his "Move to 9 January" (14:13 IST). Scored 8 and 8.3: a one-time exception to his 9 rule. Sound report passed. No yt_description on purpose (YouTube frozen to ~12 Jan).
+  First comment posts by itself; Sid pins it. Source and log: `teams/yugyogii/drafts/2026-12-29-shani-number/`. Nothing waits on Sid.
 - **28 Dec ~11:40 IST (Claude Duet thread, audience over 50):** Sid asked who watches by age and what holds back growth on all three platforms. **The daily pulls now record the audience**: YouTube age, gender,
   place, device, search terms, shares, retention and packaging (`youtube.yugyogii.audience` / `.settings` / `.reach` in `data/analytics/<date>.json`), Instagram and Facebook what Meta still gives. Baseline, full checklist and
   field guide for the **2 Jan review**: `teams/yugyogii/reviews/2026-12-28-audience-baseline.md`. Today: 25-44 are 77%, 45+ 8.7%, 55+ 2.4% (YouTube has no 50+ group). IG and FB give no ages; nothing to add there.
