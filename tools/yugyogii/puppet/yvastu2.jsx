@@ -159,7 +159,7 @@ const Worlds = ({k = [1, 1, 1], t}) => <g>{[['आकाश', '#6a9ac0', 600], ['
 const scenes = [
   ({t, k}) => <g><BigHouse t={t} y={1010} s={2.15} /><Ground y={1010} /><g transform="translate(0 0)"><Down y={1250} s={1.4} t={t} wig={1} /></g></g>,
   ({t, k}) => <g><SitClip /><Row xs={[150, 330, 510, 690, 870]} y={1180} s={0.72} k={k(0, 0.8)} /><Down y={1320} s={1.4} t={t} wig={k(1.5, 2)} /><Num x={540} y={620} n="45 देवता" s={1.0} o={k(0.3, 0.7)} /></g>,
-  ({t, k}) => <g><At x={280} s={1.25}><Shiva t={t} arm={1} /></At><g transform="translate(585 1440)"><Trident s={2.0} /></g><At x={850} s={1.15} flip><Asura arm={0.9} /></At></g>,
+  ({t, k}) => <g><At x={280} s={1.25}><Shiva t={t} arm={1} /></At><g transform="translate(585 1440)"><Trident s={1.75} /></g><At x={850} s={1.15} flip><Asura arm={0.9} /></At></g>,
   ({t, k}) => <g><g transform={`translate(440 ${FLOOR + 720}) scale(2.7)`}><Shiva t={t} /></g><Drop x={620} y={480 + 900 * Math.pow(k(0.8, 2.6), 2)} s={1.3} /></g>,
   ({t, k}) => <g><Drop x={540} y={1400} s={1.6 * (1 - k(0, 0.6))} /><Shake t={t} a={6 * (1 - k(1, 2))}><g transform={`translate(540 ${FLOOR}) scale(${0.3 + 1.1 * k(0.2, 1.6)})`}><Shadow><Jeev open={k(2, 2.6)} arm={0.5} /></Shadow></g></Shake></g>,
   ({t, k}) => <g><path d={`M-20 ${1330 + 90 * k(0.4, 2.4)} Q 300 ${1300 + 90 * k(0.4, 2.4)} 560 ${1330 + 90 * k(0.4, 2.4)} T 1100 ${1330 + 90 * k(0.4, 2.4)} V 1460 H -20Z`} fill="#8a1c14" />{[[120, 20], [880, -30]].map(([x, r]) => <Sword key={x} x={x} y={1400} rot={r + 180} />)}<At x={540} s={1.35}><Jeev open={1} arm={0.2} /></At><g opacity={k(2.4, 2.9)}><Bub x={760} y={490} text="और!" spiky s={0.9} /></g></g>,
@@ -179,9 +179,8 @@ const scenes = [
   ({t, k}) => <g><Mandala y={910} c={100} fig={1} sw={k(0.6, 1)} ne={k(2.4, 2.8)} t={t} /><Tag x={250} y={1400} text="दक्षिण-पश्चिम" s={0.75} o={k(0.6, 1)} /><Tag x={850} y={440} text="उत्तर-पूर्व" s={0.85} bg="#2f6a2a" o={k(2.4, 2.8)} /></g>,
   ({t, k}) => <g><Mandala y={900} c={104} fig={0.25} mid={k(1.8, 2.2)} t={t} /><g opacity={k(1.8, 2.4)} transform="translate(540 1040) scale(0.52)"><Shadow><Brahma4 /></Shadow></g></g>,
   ({t, k}) => <g><Glow r={600} /><BigHouse t={t} y={980} s={2.0} /><Ground y={980} /><Down y={1300} s={1.35} t={t} /><g transform="translate(180 1130) scale(1.0)"><Plate /></g></g>,
-  ({t, L}) => scenes[21]({t, k: () => 1, L}),  // the last story picture stays while the closing line is said
 ];
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'yvastu2', bubble: {line: 2, text: 'मत्स्य पुराण की कथा', y: 300}});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'yvastu2', bubble: {line: 2, text: 'मत्स्य पुराण की कथा', y: 300}, hold: true});
 const Thumb = () => (
   <Cover sky={DUSK} title="घर के नीचे कौन?" pill="वास्तु पुरुष">
     <g transform="translate(540 1130) scale(1.35)"><House w={250} h={150} t={0.3} /></g><Ground y={1130} /><Down x={960} y={1300} s={1.2} t={0.3} />

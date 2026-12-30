@@ -85,11 +85,11 @@
    ],
    [
     "\n  ({t, k}) => <g><At x={250} s={0.62}><Krishna /></At><Musal x={840} y={1270} rot={14} s={0.8} /></g>,\n];",
-    "\n  ({t, L}) => scenes[19]({t, k: () => 1, L}),  // the last story picture stays while the closing line is said\n];"
+    "\n];"
    ],
    [
     ", options: ['हाँ, पूरी', 'थोड़ी-सी', 'बिल्कुल नहीं']});",
-    "});"
+    ", hold: true});"
    ],
    [
     ", [L[20], ...CTA]];",

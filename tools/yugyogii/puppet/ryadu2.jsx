@@ -116,9 +116,8 @@ const scenes = [
   ({t, k}) => { const m = k(3, 3.6); return <g><Grass t={t} h={260} n={52} /><g transform={`translate(540 ${900})`}><path d="M-420 560 Q -230 330 -90 210 L 60 150 Q 110 190 60 230 L -60 300 Q -200 470 -260 640Z" fill={SK} stroke="#8a5a3a" strokeWidth="8" /><g opacity={1 - m}><Tuft x={20} y={120} s={2.0} /></g><g opacity={m}><Musal x={30} y={40} rot={10} s={1.7} glow={1} /></g><path d="M-40 130 Q 40 100 90 140 M-30 170 Q 50 140 100 180 M-16 208 Q 50 186 92 218" stroke={SK} strokeWidth="44" strokeLinecap="round" fill="none" /></g></g>; },
   ({t, k}) => <g><Fight x={270} s={1.25} c="#7a4ab0" t={t} /><g transform={`translate(830 ${FLOOR}) scale(-1.25 1.25) rotate(${4 * Math.sin(t * 6 + 2)})`}><Shadow><Royal skin={SK} robe="#8e1c14" dhoti="#f4d35e" crown="king" beard="dark" arm={0.9} /></Shadow><g transform="translate(225 -510)"><Musal y={-80} rot={14} s={0.8} /></g></g><Grass h={130} t={t} /></g>,
   ({t, k}) => <g><Sea t={t} y={1180} /><path d="M0 1310 Q 300 1270 600 1310 T 1080 1300 V 1440 H 0Z" fill="#e8c878" /><g opacity={1 - 0.5 * k(1.4, 2.4)}>{Array.from({length: 40}, (_, i) => <circle key={i} cx={(i * 131) % 1080} cy={1330 + (i * 37) % 90} r="9" fill="#5a626e" />)}</g><At x={780} s={1.2} o={k(1.8, 2.6)} flip><Krishna /></At><g transform={`translate(0 ${FLOOR - 40}) scale(1 ${Math.max(0.02, k(1.4, 3))}) translate(0 ${-(FLOOR - 40)})`}><Grass y={FLOOR - 40} h={560} t={t} n={40} /></g></g>,
-  ({t, L}) => scenes[12]({t, k: () => 1, L}),  // the last story picture stays while the closing line is said
 ];
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ryadu2', bubble: {line: 2, text: 'महाभारत, मौसल पर्व', y: 300}});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ryadu2', bubble: {line: 2, text: 'महाभारत, मौसल पर्व', y: 300}, hold: true});
 const Thumb = () => (
   <Cover sky={FIRE} title="लगभग पूरा वंश मिटा?" pill="कृष्ण और एक मज़ाक">
     <At x={270} s={0.78}><Krishna /></At><Musal x={780} y={1130} rot={14} s={1.35} glow={1} /><Grass h={130} t={0.3} />

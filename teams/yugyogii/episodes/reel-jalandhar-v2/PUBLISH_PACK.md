@@ -19,5 +19,5 @@ IG caption:
 
 First comment (IG + FB): विष्णु जी लड़ने गए थे, और अपने साले के घर ही रुक गए। असुर के घर रहना सही था? 1 हाँ, वचन दिया था, 2 नहीं, 3 पता नहीं। नंबर लिखिए 🚩
 No options card at the end any more: the numbered question is only in the captions and the first comment (Sid 30 Dec 2026, "Yes, start").
-Source: शिव पुराण, रुद्र संहिता, युद्ध खंड, अध्याय 13-24। वृंदा वाला प्रसंग इस वीडियो में नहीं है। Label: 
+Source: शिव पुराण, रुद्र संहिता, युद्ध खंड, अध्याय 13-24। वृंदा वाला प्रसंग इस वीडियो में नहीं है।
 Machine-readable copy: meta.json

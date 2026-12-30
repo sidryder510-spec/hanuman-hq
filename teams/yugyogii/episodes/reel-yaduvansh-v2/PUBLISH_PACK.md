@@ -19,5 +19,5 @@ IG caption:
 
 First comment (IG + FB): मज़ाक एक मिनट का था, क़ीमत वंश ने चुकाई। ये कथा आपको पता थी? 1 हाँ, पूरी, 2 थोड़ी-सी, 3 बिल्कुल नहीं। जवाब के साथ जय श्री कृष्ण लिखिए 🚩
 No options card at the end any more: the numbered question is only in the captions and the first comment (Sid 30 Dec 2026, "Yes, start").
-Source: महाभारत, मौसल पर्व, अध्याय 1-4 और 7। श्रीमद्भागवत 11.1 और 11.30। Label: 
+Source: महाभारत, मौसल पर्व, अध्याय 1-4 और 7। श्रीमद्भागवत 11.1 और 11.30।
 Machine-readable copy: meta.json

@@ -13,7 +13,7 @@ REELSWAP={'kaushalya':{21:20},'nandi':{22:21}}   # the reel ends on this story l
 ADD={'gilhari':[5],'lakshman-neend':[2],'jalandhar':[8,12],'hanuman-dhwaj':[4],'kaushalya':[16],'nandi':[5,19]};OUT={'hanuman-dhwaj':[7],'nandi':[10]}
 # group B, source on screen: line, recut spec, new beat edits, source card
 SRC={
- 'lakshman-neend':(3,{'cut_s':[1.80,4.30],'text':'लक्ष्मण धनुष लेकर जागते रहे। तभी उनके सामने निद्रा देवी आईं।'},[("P(3, 'लोक कथा', 'निद्रा देवी आईं', 2.6)","P(3, 'लक्ष्मण जागते रहे', 'निद्रा देवी आईं', 1.8)"),("Lakshmana stayed awake. A folk tale says ', {k: 'the goddess of sleep'}, ' came to him.'","Lakshmana stayed awake. Then ', {k: 'the goddess of sleep'}, ' came to him.'")],'ये लोक कथा है'),
+ 'lakshman-neend':(3,{'cut_s':[1.80,4.30],'text':'लक्ष्मण धनुष लेकर जागते रहे। तभी उनके सामने निद्रा देवी आईं।'},[("P(3, 'लोक कथा', 'निद्रा देवी आईं', 2.6)","P(3, 'लक्ष्मण जागते रहे')"),("Lakshmana stayed awake. A folk tale says ', {k: 'the goddess of sleep'}, ' came to him.'","Lakshmana stayed awake. Then ', {k: 'the goddess of sleep'}, ' came to him.'")],'ये लोक कथा है'),
  'vastu':(2,{'keep_s':[1.72,99],'text':'बात तब की है जब महादेव और अंधकासुर लड़ रहे थे।'},[("P(2, 'मत्स्य पुराण', 'महादेव और अंधकासुर', 2.0)","P(2, 'महादेव और अंधकासुर')"),("'The Matsya Purana says: when Mahadev was '","'It was when Mahadev was '")],'मत्स्य पुराण की कथा'),
  'narad-shrap':(6,{'keep_s':[1.98,99],'text':'ब्रह्मा जी ग़ुस्से से काँपने लगे।'},[("P(6, 'ब्रह्मवैवर्त पुराण', 'ग़ुस्से से काँपे', 1.8)","P(6, 'ग़ुस्से से काँपे')"),("'The Brahma Vaivarta Purana says Brahma '","'Brahma '")],'ब्रह्मवैवर्त पुराण'),
  'yaduvansh':(2,{'keep_s':[2.30,99],'text':'युद्ध को छत्तीस साल हो चुके थे। एक दिन द्वारका में तीन बड़े ऋषि आए।'},[("P(2, 'महाभारत, मौसल पर्व', 'युद्ध के 36 साल बाद', 2.4)","P(2, 'युद्ध के 36 साल बाद')"),("'The Mausala Parva: 36 years after the war, '","'36 years after the war, '")],'महाभारत, मौसल पर्व'),
@@ -21,6 +21,9 @@ SRC={
 }
 # pictures: figures arrive in step with the shorter source line, and no story or closing picture stands empty (drop-point review, 30 Dec)
 PIC={
+ 'vastu':[('<Trident s={2.0} />','<Trident s={1.75} />')],
+ 'jalandhar':[("<g opacity={1 - 0.7 * k(3.2, 3.9)} transform={`translate(860 ${FLOOR}) rotate(${70 * k(3.2, 3.9)})`}>","<Lie x={1060} y={1385} s={0.72} o={k(3.3, 3.9)}><Jal /></Lie><g opacity={1 - k(3.2, 3.8)} transform={`translate(860 ${FLOOR}) rotate(${-14 * k(3.2, 3.8)})`}>")],
+ 'narad-shrap':[("P(11, 'मेरी ग़लती क्या थी?')","P(11, 'नाम लेने जा रहा था')"),('text="मेरी ग़लती क्या थी?"','text="नाम लेने जा रहा था"')],
  'lakshman-neend':[("<g opacity={k(2.6, 3.4)} transform={`translate(0 ${-60 * (1 - k(2.6, 3.6))})`}>","<g opacity={k(1.9, 2.6)} transform={`translate(0 ${-60 * (1 - k(1.9, 2.8))})`}>")],
  'kuber':[("<LingaBig x={700} s={1.7} glow={1} /><g transform=\"translate(250 1400)\"><Diya t={t} s={3} /></g></g>","<LingaBig x={800} s={1.45} glow={1} /><At x={210} s={1.15}><Guni folded={1} /></At><g transform=\"translate(480 1400)\"><Diya t={t} s={2.4} /></g></g>")],
  'yaduvansh':[("x={x + 60 * (1 - k(2.4, 3.4))} s={s} o={k(2.2 + i * 0.3, 2.8 + i * 0.3)}","x={x + 60 * (1 - k(0.3, 1.6))} s={s} o={k(0.1 + i * 0.3, 0.6 + i * 0.3)}"),
@@ -49,18 +52,20 @@ def make(e,kind):
     keep=[s.get('scene',s.get('line')) for s in seq];src=open(P+y+'.jsx').read();txt=C.cut_comp(src,keep,y,new);B,S=src_beats(txt);n=len(keep);rep=[]
     pill='सब्सक्राइब कीजिए' if kind=='yt' else 'फ़ॉलो कीजिए'
     rep.append([B[-1].strip(),"{t: L[%d], e: DUR + 1, pills: [['%s', L[%d] + 0.1]], cap: ['', {k: 'Follow and subscribe'}, ' to YugYogii.']},"%(n-1,pill,n-1)])
-    rep.append(['\n'+S[-1]+'\n];','\n  ({t, L}) => scenes[%d]({t, k: () => 1, L}),  // the last story picture stays while the closing line is said\n];'%(n-2)])
-    m=re.search(r", options: \[.*?\]\}\);",txt);rep.append([m[0],'});'])
+    rep.append(['\n'+S[-1]+'\n];','\n];'])
+    m=re.search(r", options: \[.*?\]\}\);",txt);rep.append([m[0],', hold: true});'])
     m=re.search(r"\[L\[%d\], \.\.\.\w+\]\];"%(n-1),txt)
     if m: rep.append([', '+m[0],'];'])
     for a,b in LESX.get(e,[]): rep.append([a,b])
-    for a,b in PIC.get(e,[]): rep.append([a,b])
+    for a,b in PIC.get(e,[]):
+        w=re.match(r'P\((\d+),',a)   # pill edits name the original line
+        rep.append([a.replace(w[0],'P(%d,'%keep.index(int(w[1])),1),b.replace(w[0],'P(%d,'%keep.index(int(w[1])),1)] if w else [a,b])
     if e in SRC and SRC[e][0] in lines:
         k=lines.index(SRC[e][0]);b=lines.index(5) if e=='narad-shrap' else k
         for a,z in SRC[e][2]: rep.append([a.replace('P(%d,'%SRC[e][0],'P(%d,'%k),z.replace('P(%d,'%SRC[e][0],'P(%d,'%k)])
-        rep.append([f"voice: '{new}'",f"voice: '{new}', bubble: {{line: {b}, text: '{SRC[e][3]}', y: {390 if e[0]=="l" else 300}{f', to: {k+1}' if e=='nandi' else ''}}}"])
+        rep.append([f"voice: '{new}'",f"voice: '{new}', bubble: {{line: {b}, text: '{SRC[e][3]}', y: 300{f', to: {k+1}' if e=='nandi' else ''}}}"])
     if kind=='reel' and e=='narad-shrap':   # line 6 isn't in the reel: the source card goes on the line before the curse
-        k=lines.index(5);rep.append([f"voice: '{new}'",f"voice: '{new}', bubble: {{line: {k}, text: '{SRC[e][3]}', y: {390 if e[0]=="l" else 300}}}"])
+        k=lines.index(5);rep.append([f"voice: '{new}'",f"voice: '{new}', bubble: {{line: {k}, text: '{SRC[e][3]}', y: 300}}"])
     grp='source shown on screen, not spoken' if e in SRC else 'source spoken'
     spec={'base':f'yt-{e}','inserts':CTA,'gap_s':.45 if kind=='yt' else .35,'why':"Sid 30 Dec 2026 'Yes, start': one short closing line, no share asks, the viewer question only in the first comment; "+grp,'source_group':'B on screen' if e in SRC else 'A spoken',
       'seq':seq,'comp':{'base':y,'new':new,'replace':rep},'lines_json':{'platforms':'YouTube' if kind=='yt' else 'Instagram + Facebook','comp':new,'slot_proposed':old['lines_json']['slot_proposed'],'options':[],'status':'V2, not queued'}}
@@ -82,6 +87,7 @@ def kit(e):
     m['ig_caption']=cap.get(e,old);json.dump(m,open(d+'meta.json','w'),ensure_ascii=False,indent=1)
     T=json.load(open(d+'audio/timing.json'));q=open(o+'PUBLISH_PACK.md').read().replace(old,m['ig_caption']).replace(f'reel-{e}-puppet',f'reel-{e}-v2-puppet').replace(f'yt-{e})',f'yt-{e})')
     q=re.sub(r'reel_cut.py: [\d.]+ s',f"reel_cut.py: {T['total_s']+1.6:.1f} s, second cut",q);q=re.sub(r'\nOn-screen options at the end:.*','\nNo options card at the end any more: the numbered question is only in the captions and the first comment (Sid 30 Dec 2026, \"Yes, start\").',q)
+    q=re.sub(r' Label: *$','',q,flags=re.M)
     q=q.replace("NOT QUEUED.","NOT QUEUED. Second version, 30 Dec 2026: one short closing line, no share asks in the video"+(", source shown on screen instead of spoken." if e in SRC else ", source spoken."),1)
     open(d+'PUBLISH_PACK.md','w').write(q)
     for k in ('yt','reel'):

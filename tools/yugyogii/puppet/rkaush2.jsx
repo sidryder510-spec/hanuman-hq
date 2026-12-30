@@ -154,9 +154,8 @@ const scenes = [
   ({t, k}) => <g><At x={170} s={1.0}><RavB /></At><Box x={690} y={1440} s={1.55} open={k(0.8, 1.3)} id="b17">{[[-120, 2.0, 0], [0, 2.4, 1], [120, 2.8, 2]].map(([x, a, i]) => <g key={i} opacity={k(a - 0.3, a)} transform={`translate(${x} ${40 + 200 * (1 - k(a - 0.3, a + 0.3))}) scale(0.7)`}>{i === 0 ? <Dash /> : i === 1 ? <Kau /> : <Sum />}</g>)}</Box><g opacity={k(3, 3.4)}><Num x={250} y={600} n="1 → 3" s={0.8} /></g></g>,
   ({t, k}) => <g><g transform={`translate(810 ${FLOOR}) scale(2.2)`}><House w={230} h={260} palace t={t} /></g><g transform={`translate(${120 * k(0, 3)} 0)`}><At x={120} s={0.95}><Sum /></At><At x={290} s={1.05}><Dash /><Garl /></At><At x={470} s={1.0}><Kau /><Garl /></At></g></g>,
   ({t, k}) => <g><Glow r={640} /><g transform={`translate(470 ${FLOOR + 300}) scale(1.7)`}><Kau arm={0.4} /></g><g transform="translate(640 1130)"><circle r="260" fill="url(#aura)" /><g transform="scale(1.0)"><path d="M-130 20 Q -140 -70 -20 -80 Q 110 -80 130 0 Q 100 80 -20 80 Q -110 80 -130 20Z" fill="#f4d35e" stroke="#c9862a" strokeWidth="7" /><g transform="translate(74 -46) scale(1.05)"><Face r={58} skin="#4f93b8" tilak="#c43c3c" /></g></g></g></g>,
-  ({t, L}) => scenes[15]({t, k: () => 1, L}),  // the last story picture stays while the closing line is said
 ];
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'rkaush2'});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'rkaush2', hold: true});
 const Thumb = () => (
   <Cover sky={STORM} title="सीता से पहले कौशल्या?" pill="रावण का संदूक">
     <At x={270} s={0.84}><RavB arm={0.9} laugh /></At><Box x={760} y={1430} s={1.05} open={1} id="bt"><g transform="translate(0 40) scale(0.66)"><Kau folded={1} /></g></Box>

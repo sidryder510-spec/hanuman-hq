@@ -82,7 +82,7 @@ const BEATS = (L, DUR) => {
     B(0, [['14 साल एक रात भी नहीं सोए', -0.5], ['लोक कथा', 0.3]], ['For fourteen years, Lakshmana did not ', {k: 'sleep a single night'}, '.']),
     B(1, P(1, 'उनकी नींद सोईं उर्मिला'), ['His share of sleep was slept in Ayodhya by ', {k: 'his wife, Urmila'}, '.']),
     B(2, P(2, 'वनवास की पहली रात'), ['The first night of exile: ', {k: 'Rama and Sita slept on leaves'}, '.']),
-    B(3, P(3, 'लक्ष्मण जागते रहे', 'निद्रा देवी आईं', 1.8), ['Lakshmana stayed awake. Then ', {k: 'the goddess of sleep'}, ' came to him.']),
+    B(3, P(3, 'लक्ष्मण जागते रहे'), ['Lakshmana stayed awake. Then ', {k: 'the goddess of sleep'}, ' came to him.']),
     B(4, P(4, 'मुझसे कोई नहीं बचा'), ['"Sleep now, Lakshmana. ', {k: 'No one has ever escaped me'}, '."']),
     B(5, P(5, '14 साल छोड़ दीजिए', 'रखवाली कौन करेगा?', 4), ['"Spare me for fourteen years. If I sleep, ', {k: 'who will guard them'}, '?"']),
     B(6, P(6, 'नींद किसी को लेनी होगी'), ['She agreed: "But ', {k: 'someone else must take your sleep'}, '."']),
@@ -135,9 +135,8 @@ const scenes = [
   ({t, k}) => <g><At x={250} s={1.1}><Lak bow={0} folded={1} /></At><At x={760} s={1.4} flip><Nidra t={t} arm={0.8} /></At><Bub x={400} y={470} text="अब मेरी बारी" s={1.1} tail={1} o={k(2.6, 3)} /></g>,
   ({t, k}) => <g><Medal id="l20" x={285} y={900} r={228}><g transform="translate(-20 860) scale(1.6)"><Lak bow={0} shut={k(0.4, 1.4)} /></g></Medal><Medal id="u20" x={795} y={900} r={228}><g transform="translate(-20 860) scale(1.6)"><Urm shut={1 - k(2.2, 3)} /></g></Medal><Zzz x={360} y={690} t={t} o={k(1.2, 1.8)} /><g opacity={k(2.4, 3)}><g transform="translate(795 900)"><Halo r={246} t={t} /></g></g></g>,
   ({t, k}) => <g><Hall /><g transform={`translate(650 ${FLOOR - 10}) scale(1.05)`}><Throne /></g><At x={650} s={0.92}><Ram /></At><At x={930} s={1.1} flip><Urm folded={1} /></At><Lie x={500} y={1385} s={0.62}><Lak bow={0} shut={1} /></Lie><Zzz x={150} y={1240} t={t} /></g>,
-  ({t, L}) => scenes[20]({t, k: () => 1, L}),  // the last story picture stays while the closing line is said
 ];
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ylneend2', bubble: {line: 3, text: 'ये लोक कथा है', y: 390}});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ylneend2', bubble: {line: 3, text: 'ये लोक कथा है', y: 300}, hold: true});
 const Thumb = () => (
   <Cover sky={NIGHT} title="14 साल नहीं सोए?" pill="लक्ष्मण और निद्रा देवी">
     <At x={330} s={1.0}><Lak arm={0.6} /></At><At x={770} s={1.0} flip><Nidra t={0.4} /></At>

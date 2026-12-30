@@ -59,11 +59,11 @@
    ],
    [
     "\n  ({t, k}) => <g><At x={540} s={0.72}><Hanuman t={t} folded={1} /></At></g>,\n];",
-    "\n  ({t, L}) => scenes[12]({t, k: () => 1, L}),  // the last story picture stays while the closing line is said\n];"
+    "\n];"
    ],
    [
     ", options: ['घर पर', 'गाड़ी में', 'दोनों जगह']});",
-    "});"
+    ", hold: true});"
    ],
    [
     ", [L[13], ...CTA]];",

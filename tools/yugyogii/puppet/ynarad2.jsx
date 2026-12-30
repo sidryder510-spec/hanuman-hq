@@ -148,7 +148,7 @@ const BEATS = (L, DUR) => {
     B(8, P(8, 'उसी में डूबा रहेगा'), ["The family life you run from, ", {k: "you'll drown in it"}, '.']),
     B(9, P(9, 'दासी के घर जन्म'), ['And after that, ', {k: 'you will be born to a maidservant'}, '.']),
     B(10, P(10, 'नारद रोने लगे'), ['Narada ', {k: 'began to cry'}, '.']),
-    B(11, P(11, 'मेरी ग़लती क्या थी?'), ['Curse a son who goes wrong. ', {k: "I was only going to take God's name"}, '.']),
+    B(11, P(11, 'नाम लेने जा रहा था'), ['Curse a son who goes wrong. ', {k: "I was only going to take God's name"}, '.']),
     B(12, P(12, 'नारद का श्राप', '3 कल्प तक पूजा नहीं', 2.2), ['Then Narada cursed him too: for three kalpas ', {k: 'no one will worship you'}, '.']),
     B(13, P(13, '1 कल्प = 4 अरब+ साल'), ['One kalpa is ', {k: 'more than four billion years'}, '.']),
     B(14, P(14, 'किसी ने वापस नहीं लिया'), ['One spoke in anger, one in tears. ', {k: 'Neither took it back'}, '.']),
@@ -186,7 +186,7 @@ const scenes = [
   ({t, k}) => <g>{[120, 320, 760, 960].map((x, i) => <At key={x} x={x} s={0.92} flip={i > 1}><Royal skin="#e6b98f" robe={['#d8578a', '#2f8a5a', '#c43c3c', '#3a6ab0'][i]} dhoti="#f4d35e" crown="queen" braid arm={0.6} /></At>)}<At x={540} s={1.05}><Gandh /></At></g>,
   ({t, k}) => <g><g transform={`translate(270 ${FLOOR}) scale(1.5)`}><Hut /></g><At x={720} s={1.15}><Royal skin="#c89a72" robe="#8a7a6a" dhoti="#6a5a4a" trim="#a89a80" crown="veil" braid folded={1} /></At><g transform="translate(900 1400) scale(0.9)"><Baby /></g></g>,
   ({t, k}) => <g><g transform={`translate(500 ${FLOOR + 480}) scale(2.1)`}><Nar veena={0} t={t} cry folded={0} /><g transform="translate(0 0)"><path d="M14 -622 L 46 -632" stroke="#5a3a1a" strokeWidth="6" /></g></g></g>,
-  ({t, k}) => <g><At x={300} s={1.25}><Nar veena={0} cry t={t} arm={0.6} /></At><At x={850} s={1.05} flip><Br angry={0.6} /></At><Bub x={430} y={455} text="मेरी ग़लती क्या थी?" s={0.95} o={k(0.6, 1)} /></g>,
+  ({t, k}) => <g><At x={300} s={1.25}><Nar veena={0} cry t={t} arm={0.6} /></At><At x={850} s={1.05} flip><Br angry={0.6} /></At><Bub x={430} y={455} text="नाम लेने जा रहा था" s={0.95} o={k(0.6, 1)} /></g>,
   ({t, k}) => <g><At x={250} s={1.25}><Nar veena={0} arm={1} cry t={t} /></At><Bolt x={600} y={815} s={1.0 + 0.1 * Math.sin(t * 20)} o={k(0.4, 0.8)} /><At x={850} s={1.1} flip><Br folded={1} /></At><Num x={820} y={560} n="3 कल्प" s={0.7} o={k(2.2, 2.6)} /></g>,
   ({t, k}) => <g><g transform={`translate(540 960) rotate(${t * 20})`}>{Array.from({length: 40}, (_, i) => <circle key={i} cx={Math.cos(i * 0.6) * (60 + i * 10)} cy={Math.sin(i * 0.6) * (60 + i * 10)} r={4 + (i % 4) * 2} fill={i % 3 ? '#fff' : '#f5c542'} opacity="0.8" />)}</g><Num x={540} y={960} n="4 अरब+" s={1.35} o={k(0.6, 1)} /><Lbl x={540} y={1090} text="साल" s={1.8} o={k(1, 1.4)} /></g>,
   ({t, k}) => <g><At x={270} s={1.2} flip><Br angry={1} /></At><At x={820} s={1.2}><Nar veena={0} cry t={t} /></At><path d="M540 560 L 510 720 L 570 860 L 505 1020 L 565 1180 L 530 1440" stroke="#1d1124" strokeWidth="22" fill="none" strokeLinejoin="round" opacity={k(0.4, 1.2)} /></g>,
@@ -197,9 +197,8 @@ const scenes = [
   ({t, k}) => <g><Glow r={640} /><g transform="translate(540 960)"><Halo r={430} t={t} o={0.7} /></g><At x={540} s={1.35} o={k(0, 0.6)}><Nar /></At></g>,
   ({t, k}) => <g><Cloud x={250} y={1330} s={1.8} t={t} /><Cloud x={800} y={1370} s={2.0} t={t} /><g transform={`translate(${20 * Math.sin(t * 1.5)} ${-14 * Math.abs(Math.sin(t * 2.5))})`}><At x={480} y={1330} s={1.2}><Nar arm={0.3} /></At></g><Cloud x={480} y={1370} s={2.2} t={t} /><Bub x={690} y={455} text="नारायण नारायण" s={1.0} o={k(0.8, 1.2)} /></g>,
   ({t, k}) => <g><g transform={`translate(660 ${FLOOR - 120})`}><RedTemple s={1.75} t={t} /></g><River t={t} y={1320} /><At x={210} y={1320} s={1.05}><Br /></At><g opacity={k(2.8, 3.2)}><Tag x={660} y={1240} text="पुष्कर" s={1.2} /></g></g>,
-  ({t, L}) => scenes[21]({t, k: () => 1, L}),  // the last story picture stays while the closing line is said
 ];
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ynarad2', bubble: {line: 5, text: 'ब्रह्मवैवर्त पुराण', y: 300}});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ynarad2', bubble: {line: 5, text: 'ब्रह्मवैवर्त पुराण', y: 300}, hold: true});
 const Thumb = () => (
   <Cover sky={FIRE} title="पिता को ही श्राप?" pill="नारद और ब्रह्मा">
     <At x={300} s={0.92}><Nar arm={0.95} veena={0} /></At><At x={800} s={0.92} flip><Brahma4 folded={1} /></At><Bolt x={560} y={985} s={0.8} />

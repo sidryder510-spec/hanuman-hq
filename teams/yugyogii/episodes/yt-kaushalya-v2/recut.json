@@ -80,11 +80,11 @@
    ],
    [
     "\n  ({t, k}) => <g><Box x={540} y={1430} s={1.1} /></g>,\n];",
-    "\n  ({t, L}) => scenes[19]({t, k: () => 1, L}),  // the last story picture stays while the closing line is said\n];"
+    "\n];"
    ],
    [
     ", options: ['हाँ, मेहनत से', 'नहीं', 'थोड़ा-बहुत']});",
-    "});"
+    ", hold: true});"
    ],
    [
     ", [L[20], ...CTA]];",

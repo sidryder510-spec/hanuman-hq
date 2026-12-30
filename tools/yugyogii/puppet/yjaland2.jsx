@@ -165,11 +165,10 @@ const scenes = [
   ({t, k}) => <g>{[[170, 0.95], [430, 1.1]].map(([x, s], i) => <At key={x} x={x} s={s}>{i ? <Indra folded={1} /> : <King c="#2f8a5a" folded={1} />}</At>)}<Fort x={850} s={1.9} t={t} /><g transform="translate(300 560)"><Q t={t} s={1} /></g><Medal id="j17" x={850} y={730} r={170}><g transform="translate(-10 560) scale(1.0)"><Vishnu chakra={0} t={t} /></g></Medal></g>,
   ({t, k}) => <g><At x={300} s={1.3}><Jal arm={0.4} /></At>{[[640, '#6a9e5a'], [800, '#c8783a'], [960, '#5a7ab0']].map(([x, c], i) => <At key={x} x={x} s={0.85} y={FLOOR - 16 * Math.abs(Math.sin(t * 4 + i))} flip><Man c={c} arm={0.7} /><Laugh /></At>)}</g>,
   ({t, k}) => <g><At x={270} s={1.3}><Jal arm={1} /></At><g opacity={k(1.8, 2.4)}><At x={910} s={1.05} flip><Parvati /></At><At x={700} s={1.2} flip><Shiva t={t} /></At></g><Bub x={380} y={455} text="पार्वती मुझे दे दो" s={0.9} o={k(3.6, 4)} /></g>,
-  ({t, k}) => { const a = k(1.8, 3.2); return <g><At x={250} s={1.3}><Shiva t={t} arm={1} /></At><g opacity={1 - 0.7 * k(3.2, 3.9)} transform={`translate(860 ${FLOOR}) rotate(${70 * k(3.2, 3.9)})`}><g transform="scale(-1.2 1.2)"><Shadow><Jal folded={0} /></Shadow></g></g><g transform={`translate(${590 + 270 * a} ${800})`}><Chakra t={t * 2} r={90} /></g></g>; },
+  ({t, k}) => { const a = k(1.8, 3.2); return <g><At x={250} s={1.3}><Shiva t={t} arm={1} /></At><Lie x={1060} y={1385} s={0.72} o={k(3.3, 3.9)}><Jal /></Lie><g opacity={1 - k(3.2, 3.8)} transform={`translate(860 ${FLOOR}) rotate(${-14 * k(3.2, 3.8)})`}><g transform="scale(-1.2 1.2)"><Shadow><Jal folded={0} /></Shadow></g></g><g transform={`translate(${590 + 270 * a} ${800})`}><Chakra t={t * 2} r={90} /></g></g>; },
   ({t, k}) => <g><At x={300} s={1.4}><Shiva t={t} arm={0.6} /></At><Glow x={300} y={760} r={420} o={k(2, 3)} />{Array.from({length: 14}, (_, i) => { const q = (t * 0.6 + i / 14) % 1; return <circle key={i} cx={930 - 560 * q} cy={1330 - 560 * q + 60 * Math.sin(i * 2 + q * 5)} r={20 - 10 * q} fill="#ffcf5a" opacity={0.9 * (1 - q * 0.5)} />; })}<Lie x={1050} y={1390} s={0.55} o={0.5}><Jal /></Lie></g>,
-  ({t, L}) => scenes[20]({t, k: () => 1, L}),  // the last story picture stays while the closing line is said
 ];
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'yjaland2'});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'yjaland2', hold: true});
 const Thumb = () => (
   <Cover sky={SEA} title="लक्ष्मी जी का भाई?" pill="असुर जालंधर">
     <At x={310} s={0.95}><Lakshmi t={0.3} coins={0} /></At><At x={780} s={1.0} flip><Jal arm={0.3} /></At>

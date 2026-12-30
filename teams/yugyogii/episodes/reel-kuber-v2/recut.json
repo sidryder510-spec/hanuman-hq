@@ -67,11 +67,11 @@
    ],
    [
     "\n  ({t, k}) => <g><g transform=\"translate(540 1420)\"><Diya t={t} s={2.2} /></g></g>,\n];",
-    "\n  ({t, L}) => scenes[13]({t, k: () => 1, L}),  // the last story picture stays while the closing line is said\n];"
+    "\n];"
    ],
    [
     ", options: ['सुबह', 'शाम', 'दोनों समय']});",
-    "});"
+    ", hold: true});"
    ],
    [
     ", [L[14], ...CTA]];",

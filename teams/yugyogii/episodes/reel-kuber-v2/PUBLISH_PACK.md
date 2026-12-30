@@ -21,5 +21,5 @@ IG caption:
 
 First comment (IG + FB): एक भूखे चोर का एक दीया भी महादेव ने गिन लिया। आप घर में दीया कब जलाते हैं? 1 सुबह, 2 शाम, 3 दोनों समय। जवाब के साथ हर हर महादेव लिखिए 🚩
 No options card at the end any more: the numbered question is only in the captions and the first comment (Sid 30 Dec 2026, "Yes, start").
-Source: शिव पुराण, रुद्र संहिता, सृष्टि खंड, अध्याय 17-20। Label: 
+Source: शिव पुराण, रुद्र संहिता, सृष्टि खंड, अध्याय 17-20।
 Machine-readable copy: meta.json

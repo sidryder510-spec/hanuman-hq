@@ -67,11 +67,11 @@
    ],
    [
     "\n  ({t, k}) => <g><Bl x={500} s={0.78} t={t} /></g>,\n];",
-    "\n  ({t, L}) => scenes[13]({t, k: () => 1, L}),  // the last story picture stays while the closing line is said\n];"
+    "\n];"
    ],
    [
     ", options: ['हाँ', 'नहीं', 'पता नहीं']});",
-    "});"
+    ", hold: true});"
    ],
    [
     ", [L[14], ...CTA]];",

@@ -68,15 +68,19 @@
    ],
    [
     "\n  ({t, k}) => <g><At x={250} s={0.62}><Vishnu t={t} chakra={0} /></At><At x={830} s={0.62} flip><Jal /></At></g>,\n];",
-    "\n  ({t, L}) => scenes[15]({t, k: () => 1, L}),  // the last story picture stays while the closing line is said\n];"
+    "\n];"
    ],
    [
     ", options: ['हाँ, वचन दिया था', 'नहीं', 'पता नहीं']});",
-    "});"
+    ", hold: true});"
    ],
    [
     ", [L[16], ...CTA]];",
     "];"
+   ],
+   [
+    "<g opacity={1 - 0.7 * k(3.2, 3.9)} transform={`translate(860 ${FLOOR}) rotate(${70 * k(3.2, 3.9)})`}>",
+    "<Lie x={1060} y={1385} s={0.72} o={k(3.3, 3.9)}><Jal /></Lie><g opacity={1 - k(3.2, 3.8)} transform={`translate(860 ${FLOOR}) rotate(${-14 * k(3.2, 3.8)})`}>"
    ]
   ]
  },

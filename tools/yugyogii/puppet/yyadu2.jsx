@@ -130,9 +130,8 @@ const scenes = [
   ({t, k}) => <g><Woods o={0.85} /><KLie x={760} y={1340} s={0.85} /><g opacity={k(1.8, 2.4)}><At x={960} s={0.95} flip><Bow x={236} y={-495} s={1.2} /><Hunter arm={1} /></At></g><g opacity={k(3.4, 3.8)}><Medal id="y18" x={420} y={740} r={170}><g transform="translate(0 110) scale(0.7)"><Deer t={0} /></g></Medal></g></g>,
   ({t, k}) => <g><g opacity={1 - k(2.4, 2.9)}><g transform="translate(560 940) rotate(14)"><Fish t={t} s={1.5} iron={k(1.2, 1.8)} /></g><Net o={0.9} /></g><g opacity={k(2.4, 2.9)}><Shaft x={680} y={920} rot={-12} s={1.35} glow={1} /></g></g>,
   ({t, k}) => <g><Woods o={0.6} /><g opacity={1 - k(4, 5)}><Lie x={620} y={1345} s={0.82}><Krishna /></Lie><g transform={`translate(900 ${FLOOR - 20}) rotate(-38) scale(-0.95 0.95)`}><Hunter folded={1} /></g></g><g opacity={k(3.6, 4.8)}><circle cx="380" cy={1000 - 160 * k(4, 6)} r="520" fill="url(#aura)" /><g transform={`translate(380 ${1300 - 220 * k(4, 6)}) scale(1.0)`}><Krishna /></g></g></g>,
-  ({t, L}) => scenes[19]({t, k: () => 1, L}),  // the last story picture stays while the closing line is said
 ];
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'yyadu2', bubble: {line: 2, text: 'महाभारत, मौसल पर्व', y: 300}});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'yyadu2', bubble: {line: 2, text: 'महाभारत, मौसल पर्व', y: 300}, hold: true});
 const Thumb = () => (
   <Cover sky={FIRE} title="लगभग पूरा वंश मिटा?" pill="कृष्ण और एक मज़ाक">
     <At x={270} s={0.78}><Krishna /></At><Musal x={780} y={1130} rot={14} s={1.35} glow={1} /><Grass h={130} t={0.3} />

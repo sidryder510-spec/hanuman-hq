@@ -134,9 +134,8 @@ const scenes = [
   ({t, k}) => <g><Cane x={110} s={1.05} /><Cane x={970} s={1.05} /><Kolam x={540} y={1410} s={1.6} /><g opacity={1 - k(5.4, 5.8)}><Pot x={540} y={1350} s={1.5} t={t} /></g><g opacity={k(5.4, 5.9)}><Bl x={500} s={1.0} t={t} deco={1} /></g></g>,
   ({t, k}) => <g><Bl x={390} s={1.25} t={t} deco={k(2.6, 3.4)} />{k(2.6, 3) < 1 && <g opacity={1 - k(2.6, 3)}>{Array.from({length: 14}, (_, i) => { const q = (t * 1.2 + i / 14) % 1; return <path key={i} transform={`translate(${140 + (i * 53) % 600} ${640 + 420 * q})`} d="M0 -22 Q 16 6 0 18 Q -16 6 0 -22Z" fill="#7ec8f0" opacity={1 - 0.6 * q} />; })}</g>}<At x={985} s={0.95} flip><Farmer arm={0.15} /></At></g>,
   ({t, k}) => <g><Glow r={660} /><g transform="translate(500 940)"><Halo r={470} t={t} o={0.6} /></g><Bl x={450} s={1.4} t={t} deco={1} /></g>,
-  ({t, L}) => scenes[13]({t, k: () => 1, L}),  // the last story picture stays while the closing line is said
 ];
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'rnandi2', bubble: {line: 2, text: 'पोंगल की लोक कथा', y: 300, to: 3}});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'rnandi2', bubble: {line: 2, text: 'पोंगल की लोक कथा', y: 300, to: 3}, hold: true});
 const Thumb = () => (
   <Cover sky={DUSK} title="रोज़ खाना क्यों?" pill="नंदी की ग़लती">
     <Bl x={410} s={1.05} t={0.4} sad={0.8} /><Tho x={800} y={1390} s={0.85} />

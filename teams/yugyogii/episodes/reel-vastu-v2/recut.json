@@ -78,11 +78,11 @@
    ],
    [
     "\n  ({t, k}) => <g><g transform={`translate(540 ${FLOOR}) scale(1.35)`}><House w={250} h={150} t={t} /></g></g>,\n];",
-    "\n  ({t, L}) => scenes[15]({t, k: () => 1, L}),  // the last story picture stays while the closing line is said\n];"
+    "\n];"
    ],
    [
     ", options: ['हाँ', 'नहीं', 'घर में पूछना पड़ेगा']});",
-    "});"
+    ", hold: true});"
    ],
    [
     ", [L[16], ...CTA]];",
@@ -95,6 +95,10 @@
    [
     "'. Tell your family.'",
     "'.'"
+   ],
+   [
+    "<Trident s={2.0} />",
+    "<Trident s={1.75} />"
    ],
    [
     "P(2, 'मत्स्य पुराण', 'महादेव और अंधकासुर', 2.0)",
