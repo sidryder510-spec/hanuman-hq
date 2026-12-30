@@ -1,31 +1,31 @@
-# Where YouTube viewers leave (pulled 2026-12-30T12:17+05:30 IST)
+# Where viewers leave (YouTube pulled 2026-12-30T12:28+05:30 IST)
 
 Made by tools/analytics/retention.py after the daily pull. YouTube gives 100 points per video, 1-3 days late. Over 100% = watched again.
-50 videos with a curve, 7 without.
+50 videos with a curve, 7 without. The reading of it: teams/yugyogii/reviews/2026-12-30-where-viewers-leave.md
 
-## Which part of the script loses viewers fastest
+## YouTube: which part of the script loses viewers fastest
 Videos with a script and 100+ views, weighted by views. Left per second = share of those still watching who go each second.
 
 | Part | Videos | Left per second |
 |---|---|---|
-| last line | 10 | 10.78% |
+| last line | 12 | 6.19% |
 | source note | 5 | 5.73% |
 | comment or subscribe ask | 13 | 5.60% |
 | lesson | 8 | 3.65% |
 | share ask | 5 | 1.52% |
-| first line | 14 | 1.02% |
-| story | 14 | 0.95% |
+| story | 16 | 1.17% |
+| first line | 16 | 1.01% |
 
 ## No curve from YouTube
-- गणेश जी का सिर शनि देव की नज़र से कटा? 🚩 Ganesha Shani Story, Brahma Vaivarta Pu (WysxDfd_JSo, 65 views)
-- श्रीराम की बड़ी बहन शांता कौन थीं? 🚩 Ramayana (q7kB6iVzp4E, 183 views)
-- हनुमान जी की भूख एक तुलसी पत्ते से कैसे मिटी? 🚩 Hanuman Lok Katha (ZqR6mw50iiQ, 116 views)
+- गणेश जी का सिर शनि देव की नज़र से कटा? 🚩 Ganesha Shani Story, Brahma Vaivarta Pu (WysxDfd_JSo, 29 views)
+- श्रीराम की बड़ी बहन शांता कौन थीं? 🚩 Ramayana (q7kB6iVzp4E, 176 views)
+- हनुमान जी की भूख एक तुलसी पत्ते से कैसे मिटी? 🚩 Hanuman Lok Katha (ZqR6mw50iiQ, 114 views)
 - श्रीकृष्ण ने शिशुपाल की 100 गालियाँ क्यों सहीं? 🚩 Mahabharata (WGjGPResWaU, 886 views)
 - काल भैरव के हाथ से ब्रह्मा जी की खोपड़ी क्यों चिपक गई? 🚩 Kaal Bhairav Kashi Stor (6F9qv4OkDzU, 28 views)
 - हनुमान जी पर सिंदूर क्यों चढ़ता है? सीता जी का एक जवाब 🚩 Hanuman Sindoor Story (GfBxgrxrtLk, 32 views)
 - हनुमान जी अपनी शक्ति क्यों भूल गए? 🚩 Hanuman Story | भाग 2 (uQ73bCQnftQ, 8 views)
 
-## Each video
+## Each YouTube video
 ### Shiv Tandav Strotram
 iCCRfxMeiR8, no script in the repo, 10:28, 2243 views, average watched 22%
 Still watching: 0:06 94%, 1:02 41%, 2:37 27%, 5:14 18%, 7:51 14%, 9:25 12%, 10:28 10%
@@ -98,11 +98,11 @@ Still watching: 0:00 129%, 0:03 106%, 0:09 75%, 0:19 56%, 0:28 48%, 0:34 41%, 0:
 - Falls 0:11-0:16: -11 points
 
 ### 11 दिसंबर को शनि मार्गी: 3 बातें जानिए 🪔 Shani Margi 2026
-GoESMWXOZYw, no script in the repo, 0:59, 657 views, average watched 49%
+GoESMWXOZYw, shani, 0:59, 657 views, average watched 49%
 Still watching: 0:00 113%, 0:05 96%, 0:14 61%, 0:29 49%, 0:44 42%, 0:53 15%, 0:59 13%
-- Falls 0:05-0:10: -31 points
-- Falls 0:10-0:15: -11 points
-- Falls 0:44-0:49: -23 points
+- Falls 0:05-0:10: -31 points. Said: Since 27 July he was retrograde: he seemed to move backwards. / Know three things about this turn. The third matters most.
+- Falls 0:10-0:15: -11 points. Said: Know three things about this turn. The third matters most. / One: Shani never really goes back. Earth overtakes him, so it only looks that way.
+- Falls 0:44-0:49: -23 points. Said: Save this video, / share it with your family, / and comment Jai Shani Dev.
 
 ### रावण ने भाई कुबेर की लंका कैसे ली? | Ravana Kubera Lanka
 X81Ozu0dAwY, no script in the repo, 0:43, 612 views, average watched 48%
@@ -119,11 +119,11 @@ Still watching: 0:00 138%, 0:05 112%, 0:13 82%, 0:26 69%, 0:39 60%, 0:46 54%, 0:
 - Falls 0:47-0:52: -31 points
 
 ### हनुमान नाम कैसे पड़ा? इंद्र ने वज्र क्यों चलाया 🚩 Hanuman Name Story #shorts #ha
-Q4aMQPefSvk, no script in the repo, 0:59, 509 views, average watched 49%
+Q4aMQPefSvk, h1p, 0:59, 509 views, average watched 49%
 Still watching: 0:00 115%, 0:05 93%, 0:14 60%, 0:29 46%, 0:44 39%, 0:53 16%, 0:59 15%
-- Falls 0:04-0:09: -39 points
-- Falls 0:09-0:14: -11 points
-- Falls 0:43-0:48: -22 points
+- Falls 0:04-0:09: -39 points. Said: As a child, the son of Mother Anjana and Vayu Dev… / …saw the red rising Sun… / …took it for a ripe fruit and leapt into the sky.
+- Falls 0:09-0:14: -11 points. Said: …took it for a ripe fruit and leapt into the sky. / That very day, Rahu came to swallow the Sun. / Scared of the child, he ran to Indra.
+- Falls 0:43-0:48: -22 points. Said: How did Hanuman forget his own power? In episode 2. / Comment: Jai Bajrangbali! / Now close your eyes and listen to this mantra.
 
 ### शनि देव पर तेल क्यों चढ़ता है? असली वजह हनुमान जी हैं 🚩 Shani Dev Oil Story
 sF0LztSCHtw, hanuman-shani-tel, 0:39, 443 views, average watched 51%
@@ -381,3 +381,88 @@ Still watching: 0:00 107%, 0:09 43%, 0:23 29%, 0:47 29%, 1:11 29%, 1:25 29%, 1:3
 - Falls 0:10-0:15: -7 points. Said: महाभारत के वन पर्व में, द्रौपदी ने एक दिव्य कमल देखा, हज़ार पंखुड़ियों वाला, सूर्य जैसा चमकता। / उन्होंने भीम से कहा, ऐसे और कमल ले आइए। / भीम गंधमादन पर्वत पर चढ़े, और केले के एक विशाल वन में पहुँचे।
 - Falls 1:27-1:32: -15 points. Said: हमारी सीख: बल पर घमंड हो, तो एक पूँछ भी पहाड़ बन जाती है। / कमेंट में लिखिए, जय बजरंगबली। / ॐ हं हनुमते नमः।
 
+## Facebook reels (pulled 2026-12-30)
+Meta's curve counts only plays that got past about the first 2 seconds, so 100% is not all plays.
+
+### 11 दिसंबर 2026 की सुबह शनि देव मार्गी होंगे (27 जुलाई से वक्री थे)। तीन बातें: व
+1174386721732032, shani, 0:58, 16708 plays, 7264 of 3 seconds or more, average 14.7 s
+Still watching: 0:00 100%, 0:05 66%, 0:14 49%, 0:29 37%, 0:43 10%, 0:52 9%, 0:58 8%
+- Falls 0:02-0:07: -37 points. Said: On the morning of 11 December, Shani Dev moves straight again. / Since 27 July he was retrograde: he seemed to move backwards.
+- Falls 0:07-0:12: -11 points. Said: Since 27 July he was retrograde: he seemed to move backwards. / Know three things about this turn. The third matters most.
+- Falls 0:29-0:34: -17 points. Said: Three: a folk tale says Hanuman freed Shani Dev from Ravana's prison. / Shani promised not to trouble Hanuman's devotees.
+
+### रावण ने नौ बार अपना सिर अग्नि में चढ़ाया। 🔥
+पर वरदान माँगते समय उसने एक नाम छोड़
+2133022237321896, no script in the repo, 0:45, 344 plays, 161 of 3 seconds or more, average 15.3 s
+Still watching: 0:00 100%, 0:04 85%, 0:11 64%, 0:22 56%, 0:33 52%, 0:40 37%, 0:45 10%
+- Falls 0:02-0:07: -28 points
+- Falls 0:35-0:40: -12 points
+- Falls 0:40-0:45: -27 points
+
+### एक स्त्री के बाल छुए, और रावण की मौत लिख गई। 🔥
+वही वेदवती आगे चलकर सीता बनीं। रा
+1332274202889488, no script in the repo, 0:55, 230 plays, 106 of 3 seconds or more, average 7.6 s
+Still watching: 0:00 100%, 0:05 38%, 0:13 16%, 0:27 12%, 0:41 9%, 0:50 6%, 0:55 5%
+- Falls 0:02-0:07: -67 points
+- Falls 0:07-0:12: -17 points
+- Falls 0:15-0:20: -3 points
+
+### The other 46 reels together (each under 100 views of 3 seconds)
+Still watching: 0:03 76%, 0:05 49%, 0:10 29%, 0:15 24%, 0:30 16%
+
+## Instagram: who skips in the first 3 seconds
+Instagram gives no curve. Lowest skip first.
+
+| Skipped | Views | Average watched | Opening |
+|---|---|---|---|
+| 29% | 1577 | 21.0 s | रावण का असली नाम, रावण था ही नहीं। 👀 |
+| 34% | 1559 | 19.1 s | रावण ने नौ बार अपना सिर अग्नि में चढ़ाया। 🔥 |
+| 34% | 1480 | 17.0 s | रावण ने अपने ही भाई की लंका ले ली, और फिर उनका पुष्पक विमान भी। 🔥 |
+| 34% | 209 | 17.4 s | कुत्ता पालना पाप है या पुण्य? |
+| 36% | 157 | 12.5 s | जटायु के बड़े भाई के पंख, सूरज ने जला दिए थे। |
+| 36% | 135 | 12.8 s | गणेश जी का सिर, शनि देव की एक नज़र से कटा था। |
+| 36% | 13 | 22.3 s | सुग्रीव अपने ही भाई बाली से जान बचाकर क्यों भाग रहे थे? |
+| 37% | 119 | 19.6 s | मरते हुए रावण ने, लक्ष्मण जी को तीन बातें सिखाईं। |
+| 41% | 211 | 12.7 s | श्रीराम की एक बड़ी बहन भी थीं, नाम था शांता। |
+| 41% | 143 | 16.0 s | पहली ही मुलाकात में, श्रीराम ने हनुमान जी की कौन सी बात पकड़ ली? |
+| 41% | 160 | 18.6 s | हनुमान जी आज भी जीवित हैं, किसके वरदान से? 🚩 |
+| 42% | 335 | 10.1 s | एक स्त्री के बाल छुए, और रावण की मौत लिख गई। 🔥 |
+| 42% | 207 | 14.3 s | रावण ने कैलाश उठाया, और खुद फँस गया। 🔥 |
+| 42% | 120 | 10.8 s | दोस्ती के लिए, राम और सुग्रीव ने आग के फेरे क्यों लिए? |
+| 42% | 413 | 11.2 s | सूर्य कभी रुकते नहीं, तो हनुमान जी ने उनसे पढ़ाई कैसे की? |
+| 43% | 129 | 8.4 s | पूरी रसोई खाकर भी, हनुमान जी की भूख नहीं मिटी। |
+| 43% | 157 | 13.3 s | एक राजा ने, श्रीकृष्ण को सौ गालियाँ दीं, और कृष्ण चुप रहे। |
+| 44% | 123 | 11.3 s | दत्तात्रेय के गुरुओं में, कबूतर, अजगर और मकड़ी भी थे? |
+| 44% | 191 | 8.8 s | पाँच हज़ार लोग जिस धनुष को खींच लाए, राम ने उसे कैसे उठाया? |
+| 44% | 42 | 7.7 s | लक्ष्मी जी किस घर में नहीं रहतीं? खुद उन्होंने बताया था। |
+| 45% | 145 | 13.6 s | जिस चाँद से कलंक लगता है, संकष्टी पर उसी की पूजा क्यों? 🌕 |
+| 45% | 889 | 9.1 s | दुनिया का सबसे बलशाली वानर अपनी ही शक्ति कैसे भूल गया? 🚩 |
+| 46% | 586 | 9.9 s | काल भैरव के हाथ से, एक खोपड़ी चिपक गई थी। |
+| 46% | 142 | 13.4 s | सबरीमाला की 18 सीढ़ियाँ, हर कोई क्यों नहीं चढ़ सकता? |
+| 46% | 169 | 11.9 s | एक माला के अपमान से, लक्ष्मी जी स्वर्ग क्यों छोड़ गईं? 🪷 |
+| 48% | 139 | 7.5 s | शिव जी के गले का नीला निशान, गहना क्यों कहलाता है? |
+| 48% | 187 | 17.3 s | ब्रह्मा जी के पाँच मुख थे, अब चार क्यों हैं? 🔱 |
+| 48% | 1212 | 10.4 s | खाने में नुक्स निकालना, उपनिषद में मना क्यों है? |
+| 48% | 185 | 11.5 s | गीता सबसे पहले अर्जुन को नहीं, किसे सुनाई गई थी? |
+| 49% | 160 | 12.9 s | सबसे बड़ा वरदान किसका था? 🚩 |
+| 49% | 487 | 13.6 s | शादी से पहले गोत्र क्यों पूछा जाता है? |
+| 50% | 120 | 34.6 s | भीम एक बूढ़े वानर की पूँछ क्यों नहीं हिला पाए? |
+| 50% | 132 | 12.9 s | समुद्र ने पूरी द्वारका डुबो दी, पर एक घर छोड़ दिया। किसका? |
+| 50% | 144 | 9.8 s | जंगल में रावण को मिली अपनी रानी, और साथ में एक शक्तिशाली भाला। 🔥 |
+| 52% | 124 | 10.0 s | जब कोई साथ न दे, तब क्या करें? |
+| 52% | 186 | 16.8 s | हम खुद को मानव क्यों कहते हैं? 🐟 |
+| 53% | 174 | 12.1 s | देवता दीवाली 15 दिन बाद क्यों मनाते हैं? 🪔 |
+| 53% | 131 | 9.9 s | ब्रह्मचारी हनुमान जी का पुत्र कैसे हुआ? |
+| 54% | 108 | 16.5 s | हनुमान जी आज भी जीवित क्यों माने जाते हैं? |
+| 55% | 168 | 10.5 s | हम इंसानों को मानव क्यों कहते हैं? |
+| 55% | 116 | 12.0 s | एक ऋषि ने एक भगवान को बुलाया, तीन क्यों आ गए? |
+| 56% | 130 | 8.9 s | बाल हनुमान ने उगते सूरज को पका फल समझकर छलांग लगाई। राहु डरकर भागा, इंद्र ऐरावत  |
+| 56% | 131 | 7.4 s | हनुमान जी पर सिंदूर क्यों चढ़ता है? |
+| 56% | 177 | 8.4 s | सागर पार करते हनुमान जी को किसने रोका? |
+| 57% | 1285 | 11.6 s | 11 दिसंबर 2026 की सुबह शनि देव मार्गी होंगे (27 जुलाई से वक्री थे)। तीन बातें: व |
+| 58% | 122 | 11.5 s | नरक के तीन दरवाज़े कौन-से हैं? |
+| 59% | 464 | 8.0 s | सूर्य को फल समझकर पकड़ने उछले, फिर उन्हीं को गुरु क्यों बनाया? |
+| 61% | 131 | 8.7 s | संकष्टी का व्रत, चाँद निकलने पर ही क्यों खुलता है? |
+| 61% | 128 | 6.6 s | एकादशी के व्रत से, भगवान का चक्र एक ऋषि के पीछे क्यों पड़ा? |
+| 64% | 174 | 6.8 s | शनि देव पर तेल क्यों चढ़ता है? |
+| 64% | 123 | 7.4 s | हनुमान जी के पाँच मुख क्यों हैं? |
