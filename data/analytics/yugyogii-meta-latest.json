@@ -1427,8 +1427,8 @@
    "follower_demographics/city": {},
    "follower_demographics/country": {},
    "reach/followers_or_not": {
-    "NON_FOLLOWER": 3173,
-    "FOLLOWER": 3
+    "FOLLOWER": 3,
+    "NON_FOLLOWER": 3173
    },
    "views/followers_or_not": {
     "FOLLOWER": 22,

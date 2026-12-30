@@ -1,13 +1,21 @@
-# Analytics 2026-12-29 (IST, official APIs; YouTube lags ~1-2 days)
+# Analytics 2026-12-30 (IST, official APIs; YouTube lags ~1-2 days)
 
-- **YouTube amm**: 5 subs, 37 videos | 7d views 11 (prior 1249), engaged 4, min watched 2, avg % viewed 101.71999999999998, subs +0/-0
+- **YouTube amm**: 5 subs, 38 videos | 7d views 15 (prior 1235), engaged 7, min watched 10, avg % viewed 48.55, subs +0/-0
   - ages all_time (signed-in viewers only): 25-34 100%
-- **YouTube yugyogii**: 53 subs, 55 videos | 7d views 879 (prior 3312), engaged 572, min watched 756, avg % viewed 65.69, subs +3/-0
-  - ages last_28d (signed-in viewers only): 13-17 0.8%, 18-24 13.8%, 25-34 40.9%, 35-44 34.9%, 45-54 7.3%, 55-64 0.9%, 65+ 1.6%
-  - ages all_time (signed-in viewers only): 13-17 2.1%, 18-24 18.0%, 25-34 40.5%, 35-44 30.7%, 45-54 6.2%, 55-64 1.3%, 65+ 1.2%
+  - holds viewers better than this % of YouTube videos of similar length (50 = average, whole video, since upload): 75% High Yield Savings vs CD vs T-Bills: Same $10 (51s, 39 views); 70% Family of 4 Grocery Budget: Can You Beat USDA (37s, 62 views); 68% Your Card Charges 22.36%. One Rule Gets You $ (41s, 73 views); 60% Who Pays Gift Tax on a $20,000 Gift? (29s, 971 views); 44% Social Security COLA 2027 Is 3.6%. What Does  (33s, 150 views); 34% Prices Are Up 29.6% Since 2020. Did Your Payc (38s, 138 views); 24% How Long Does a $400 Emergency Fund Take at $ (34s, 74 views); 15% What Is the Missed RMD Penalty on $10,000? (31s, 94 views); 12% Your $3,366 Tax Refund: A Free Loan You Gave  (38s, 100 views); 7% 72-Month Car Loan: Lower Rate, So Why Pay Abo (44s, 49 views)
+- **YouTube yugyogii**: 54 subs, 57 videos | 7d views 2027 (prior 2956), engaged 1291, min watched 2076, avg % viewed 72.09, subs +5/-0
+  - ages last_28d (signed-in viewers only): 13-17 0.7%, 18-24 13.6%, 25-34 39.3%, 35-44 32.7%, 45-54 9.4%, 55-64 2.3%, 65+ 2.0%
+  - ages all_time (signed-in viewers only): 13-17 1.8%, 18-24 17.5%, 25-34 39.7%, 35-44 30.0%, 45-54 7.5%, 55-64 2.0%, 65+ 1.5%
+  - holds viewers better than this % of YouTube videos of similar length (50 = average, whole video, since upload): 80% युधिष्ठिर ने स्वर्ग का रथ क्यों लौटा दिया? वो (2m29s, 946 views); 75% अर्जुन ने गांडीव क्यों रख दिया? कृष्ण का जवाब (2m47s, 180 views); 73% श्रीराम का बाण राम नाम से क्यों हारा? हनुमान  (2m2s, 262 views); 72% मरते रावण ने लक्ष्मण को कौन सी 3 बातें सिखाईं (2m19s, 1133 views); 51% महाभारत में दोनों सेनाओं का खाना किसने बनाया? (2m6s, 268 views); 49% शिव जी पर केतकी का फूल क्यों नहीं चढ़ता? ब्रह (1m57s, 177 views); 47% हनुमान नाम कैसे पड़ा? इंद्र ने वज्र क्यों चला (59s, 509 views); 40% रावण ने कैलाश उठाया और खुद फँस गया? | Ravana  (50s, 197 views); 39% 11 दिसंबर को शनि मार्गी: 3 बातें जानिए 🪔 Shan (59s, 657 views); 35% पहली मुलाकात में श्रीराम ने हनुमान जी की कौन  (1m17s, 136 views); 32% रावण ने किसके बाल छुए? | Vedavati Ravana (अंत (56s, 348 views); 31% शनि देव पर तेल क्यों चढ़ता है? असली वजह हनुमा (39s, 443 views); 26% हनुमान जी के पाँच मुख क्यों हैं? पंचमुखी हनुम (45s, 1041 views); 26% हनुमान जी आज भी जीवित क्यों माने जाते हैं? 🚩  (49s, 316 views); 20% हनुमान · भाग 3 · सबसे बड़ा वरदान किसका? | Han (53s, 1109 views)
 
 Skipped (secret not set): meta mira-noir (no META_PAGE_TOKEN_MIRA); meta yugyogii (no META_PAGE_TOKEN_YUGYOGI)
 
-Metric errors: youtube/amm: 2020-01-01 retention: skipped, YouTube was slow; youtube/amm: 2020-01-01 daily_views: skipped, YouTube was slow; youtube/amm: 2020-01-01 age: skipped, YouTube was slow; youtube/amm: 2020-01-01 retention: skipped, YouTube was slow; youtube/amm: 2020-01-01 daily_views: skipped, YouTube was slow; youtube/amm: 2020-01-01 age: skipped, YouTube was slow; youtube/amm: 2020-01-01 retention: skipped, YouTube was slow; youtube/amm: 2020-01-01 daily_views: skipped, YouTube was slow; youtube/amm: 2020-01-01 age: skipped, YouTube was slow; youtube/amm: 2020-01-01 retention: skipped, YouTube was slow; youtube/amm: 2020-01-01 daily_views: skipped, YouTube was slow; youtube/amm: 2020-01-01 age: skipped, YouTube was slow; youtube/amm: 2020-01-01 retention: skipped, YouTube was slow; youtube/amm: 2020-01-01 daily_views: skipped, YouTube was slow; youtube/amm: 2020-01-01 age: skipped, YouTube was slow
+Metric errors: youtube/yugyogii: playlist_basic_a2: 429 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Free requests' and limit 'Free requests per minute' of service 'youtubereporting.googleapis.com' for consumer 'project_number:101123365238'.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+
 
 AMM Instagram: read it from Buffer (list_posts with metrics); not in this pull.
