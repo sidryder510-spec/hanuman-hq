@@ -10,7 +10,15 @@
 
 Skipped (secret not set): meta mira-noir (no META_PAGE_TOKEN_MIRA); meta yugyogii (no META_PAGE_TOKEN_YUGYOGI)
 
-Metric errors: youtube/yugyogii: channel_cards_a1: 429 {
+Metric errors: youtube/amm: traffic: 500 {
+  "error": {
+    "code": 500,
+    "message": "Internal error encountered.",
+    "errors": [
+      {
+        "message": "Internal error encountered.",
+        "domain": "global",
+        "reason": "b; youtube/yugyogii: channel_cards_a1: 429 {
   "error": {
     "code": 429,
     "message": "Quota exceeded for quota metric 'Free requests' and limit 'Free requests per minute' of service 'youtubereporting.googleapis.com' for consumer 'project_number:101123365238'.",
