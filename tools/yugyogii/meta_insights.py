@@ -89,9 +89,8 @@ out["instagram"]["audience"] = {
 out["facebook"]["audience"] = {
     "views_by_followers_or_not": [{k: v.get(k) for k in ("end_time", "is_from_followers", "value")} for d in audience(
         PAGE, "page_media_view", period="day", since=since, until=until, breakdown="is_from_followers") for v in d.get("values", [])],
-    # Empty for all 49 reels on 28 Dec 2026, even one with 16,696 plays: asked for the newest reels only, in case Meta starts to answer
-    "watch_time_by_age_gender": {v["id"]: x for v in vids if (x := split(audience(v["id"], "total_video_view_time_by_age_bucket_and_gender", "video_insights")))},
-    "videos_asked": len(vids)}
+    # Ages, states and curves per reel: meta_all_posts.py asks the post, where Meta answers (the video-level name asked here until 30 Dec 2026 is empty)
+    "ages": "data/analytics/yugyogii-meta-all-posts.json"}
 gaps.extend(errors[main_errors:]); del errors[main_errors:]
 out["audience_gaps"] = gaps
 

@@ -24,6 +24,7 @@ import os
 import pathlib
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 
 import requests
 
@@ -44,6 +45,8 @@ YT_METRICS = [
     "averageViewPercentage", "likes", "comments", "shares",
     "subscribersGained", "subscribersLost",
 ]
+YT_MORE = ["redViews", "estimatedRedMinutesWatched", "dislikes", "videosAddedToPlaylists", "videosRemovedFromPlaylists",
+           "cardImpressions", "cardClicks", "cardTeaserImpressions", "cardTeaserClicks"]
 PAGE_METRICS = ["page_impressions_unique", "page_post_engagements", "page_video_views",
                 "page_daily_follows_unique", "page_views_total"]
 IG_ACCOUNT_METRICS = ["reach", "views", "total_interactions", "accounts_engaged",
@@ -157,6 +160,16 @@ def audience_queries(channel: str = "yugyogii") -> dict:
         "sharing_service": (["shares"], {"dimensions": "sharingService", "sort": "-shares"}),
         "search_terms": (["views", "estimatedMinutesWatched"], {**detail, "filters": "insightTrafficSourceType==YT_SEARCH"}),
         "external_sites": (["views", "estimatedMinutesWatched"], {**detail, "filters": "insightTrafficSourceType==EXT_URL"}),
+        # The rest of what YouTube's API offers (Sid, 30 Dec 2026: "measure every parameter"); list in teams/yugyogii/reviews/2026-12-30-every-metric.md
+        "playback_location": (base[:3], {"dimensions": "insightPlaybackLocationType"}),
+        "youtube_app": (base, {"dimensions": "youtubeProduct"}),
+        "suggested_beside": (["views"], {**detail, "filters": "insightTrafficSourceType==RELATED_VIDEO"}),
+        "home_and_feeds": (["views"], {**detail, "filters": "insightTrafficSourceType==SUBSCRIBER"}),
+        "channel_pages": (["views"], {**detail, "filters": "insightTrafficSourceType==YT_CHANNEL"}),
+        "other_youtube_pages": (["views"], {**detail, "filters": "insightTrafficSourceType==YT_OTHER_PAGE"}),
+        "hashtag_pages": (["views"], {**detail, "filters": "insightTrafficSourceType==HASHTAGS"}),
+        "sound_pages": (["views"], {**detail, "filters": "insightTrafficSourceType==SOUND_PAGE"}),
+        "totals": (YT_METRICS + YT_MORE, {}),
     }
 
 
@@ -176,17 +189,19 @@ def pull_audience(token: str, today: dt.date, top_ids: list[str], channel: str =
             body = getattr(getattr(e, "response", None), "text", "") or str(e)
             out["errors"].append(f"{start} {name}: {body[:200]}")
 
+    jobs = []
     for window, start in (("last_28d", (today - dt.timedelta(days=28)).isoformat()), ("all_time", "2020-01-01")):
         out[window] = {"start": start, "end": end}
-        for name, (metrics, extra) in audience_queries(channel).items():
-            ask(out[window], name, start, metrics, extra)
-    out["by_video"] = {}
-    for vid in top_ids[:15]:  # one video per query is an API rule
-        v = out["by_video"][vid] = {}
-        ask(v, "age", "2020-01-01", ["viewerPercentage"], {"dimensions": "ageGroup", "filters": f"video=={vid}"})
-        ask(v, "retention", "2020-01-01", ["audienceWatchRatio", "relativeRetentionPerformance"],
-            {"dimensions": "elapsedVideoTimeRatio", "filters": f"video=={vid}"})
-        ask(v, "daily_views", "2020-01-01", ["views", "engagedViews"], {"dimensions": "day", "filters": f"video=={vid}", "sort": "day"})
+        jobs += [(out[window], name, start, metrics, extra) for name, (metrics, extra) in audience_queries(channel).items()]
+    out["by_video"] = {vid: {} for vid in top_ids[:15]}  # one video per query is an API rule; all videos: retention.py
+    for vid, v in out["by_video"].items():
+        jobs += [(v, "age", "2020-01-01", ["viewerPercentage"], {"dimensions": "ageGroup", "filters": f"video=={vid}"}),
+                 (v, "retention", "2020-01-01", ["audienceWatchRatio", "relativeRetentionPerformance"],
+                  {"dimensions": "elapsedVideoTimeRatio", "filters": f"video=={vid}"}),
+                 (v, "daily_views", "2020-01-01", ["views", "engagedViews"], {"dimensions": "day", "filters": f"video=={vid}", "sort": "day"})]
+    with ThreadPoolExecutor(5) as ex:  # one at a time ran out of time on 29 Dec
+        list(ex.map(lambda job: ask(*job), jobs))
+    for v in out["by_video"].values():
         if "retention" in v:  # one row per 1% of the video; every 5% keeps the daily file small
             v["retention"]["rows"] = v["retention"]["rows"][::5]
         if "daily_views" in v:  # YouTube also lists the days before the upload, as zeros
@@ -230,8 +245,18 @@ def sum_reach(rows: list[dict], key: str) -> dict:
     return out
 
 
+def sum_rows(rows: list[dict], keys: list[str], fields: list[str]) -> dict:
+    """Totals of `fields` per value of `keys`: {"hi/false": {"views": 12.0}}"""
+    out: dict = {}
+    for r in rows:
+        c = out.setdefault("/".join(r.get(k, "") for k in keys), dict.fromkeys(fields, 0.0))
+        for f in fields:
+            c[f] = round(c[f] + float(r.get(f) or 0), 2)
+    return out
+
+
 def pull_reach(token: str) -> dict:
-    """Thumbnail impressions and click rate (YouTube Reporting API). YouTube only builds these daily files once a job exists,
+    """Thumbnail impressions and click rate, subtitle use, end screens, cards and playlists (YouTube Reporting API). YouTube only builds these daily files once a job exists,
     so a missing job is created (free, private to the channel). First files come within about 48 h, with 30 days of history."""
     h = {"Authorization": f"Bearer {token}"}
 
@@ -243,8 +268,14 @@ def pull_reach(token: str) -> dict:
 
     out: dict = {"errors": []}
     jobs = {j["reportTypeId"]: j for j in call("GET", f"{YTR}/jobs").json().get("jobs", [])}
-    for kind, keys in (("channel_reach_basic_a1", ["video_id"]),
-                       ("channel_reach_combined_a1", ["traffic_source_type", "device_type"])):
+    reach = lambda *keys: lambda rows: {f"by_{k}": sum_reach(rows, k) for k in keys}
+    for kind, summed in {
+        "channel_reach_basic_a1": reach("video_id"), "channel_reach_combined_a1": reach("traffic_source_type", "device_type"),
+        "channel_subtitles_a3": lambda rows: {"by_language/auto_translated": sum_rows(rows, ["subtitle_language", "subtitle_language_autotranslated"], ["views", "watch_time_minutes"])},
+        "channel_end_screens_a1": lambda rows: {"by_element": sum_rows(rows, ["end_screen_element_type"], ["end_screen_element_impressions", "end_screen_element_clicks"])},
+        "channel_cards_a1": lambda rows: {"by_card": sum_rows(rows, ["card_type"], ["card_impressions", "card_clicks", "card_teaser_impressions", "card_teaser_clicks"])},
+        "playlist_basic_a2": lambda rows: {"by_playlist": sum_rows(rows, ["playlist_id"], ["views", "watch_time_minutes", "playlist_starts", "playlist_saves_added", "playlist_saves_removed"])},
+    }.items():
         try:
             job = jobs.get(kind) or call("POST", f"{YTR}/jobs", json={"reportTypeId": kind, "name": f"hanuman {kind}"}).json()
             newest: dict = {}  # YouTube can re-issue a day: keep the latest file per day
@@ -258,7 +289,7 @@ def pull_reach(token: str) -> dict:
                     rows += csv.DictReader(io.StringIO(call("GET", r["downloadUrl"]).text))
             out[kind] = {"job_created": job.get("createTime"), "days": len(days),
                          "from": days[0]["startTime"] if days else None, "to": days[-1]["endTime"] if days else None,
-                         **{f"by_{k}": sum_reach(rows, k) for k in keys}}
+                         **summed(rows)}
         except Exception as e:
             out["errors"].append(f"{kind}: {e}"[:300])
     return out
