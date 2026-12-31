@@ -16,3 +16,7 @@ Cover and first comment: the slot keeper only started that job after Instagram/F
 AI label: YouTube never shows it on a read, and an update that leaves it out can clear it. A move now sends it again. **Open:** Gotra (yKbHis2HaN8) and Narak (qy4kvt8Un38) were moved this way on 22 Dec without it, so their label may be off; not checked, only Studio shows it.
 **6. Analyst (reads).** The 2, 9 and 12 Jan reads keep 7:30 AM (5), afternoon (5) and 7:30 PM (10) apart. Pass mark unchanged. The Telegram table now counts 1 and 2 PM uploads.
 **Roles 1 to 4, 8, 9, 10.** Not run: no topic, script, picture, cut or claim changed.
+
+**Checked 31 Dec, ~14:10 IST.** YouTube's own reply (run 52932954278): kalawa private, publishes 2027-01-01T07:30Z, AI label on; puri-ekadashi private, publishes 2027-01-02T07:30Z, AI label on; tonight's and 1 Jan's 7:30 PM uploads unchanged. Nothing went public early.
+The other three upload by themselves up to 48 hours ahead, at the times in the queue. Still to be seen live: the cover and first comment on 1 Jan at about 1:12 PM.
+**Rule added (Sid, 14:08 IST).** YouTube times per weekday, reviewed on Mondays: "Posting times follow the viewers, day by day" in `teams/MAHADEV_YUGYOGII.md`. The graph was read twice, by eye and by pixel shade, with the same result.
