@@ -1,12 +1,12 @@
 {
  "episode": "yt-hanuman-dhwaj-v2",
  "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-hanuman-dhwaj-v2-puppet.mp4",
- "sha256": "c136da583238388ee7f2564e2965a48fd1946919bf760646b3ab4779bb38d93a",
- "checked": "2026-12-31T02:41Z",
+ "sha256": "1dceaf646e0a693bb0238a362f008b2450afce11ef3f27fbc91108c17608c384",
+ "checked": "2026-12-31T02:58Z",
  "faults": {},
  "words": {
   "verdict": "PASS",
-  "model": "gemini-3.8-flash",
+  "model": "gemini-3-flash-preview",
   "lines": []
  },
  "numbers": {
