@@ -418,8 +418,10 @@
   "match": "गोवर्धन पर्वत पहले हनुमान",
   "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-govardhan-puppet-thumb.png",
   "first_comment": "हनुमान जी का छूटा पर्वत कृष्ण की उँगली पर चढ़ा। आप गोवर्धन परिक्रमा कर चुके हैं? 1 हाँ, या 2 अभी नहीं? जवाब के साथ अपने शहर का नाम लिखिए 🚩\nरोज़ नई कथा के लिए चैनल सब्सक्राइब कीजिए 🔔",
-  "done": false,
-  "note": "yt-govardhan: YouTube long cut, 2026-12-31T19:30:00+05:30; Sid approved (Sid 25 Dec 07:04 IST: Queue all 8); reviewer 9/10; YouTube direct upload"
+  "done": true,
+  "note": "yt-govardhan: YouTube long cut, 2026-12-31T19:30:00+05:30; Sid approved (Sid 25 Dec 07:04 IST: Queue all 8); reviewer 9/10; YouTube direct upload",
+  "videoId": "N8e2ZUeLuu0",
+  "commented": true
  },
  {
   "match": "कलावा बाँधते समय राजा बलि",
