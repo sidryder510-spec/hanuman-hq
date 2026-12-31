@@ -343,6 +343,7 @@ export const Chariot = ({t}) => (
 // sea: a band of waves whose top sits at y (absolute), rising over time when y animates
 export const Sea = ({t, y, o = 1}) => (
   <g opacity={o}>
+    <rect x="-100" y={y} width="101" height={H - y} fill="#1e4f7a" />
     <path d={`M0 ${y} ${Array.from({length: 13}, (_, i) => `Q ${i * 90 + 45} ${y - 26 + 10 * Math.sin(t * 2 + i)} ${i * 90 + 90} ${y}`).join(' ')} V ${H} H 0Z`} fill="#2a6a9a" opacity="0.92" />
     <path d={`M0 ${y + 50} ${Array.from({length: 13}, (_, i) => `Q ${i * 90 + 45} ${y + 30 + 10 * Math.sin(t * 2.4 + i)} ${i * 90 + 90} ${y + 50}`).join(' ')} V ${H} H 0Z`} fill="#1e4f7a" />
     {Array.from({length: 8}, (_, i) => <path key={i} d={`M${(i * 151 + t * 40) % W} ${y + 90 + (i % 3) * 60} q 30 -16 60 0`} stroke="#bfe0f4" strokeWidth="5" fill="none" opacity="0.6" />)}

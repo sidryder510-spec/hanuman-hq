@@ -67,7 +67,7 @@ const Tears = ({x, y, t, o = 1}) => (
 );
 const River = ({t, y = 1320, o = 1}) => (
   <g opacity={o}>
-    <rect x="0" y={y} width="1080" height="200" fill="#2a6a9a" />
+    <rect x="-100" y={y} width="1280" height="200" fill="#2a6a9a" />
     {[0, 1, 2, 3].map((i) => <path key={i} d={`M${-100 + ((t * 60 + i * 300) % 1300)} ${y + 40 + i * 30} q 40 -14 80 0`} stroke="#9ad0f0" strokeWidth="6" fill="none" opacity="0.7" />)}
   </g>
 );
@@ -171,7 +171,7 @@ const scenes = [
   ({t, k}) => <g><g transform={`translate(540 ${FLOOR}) scale(1.7)`}><Peak x={0} y={0} s={1.0} c="#dfe8f4" /><Peak x={-180} y={0} s={0.7} c="#b8cbe0" /></g><At x={330} s={1.15}><Shiva t={t} arm={0.7} /></At><At x={760} s={1.1} flip><Kuber arm={0.7} /></At></g>,
   ({t, k}) => <g><Glow r={640} /><LingaBig x={800} s={1.45} glow={1} /><At x={210} s={1.15}><Guni folded={1} /></At><g transform="translate(480 1400)"><Diya t={t} s={2.4} /></g></g>,
 ];
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ykuber2', hold: true, capHigh: {3: 55, 8: 80, 11: 135, 14: 85}});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ykuber2', hold: true, capHigh: {3: [39, 0.953], 7: [-28, 0.906], 8: 80, 11: 85, 13: 102, 14: 85, 17: [-28, 0.906]}});
 const Thumb = () => (
   <Cover sky={NIGHT} title="कुबेर पहले चोर थे?" pill="धन के देवता">
     <LingaBig x={800} s={1.0} glow={0.7} /><At x={330} s={0.98}><Guni arm={0.8} /></At><Thali x={585} y={1040} s={0.8} />

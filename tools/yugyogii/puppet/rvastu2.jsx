@@ -136,7 +136,7 @@ const VS = '#8a5a3a';
 const Jeev = ({open = 1, shut, eat = 0, ...p}) => <g><g transform="translate(0 -585)"><path d={Array.from({length: 15}, (_, i) => { const a = Math.PI * (0.92 + i * 0.0866); const r = i % 2 ? 70 : 128; return `${i ? 'L' : 'M'}${(Math.cos(a) * r).toFixed(0)} ${(Math.sin(a) * r).toFixed(0)}`; }).join(' ') + 'Z'} fill="#1c1218" /></g><Royal skin={VS} robe="#5a2a22" dhoti="#2e1a1a" trim="#c9862a" {...p} />{open > 0 && <g transform="translate(34 -560)"><path d={`M-26 -8 Q 2 ${30 * open} 30 -12 Q 4 -20 -26 -8Z`} fill="#7a1d12" stroke="#2b1a10" strokeWidth="4" /><path d="M-14 -8 l 6 10 l 6 -10 M8 -10 l 6 10 l 6 -11" fill="#fff" /></g>}<circle cx="29" cy="-595" r="9" fill="#e8582a" /></g>;
 // face down across the frame, head on the left
 const Down = ({y = 1330, s = 1.35, x = 1010, wig = 0, t = 0}) => <g transform={`translate(${x} ${y}) rotate(${-90 + 1.2 * Math.sin(t * 16) * wig}) scale(${-s} ${s})`}><Jeev open={0.6} /></g>;
-const Ground = ({y = 1080}) => <g><rect x="0" y={y} width="1080" height={1440 - y} fill="#6a4a2e" /><path d={`M0 ${y} H 1080`} stroke="#4f8a3a" strokeWidth="26" />{Array.from({length: 22}, (_, i) => <circle key={i} cx={(i * 211) % 1080} cy={y + 60 + (i * 67) % (1440 - y - 60)} r={6 + (i % 4) * 3} fill="#8a6a4a" />)}</g>;
+const Ground = ({y = 1080}) => <g><rect x="-100" y={y} width="1280" height={1440 - y} fill="#6a4a2e" /><path d={`M-100 ${y} H 1180`} stroke="#4f8a3a" strokeWidth="26" />{Array.from({length: 22}, (_, i) => <circle key={i} cx={(i * 211) % 1080} cy={y + 60 + (i * 67) % (1440 - y - 60)} r={6 + (i % 4) * 3} fill="#8a6a4a" />)}</g>;
 const BigHouse = ({x = 540, y = 1080, s = 2.3, t}) => <g transform={`translate(${x} ${y}) scale(${s})`}><House w={250} h={190} t={t} /></g>;
 const GODS = [(p) => <Vishnu chakra={0} {...p} />, (p) => <Indra {...p} />, (p) => <Royal skin="#e6b98f" robe="#c43c3c" dhoti="#e8892f" crown="king" {...p} />, (p) => <Royal skin="#d9a77a" robe="#2f8a5a" dhoti="#f4d35e" crown="prince" {...p} />, (p) => <Yudhi {...p} />, (p) => <Royal skin="#e8b46a" robe="#6a4a9a" dhoti="#f4f1e8" crown="king" {...p} />, (p) => <Asura {...p} />];
 // gods seated in a row: legs hidden behind the body they sit on
@@ -168,7 +168,7 @@ const scenes = [
   ({t, k}) => <g><SitClip /><Row xs={[150, 330, 510, 690, 870]} y={1180} s={0.72} from={1} /><Down y={1320} s={1.4} t={t} /><g opacity={k(2.0, 2.5)}><Tag x={540} y={600} text="वास्तु" s={2} /></g></g>,
   ({t, k}) => <g><Glow r={600} /><BigHouse t={t} y={980} s={2.0} /><Ground y={980} /><Down y={1300} s={1.35} t={t} /><g transform="translate(180 1130) scale(1.0)"><Plate /></g></g>,
 ];
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'rvastu2', bubble: {line: 2, text: 'मत्स्य पुराण की कथा', y: 300}, hold: true, capHigh: {2: [-20, 0.87], 3: [-165, 0.85], 4: 90, 5: 25, 6: 90, 7: 75, 8: 150}});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'rvastu2', bubble: {line: 2, text: 'मत्स्य पुराण की कथा', y: 300}, hold: true, capHigh: {0: [-88, 0.87], 2: [-20, 0.87], 3: [-165, 0.85], 4: 90, 5: [2, 0.927], 6: [40, 0.954], 7: 75, 8: 150, 14: 102, 15: 70, 16: 62}});
 const Thumb = () => (
   <Cover sky={DUSK} title="घर के नीचे कौन?" pill="वास्तु पुरुष">
     <g transform="translate(540 1130) scale(1.35)"><House w={250} h={150} t={0.3} /></g><Ground y={1130} /><Down x={960} y={1300} s={1.2} t={0.3} />

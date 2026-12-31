@@ -92,7 +92,7 @@ const Skull = ({s = 1}) => (
 );
 const River = ({t, y = 1320, o = 1}) => (
   <g opacity={o}>
-    <rect x="0" y={y} width="1080" height="200" fill="#2a6a9a" />
+    <rect x="-100" y={y} width="1280" height="200" fill="#2a6a9a" />
     {[0, 1, 2, 3].map((i) => <path key={i} d={`M${-100 + ((t * 60 + i * 300) % 1300)} ${y + 40 + i * 30} q 40 -14 80 0`} stroke="#9ad0f0" strokeWidth="6" fill="none" opacity="0.7" />)}
   </g>
 );
@@ -169,18 +169,18 @@ const scenes = [
   ({t, k}) => <g><At x={280} s={1.25}><Nar arm={0.95} /></At><At x={830} s={1.15} flip><Br folded={1} /></At><Bolt x={590} y={800} s={1.0 + 0.1 * Math.sin(t * 20)} o={k(0, 0.4)} /></g>,
   ({t, k}) => <g><At x={540} s={1.3}><Br folded={0} /></At><g opacity={k(0.8, 1.3)}><g transform="translate(220 1390) scale(0.9)"><Plate full={0} /></g><g transform="translate(860 1390) scale(0.9)"><Plate full={0} /></g><g transform="translate(220 1330) scale(2.2)"><Cross /></g><g transform="translate(860 1330) scale(2.2)"><Cross /></g></g></g>,
   ({t, k}) => <g><Glow x={270} r={440} /><At x={260} s={1.25}><Br arm={0.8} /></At>{[600, 760, 920].map((x, i) => <At key={x} x={x} s={0.85} flip><Man skin={NS} c={['#8a6a4a', '#b07a3a', '#6a7a4a'][i]} d="#e0892f" folded={1} /></At>)}</g>,
-  ({t, k}) => <g><At x={230} s={0.95}><Br arm={0.3} /></At><At x={720} s={1.3} flip><Nar veena={0} arm={0.8} /></At><Bub x={680} y={455} text="नहीं, पिताजी" s={1.0} o={k(0.8, 1.2)} /></g>,
+  ({t, k}) => <g><At x={230} s={0.95}><Br arm={0.3} /></At><At x={720} s={1.3} flip><Nar veena={0} arm={0.8} /></At><Bub x={450} y={455} text="नहीं, पिताजी" s={1.0} tail={1} o={k(0.8, 1.2)} /></g>,
   ({t, k}) => <g><At x={330} s={1.2}><Nar veena={0} folded={1} /></At><g opacity={k(0.8, 1.4)}><Glow x={780} y={840} r={330} /><Medal id="n5" x={780} y={840} r={230}><g transform="translate(0 700) scale(1.15)"><Krishna /></g></Medal></g><g opacity={k(3.4, 3.9)} transform="translate(780 1270)"><path d="M-70 90 Q -90 -40 -30 -60 V -110 H 30 V -60 Q 90 -40 70 90Z" fill="#4a7a3a" stroke="#1e3a1a" strokeWidth="7" /><g transform="translate(0 20) scale(0.62)"><Skull /></g></g></g>,
   ({t, k}) => <g><At x={250} s={1.2}><Br arm={1} angry={1} /></At><Bolt x={600} y={800} s={0.9} o={1 - k(2, 2.6)} /><g opacity={1 - k(3, 3.5)}><At x={860} s={1.05} flip><Nar veena={0} folded={1} /></At></g><g opacity={k(3, 3.6)}><At x={840} s={1.0} flip><Gandh /></At><Num x={820} y={600} n="50" s={0.9} /></g></g>,
   ({t, k}) => <g><g transform={`translate(500 ${FLOOR + 480}) scale(2.1)`}><Nar veena={0} t={t} cry folded={0} /><g transform="translate(0 0)"><path d="M14 -622 L 46 -632" stroke="#5a3a1a" strokeWidth="6" /></g></g></g>,
-  ({t, k}) => <g><At x={300} s={1.25}><Nar veena={0} cry t={t} arm={0.6} /></At><At x={850} s={1.05} flip><Br angry={0.6} /></At><Bub x={430} y={455} text="नाम लेने जा रहा था" s={0.95} o={k(0.6, 1)} /></g>,
+  ({t, k}) => <g><At x={300} s={1.25}><Nar veena={0} cry t={t} arm={0.6} /></At><At x={850} s={1.05} flip><Br angry={0.6} /></At><Bub x={660} y={455} text="नाम लेने जा रहा था" s={0.95} o={k(0.6, 1)} /></g>,
   ({t, k}) => <g><At x={250} s={1.25}><Nar veena={0} arm={1} cry t={t} /></At><Bolt x={600} y={815} s={1.0 + 0.1 * Math.sin(t * 20)} o={k(0.4, 0.8)} /><At x={850} s={1.1} flip><Br folded={1} /></At><Num x={820} y={560} n="3 कल्प" s={0.7} o={k(2.2, 2.6)} /></g>,
   ({t, k}) => <g><Hall c="#4a3a8a" /><Notes t={t} x={600} y={620} /><At x={540} s={1.25}><Gandh /></At>{[220, 860].map((x, i) => <At key={x} x={x} s={0.9} flip={i > 0}><Royal skin="#e6b98f" robe={['#d8578a', '#2f8a5a'][i]} dhoti="#f4d35e" crown="queen" braid folded={1} /></At>)}</g>,
   ({t, k}) => <g><g transform={`translate(160 ${FLOOR}) scale(1.2)`}><Hut /></g><Sit2 id="n17a" x={620} s={1.0}><Rishi arm={0.5} /></Sit2><Sit2 id="n17b" x={900} s={0.95} flip><Rishi /></Sit2><At x={330} s={0.8}><Kid folded={1} /></At><g opacity={k(3.2, 3.8)}><Glow x={620} y={560} r={260} /><Lbl x={620} y={560} text="कृष्ण" s={1.7} c="#f5c542" /></g></g>,
   ({t, k}) => <g><Glow r={640} /><g transform="translate(540 960)"><Halo r={430} t={t} o={0.7} /></g><At x={540} s={1.35} o={k(0, 0.6)}><Nar /></At></g>,
   ({t, k}) => <g><g transform={`translate(660 ${FLOOR - 120})`}><RedTemple s={1.75} t={t} /></g><River t={t} y={1320} /><At x={210} y={1320} s={1.05}><Br /></At><g opacity={k(2.8, 3.2)}><Tag x={660} y={1240} text="पुष्कर" s={1.2} /></g></g>,
 ];
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'rnarad2', bubble: {line: 4, text: 'ब्रह्मवैवर्त पुराण', y: 300}, hold: true, capHigh: {3: 85, 4: [-20, 0.87], 5: 90, 7: 85, 8: 75, 10: 40}});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'rnarad2', bubble: {line: 4, text: 'ब्रह्मवैवर्त पुराण', y: 300}, hold: true, capHigh: {3: 85, 4: [-20, 0.87], 5: 60, 6: 90, 7: 85, 8: 75, 9: [-28, 0.906], 10: [20, 0.94], 12: [37, 0.952], 13: [-28, 0.906]}});
 const Thumb = () => (
   <Cover sky={FIRE} title="पिता को ही श्राप?" pill="नारद और ब्रह्मा">
     <At x={300} s={0.92}><Nar arm={0.95} veena={0} /></At><At x={800} s={0.92} flip><Brahma4 folded={1} /></At><Bolt x={560} y={985} s={0.8} />

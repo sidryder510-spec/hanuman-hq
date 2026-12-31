@@ -107,12 +107,12 @@ const Hill = ({s = 1}) => <g transform={`scale(${s})`}><path d="M-250 0 L -190 -
 const VLift = ({x, s = 1, t, c, bob = 0, hs = 0.8}) => <g><g transform={`translate(${x + s * 110} ${FLOOR - s * 742 - bob})`}><Hill s={hs} /></g><At x={x} s={s}><Vanar t={t} c={c} lift={1} /></At></g>;
 // the bridge: big rocks with sand in the gaps (0..1)
 const Rocks = ({y = 1240, sand = 0, h = 200}) => <g>
-  <rect x="0" y={y + 14} width="1080" height={h - 14} fill="#2a4a62" />
-  {sand > 0 && <rect x="0" y={y + 10} width="1080" height={h - 10} fill="#e8c878" opacity={sand} />}
+  <rect x="-100" y={y + 14} width="1280" height={h - 14} fill="#2a4a62" />
+  {sand > 0 && <rect x="-100" y={y + 10} width="1280" height={h - 10} fill="#e8c878" opacity={sand} />}
   {[[-40, 250], [226, 220], [462, 260], [738, 210], [964, 220]].map(([x, w], i) => <path key={i} d={`M${x + 16} ${y + h} L ${x} ${y + 60} L ${x + 34} ${y + (i % 2) * 14} L ${x + w - 50} ${y + 4} L ${x + w - 4} ${y + 50} L ${x + w - 22} ${y + h}Z`} fill={['#8a8078', '#9a8f84', '#7e756e'][i % 3]} stroke="#4a443e" strokeWidth="7" strokeLinejoin="round" />)}
 </g>;
 const SandFall = ({x, y, t, o = 1, h = 200}) => <g opacity={o}>{Array.from({length: 18}, (_, i) => { const k = (t * 1.3 + i / 18) % 1; return <circle key={i} cx={x + 50 * Math.sin(i * 2.3)} cy={y + h * k} r="8" fill="#f0d488" opacity={1 - 0.6 * k} />; })}</g>;
-const Sandy = ({y = 1330}) => <g><path d={`M0 ${y + 30} Q 270 ${y - 30} 540 ${y + 14} T 1080 ${y} V 1440 H 0Z`} fill="#e8c878" />{Array.from({length: 24}, (_, i) => <circle key={i} cx={(i * 137) % 1080} cy={y + 40 + (i * 23) % 60} r="5" fill="#c8a050" />)}</g>;
+const Sandy = ({y = 1330}) => <g><path d={`M-100 ${y + 30} H 0 Q 270 ${y - 30} 540 ${y + 14} T 1080 ${y} H 1180 V 1440 H -100Z`} fill="#e8c878" />{Array.from({length: 24}, (_, i) => <circle key={i} cx={(i * 137) % 1080} cy={y + 40 + (i * 23) % 60} r="5" fill="#c8a050" />)}</g>;
 // Rama's open palm from the left, cupping what sits at (0,0)
 const Palm = ({x = 560, y = 1130, s = 1}) => <g transform={`translate(${x} ${y}) scale(${s})`}><path d="M-760 150 Q -420 60 -270 60 L -230 170 Q -430 210 -760 330Z" fill="#e8c24a" stroke="#b8862f" strokeWidth="8" /><path d="M-280 50 Q -160 0 0 10 Q 190 20 300 -40 Q 350 -60 356 -20 Q 350 40 240 100 Q 300 110 280 150 Q 230 190 60 190 Q -140 200 -260 160Z" fill={RS} stroke={RSD} strokeWidth="8" strokeLinejoin="round" /><path d="M240 100 Q 160 120 90 116 M230 146 Q 150 160 80 152" stroke={RSD} strokeWidth="7" fill="none" strokeLinecap="round" /><path d="M-250 40 Q -210 -60 -150 -70 Q -110 -66 -130 -20 Q -150 10 -160 20Z" fill={RS} stroke={RSD} strokeWidth="8" /><rect x="-300" y="44" width="40" height="126" rx="16" fill="#f4d35e" stroke="#b8862f" strokeWidth="6" /></g>;
 // three fingers coming from the top right
@@ -135,7 +135,7 @@ const scenes = [
   ({t, k}) => <g><Glow r={640} /><Palm x={560} y={1290} s={1.3} /><G x={500} y={1310} s={1.75} t={t} stripes={0} /><Fingers x={360 + 200 * k(0.6, 3)} y={1070} s={0.95} /></g>,
   ({t, k}) => <g><Glow r={680} /><Palm x={560} y={1290} s={1.3} /><G x={500} y={1310} s={1.9} t={t} stripes={k(0.4, 1.8)} /><g transform="translate(500 1080)"><Halo r={430} t={t} o={0.5 * k(1, 2)} /></g></g>,
 ];
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'rgilhari2', hold: true, capHigh: {}});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'rgilhari2', hold: true, capHigh: {2: [43, 0.956], 7: 102, 9: [-4, 0.923]}});
 const Thumb = () => (
   <Cover sky={SUN} title="ये 3 धारियाँ किसकी?" pill="गिलहरी और श्रीराम">
     <Glow y={1120} r={560} /><G x={520} y={1430} s={1.65} t={0.4} stripes={1} />
