@@ -1,9 +1,10 @@
 {
- "checked_at": "2026-12-31T02:41+00:00",
+ "checked_at": "2026-12-31T13:19+00:00",
  "posting": true,
  "problems": [],
  "counts": {
-  "already answered": 4
+  "already answered": 4,
+  "other": 1
  },
  "replied": [
   "Ugy9EBxIyAnsQ3ttPJF4AaABAg",
@@ -11,5 +12,16 @@
   "UgxP_hPVzOB3w6wimQt4AaABAg"
  ],
  "business": [],
- "waiting": []
+ "waiting": [
+  {
+   "platform": "YouTube",
+   "pile": "other",
+   "kind": "",
+   "post": "गणेश जी का सिर शनि देव की नज़र से कटा? 🚩 Ganesha Shani Story",
+   "comment": "1 shiv ji vali",
+   "comment_id": "Ugwo2T9BSJzBirfBDep4AaABAg",
+   "at": "2026-12-31T09:13:53+00:00",
+   "link": "https://www.youtube.com/watch?v=WysxDfd_JSo&lc=Ugwo2T9BSJzBirfBDep4AaABAg"
+  }
+ ]
 }
