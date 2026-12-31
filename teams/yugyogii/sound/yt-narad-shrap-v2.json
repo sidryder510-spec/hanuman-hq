@@ -1,13 +1,12 @@
 {
  "episode": "yt-narad-shrap-v2",
  "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-narad-shrap-v2-puppet.mp4",
- "sha256": "9068c46bce4a3460b0e46f024e26cbcd430001817521775236c17744ffbf4b4f",
- "checked": "2026-12-31T02:39Z",
+ "sha256": "18cbcc3e6cd94bf161179bd7bb5a48d6e8b60af51b468837b2d781821758531d",
+ "checked": "2026-12-31T03:18Z",
  "faults": {},
  "words": {
-  "verdict": "PASS",
-  "model": "gemini-flash-latest",
-  "lines": []
+  "verdict": "NOT RUN",
+  "why": "ERROR gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To"
  },
  "numbers": {
   "loudness_lufs": -14.7,
