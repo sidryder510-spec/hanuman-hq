@@ -1,11 +1,15 @@
 {
- "checked_at": "2026-12-30T02:40+00:00",
+ "checked_at": "2026-12-31T02:41+00:00",
  "posting": true,
  "problems": [],
  "counts": {
-  "already answered": 1
+  "already answered": 4
  },
- "replied": [],
+ "replied": [
+  "Ugy9EBxIyAnsQ3ttPJF4AaABAg",
+  "UgyefqNg0-GdUh7QwsF4AaABAg",
+  "UgxP_hPVzOB3w6wimQt4AaABAg"
+ ],
  "business": [],
  "waiting": []
 }

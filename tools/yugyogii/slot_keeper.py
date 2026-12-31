@@ -2,11 +2,13 @@
 twice a day (seen 12-14 Dec 2026). Changes nothing about what or where we post: it only dispatches the existing
 yugyogii-meta.yml (which posts entries of teams/yugyogii/meta_queue.json whose "at" has come and that are not done),
 yugyogii-youtube.yml (direct YouTube uploads, 15 Dec 2026) and then yugyogii-thumbs.yml twice (YouTube thumbnail, first comment, AI label after Buffer publishes the Short).
+YouTube-only slots (teams/yugyogii/yt_queue.json, from 1 Jan 2027 at other hours than Instagram/Facebook) get the same two thumbs runs.
 Runs inside one job for up to RUN_LIMIT, re-reading the queue from main every few minutes (so new entries are seen),
 then dispatches itself again while undone future entries remain. Added 14 Dec 2026 for Sid's "Post both"."""
 import datetime as dt, json, os, subprocess, sys, time, urllib.request
 
 Q = "teams/yugyogii/meta_queue.json"
+YQ = "teams/yugyogii/yt_queue.json"
 RUN_LIMIT = dt.timedelta(hours=5, minutes=40)
 LATE_OK = dt.timedelta(minutes=45)       # a slot this late is still posted (e.g. keeper started after it)
 THUMBS_AFTER = (dt.timedelta(minutes=12), dt.timedelta(minutes=40))
@@ -24,11 +26,11 @@ def log(*a):
     print(now().strftime("%H:%M:%SZ"), *a, flush=True)
 
 
-def queue():
+def queue(path=Q):
     if DRY:
-        return json.load(open(Q))
+        return json.load(open(path))
     subprocess.run(["git", "fetch", "-q", "origin", "main"], check=True)
-    return json.loads(subprocess.run(["git", "show", f"origin/main:{Q}"], check=True, capture_output=True, text=True).stdout)
+    return json.loads(subprocess.run(["git", "show", f"origin/main:{path}"], check=True, capture_output=True, text=True).stdout)
 
 
 def done(e):
@@ -40,6 +42,11 @@ def pending(q):
     """Undone entries with their slot time, earliest first."""
     out = [(dt.datetime.fromisoformat(e["at"]).astimezone(dt.timezone.utc), e["id"]) for e in q if not done(e)]
     return sorted(out)
+
+
+def yt_slots(q):
+    """YouTube slots; YouTube publishes these by itself, so they only need the thumbs runs."""
+    return [(dt.datetime.fromisoformat(e["at"]).astimezone(dt.timezone.utc), e["id"]) for e in q if not e.get("yt_hold")]
 
 
 def dispatch(wf):
@@ -62,7 +69,7 @@ def main(start=None, clock=now, sleep=time.sleep):
     while True:
         t = clock()
         try:
-            q = queue()
+            q, yts = queue(), yt_slots(queue(YQ))
         except Exception as e:
             log("queue read failed:", e)
             sleep(60)
@@ -74,6 +81,12 @@ def main(start=None, clock=now, sleep=time.sleep):
             dispatch("yugyogii-meta.yml")
             dispatch("yugyogii-youtube.yml")  # uploads the next 48 h of YouTube Shorts (scheduled) and any due now
             tasks += [(at + d, "thumbs", eid) for d in THUMBS_AFTER] + [(t + RECHECK_AFTER, "recheck", eid)]
+        for at, eid in yts:
+            if eid in handled or at > t or t - at > LATE_OK:
+                continue
+            handled.add(eid)
+            have = {(w, k) for w, k, _ in tasks}  # an Instagram/Facebook slot at the same time already brings these
+            tasks += [(at + d, "thumbs", eid) for d in THUMBS_AFTER if (at + d, "thumbs") not in have]
         for task in sorted(tasks):
             when, kind, eid = task
             if when > t:
@@ -87,7 +100,7 @@ def main(start=None, clock=now, sleep=time.sleep):
                 dispatch("yugyogii-meta.yml")
             else:
                 log("posted:", eid)
-        future = [at for at, eid in pending(q) if eid not in handled and at > t]
+        future = [at for at, eid in pending(q) + yts if eid not in handled and at > t]
         if not tasks and not future:
             log("nothing left to watch")
             return 0

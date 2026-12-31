@@ -1,12 +1,12 @@
 {
  "episode": "reel-gilhari-v2",
  "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/reel-gilhari-v2-puppet.mp4",
- "sha256": "2865f5c1428b65a003a8a0587f16b3a5bb57fad33bf39668ac532f287aac19b2",
- "checked": "2026-12-30T07:43Z",
+ "sha256": "0495827ae3e70b44c5a1408ab1b5a0bbaf5732293aca4744151b81f226d30ac2",
+ "checked": "2026-12-31T08:16Z",
  "faults": {},
  "words": {
   "verdict": "PASS",
-  "model": "gemini-3-flash-preview",
+  "model": "gemini-flash-latest",
   "lines": []
  },
  "numbers": {

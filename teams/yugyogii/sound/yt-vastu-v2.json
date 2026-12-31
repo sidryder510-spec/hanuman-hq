@@ -1,12 +1,12 @@
 {
  "episode": "yt-vastu-v2",
  "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-vastu-v2-puppet.mp4",
- "sha256": "ffb9fc25f1e26acb9baa84d5c22fda3442e6888610cb14715d119bf6ef6b723f",
- "checked": "2026-12-30T07:44Z",
+ "sha256": "fd9ecdce23ca2563fb673c725695293b4237f1c74cac4cf4cbdede42e1d2936c",
+ "checked": "2026-12-31T08:18Z",
  "faults": {},
  "words": {
   "verdict": "PASS",
-  "model": "gemini-3-flash-preview",
+  "model": "gemini-3.8-flash",
   "lines": []
  },
  "numbers": {

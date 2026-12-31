@@ -1,12 +1,12 @@
 {
  "episode": "reel-kaushalya-v2",
  "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/reel-kaushalya-v2-puppet.mp4",
- "sha256": "42dd4c58b01de48015db1b7cd17c7b3c8470851c590cc954f1332c2b391f4526",
- "checked": "2026-12-30T07:49Z",
+ "sha256": "6fbf0eb00af57a851c717330f04e40521d1b676e1998ba68a5cc35f874dfa9b6",
+ "checked": "2026-12-31T09:27Z",
  "faults": {},
  "words": {
   "verdict": "PASS",
-  "model": "gemini-3-flash-preview",
+  "model": "gemini-3.8-flash",
   "lines": []
  },
  "numbers": {

@@ -110,7 +110,7 @@ def build(today, queue, now):
     for p in ps:
         for x in ps[p]:
             t = x["pub"].astimezone(IST)
-            k = (t.date(), "AM" if t.hour < 12 else "PM")
+            k = (t.date(), "AM" if t.hour < 12 else "Mid" if t.hour < 17 else "PM")  # Mid: YouTube afternoon slot, from 1 Jan 2027
             slots.setdefault(k, {}).setdefault(p, x["n"])
     L += ["", "<b>Last 8 posting slots</b>",
           table("Posted", [(f"{D(k[0])} {k[1]}", *(slots[k].get(p) for p in c)) for k in sorted(slots, reverse=True)[:8]])]
@@ -153,12 +153,12 @@ def build(today, queue, now):
         L.append(f"• Facebook viewers leave after about {c['FB']['watch']:.0f} seconds, so the first seconds are where we lose them.")
     a, b, read = RECIPE
     if yt and a <= today < read:
-        done = [x for x in ps["YT"] if a <= x["pub"].astimezone(IST).date() <= b and x["pub"].astimezone(IST).hour in (7, 19)][:20]
+        done = [x for x in ps["YT"] if a <= x["pub"].astimezone(IST).date() <= b and x["pub"].astimezone(IST).hour in (7, 13, 14, 19)][:20]
         L.append(f"• YouTube recipe test: {len(done)} of 20 videos out, {sum(x['n'] > PASS for x in done)} past {PASS} views. Too early to judge, so nothing changes before the 12 Jan read.")
     L.append("• One week is a small sample. A single post can swing these numbers.")
 
     note = "Avg watch on YouTube counts only people who stayed" + (f", and runs to {D(dt.date.fromisoformat(c['YT']['to']))}" if c["YT"].get("to") else "") + "."
-    L += ["", f"<i>{note} Facebook’s weekly views are 3 seconds or longer; its slots count every play. In one slot, YouTube and the reels can carry different stories. Instagram’s past day covers its newest 15 posts.</i>"]
+    L += ["", f"<i>{note} Facebook’s weekly views are 3 seconds or longer; its slots count every play. In one slot, YouTube and the reels can carry different stories. Mid is the afternoon slot. Instagram’s past day covers its newest 15 posts.</i>"]
     return "\n".join(L)
 
 

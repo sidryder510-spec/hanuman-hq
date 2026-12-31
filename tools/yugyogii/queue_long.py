@@ -3,6 +3,7 @@
 
     python tools/yugyogii/queue_long.py <episode-id> <slot, e.g. 2026-12-23T19:30:00+05:30> "<Sid's words and time>"
 
+Slot: the weekday's YouTube time in teams/MAHADEV_YUGYOGII.md, "Posting times follow the viewers, day by day".
 Reads <episode>/yt.json (title, match, yt_description, first_comment, cover) and adds a yt_queue.json entry
 (yt_upload.py uploads it private with publishAt, up to 48 h ahead, AI label on) and a thumbs.json item (cover + first comment).
 Refuses a slot under 20 minutes away, an id already queued, or a video without a passed sound report (sound_check.py).

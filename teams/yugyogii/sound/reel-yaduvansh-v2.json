@@ -1,12 +1,12 @@
 {
  "episode": "reel-yaduvansh-v2",
  "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/reel-yaduvansh-v2-puppet.mp4",
- "sha256": "d4c4e72bbcc49f6e7e6a367f27d99d410e62fb6df6d2228958b5fb190b2dd5bc",
- "checked": "2026-12-30T07:47Z",
+ "sha256": "90c8644043c1f3c0c35beb50e959e467aab79754cc2856394cc37f3d83d705b9",
+ "checked": "2026-12-31T08:32Z",
  "faults": {},
  "words": {
   "verdict": "PASS",
-  "model": "gemini-3.8-flash",
+  "model": "gemini-flash-latest",
   "lines": []
  },
  "numbers": {

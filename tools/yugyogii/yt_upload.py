@@ -296,6 +296,8 @@ def keep_schedule(H, q, done, t=None):
             continue
         keep = {k: st[k] for k in ("embeddable", "license", "publicStatsViewable", "selfDeclaredMadeForKids",
                                    "containsSyntheticMedia") if k in st}
+        # YouTube never returns the AI label on a read, and an update that leaves it out can clear it: always send it
+        keep["containsSyntheticMedia"] = e.get("ai", True) is not False
         try:
             out = call(f"{API}/videos?part=status", data=json.dumps({"id": v["id"], "status": {**keep, "privacyStatus": "private",
                        "publishAt": want}}).encode(), method="PUT", headers={**H, "Content-Type": "application/json"})["status"]
@@ -303,7 +305,8 @@ def keep_schedule(H, q, done, t=None):
             log(f"RESCHEDULE FAILED {e['id']}: {v['id']}: {err}")
             print(f"::error::could not put back the schedule of {e['id']} ({v['id']})")
             continue
-        log(f"RESCHEDULED {e['id']}: {v['id']} {out.get('privacyStatus')} publishAt={out.get('publishAt')} (was {pa})")
+        log(f"RESCHEDULED {e['id']}: {v['id']} {out.get('privacyStatus')} publishAt={out.get('publishAt')} (was {pa})"
+            f" AI label={out.get('containsSyntheticMedia')}")
 
 
 def delete_held(H, q, done, t=None):

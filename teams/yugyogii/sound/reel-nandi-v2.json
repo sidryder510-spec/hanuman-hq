@@ -1,12 +1,12 @@
 {
  "episode": "reel-nandi-v2",
  "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/reel-nandi-v2-puppet.mp4",
- "sha256": "158f4977656b5bf454a3c29f9a56fed0461ff8b1f76164c31c909a921814b97b",
- "checked": "2026-12-30T08:25Z",
+ "sha256": "446a36bcec7dfc381043029fbb20847430b2041d74705752ff4b3ebc8a265f7a",
+ "checked": "2026-12-31T08:44Z",
  "faults": {},
  "words": {
   "verdict": "PASS",
-  "model": "gemini-3.8-flash",
+  "model": "gemini-3-flash-preview",
   "lines": []
  },
  "numbers": {

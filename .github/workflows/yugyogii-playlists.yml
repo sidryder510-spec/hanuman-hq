@@ -1,0 +1,32 @@
+name: YugYogii YouTube playlists
+
+# Sid, 30 Dec 2026: "play list creation also to be need". Creates and fills the playlists of teams/yugyogii/playlists.json,
+# and adds each new Short to its playlist once a day. Writes only on main and only when that file carries Sid's yes;
+# a push to a claude/ branch is a dry run. See tools/yugyogii/playlists.py.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, "claude/**"]
+    paths: ["teams/yugyogii/playlists.json", "tools/yugyogii/playlists.py", ".github/workflows/yugyogii-playlists.yml"]
+  schedule:
+    - cron: "20 15 * * *"  # 20:50 IST, after the evening Short
+
+permissions:
+  contents: read
+
+concurrency: {group: yugyogii-playlists, cancel-in-progress: false}
+
+jobs:
+  playlists:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u tools/yugyogii/test_playlists.py
+      - run: python -u tools/yugyogii/playlists.py
+        env:
+          WRITE: ${{ github.ref == 'refs/heads/main' && '1' || '0' }}
+          YUGYOGII_CHANNEL_ID: UCrCXXY4hrZnEMtEknk4fMYQ
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          YT_WRITE_TOKEN_YUGYOGII: ${{ secrets.YT_WRITE_TOKEN_YUGYOGII }}
