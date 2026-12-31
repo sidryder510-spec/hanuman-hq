@@ -1,8 +1,8 @@
 {
  "episode": "reel-kuber-v2",
  "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/reel-kuber-v2-puppet.mp4",
- "sha256": "7dc9e16654ed47c7e1830ed04a9c0f07f0e4c0329e8b668795c98511f88ea760",
- "checked": "2026-12-30T08:30Z",
+ "sha256": "a3d94bf2e755489fa8ed4fe0aaf215cf390bd5ba89c3bb48c170b8e6f9d1b04f",
+ "checked": "2026-12-31T02:39Z",
  "faults": {},
  "words": {
   "verdict": "PASS",
