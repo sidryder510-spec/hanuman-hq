@@ -1,8 +1,8 @@
 {
  "episode": "yt-kuber-v2",
  "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-kuber-v2-puppet.mp4",
- "sha256": "12c201b4cfa93029a9bdd18561f01ae9c85668475817bf55786447feceb53032",
- "checked": "2026-12-31T03:27Z",
+ "sha256": "2d6c478257c74525cde9dcaba979075e6744038e5036a09e43d97d02f34af25d",
+ "checked": "2026-12-31T03:51Z",
  "faults": {},
  "words": {
   "verdict": "PASS",
