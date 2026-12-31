@@ -1,0 +1,32 @@
+{
+ "key": "9f3c687a7d5f3677",
+ "requests": 1,
+ "voiced_at": "2026-12-31T08:31:50Z",
+ "split_ok": true,
+ "error": null,
+ "report": {
+  "span": [
+   0.0,
+   8.95
+  ],
+  "cuts_s": [
+   3.175
+  ],
+  "ratios": [
+   1.0,
+   1.0
+  ],
+  "pauses": [
+   [
+    2.64,
+    3.71
+   ],
+   [
+    6.1,
+    6.74
+   ]
+  ],
+  "threshold_db": -47.1,
+  "s_per_syllable": 0.156
+ }
+}
