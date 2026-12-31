@@ -79,6 +79,7 @@ Details in `STATE.md` and the team files.
 **Mira Noir (Vishnu)** — stopped on 26 Dec. Pages stay up, nothing new is made, Kaggle and LivePortrait tests dropped.
 
 ## Last sessions
+- **31 Dec ~09:30 IST (Claude Duet thread, Hanuman's 12 names script):** Sid "Write the script" = script only. `teams/yugyogii/drafts/2026-12-31-hanuman-12-naam/` (lines, kit text, role log): facts pass, script and picture plan 9/10. For Instagram and Facebook after the 12 Jan read; the 2 Jan length decision may change it. Not voiced, made or queued; each of those waits for Sid.
 - **31 Dec ~09:00 IST (Claude Duet thread, link reader sees and hears the whole video):** Sid: "Always look the entire video motion looks content music comments like share everything."
   The reader now also returns motion, look, music, effects, views, reposts, about a dozen comments and the account's usual views, and lists what it couldn't read; shares are never public. How to study a link: `tools/linkreader/HOWTO.md`. No new key or cost, nothing posted.
 - **30 Dec ~17:40 IST (Claude Duet thread, YouTube playlists):** Sid "Yes, create them": five public story playlists on YugYogii (Ravana, Hanuman, Mahabharata and Gita, Mahadev, puja and tradition), each video in one, Shorts only.

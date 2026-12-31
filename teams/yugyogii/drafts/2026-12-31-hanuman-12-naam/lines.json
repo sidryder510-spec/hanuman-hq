@@ -1,0 +1,129 @@
+{
+ "id": "ig-hanuman-12-naam",
+ "title": "हनुमान जी के 12 नाम",
+ "status": "SCRIPT ONLY (Sid, 31 Dec 2026: \"Write the script\"). Not voiced, not made, no posting OK.",
+ "platforms": "Instagram + Facebook only, after 12 Jan 2027",
+ "engine": "gemini",
+ "voice": "Charon",
+ "words": 215,
+ "lines": [
+  {
+   "text": "हनुमान जी ने रावण को थप्पड़ मारा, और रावण बोला, शाबाश!",
+   "en": "Hanuman slapped Ravana, and Ravana said: well done!",
+   "names": [],
+   "picture": "Frame 0: only Hanuman's palm enters and lands; Ravana's ten heads sway. On screen: रावण बोला, शाबाश! and the pill हनुमान जी के 12 नाम. The 12-part bar is already there, empty."
+  },
+  {
+   "text": "हनुमान जी का जवाब? उनके बारह नाम गिनिए, आख़िरी पर मिलेगा। पहला नाम तो एक चोट से पड़ा।",
+   "en": "Hanuman's answer? Count his twelve names, it comes at the last. The first name came from an injury.",
+   "names": [],
+   "picture": "Hard change to a plain, unpainted leather puppet, grey, eyes shut, no ornaments. Part 12 of the bar blinks once. On screen: जवाब? 12वें नाम पर"
+  },
+  {
+   "text": "इंद्र के वज्र से ठोड़ी टूटी। संस्कृत में ठोड़ी यानी हनु, इसलिए हनुमान।",
+   "en": "Indra's thunderbolt broke his chin. In Sanskrit the chin is hanu, so: Hanuman.",
+   "names": [
+    1
+   ],
+   "picture": "1 हनुमान (ठोड़ी वाले): a spark hits the jaw; the face lines and the mark on the chin are drawn in."
+  },
+  {
+   "text": "माँ अंजना ने जन्म दिया, तो अंजनासूनु। पिता पवन देव, तो वायुपुत्र। और पवन के बेटे में ताक़त कितनी?",
+   "en": "Mother Anjana bore him: Anjanasunu. His father is the wind god: Vayuputra. And how strong is the wind's son?",
+   "names": [
+    2,
+    3
+   ],
+   "picture": "2 अंजनासूनु (अंजना के बेटे): his mother's hands set a crown on him. 3 वायुपुत्र (पवन के बेटे): a gust, and a scarf starts flying; it flies to the end."
+  },
+  {
+   "text": "ताक़त इतनी कि नाम ही पड़ गया, महाबल।",
+   "en": "So strong that it became a name: Mahabala.",
+   "names": [
+    4
+   ],
+   "picture": "4 महाबल (बहुत बलवान): the mace drops into his right hand and the ground shakes."
+  },
+  {
+   "text": "पर पाँचवाँ नाम ताक़त का नहीं, प्यार का है। रामेष्ट, राम जी के प्यारे।",
+   "en": "But the fifth name is about love, not strength. Rameshta: dear to Ram.",
+   "names": [
+    5
+   ],
+   "picture": "5 रामेष्ट (राम के प्यारे): a tilak appears, and colour spreads from it over the whole grey puppet. The biggest change so far."
+  },
+  {
+   "text": "छठा है फाल्गुनसख, अर्जुन के दोस्त। पर अर्जुन तो महाभारत के हैं?",
+   "en": "The sixth is Phalgunasakha: Arjuna's friend. But Arjuna belongs to the Mahabharata?",
+   "names": [
+    6
+   ],
+   "picture": "6 फाल्गुनसख (अर्जुन के दोस्त): a tall flag with Hanuman's own figure on the cloth unfurls behind him. On the question the name label changes to: अर्जुन तो महाभारत के हैं?"
+  },
+  {
+   "text": "हाँ, हनुमान जी वहाँ भी थे, अर्जुन के झंडे पर।",
+   "en": "Yes, Hanuman was there too: on Arjuna's flag.",
+   "names": [],
+   "picture": "Quick pull back: that flag stands on a chariot, small Arjuna below. On screen: अर्जुन के झंडे पर हनुमान जी. Push in again; the flag stays, small, behind his left shoulder."
+  },
+  {
+   "text": "अब आँखें देखिए, लाल-भूरी। इसलिए पिंगाक्ष। और साहस? उसकी हद ही नहीं, अमितविक्रम।",
+   "en": "Now look at the eyes, reddish brown. That is why Pingaksha. And courage? It has no limit: Amitavikrama.",
+   "names": [
+    7,
+    8
+   ],
+   "picture": "7 पिंगाक्ष (लाल-भूरी आँखें): push in; the eyes, shut until now, open. 8 अमितविक्रम (बेहद साहसी): a glow rises behind him. He keeps his size."
+  },
+  {
+   "text": "हद होती, तो समुद्र पर रुक जाते। लाँघ गए, और कहलाए उदधिक्रमण।",
+   "en": "With a limit he would have stopped at the sea. He leapt it: Udadhikramana.",
+   "names": [
+    9
+   ],
+   "picture": "9 उदधिक्रमण (समुद्र लाँघने वाले): he rises, waves roll in under his feet and stay."
+  },
+  {
+   "text": "उस पार सीता जी दुखी बैठी थीं। दुख मिटाया, तो सीताशोकविनाशन। फिर लक्ष्मण की जान पर बन आई।",
+   "en": "Across it sat Sita, in sorrow. He ended it: Sitashokavinashana. Then Lakshman's life was in danger.",
+   "names": [
+    10
+   ],
+   "picture": "10 सीताशोकविनाशन (सीता का दुख मिटाने वाले): the Ashoka garden; Sita sits with her head down and lifts it on दुख मिटाया. On the name a large Ashoka flower lands on his crown and stays. Then Lakshman falls, in shadow, at the edge."
+  },
+  {
+   "text": "बूटी वाले पहाड़ की चोटी ही उठा लाए! ग्यारहवाँ, लक्ष्मणप्राणदाता।",
+   "en": "He carried back the very peak of the herb mountain! The eleventh: Lakshmanapranadata.",
+   "names": [
+    11
+   ],
+   "picture": "11 लक्ष्मणप्राणदाता (लक्ष्मण को प्राण देने वाले): the glowing peak lands on his raised left hand; the shadow of Lakshman sits up."
+  },
+  {
+   "text": "अब बारहवाँ, और सामने वही रावण। दशग्रीवस्य दर्पहा, दस सिर वाले का घमंड तोड़ने वाले।",
+   "en": "Now the twelfth, and there stands Ravana again. Dashagrivasya Darpaha: he who breaks the ten-headed one's pride.",
+   "names": [
+    12
+   ],
+   "picture": "12 दशग्रीवस्य दर्पहा (रावण का घमंड तोड़ने वाले): Ravana's ten-headed shadow bows. The bar fills and turns gold. First full look at the finished puppet."
+  },
+  {
+   "text": "और उस शाबाशी का जवाब? धिक्कार है मेरे बल पर, जो तू अब तक ज़िंदा है!",
+   "en": "And the answer to that praise? Shame on my strength, that you are still alive!",
+   "names": [],
+   "picture": "The moment just after the slap: Ravana's ten heads still swaying, the finished puppet facing him, mace in right hand, peak on left. No hand strikes. The words stand on screen."
+  },
+  {
+   "text": "ये बारह नाम आनंद रामायण में हैं। सोते समय, उठते ही, या सफ़र पर निकलते वक़्त लीजिए।",
+   "en": "These twelve names are in the Ananda Ramayana. Take them at bedtime, on waking, or when you set out.",
+   "names": [],
+   "picture": "All 12 names in order, two columns, each with its short Hindi meaning under it, held still for the whole line, so people can screenshot it."
+  },
+  {
+   "text": "ऐसी और कथाओं के लिए YugYogii को फ़ॉलो कीजिए।",
+   "en": "For more stories like this, follow YugYogii.",
+   "names": [],
+   "picture": "Finished puppet, gold bar, pill फ़ॉलो कीजिए, held to the end."
+  }
+ ]
+}
