@@ -117,7 +117,7 @@ const BEATS = (L, DUR) => {
     B(14, P(14, 'अब कौन मारेगा मुझे?'), ['Ravana laughed before Brahma: he drowned, she is in my box. ', {k: 'Who will kill me now'}, '?']),
     B(15, P(15, 'शादी तो हो चुकी'), ['Brahma said: ', {k: 'the wedding is already done'}, '.']),
     B(16, P(16, 'बंद एक, निकले तीन!'), ['The box was brought. He had locked in one, ', {k: 'and three came out'}, '.']),
-    B(17, P(17, 'राम आज ही आ जाएँगे'), ['Ravana ran with his sword. Brahma stopped him: kill them today, and ', {k: 'Rama will come today'}, '.']),
+    B(17, P(17, 'राम आज ही आ जाएँगे'), ['Ravana ran with his sword. Brahma: kill them today, and ', {k: 'Rama will come today'}, '.']),
     B(18, P(18, 'अयोध्या भिजवा दिया'), ['Beaten, Ravana ', {k: 'sent all three to Ayodhya'}, '.']),
     B(19, P(19, 'बरसों बाद, राम आए'), ["And years later, in that same Kaushalya's lap, ", {k: 'came Rama'}, '.']),
     {t: L[20], e: DUR + 1, pills: [['सब्सक्राइब कीजिए', L[20] + 0.1]], cap: ['', {k: 'Follow and subscribe'}, ' to YugYogii.']},

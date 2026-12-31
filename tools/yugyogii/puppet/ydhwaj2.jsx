@@ -108,7 +108,7 @@ const BEATS = (L, DUR) => {
     B(10, P(10, 'शांत हो जाओ, हनुमान'), ['Krishna looked up: ', {k: 'calm down, Hanuman. Look at me'}, '.']),
     B(11, P(11, 'ये त्रेता युग नहीं है'), ['This is not the Treta Yuga. Keep staring and ', {k: 'Karna will die of your gaze alone'}, '.']),
     B(12, P(12, 'वापस अपनी जगह'), ['Hanuman looked at his Lord and ', {k: 'sat back down'}, '.']),
-    B(13, P(13, 'महाभारत, शल्य पर्व', 'आज पहले तुम उतरो', 3), ['The war ended. The Mahabharata says Krishna told him at the camp: ', {k: 'today, you get down first'}, '.']),
+    B(13, P(13, 'महाभारत, शल्य पर्व', 'आज पहले तुम उतरो', 3), ['The war ended. Krishna told him at the camp: ', {k: 'today, you get down first'}, '.']),
     B(14, P(14, 'अर्जुन उतर गए'), ['Arjuna took his bow and ', {k: 'stepped down'}, '.']),
     B(15, P(15, 'हनुमान जी ओझल हो गए'), ['Then Krishna got down, and at that moment ', {k: 'Hanuman vanished from the flag'}, '.']),
     B(16, P(16, 'पूरा रथ राख'), ['No fire was seen, yet the whole chariot ', {k: 'turned to ash'}, '. Nothing was left.']),

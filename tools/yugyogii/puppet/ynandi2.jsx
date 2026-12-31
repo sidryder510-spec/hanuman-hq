@@ -88,7 +88,7 @@ const BEATS = (L, DUR) => {
     B(14, P(14, 'जाओ, हल खींचो'), ["Your mistake, so your labour. ", {k: "Go and pull the farmers' plough"}, '.']),
     B(15, P(15, 'तभी से बैल खेत में'), ['The tale says that since then ', {k: 'the bull has ploughed the fields'}, '.']),
     B(16, P(16, 'हर रोटी के पीछे एक बैल'), ['Tractors are recent. Before that, ', {k: 'behind every roti walked a bull'}, '.']),
-    B(17, P(17, '16 जनवरी को मट्टू पोंगल'), ['So Tamil Nadu keeps Mattu Pongal the day after Pongal, ', {k: 'this time on 16 January'}, '. Mattu means cattle.']),
+    B(17, P(17, '16 जनवरी को मट्टू पोंगल'), ['Tamil Nadu keeps Mattu Pongal the day after Pongal: ', {k: '16 January'}, '. Mattu means cattle.']),
     B(18, P(18, 'उस दिन बैल की छुट्टी'), ['The bull gets a day off: ', {k: 'bathed, horns painted, garlands and bells'}, '.']),
     B(19, P(19, 'पोंगल की खिचड़ी उसे भी'), ['Then he is fed pongal too, and ', {k: 'led around the village'}, '.']),
     B(20, P(20, 'एक दिन की माफ़ी'), ['For one day a year, ', {k: "Nandi's punishment is forgiven"}, '.']),
