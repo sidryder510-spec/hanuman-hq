@@ -30,11 +30,13 @@ def boing(): t = tt(.45); return np.sin(2 * np.pi * (120 * t + 190 * t * t) + 2.
 def burp(): t = tt(.42); f = 105 - 45 * t / .42; return lp(np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * (.6 + .4 * np.sin(2 * np.pi * 31 * t)), 520) * np.sin(np.pi * t / .42) ** .6 * 1.4
 def fire(d): t = tt(d); return (lp(rng.normal(size=len(t)), 500) * 2.4 + lp((rng.random(len(t)) > .9994) * 9., 1500)) * np.minimum(1, t / .3) * np.minimum(1, (d - t) / .3)
 def clang(): t = tt(.9); return sum(np.sin(2 * np.pi * f * t) * a for f, a in [(870, 1), (1493, .7), (2311, .5), (3170, .35)]) * np.exp(-6 * t) * (1 - np.exp(-t * 1500))
-if pathlib.Path('cut.json').exists():  # effects are listed on the film's own clock; those inside the cut line go with it
-    _put, (_f, _n) = put, json.load(open('cut.json')); A, B = _f / 30, (_f + _n) / 30
+if pathlib.Path('cut.json').exists():  # effects are listed on the film's own clock; those in a dropped stretch go with it
+    _put, _S = put, json.load(open('cut.json'))
     def put(x, at, g=1):
-        if at < A: _put(x, at, g)
-        elif at >= B - .1: _put(x, at - B + A, g)
+        o = 0
+        for p, q in _S:
+            if p / 30 - .1 <= at < q / 30 - .1: return _put(x, max(0, o + at - p / 30), g)
+            o += (q - p) / 30
 exec(open('ev.py').read())
 mix += .42 * np.pad(M, (0, N - len(M))); mix *= duck * .62; mix += 1.75 * V
 mix *= np.minimum(1, (DUR - np.arange(N) / SR) / .12); mix = np.tanh(mix)
