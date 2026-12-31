@@ -171,7 +171,7 @@ const scenes = [
   ({t, k}) => <g><g transform={`translate(540 ${FLOOR}) scale(1.7)`}><Peak x={0} y={0} s={1.0} c="#dfe8f4" /><Peak x={-180} y={0} s={0.7} c="#b8cbe0" /></g><At x={330} s={1.15}><Shiva t={t} arm={0.7} /></At><At x={760} s={1.1} flip><Kuber arm={0.7} /></At></g>,
   ({t, k}) => <g><Glow r={640} /><LingaBig x={800} s={1.45} glow={1} /><At x={210} s={1.15}><Guni folded={1} /></At><g transform="translate(480 1400)"><Diya t={t} s={2.4} /></g></g>,
 ];
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ykuber2', hold: true});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ykuber2', hold: true, capHigh: {3: 55, 8: 80, 11: 135}});
 const Thumb = () => (
   <Cover sky={NIGHT} title="कुबेर पहले चोर थे?" pill="धन के देवता">
     <LingaBig x={800} s={1.0} glow={0.7} /><At x={330} s={0.98}><Guni arm={0.8} /></At><Thali x={585} y={1040} s={0.8} />

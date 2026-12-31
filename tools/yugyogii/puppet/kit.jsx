@@ -3,6 +3,10 @@ import React from 'react';
 import {AbsoluteFill, Audio, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 
 export const FPS = 30, W = 1080, H = 1920, FLOOR = 1440;
+// capHigh (6-15 Jan 2027 videos): the English line sits at 68 to 80% of the height, clear of the app's own text at the bottom.
+// The dark strip starts at STAGE and the pictures move up by LIFT; capHigh = {line: lift or [lift, scale]} where a picture needs its own.
+const STAGE = 1290, LIFT = 120;
+const highAt = (v = LIFT) => { const [up, s] = [v, 1].flat(); return `translate(${540 * (1 - s)} ${-up}) scale(${s})`; };
 export const FONT = 'Poppins, sans-serif';
 const C = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'};
 export const ease = (x) => 1 - Math.pow(1 - x, 3);
@@ -38,8 +42,8 @@ export const Sky = ({cols, t}) => (
   </>
 );
 
-export const Hills = ({t}) => (
-  <svg width={W} height={H} style={{position: 'absolute'}}>
+export const Hills = ({t, up = 0}) => (
+  <svg width={W} height={H} style={{position: 'absolute', top: -up}}>
     <path d={`M0 1180 Q 220 1040 460 1130 T 1080 1090 V ${FLOOR} H0Z`} fill="#fff" opacity="0.13" transform={`translate(${Math.sin(t * 0.3) * 8 - 10.8} 0) scale(1.02 1)`} />
     <path d={`M0 1260 Q 300 1150 600 1240 T 1080 1210 V ${FLOOR} H0Z`} fill="#2a1840" opacity="0.18" />
     <path d={`M0 1330 Q 260 1270 540 1320 T 1080 1300 V ${FLOOR} H0Z`} fill="#2a1840" opacity="0.22" />
@@ -59,14 +63,14 @@ export const Bunting = ({t}) => {
   );
 };
 
-export const Floor = ({t}) => (
-  <svg width={W} height={H - FLOOR} style={{position: 'absolute', top: FLOOR}}>
-    <rect width={W} height={H - FLOOR} fill="#1d1124" />
+export const Floor = ({t, high}) => (
+  <svg width={W} height={H - (high ? STAGE : FLOOR)} style={{position: 'absolute', top: high ? STAGE : FLOOR}}>
+    <rect width={W} height={H} fill="#1d1124" />
     <line x1="0" y1="18" x2={W} y2="18" stroke="#8a6a9a" strokeWidth="3" strokeDasharray="3 12" />
     {Array.from({length: 9}, (_, i) => {
       const x = 60 + i * 120, fl = 1 + 0.12 * Math.sin(t * 9 + i * 1.7);
       return (
-        <g key={i} transform={`translate(${x} 70)`}>
+        <g key={i} transform={`translate(${x} ${high ? 340 : 70})`}>
           <ellipse cx="0" cy="-14" rx={22 * fl} ry={30 * fl} fill="#ffb347" opacity="0.18" />
           <path d={`M0 ${-26 * fl} Q 8 -8 0 0 Q -8 -8 0 ${-26 * fl}Z`} fill="#ffcf5a" />
           <path d="M-16 2 Q 0 16 16 2Z" fill="#b5652a" />
@@ -89,8 +93,8 @@ export const Pill = ({text, y, start, t, big}) => {
   );
 };
 
-export const Caption = ({parts, start, t}) => (
-  <div style={{position: 'absolute', top: FLOOR + 150, width: W, display: 'flex', justifyContent: 'center', opacity: ramp(t, start, start + 0.2)}}>
+export const Caption = ({parts, start, t, high}) => (
+  <div style={{position: 'absolute', top: high ? STAGE + 24 : FLOOR + 150, width: W, display: 'flex', justifyContent: 'center', opacity: ramp(t, start, start + 0.2)}}>
     <div style={{width: 920, fontFamily: 'Georgia, "DejaVu Serif", serif', fontWeight: 700, fontSize: 46, lineHeight: 1.3, color: '#fdf3e0', textAlign: 'center',
       background: '#2b0f12', border: '3px solid #d9a441', borderRadius: 14, padding: '22px 30px'}}>
       {parts.map((p, i) => (typeof p === 'string' ? <span key={i}>{p}</span> : <span key={i} style={{color: '#f5c542'}}>{p.k}</span>))}
@@ -99,12 +103,12 @@ export const Caption = ({parts, start, t}) => (
 );
 
 // beats: [{t, e, pills: [[text, start]], cap: [...]}]
-export const Texts = ({beats, t}) => {
+export const Texts = ({beats, t, high}) => {
   const B = beats.find((b) => t < b.e) || beats[beats.length - 1];
   return (
     <>
       {B.pills.map(([txt, st], i) => <Pill key={txt + i} text={txt} y={150 + i * 112} start={st} t={t} big={i === 0} />)}
-      <Caption key={B.t} parts={B.cap} start={B.t} t={t} />
+      <Caption key={B.t} parts={B.cap} start={B.t} t={t} high={high} />
     </>
   );
 };
@@ -431,7 +435,7 @@ export const Branch = ({x1, y1, x2, y2, o = 1}) => <path opacity={o} d={`M${x1} 
 // ---------------------------------------------------------------------------------------------------------------
 // Remake: one reel from a list of per-line scenes. scenes[i] = ({t, k}) => svg, shown while line i is spoken.
 // k(a, b) = 0..1 ease from L[i]+a to L[i]+b (b default: end of line). options = numbered answers shown with the last line.
-export const makeRemake = ({TIMING, BEATS, SKY, scenes, options, optionsLine, bubble, voice, hold}) => {
+export const makeRemake = ({TIMING, BEATS, SKY, scenes, options, optionsLine, bubble, voice, hold, capHigh}) => {
   const L = TIMING.lines.map((l) => l.start);
   const END = TIMING.lines[TIMING.lines.length - 1].end;
   const DUR = Math.round((END + 1.6) * 10) / 10;
@@ -452,7 +456,7 @@ export const makeRemake = ({TIMING, BEATS, SKY, scenes, options, optionsLine, bu
       <AbsoluteFill style={{background: '#000'}}>
         <AbsoluteFill style={{transform: `scale(${camZ})`, transformOrigin: '50% 58%'}}>
           <Sky cols={sky} t={t} />
-          <Hills t={t} />
+          <Hills t={t} up={capHigh ? FLOOR - STAGE : 0} />
           <Bunting t={t} />
           <svg width={W} height={H} style={{position: 'absolute'}}>
             <Defs />
@@ -460,7 +464,7 @@ export const makeRemake = ({TIMING, BEATS, SKY, scenes, options, optionsLine, bu
               const o = A(i);
               if (o <= 0.001) return null;
               const k = (a = 0.4, b) => ramp(t, L[i] + a, b === undefined ? nx(i) - 0.2 : L[i] + b, 0, 1, ease);
-              return <g key={i} opacity={o}><S t={t} k={k} L={L} /></g>;
+              return <g key={i} opacity={o} transform={capHigh ? highAt(capHigh[i]) : undefined}><S t={t} k={k} L={L} /></g>;
             })}
           </svg>
           {bubble && (() => {
@@ -487,8 +491,8 @@ export const makeRemake = ({TIMING, BEATS, SKY, scenes, options, optionsLine, bu
           )}
         </AbsoluteFill>
         <Vignette />
-        <Floor t={t} />
-        <Texts beats={BEATS(L, DUR)} t={t} />
+        <Floor t={t} high={capHigh} />
+        <Texts beats={BEATS(L, DUR)} t={t} high={capHigh} />
         <Audio src={staticFile(`${voice}/voice.wav`)} />
         <Audio src={staticFile(`${voice}/music.wav`)} volume={0.35} />
       </AbsoluteFill>

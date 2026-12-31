@@ -163,7 +163,7 @@ const scenes = [
   ({t, k}) => <g><g transform={`translate(810 ${FLOOR}) scale(2.2)`}><House w={230} h={260} palace t={t} /></g><g transform={`translate(${120 * k(0, 3)} 0)`}><At x={120} s={0.95}><Sum /></At><At x={290} s={1.05}><Dash /><Garl /></At><At x={470} s={1.0}><Kau /><Garl /></At></g></g>,
   ({t, k}) => <g><Glow r={640} /><g transform={`translate(470 ${FLOOR + 300}) scale(1.7)`}><Kau arm={0.4} /></g><g transform="translate(640 1130)"><circle r="260" fill="url(#aura)" /><g transform="scale(1.0)"><path d="M-130 20 Q -140 -70 -20 -80 Q 110 -80 130 0 Q 100 80 -20 80 Q -110 80 -130 20Z" fill="#f4d35e" stroke="#c9862a" strokeWidth="7" /><g transform="translate(74 -46) scale(1.05)"><Face r={58} skin="#4f93b8" tilak="#c43c3c" /></g></g></g></g>,
 ];
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ykaush2', hold: true});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ykaush2', hold: true, capHigh: {0: 65, 2: 15, 14: 95}});
 const Thumb = () => (
   <Cover sky={STORM} title="सीता से पहले कौशल्या?" pill="रावण का संदूक">
     <At x={270} s={0.84}><RavB arm={0.9} laugh /></At><Box x={760} y={1430} s={1.05} open={1} id="bt"><g transform="translate(0 40) scale(0.66)"><Kau folded={1} /></g></Box>

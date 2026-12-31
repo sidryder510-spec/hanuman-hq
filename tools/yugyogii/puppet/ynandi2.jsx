@@ -149,7 +149,7 @@ const scenes = [
   ({t, k}) => { const m = k(2.6, 3.2); return <g><g opacity={1 - m}><Bl x={360} s={1.25} t={t} deco={1} sad={0.45} /><Tho x={830} y={1230} s={0.8} /><At x={980} s={0.98} flip><Vill c="#c43c3c" lady arm={0.6} /></At></g><g opacity={m}>{[[160, 1.3], [900, 1.4]].map(([x, s]) => <g key={x} transform={`translate(${x} ${FLOOR}) scale(${s})`}><Hut s={0.9} /></g>)}<g transform={`translate(${-60 + 140 * k(2.8, 5)} 0)`}><Bl x={470} s={1.05} t={t} deco={1} walk={1} /><At x={850} s={0.9}><Farmer arm={0.5} /></At></g></g></g>; },
   ({t, k}) => <g><Glow r={660} /><g transform="translate(500 940)"><Halo r={470} t={t} o={0.6} /></g><Bl x={450} s={1.4} t={t} deco={1} /></g>,
 ];
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ynandi2', bubble: {line: 2, text: 'पोंगल की लोक कथा', y: 300, to: 3}, hold: true});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ynandi2', bubble: {line: 2, text: 'पोंगल की लोक कथा', y: 300, to: 3}, hold: true, capHigh: {0: [50, 0.92], 2: [-20, 0.87], 3: [-45, 0.84], 6: [-45, 0.86]}});
 const Thumb = () => (
   <Cover sky={DUSK} title="रोज़ खाना क्यों?" pill="नंदी की ग़लती">
     <Bl x={410} s={1.05} t={0.4} sad={0.8} /><Tho x={800} y={1390} s={0.85} />

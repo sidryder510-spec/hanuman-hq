@@ -117,7 +117,7 @@ const scenes = [
   ({t, k}) => <g><Fight x={270} s={1.25} c="#7a4ab0" t={t} /><g transform={`translate(830 ${FLOOR}) scale(-1.25 1.25) rotate(${4 * Math.sin(t * 6 + 2)})`}><Shadow><Royal skin={SK} robe="#8e1c14" dhoti="#f4d35e" crown="king" beard="dark" arm={0.9} /></Shadow><g transform="translate(225 -510)"><Musal y={-80} rot={14} s={0.8} /></g></g><Grass h={130} t={t} /></g>,
   ({t, k}) => <g><Sea t={t} y={1180} /><path d="M0 1310 Q 300 1270 600 1310 T 1080 1300 V 1440 H 0Z" fill="#e8c878" /><g opacity={1 - 0.5 * k(1.4, 2.4)}>{Array.from({length: 40}, (_, i) => <circle key={i} cx={(i * 131) % 1080} cy={1330 + (i * 37) % 90} r="9" fill="#5a626e" />)}</g><At x={780} s={1.2} o={k(1.8, 2.6)} flip><Krishna /></At><g transform={`translate(0 ${FLOOR - 40}) scale(1 ${Math.max(0.02, k(1.4, 3))}) translate(0 ${-(FLOOR - 40)})`}><Grass y={FLOOR - 40} h={560} t={t} n={40} /></g></g>,
 ];
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ryadu2', bubble: {line: 2, text: 'महाभारत, मौसल पर्व', y: 300}, hold: true});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ryadu2', bubble: {line: 2, text: 'महाभारत, मौसल पर्व', y: 300}, hold: true, capHigh: {2: [-20, 0.87]}});
 const Thumb = () => (
   <Cover sky={FIRE} title="लगभग पूरा वंश मिटा?" pill="कृष्ण और एक मज़ाक">
     <At x={270} s={0.78}><Krishna /></At><Musal x={780} y={1130} rot={14} s={1.35} glow={1} /><Grass h={130} t={0.3} />

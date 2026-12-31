@@ -169,7 +169,7 @@ const scenes = [
   ({t, k}) => <g><Glow r={560} /><At x={350} s={1.3}><Kris arm={0.5} /></At><At x={800} s={1.15} flip><Arjuna folded={1} /></At></g>,
   ({t, k}) => <g><At x={230} s={1.2}><Bow x={236} y={-495} s={1.2} /><Royal skin="#d9a77a" robe="#f4f1e8" dhoti="#f4f1e8" trim="#c43c3c" beard jata arm={1} /></At><At x={850} s={1.2} flip><Bow x={236} y={-495} s={1.2} /><Karna arm={1} /></At><circle cx="540" cy="850" r={90 + 20 * Math.sin(t * 9)} fill="#ffcf5a" opacity="0.85" /><circle cx="540" cy="850" r="190" fill="url(#aura)" /></g>,
 ];
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ydhwaj2', hold: true});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ydhwaj2', hold: true, capHigh: {1: 60, 2: 15, 3: 100, 8: 90, 9: 90, 12: 85, 13: 80}});
 const Thumb = () => (
   <Cover sky={FIRE} title="रथ क्यों जल गया?" pill="झंडे पर हनुमान">
     <circle cx="430" cy="1180" r="560" fill="#e8582a" opacity="0.4" /><Rath x={400} s={0.84} t={0.3} kr={0} ar={0} hs={0.85} />{[[240, 1270], [400, 1290], [500, 1250], [300, 1370]].map(([x, y], i) => <path key={i} d={`M${x} ${y} l 26 -34 l 14 26 l 30 -30`} stroke="#ff9a3a" strokeWidth="11" fill="none" strokeLinecap="round" />)}<Embers t={0.4} />

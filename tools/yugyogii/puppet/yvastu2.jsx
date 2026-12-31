@@ -180,7 +180,7 @@ const scenes = [
   ({t, k}) => <g><Mandala y={900} c={104} fig={0.25} mid={k(1.8, 2.2)} t={t} /><g opacity={k(1.8, 2.4)} transform="translate(540 1040) scale(0.52)"><Shadow><Brahma4 /></Shadow></g></g>,
   ({t, k}) => <g><Glow r={600} /><BigHouse t={t} y={980} s={2.0} /><Ground y={980} /><Down y={1300} s={1.35} t={t} /><g transform="translate(180 1130) scale(1.0)"><Plate /></g></g>,
 ];
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'yvastu2', bubble: {line: 2, text: 'मत्स्य पुराण की कथा', y: 300}, hold: true});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'yvastu2', bubble: {line: 2, text: 'मत्स्य पुराण की कथा', y: 300}, hold: true, capHigh: {2: [-20, 0.87], 4: 90, 6: 25, 7: 90, 10: 150, 18: [-8, 0.88], 19: [-8, 0.88], 20: [-8, 0.88]}});
 const Thumb = () => (
   <Cover sky={DUSK} title="घर के नीचे कौन?" pill="वास्तु पुरुष">
     <g transform="translate(540 1130) scale(1.35)"><House w={250} h={150} t={0.3} /></g><Ground y={1130} /><Down x={960} y={1300} s={1.2} t={0.3} />

@@ -158,7 +158,7 @@ const scenes = [
   ({t, k}) => <g><At x={270} s={1.3}><Jal arm={1} /></At><g opacity={k(1.8, 2.4)}><At x={910} s={1.05} flip><Parvati /></At><At x={700} s={1.2} flip><Shiva t={t} /></At></g><Bub x={380} y={455} text="पार्वती मुझे दे दो" s={0.9} o={k(3.6, 4)} /></g>,
   ({t, k}) => { const a = k(1.8, 3.2); return <g><At x={250} s={1.3}><Shiva t={t} arm={1} /></At><Lie x={1060} y={1385} s={0.72} o={k(3.3, 3.9)}><Jal /></Lie><g opacity={1 - k(3.2, 3.8)} transform={`translate(860 ${FLOOR}) rotate(${-14 * k(3.2, 3.8)})`}><g transform="scale(-1.2 1.2)"><Shadow><Jal folded={0} /></Shadow></g></g><g transform={`translate(${590 + 270 * a} ${800})`}><Chakra t={t * 2} r={90} /></g></g>; },
 ];
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'rjaland2', hold: true});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'rjaland2', hold: true, capHigh: {0: 60, 6: 85, 11: 95, 12: 85, 14: 15}});
 const Thumb = () => (
   <Cover sky={SEA} title="लक्ष्मी जी का भाई?" pill="असुर जालंधर">
     <At x={310} s={0.95}><Lakshmi t={0.3} coins={0} /></At><At x={780} s={1.0} flip><Jal arm={0.3} /></At>

@@ -118,7 +118,7 @@ const scenes = [
   ({t, k}) => <g><Medal id="l20" x={285} y={900} r={228}><g transform="translate(-20 860) scale(1.6)"><Lak bow={0} shut={k(0.4, 1.4)} /></g></Medal><Medal id="u20" x={795} y={900} r={228}><g transform="translate(-20 860) scale(1.6)"><Urm shut={1 - k(2.2, 3)} /></g></Medal><Zzz x={360} y={690} t={t} o={k(1.2, 1.8)} /><g opacity={k(2.4, 3)}><g transform="translate(795 900)"><Halo r={246} t={t} /></g></g></g>,
   ({t, k}) => <g><Hall /><g transform={`translate(650 ${FLOOR - 10}) scale(1.05)`}><Throne /></g><At x={650} s={0.92}><Ram /></At><At x={930} s={1.1} flip><Urm folded={1} /></At><Lie x={500} y={1385} s={0.62}><Lak bow={0} shut={1} /></Lie><Zzz x={150} y={1240} t={t} /></g>,
 ];
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'rlneend2', bubble: {line: 3, text: 'ये लोक कथा है', y: 300}, hold: true});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'rlneend2', bubble: {line: 3, text: 'ये लोक कथा है', y: 300}, hold: true, capHigh: {0: 80, 1: 140, 2: 160, 3: [-20, 0.87], 4: 40, 7: 85, 11: 150}});
 const Thumb = () => (
   <Cover sky={NIGHT} title="14 साल नहीं सोए?" pill="लक्ष्मण और निद्रा देवी">
     <At x={330} s={1.0}><Lak arm={0.6} /></At><At x={770} s={1.0} flip><Nidra t={0.4} /></At>

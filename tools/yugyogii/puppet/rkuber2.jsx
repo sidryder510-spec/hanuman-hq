@@ -153,7 +153,7 @@ const scenes = [
   ({t, k}) => <g><Glow r={640} /><At x={270} s={1.3}><Shiva t={t} arm={0.9} /></At><Coins x={560} s={1.5} /><g opacity={k(1.2, 1.8)}><Coins x={940} s={1.3} /><At x={800} s={1.1} flip><Kuber folded={1} /></At></g><g opacity={k(3.2, 3.7)}><Tag x={790} y={560} text="कुबेर" s={1.4} /></g></g>,
   ({t, k}) => <g><Glow r={640} /><LingaBig x={800} s={1.45} glow={1} /><At x={210} s={1.15}><Guni folded={1} /></At><g transform="translate(480 1400)"><Diya t={t} s={2.4} /></g></g>,
 ];
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'rkuber2', hold: true});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'rkuber2', hold: true, capHigh: {5: 80, 7: 135}});
 const Thumb = () => (
   <Cover sky={NIGHT} title="कुबेर पहले चोर थे?" pill="धन के देवता">
     <LingaBig x={800} s={1.0} glow={0.7} /><At x={330} s={0.98}><Guni arm={0.8} /></At><Thali x={585} y={1040} s={0.8} />

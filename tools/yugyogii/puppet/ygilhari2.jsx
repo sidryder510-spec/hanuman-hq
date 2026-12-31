@@ -149,7 +149,7 @@ const scenes = [
   ({t, k}) => <g><Glow r={680} /><Palm x={560} y={1290} s={1.3} /><G x={500} y={1310} s={1.9} t={t} stripes={k(0.4, 1.8)} /><g transform="translate(500 1080)"><Halo r={430} t={t} o={0.5 * k(1, 2)} /></g></g>,
   ({t, k}) => <g><g transform={`translate(120 0)`}><Tree x={760} s={1.7} /></g><G x={250 + 60 * k(0, 4)} s={1.25} t={t} stripes={1} run={1} /><G x={720} s={0.95} t={t + 1} stripes={1} flip /></g>,
 ];
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ygilhari2', hold: true});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ygilhari2', hold: true, capHigh: {}});
 const Thumb = () => (
   <Cover sky={SUN} title="ये 3 धारियाँ किसकी?" pill="गिलहरी और श्रीराम">
     <Glow y={1120} r={560} /><G x={520} y={1430} s={1.65} t={0.4} stripes={1} />

@@ -180,7 +180,7 @@ const scenes = [
   ({t, k}) => <g><Glow r={640} /><g transform="translate(540 960)"><Halo r={430} t={t} o={0.7} /></g><At x={540} s={1.35} o={k(0, 0.6)}><Nar /></At></g>,
   ({t, k}) => <g><g transform={`translate(660 ${FLOOR - 120})`}><RedTemple s={1.75} t={t} /></g><River t={t} y={1320} /><At x={210} y={1320} s={1.05}><Br /></At><g opacity={k(2.8, 3.2)}><Tag x={660} y={1240} text="पुष्कर" s={1.2} /></g></g>,
 ];
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'rnarad2', bubble: {line: 4, text: 'ब्रह्मवैवर्त पुराण', y: 300}, hold: true});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'rnarad2', bubble: {line: 4, text: 'ब्रह्मवैवर्त पुराण', y: 300}, hold: true, capHigh: {3: 85, 4: [-20, 0.87], 5: 90, 7: 85, 8: 75, 10: 40}});
 const Thumb = () => (
   <Cover sky={FIRE} title="पिता को ही श्राप?" pill="नारद और ब्रह्मा">
     <At x={300} s={0.92}><Nar arm={0.95} veena={0} /></At><At x={800} s={0.92} flip><Brahma4 folded={1} /></At><Bolt x={560} y={985} s={0.8} />
