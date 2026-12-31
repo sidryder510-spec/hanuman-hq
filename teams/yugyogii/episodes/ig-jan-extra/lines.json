@@ -1,0 +1,25 @@
+{
+ "id": "ig-jan-extra",
+ "title": "Two extra lines for ig-pehli-roti (after \"संत थे नामदेव\") and ig-dehri (before the follow line); not an episode",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.35,
+ "max_total_s": 75.0,
+ "platforms": "Instagram + Facebook only, never YouTube before the 12 Jan read",
+ "comp": "leather puppets, not the kit.jsx puppets",
+ "sources": "teams/yugyogii/drafts/2026-12-31-jan-3-5-leather/ROLE_LOG.md",
+ "status": "DRAFT. Not a posting OK.",
+ "lines": [
+  {
+   "src": "-",
+   "text": "कहते हैं, उन्हें हर जीव में भगवान दिखते थे।"
+  },
+  {
+   "src": "-",
+   "text": "आज अपनी देहरी पार करें, तो याद रखिएगा, नरसिंह ऐसी ही देहरी पर बैठे थे।"
+  }
+ ]
+}
