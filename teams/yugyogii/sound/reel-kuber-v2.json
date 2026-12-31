@@ -1,13 +1,15 @@
 {
  "episode": "reel-kuber-v2",
  "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/reel-kuber-v2-puppet.mp4",
- "sha256": "a3d94bf2e755489fa8ed4fe0aaf215cf390bd5ba89c3bb48c170b8e6f9d1b04f",
- "checked": "2026-12-31T02:39Z",
+ "sha256": "c65780a38830a07f760950072f61b0a9c2a2b52473b7e8f6b53c4ab7d47d164b",
+ "checked": "2026-12-31T03:46Z",
  "faults": {},
  "words": {
-  "verdict": "PASS",
-  "model": "gemini-3.8-flash",
-  "lines": []
+  "verdict": "CHECK",
+  "model": "gemini-3-flash-preview",
+  "lines": [
+   "0: CHECK 0.00 | script: धन के देवता कुबेर, कभी एक मंदिर में चोरी करने घुसे थे। | heard: "
+  ]
  },
  "numbers": {
   "loudness_lufs": -15.0,
