@@ -49,7 +49,8 @@ def main():
         for f, (raw, data) in ours.items():
             r = sh("git", "show", f"HEAD:{f}", check=False)  # not the disk: a new file of ours survives the reset there
             theirs = json.loads(r.stdout) if r.returncode == 0 else None
-            new = data if theirs is None else union(base[f], theirs, data)
+            # a sound report is one verdict on one file: mixing two runs would put one run's words on the other's sha
+            new = data if theirs is None or "/sound/" in f else union(base[f], theirs, data)
             if new != theirs:
                 lines = raw.split("\n")
                 ind = (len(lines[1]) - len(lines[1].lstrip(" "))) if len(lines) > 1 and lines[1].strip() else 1

@@ -12,4 +12,12 @@ json.dump({"a": 1, "b": 2}, open("old.json", "w"))
 assert "pushed" in sh(sys.executable, S, "m", "old.json", "new.json")
 assert "nothing new" in sh(sys.executable, S, "m", "old.json")
 assert json.loads(sh("git", "show", "origin/main:new.json")) == {"v": "PASS"} and json.loads(sh("git", "show", "origin/main:old.json")) == {"a": 1, "b": 2}
+# a sound report from a branch whose old copy has the same words: the whole new report wins, not a mix with main's
+os.mkdir("sound"); R = "sound/x.json"; f = "./" + R
+def put(sha, words): json.dump({"sha": sha, "words": words}, open(R, "w"))
+put(1, "PASS"); sh("git", "add", "."); sh("git", "commit", "-qm", "r"); sh("git", "push", "-q", "origin", "main"); sh("git", "branch", "old")
+put(2, "CHECK"); sh(sys.executable, S, "m", f)
+sh("git", "checkout", "-q", "old"); put(2, "PASS")
+assert "pushed" in sh(sys.executable, S, "m", f)
+assert json.loads(sh("git", "show", "origin/main:" + R)) == {"sha": 2, "words": "PASS"}
 print("ok")
