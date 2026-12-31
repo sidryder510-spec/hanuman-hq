@@ -1,12 +1,12 @@
 {
  "episode": "yt-yaduvansh-v2",
  "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-yaduvansh-v2-puppet.mp4",
- "sha256": "eeb7d33fe1a2de357f02fcd212fc6aaba077609d722845ad7a639c9756bfb36a",
- "checked": "2026-12-31T02:40Z",
+ "sha256": "75231ee094e40a8e01522a9a4f9bcc90d67f50814983fb1496d15263aa3f94fc",
+ "checked": "2026-12-31T03:45Z",
  "faults": {},
  "words": {
   "verdict": "PASS",
-  "model": "gemini-3-flash-preview",
+  "model": "gemini-flash-latest",
   "lines": []
  },
  "numbers": {
