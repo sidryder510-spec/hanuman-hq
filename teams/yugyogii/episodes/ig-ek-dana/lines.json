@@ -1,0 +1,62 @@
+{
+ "id": "ig-ek-dana",
+ "title": "चावल के एक दाने से दस हज़ार का पेट कैसे भरा?",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.35,
+ "max_total_s": 75.0,
+ "slot_proposed": "2027-01-04 19:30 IST, Instagram + Facebook; needs Sid's posting OK",
+ "platforms": "Instagram + Facebook only, never YouTube before the 12 Jan read",
+ "comp": "leather puppets, not the kit.jsx puppets",
+ "sources": "teams/yugyogii/drafts/2026-12-31-jan-3-5-leather/ROLE_LOG.md",
+ "cover_text": [
+  "1 दाना, 10,000 पेट भरे",
+  "और खाया सिर्फ़ कृष्ण ने"
+ ],
+ "status": "DRAFT. Not a posting OK.",
+ "lines": [
+  {
+   "src": "-",
+   "text": "आपकी थाली में छूटा चावल का एक दाना! महाभारत में इतने से ही दस हज़ार लोगों का पेट भर गया था।"
+  },
+  {
+   "src": "-",
+   "text": "द्रौपदी के पास सूर्य देव का दिया बर्तन था। खाना ख़त्म नहीं होता था, जब तक वो ख़ुद न खा लें।"
+  },
+  {
+   "src": "-",
+   "text": "एक दिन वो खा चुकी थीं, और तभी दुर्वासा ऋषि आ पहुँचे, दस हज़ार शिष्यों के साथ!"
+  },
+  {
+   "src": "-",
+   "text": "सब नदी पर नहाने गए। लौटते ही खाना चाहिए, और दुर्वासा के श्राप का डर!"
+  },
+  {
+   "src": "-",
+   "text": "द्रौपदी ने कृष्ण को पुकारा। कृष्ण आए, और बोले: मुझे भी भूख लगी है, पहले मुझे खिलाओ!"
+  },
+  {
+   "src": "-",
+   "text": "द्रौपदी बोलीं, बर्तन ख़ाली है। कृष्ण बोले, दिखाओ। किनारे पर चावल का एक दाना और ज़रा सा साग चिपका था।"
+  },
+  {
+   "src": "-",
+   "text": "कृष्ण ने बस वही खाया। और उधर, नदी में नहाते दस हज़ार शिष्यों का पेट गले तक भर गया!"
+  },
+  {
+   "src": "-",
+   "text": "अब दावत कौन खाए? पांडव नाराज़ न हो जाएँ, इस डर से सब चुपचाप खिसक लिए।"
+  },
+  {
+   "src": "-",
+   "text": "आज थाली में एक दाना भी छूटे, तो याद रखिएगा, कृष्ण के लिए उतना ही बहुत था।"
+  },
+  {
+   "src": "-",
+   "text": "रोज़ एक नई कथा। YugYogii को फ़ॉलो कीजिए।"
+  }
+ ]
+}

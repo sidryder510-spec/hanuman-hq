@@ -1,0 +1,54 @@
+{
+ "id": "ig-pehli-roti",
+ "title": "कुत्ता रोटी लेकर भागा, संत घी लेकर पीछे दौड़े",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.35,
+ "max_total_s": 75.0,
+ "slot_proposed": "2027-01-03 19:30 IST, Instagram + Facebook; needs Sid's posting OK",
+ "platforms": "Instagram + Facebook only, never YouTube before the 12 Jan read",
+ "comp": "leather puppets, not the kit.jsx puppets",
+ "sources": "teams/yugyogii/drafts/2026-12-31-jan-3-5-leather/ROLE_LOG.md",
+ "cover_text": [
+  "संत कुत्ते के पीछे क्यों दौड़े?",
+  "घी की कटोरी लेकर!"
+ ],
+ "status": "DRAFT. Not a posting OK.",
+ "lines": [
+  {
+   "src": "-",
+   "text": "कुत्ता संत की रोटी लेकर भागा, और संत घी की कटोरी लेकर उसके पीछे दौड़े!"
+  },
+  {
+   "src": "-",
+   "text": "उसे मारने नहीं, खिलाने! और आपके घर में? आज तवे की पहली रोटी किसे मिली?"
+  },
+  {
+   "src": "-",
+   "text": "मान्यता है, पहली रोटी गाय की, और आख़िरी रोटी कुत्ते की।"
+  },
+  {
+   "src": "-",
+   "text": "और वो संत थे नामदेव। लोक कथा है, वो खाने बैठे ही थे कि एक कुत्ता रोटी उठा ले गया।"
+  },
+  {
+   "src": "-",
+   "text": "किसी ने डंडा उठाया। नामदेव ने घी उठाया, और पुकारते हुए दौड़े: प्रभु, रूखी मत खाइए! घी तो लगवा लीजिए!"
+  },
+  {
+   "src": "-",
+   "text": "सबने कहा, ये तो पागल हो गया। पर कहते हैं, वो कुत्ता रुका, पलटा, और सामने ख़ुद विट्ठल खड़े थे।"
+  },
+  {
+   "src": "-",
+   "text": "कल जब तवे से रोटी उतरे, एक बार दरवाज़े के बाहर भी देख लीजिए। क्या पता, कौन खड़ा हो।"
+  },
+  {
+   "src": "-",
+   "text": "रोज़ एक नई कथा। YugYogii को फ़ॉलो कीजिए।"
+  }
+ ]
+}

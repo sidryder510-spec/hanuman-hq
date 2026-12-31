@@ -1,0 +1,58 @@
+{
+ "id": "ig-dehri",
+ "title": "घर की वो जगह, जो ना अंदर है, ना बाहर",
+ "voice": "Charon",
+ "rate": "",
+ "pitch": "",
+ "engine": "gemini",
+ "style": "A warm Hindi kathavachak telling a sacred story with quiet confidence. Brisk, natural conversational pace, like a TV mythology narrator, about 2.3 words per second; keep the same speed for every line, never slow or drawn out; the voice lifts on a question and settles after it; reverent, not dramatic.",
+ "gap_s": 0.35,
+ "max_total_s": 75.0,
+ "slot_proposed": "2027-01-05 19:30 IST, Instagram + Facebook; needs Sid's posting OK",
+ "platforms": "Instagram + Facebook only, never YouTube before the 12 Jan read",
+ "comp": "leather puppets, not the kit.jsx puppets",
+ "sources": "teams/yugyogii/drafts/2026-12-31-jan-3-5-leather/ROLE_LOG.md",
+ "cover_text": [
+  "ना अंदर, ना बाहर",
+  "आपके घर की ये जगह ढूँढिए"
+ ],
+ "status": "DRAFT. Not a posting OK.",
+ "lines": [
+  {
+   "src": "-",
+   "text": "आपके घर में एक जगह है, जो ना अंदर है, ना बाहर। ऐसी ही एक जगह पर एक असुर की मौत लिखी थी।"
+  },
+  {
+   "src": "-",
+   "text": "अपने दरवाज़े के ठीक बीच में खड़े होकर देखिए। आप अंदर हैं, या बाहर?"
+  },
+  {
+   "src": "-",
+   "text": "इसी को कहते हैं देहरी। और यही देहरी हिरण्यकशिपु को बहुत महँगी पड़ी।"
+  },
+  {
+   "src": "-",
+   "text": "उसने ब्रह्मा जी से माँगा था: ना घर के अंदर मरूँ, ना बाहर। ना दिन में, ना रात में। ना ज़मीन पर, ना आसमान में। ना इंसान के हाथों, ना जानवर के, ना किसी हथियार से।"
+  },
+  {
+   "src": "-",
+   "text": "फिर एक दिन अपने ही बेटे प्रह्लाद से पूछा: कहाँ है तेरा भगवान? इस खंभे में? और खंभे पर घूँसा दे मारा।"
+  },
+  {
+   "src": "-",
+   "text": "खंभे से दहाड़ आई, और जो निकला, वो ना इंसान था, ना जानवर। नरसिंह!"
+  },
+  {
+   "src": "-",
+   "text": "शाम थी: ना दिन, ना रात। देहरी पर: ना अंदर, ना बाहर। असुर गोद में: ना ज़मीन, ना आसमान। और हथियार? बस नाखून।"
+  },
+  {
+   "src": "-",
+   "text": "उसने मौत का हर दरवाज़ा बंद किया था। पर देहरी भूल गया।"
+  },
+  {
+   "src": "-",
+   "text": "रोज़ एक नई कथा। YugYogii को फ़ॉलो कीजिए।"
+  }
+ ]
+}
