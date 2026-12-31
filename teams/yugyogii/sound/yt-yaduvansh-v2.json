@@ -1,13 +1,12 @@
 {
  "episode": "yt-yaduvansh-v2",
  "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-yaduvansh-v2-puppet.mp4",
- "sha256": "75231ee094e40a8e01522a9a4f9bcc90d67f50814983fb1496d15263aa3f94fc",
- "checked": "2026-12-31T03:45Z",
+ "sha256": "7e388eeaa3592dcfba4d2256d88badaebdc09a3f3e74fb7963ebc41e9cf274ce",
+ "checked": "2026-12-31T04:14Z",
  "faults": {},
  "words": {
-  "verdict": "PASS",
-  "model": "gemini-flash-latest",
-  "lines": []
+  "verdict": "NOT RUN",
+  "why": "ERROR gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To"
  },
  "numbers": {
   "loudness_lufs": -15.5,
