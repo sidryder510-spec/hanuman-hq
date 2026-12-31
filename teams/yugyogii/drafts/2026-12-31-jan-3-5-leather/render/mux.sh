@@ -1,0 +1,2 @@
+# mux.sh reel out.mp4: sound level, then picture + sound
+R="$(cd "$(dirname "$0")" && pwd)"; cd "$R/$1"; ffmpeg -loglevel error -y -i mix.wav -af "volume=${G:-4}dB,aresample=176400,alimiter=limit=0.78:level=0:attack=1:release=60,aresample=44100" -c:a aac -b:a 160k mix.m4a; ffmpeg -loglevel error -y -i c/v.mp4 -i mix.m4a -map 0:v -map 1:a -c copy -t $(cat dur.json) -movflags +faststart $2; ffmpeg -i $2 -map 0:a -af ebur128=peak=true -f null - 2>&1 | grep -E " I:|Peak:" | tail -2; ffprobe -v error -show_entries stream=nb_frames,duration -of csv=p=0 $2; ls -la $2

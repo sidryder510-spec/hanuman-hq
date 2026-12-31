@@ -1,0 +1,6 @@
+// caption cards from say.src.json: [words or [two lines], from, to, bottom y?]
+import {Resvg} from '@resvg/resvg-js'; import fs from 'fs';
+const TX = JSON.parse(fs.readFileSync('./texts.json')), SAY = JSON.parse(fs.readFileSync('./say.src.json')), CX = 495;
+const say = SAY.map(([w, a, b, bot = 1530], i) => { const ls = [w].flat().map((s) => [s, Math.min(106, 770 / (TX[s].w / 160))]); let y = 26, s = ''; const W = Math.max(...ls.map(([x, h]) => TX[x].w * h / 160)) + 70; for (const [x, h] of ls) { const I = TX[x], q = h / 160; s += `<image href="${I.u}" x="${CX - I.w * q / 2}" y="${y + h * 0.98 - 230 * q}" width="${I.w * q}" height="${I.h * q}"/>`; y += h * 1.22; } y += 26; const x0 = CX - W / 2;
+  fs.writeFileSync(`cap${i}.png`, new Resvg(`<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="${Math.round(y + 24)}"><rect x="${x0 - 6}" y="18" width="${W + 12}" height="${y - 8}" rx="26" fill="#000" fill-opacity=".28"/><rect x="${x0}" y="10" width="${W}" height="${y - 12}" rx="22" fill="#2a0d08" fill-opacity=".94" stroke="#120402" stroke-width="5"/><rect x="${x0 + 12}" y="22" width="${W - 24}" height="${y - 36}" rx="14" fill="none" stroke="#e9ae3a" stroke-width="3.5"/>${s}</svg>`).render().asPng()); return [a === 0 ? -1 : a, b, Math.round(bot - y + 6)]; });
+fs.writeFileSync('say.json', JSON.stringify(say)); console.log(say.length);

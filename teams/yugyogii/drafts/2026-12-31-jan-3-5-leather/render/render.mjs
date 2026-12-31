@@ -1,0 +1,3 @@
+import {Resvg} from '@resvg/resvg-js'; import fs from 'fs'; import {wrap} from './lib.mjs'; const {body, lamps} = await import(`./film-${process.cwd().split('/').pop()}.mjs`); // run inside the reel's data folder
+const [,, a, b, step = 1] = process.argv; // frames a..b (30 fps); raw RGBA to stdout, each after a line of JSON with the lamps
+for (let f = +a; f < +b; f += +step) { const t = f / 30, p = new Resvg(wrap(body(t)), {fitTo: {mode: 'width', value: 1080}}).render().pixels, h = Buffer.alloc(512, ' '); h.write(JSON.stringify([t, lamps(t)])); fs.writeSync(1, h); let o = 0; while (o < p.length) { try { o += fs.writeSync(1, p, o); } catch (e) { if (e.code !== 'EAGAIN') throw e; } } }
