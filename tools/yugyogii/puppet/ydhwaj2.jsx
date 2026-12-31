@@ -108,7 +108,7 @@ const BEATS = (L, DUR) => {
     B(10, P(10, 'शांत हो जाओ, हनुमान'), ['Krishna looked up: ', {k: 'calm down, Hanuman. Look at me'}, '.']),
     B(11, P(11, 'ये त्रेता युग नहीं है'), ['This is not the Treta Yuga. Keep staring and ', {k: 'Karna will die of your gaze alone'}, '.']),
     B(12, P(12, 'वापस अपनी जगह'), ['Hanuman looked at his Lord and ', {k: 'sat back down'}, '.']),
-    B(13, P(13, 'महाभारत, शल्य पर्व', 'आज पहले तुम उतरो', 3), ['The war ended. Krishna told him at the camp: ', {k: 'today, you get down first'}, '.']),
+    B(13, P(13, 'महाभारत, शल्य पर्व', 'आज पहले तुम उतरो', 3), ['After the war, Krishna told Arjuna at the camp: ', {k: 'today, you get down first'}, '.']),
     B(14, P(14, 'अर्जुन उतर गए'), ['Arjuna took his bow and ', {k: 'stepped down'}, '.']),
     B(15, P(15, 'हनुमान जी ओझल हो गए'), ['Then Krishna got down, and at that moment ', {k: 'Hanuman vanished from the flag'}, '.']),
     B(16, P(16, 'पूरा रथ राख'), ['No fire was seen, yet the whole chariot ', {k: 'turned to ash'}, '. Nothing was left.']),
@@ -148,7 +148,7 @@ const Rings = ({t, x, y}) => <g>{[0, 1, 2, 3].map((i) => { const k = (t * 0.9 + 
 const Bn = ({x1, y1, x2, y2, o = 1}) => { const a = Math.atan2(y2 - y1, x2 - x1) * 180 / Math.PI; return <g opacity={o} transform={`translate(${x2} ${y2}) rotate(${a})`}><path d="M-190 0 H -10" stroke="#6a4a2a" strokeWidth="11" /><path d="M10 0 l -44 -18 v 36Z" fill="#c8cdd8" /><path d="M-190 0 l -30 -20 M-190 0 l -30 20 M-170 0 l -30 -20 M-170 0 l -30 20" stroke="#c43c3c" strokeWidth="8" /></g>; };
 const scenes = [
   ({t, k}) => <g><circle cx="430" cy="1150" r="620" fill="#e8582a" opacity={0.28 + 0.06 * Math.sin(t * 9)} /><g opacity={1 - k(2.0, 3.2)}><Rath x={400} s={1.12} t={t} kr={0} ar={0} hs={0.8} flag={1 - k(0.3, 1)} burn={k(0.5, 0.9)} horses={0.9 - 0.9 * k(1, 1.8)} /><g opacity={k(0.2, 0.9)}>{[[190, 1190], [330, 1230], [470, 1180], [560, 1250], [250, 1340], [500, 1370]].map(([x, y], i) => <path key={i} d={`M${x} ${y} l 26 -34 l 14 26 l 30 -30`} stroke="#ff9a3a" strokeWidth="11" fill="none" strokeLinecap="round" opacity={0.6 + 0.4 * Math.sin(t * 11 + i)} />)}</g></g><g opacity={k(2.2, 3.2)}><Ash t={t} x={500} s={1.15} /></g><Embers t={t} /><Smoke t={t} /></g>,
-  ({t, k}) => <g><Zoom k={k(0, 3.4)} x={400} y={700} from={1} to={1.25}><Rath x={400} s={1.18} t={t} hs={0.85} run={1} /></Zoom></g>,
+  ({t, k}) => <g><Zoom k={k(0, 3.4)} x={400} y={700} from={1.03} to={1.08}><Rath x={400} s={1.18} t={t} hs={0.85} run={1} /></Zoom></g>,
   ({t, k}) => <g><Woods o={0.7} /><At x={290} s={1.15}><Hanuman t={t} swing={0.1} /></At><At x={800} s={1.25} flip><Yudhi skin="#d9a77a" folded={1} /></At><Bub x={420} y={470} text="मैं झंडे पर बैठूँगा" s={0.95} o={k(2.2, 2.6)} /></g>,
   ({t, k}) => <g><Rings t={t} x={520} y={640} /><Shake t={t} a={6}><Hface t={t} s={2.0} x={470} roar={1} y={260} /></Shake></g>,
   ({t, k}) => <g><At x={250} s={1.3}><Bow x={236} y={-495} s={1.25} /><Arjuna arm={1} /></At><At x={830} s={1.3} flip><Bow x={236} y={-495} s={1.25} /><Karna arm={1} /></At></g>,
@@ -169,7 +169,7 @@ const scenes = [
   ({t, k}) => <g><Glow r={560} /><At x={350} s={1.3}><Kris arm={0.5} /></At><At x={800} s={1.15} flip><Arjuna folded={1} /></At></g>,
   ({t, k}) => <g><At x={230} s={1.2}><Bow x={236} y={-495} s={1.2} /><Royal skin="#d9a77a" robe="#f4f1e8" dhoti="#f4f1e8" trim="#c43c3c" beard jata arm={1} /></At><At x={850} s={1.2} flip><Bow x={236} y={-495} s={1.2} /><Karna arm={1} /></At><circle cx="540" cy="850" r={90 + 20 * Math.sin(t * 9)} fill="#ffcf5a" opacity="0.85" /><circle cx="540" cy="850" r="190" fill="url(#aura)" /></g>,
 ];
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ydhwaj2', hold: true, capHigh: {1: 60, 2: 15, 3: 100, 8: 90, 9: 90, 12: 85, 13: 80}});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ydhwaj2', hold: true, capHigh: {1: [60, 0.925], 2: 15, 3: 100, 7: 60, 8: 20, 9: 90, 10: 65, 12: 45, 13: 80}});
 const Thumb = () => (
   <Cover sky={FIRE} title="रथ क्यों जल गया?" pill="झंडे पर हनुमान">
     <circle cx="430" cy="1180" r="560" fill="#e8582a" opacity="0.4" /><Rath x={400} s={0.84} t={0.3} kr={0} ar={0} hs={0.85} />{[[240, 1270], [400, 1290], [500, 1250], [300, 1370]].map(([x, y], i) => <path key={i} d={`M${x} ${y} l 26 -34 l 14 26 l 30 -30`} stroke="#ff9a3a" strokeWidth="11" fill="none" strokeLinecap="round" />)}<Embers t={0.4} />

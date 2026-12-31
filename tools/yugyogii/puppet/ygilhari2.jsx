@@ -144,7 +144,7 @@ const scenes = [
   ({t, k}) => <g><Zoom k={k(0, 2.5)} to={1.15} y={1100}><Rocks y={900} h={540} sand={k(0.3, 1.2)} /></Zoom><g transform="translate(760 520) rotate(160) scale(0.8)" /><At x={250} y={910} s={0.62} rot={16}><Vanar t={t} arm={0.4} /></At><At x={840} y={910} s={0.62} flip rot={-16}><Vanar t={t} c="#8a5a3a" arm={0.4} /></At></g>,
   ({t, k}) => <g><g transform="translate(220 1080) scale(1.0)"><Hill /></g><g transform="translate(850 1080) scale(1.0)"><Hill /></g><Rocks y={1080} h={360} sand={k(1.6, 2.4)} /><g opacity={k(1.6, 2.2)}><G x={520} y={1090} s={1.15} t={t} sand={0.8} /></g></g>,
   ({t, k}) => <g><Rocks y={1300} h={140} /><At x={540} y={1310} s={1.25} rot={3}><Vanar t={t} shut folded={0} /></At></g>,
-  ({t, k}) => <g><Glow r={520} o={0.6} /><g transform={`translate(260 ${FLOOR + 160}) scale(1.6)`}><Ram arm={0.95} /></g><G x={740} y={835} s={1.0} t={t} sand={0.6} flip no={k(2.4, 2.7)} /><Bub x={760} y={450} text="नहीं!" spiky s={0.8} o={k(2.4, 2.8)} /></g>,
+  ({t, k}) => <g><Glow r={520} o={0.6} /><g transform={`translate(260 ${FLOOR + 160}) scale(1.6)`}><Ram arm={0.95} /></g><G x={740} y={835} s={1.0} t={t} sand={0.6} flip no={k(2.4, 2.7)} /></g>,
   ({t, k}) => <g><Glow r={640} /><Palm x={560} y={1290} s={1.3} /><G x={500} y={1310} s={1.75} t={t} stripes={0} /><Fingers x={360 + 200 * k(0.6, 3)} y={1070} s={0.95} /></g>,
   ({t, k}) => <g><Glow r={680} /><Palm x={560} y={1290} s={1.3} /><G x={500} y={1310} s={1.9} t={t} stripes={k(0.4, 1.8)} /><g transform="translate(500 1080)"><Halo r={430} t={t} o={0.5 * k(1, 2)} /></g></g>,
   ({t, k}) => <g><g transform={`translate(120 0)`}><Tree x={760} s={1.7} /></g><G x={250 + 60 * k(0, 4)} s={1.25} t={t} stripes={1} run={1} /><G x={720} s={0.95} t={t + 1} stripes={1} flip /></g>,

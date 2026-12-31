@@ -198,7 +198,7 @@ const scenes = [
   ({t, k}) => <g><Cloud x={250} y={1330} s={1.8} t={t} /><Cloud x={800} y={1370} s={2.0} t={t} /><g transform={`translate(${20 * Math.sin(t * 1.5)} ${-14 * Math.abs(Math.sin(t * 2.5))})`}><At x={480} y={1330} s={1.2}><Nar arm={0.3} /></At></g><Cloud x={480} y={1370} s={2.2} t={t} /><Bub x={690} y={455} text="नारायण नारायण" s={1.0} o={k(0.8, 1.2)} /></g>,
   ({t, k}) => <g><g transform={`translate(660 ${FLOOR - 120})`}><RedTemple s={1.75} t={t} /></g><River t={t} y={1320} /><At x={210} y={1320} s={1.05}><Br /></At><g opacity={k(2.8, 3.2)}><Tag x={660} y={1240} text="पुष्कर" s={1.2} /></g></g>,
 ];
-const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ynarad2', bubble: {line: 5, text: 'ब्रह्मवैवर्त पुराण', y: 300}, hold: true, capHigh: {4: 85, 5: [-20, 0.87], 7: 90, 11: 85, 12: 75, 16: 40}});
+const {Short, DUR} = makeRemake({TIMING, BEATS, SKY, scenes, voice: 'ynarad2', bubble: {line: 5, text: 'ब्रह्मवैवर्त पुराण', y: 300}, hold: true, capHigh: {4: 85, 5: [-20, 0.87], 7: 90, 11: 85, 12: 75, 16: 40, 20: 85}});
 const Thumb = () => (
   <Cover sky={FIRE} title="पिता को ही श्राप?" pill="नारद और ब्रह्मा">
     <At x={300} s={0.92}><Nar arm={0.95} veena={0} /></At><At x={800} s={0.92} flip><Brahma4 folded={1} /></At><Bolt x={560} y={985} s={0.8} />
