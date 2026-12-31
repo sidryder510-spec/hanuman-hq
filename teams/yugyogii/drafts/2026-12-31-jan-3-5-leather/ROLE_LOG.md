@@ -19,3 +19,11 @@ Its reviews stopped at 8 to 8.6 because of stiff puppets. Plan for these three, 
 **4. Voice.** Gemini Charon, one take each, no speed outliers (medians 2.9 to 3.3 words a second). Pauses before the last lines lengthened; the script stops if any sound is lost.
 **3. Art Director / 5. Editor.** Drawn in code, own art only (render/), 1080x1920, 30 fps. New puppets: Namdev, Vitthal, dog, cow, mother; Krishna, Draupadi, Durvasa, disciples; Hiranyakashipu, Prahlad, Narasimha. Music and effects made in code, free.
 **11. Sound.** Measured part run here on the drafts (table below). Roti failed once: the running feet covered two words of the voice; lowered, clean. The word check by Gemini needs the file on the media link and is left for the final version, because the report is tied to the exact file.
+
+## Scores of the finished video
+| Version | Roti | One grain | Doorstep | Reviewer |
+|---|---|---|---|---|
+| v1, 31 Dec | 7.6 | 7.8 | 6.8 | separate session, pictures and movement strips, no sound |
+
+**v1 to v2 (31 Dec), every MUST taken up:** Roti: bowl held out at arm's length (it looked as if he drank the ghee), cymbals replaced by wooden clappers beside his face, open hands instead of folded stumps, the cow redrawn with hump, dewlap and wide horns, cover redrawn; the last 6 s are now two shots, the mother feeds the dog under Vitthal's shadow. One grain: grain and saag now reach Krishna's lips in his fingers, the last 7 s are two shots and the pot fills again, the Sun blesses the vessel and no longer hands it to Draupadi (in Vana Parva 3 he gives it to Yudhishthira), sunset instead of a sudden moon. Doorstep: Narasimha redrawn seated on the stone sill with real legs, mouth closed and hand over Prahlad's head at the end, the punch lands on the crack, claws are his own hands and not a paw, the hook shows a lit sill with one foot on each side, the four boons each have their own trick. All: captions end above y 1560, the source label is two short lines, red palm dots gone from the men.
+Picture choice of ours, not from a source: the pot filling again at the very end of One grain.

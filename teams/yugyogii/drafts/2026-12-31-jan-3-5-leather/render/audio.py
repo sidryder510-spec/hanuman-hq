@@ -28,7 +28,7 @@ def splash(d=.9): t = tt(d); return lp(rng.normal(size=len(t)), 1400) * np.exp(-
 def roar(d=1.6): t = tt(d); f = 95 - 30 * t / d; return lp(np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR + 2 * np.sin(2 * np.pi * 27 * t))) * (.7 + .5 * rng.random(len(t))), 700) * np.sin(np.pi * np.minimum(1, t / d) ** .6) ** 1.2 * 1.3
 def boing(): t = tt(.45); return np.sin(2 * np.pi * (120 * t + 190 * t * t) + 2.2 * np.sin(2 * np.pi * 19 * t)) * np.exp(-6 * t) * (1 - np.exp(-t * 300))
 def burp(): t = tt(.42); f = 105 - 45 * t / .42; return lp(np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * (.6 + .4 * np.sin(2 * np.pi * 31 * t)), 520) * np.sin(np.pi * t / .42) ** .6 * 1.4
-def fire(d): t = tt(d); return (lp(rng.normal(size=len(t)), 500) * 2.4 + (rng.random(len(t)) > .9994) * 3.) * np.minimum(1, t / .3) * np.minimum(1, (d - t) / .3)
+def fire(d): t = tt(d); return (lp(rng.normal(size=len(t)), 500) * 2.4 + lp((rng.random(len(t)) > .9994) * 9., 1500)) * np.minimum(1, t / .3) * np.minimum(1, (d - t) / .3)
 def clang(): t = tt(.9); return sum(np.sin(2 * np.pi * f * t) * a for f, a in [(870, 1), (1493, .7), (2311, .5), (3170, .35)]) * np.exp(-6 * t) * (1 - np.exp(-t * 1500))
 exec(open('ev.py').read())
 mix += .42 * np.pad(M, (0, N - len(M))); mix *= duck * .62; mix += 1.75 * V
