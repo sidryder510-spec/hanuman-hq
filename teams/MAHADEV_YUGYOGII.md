@@ -244,6 +244,21 @@ Every new YouTube, Instagram and Facebook video needs a passed report in `teams/
 - **It proves itself:** every run first plants 15 faults in a good soundtrack and stops if it misses one (`tools/yugyogii/test_sound_check.py`).
 - **It can't judge** whether the voice acts well, the music fits or an effect sounds cheap, and faint clicks or light clipping can slip by. The Reviewer's and Sid's ears still count.
 
+## Posting times follow the viewers, day by day (Sid, 31 Dec 2026: "we always follow the time viewers are more day wise for all days if required different time each day we keep it a recurring activity")
+YouTube only. Source: Studio, Audience, "When your viewers are on YouTube" (last 28 days, IST), graph of 31 Dec 2026. Whoever queues a video takes its YouTube time from this table:
+
+| | Sun | Mon | Tue | Wed | Thu | Fri | Sat |
+|---|---|---|---|---|---|---|---|
+| Afternoon | 13:00 | 13:00 | 14:00 | 15:00 | 13:00 | 13:00 | 13:00 |
+| Evening | 19:30 | 19:30 | 19:30 | **20:30** | 19:30 | **20:30** | 19:30 |
+| Busiest hour on the graph | flat, 11:00 to 22:00 | flat, 19:00 to 22:00 | 20:00 | 21:00 | 20:00 to 21:00 | 21:00 | 20:00 to 21:00 |
+
+- **How the times are set:** afternoon = the first hour from 1 PM on in the second-brightest shade. Evening = about half an hour before the busiest hour (our choice, not YouTube advice), 7:30 PM where the evening is flat. No YouTube upload before 9 AM.
+- **Which videos:** those not queued yet. A queued video keeps its time unless Sid moves it. When Sid okays the ten January videos, YouTube on 6, 8, 13 and 15 Jan is 20:30 and the other six days 19:30; their reels stay at 19:30.
+- **Every Monday:** read the graph again and move a day only when its busy hour has moved by an hour or more. Write the graph's date here each time, also when nothing moves. Only Studio shows this graph (no API gives it), so if it can't be read that week, keep the table and say so.
+- **Instagram and Facebook** keep their times and go by our own results: the graph is YouTube's, and Instagram gives follower hours only from 100 followers. **AMM** isn't covered (US viewers).
+- **Reality check:** YouTube says on the same screen that publish time isn't known to affect a video's long-term performance. Compare videos at the same age, and don't credit the hour for what the story did.
+
 ## Niche Researcher and Independent Reviewer (Sid, 17 Dec 2026: "Add the roles")
 Roles 8 and 9 in `AGENTS.md`, added after Sid asked for a researcher and an independent reviewer who study the whole
 niche and check this team's strategy.

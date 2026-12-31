@@ -79,6 +79,7 @@ Details in `STATE.md` and the team files.
 **Mira Noir (Vishnu)** — stopped on 26 Dec. Pages stay up, nothing new is made, Kaggle and LivePortrait tests dropped.
 
 ## Last sessions
+- **31 Dec ~15:00 IST (Claude Duet thread, posting-time rule):** Sid: posting times follow the viewers, day by day, reviewed as a recurring activity. YouTube times per weekday are in "Posting times follow the viewers, day by day" in `teams/MAHADEV_YUGYOGII.md`; use them for every YouTube video queued from now on (Wed and Fri evenings are 8:30 PM). Queued videos, Instagram and Facebook keep their times.
 - **31 Dec ~14:45 IST (Claude Duet thread, YouTube mornings moved to the afternoon):** Sid sent YouTube Studio's "When your viewers are on YouTube" graph and asked to move the 7:30 AM slot to match it.
   **YouTube only:** yt-kalawa 1 Jan, yt-puri-ekadashi 2 Jan, yt-anusuya 3 Jan and yt-bhishma-baan 4 Jan go out at **1 PM**, yt-makardhwaj 5 Jan at **2 PM**. The 7:30 PM uploads, Instagram and Facebook are unchanged. Decided, so don't ask Sid again.
   **Reading the 20-video test (2, 9 and 12 Jan):** three groups, never mixed: 7:30 AM (27 to 31 Dec, 5 videos), afternoon (1 to 5 Jan, 5) and 7:30 PM (27 Dec to 5 Jan, 10). The pass mark stays: stop if only 0 or 1 of the 20 passes 600 views.
