@@ -255,7 +255,7 @@ YouTube only. Source: Studio, Audience, "When your viewers are on YouTube" (last
 
 - **How the times are set:** afternoon = the first hour from 1 PM on in the second-brightest shade. Evening = about half an hour before the busiest hour (our choice, not YouTube advice), 7:30 PM where the evening is flat. No YouTube upload before 9 AM.
 - **Which videos:** those not queued yet. A queued video keeps its time unless Sid moves it. When Sid okays the ten January videos, YouTube on 6, 8, 13 and 15 Jan is 20:30 and the other six days 19:30; their reels stay at 19:30.
-- **Every Monday:** read the graph again and move a day only when its busy hour has moved by an hour or more. Write the graph's date here each time, also when nothing moves. Only Studio shows this graph (no API gives it), so if it can't be read that week, keep the table and say so.
+- **Once a month, on the 28th:** Sid gets a reminder and sends the graph (it covers 28 days, so weekly looks would mostly show noise). Move a day only when its busy hour has moved by an hour or more. Write the graph's date here each time, also when nothing moves. Only Studio shows this graph (no API gives it), so if it doesn't come that month, keep the table and say so.
 - **Instagram and Facebook** keep their times and go by our own results: the graph is YouTube's, and Instagram gives follower hours only from 100 followers. **AMM** isn't covered (US viewers).
 - **Reality check:** YouTube says on the same screen that publish time isn't known to affect a video's long-term performance. Compare videos at the same age, and don't credit the hour for what the story did.
 

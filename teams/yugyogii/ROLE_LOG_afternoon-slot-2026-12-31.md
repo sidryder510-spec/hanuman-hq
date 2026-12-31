@@ -19,4 +19,4 @@ AI label: YouTube never shows it on a read, and an update that leaves it out can
 
 **Checked 31 Dec, ~14:10 IST.** YouTube's own reply (run 52932954278): kalawa private, publishes 2027-01-01T07:30Z, AI label on; puri-ekadashi private, publishes 2027-01-02T07:30Z, AI label on; tonight's and 1 Jan's 7:30 PM uploads unchanged. Nothing went public early.
 The other three upload by themselves up to 48 hours ahead, at the times in the queue. Still to be seen live: the cover and first comment on 1 Jan at about 1:12 PM.
-**Rule added (Sid, 14:08 IST).** YouTube times per weekday, reviewed on Mondays: "Posting times follow the viewers, day by day" in `teams/MAHADEV_YUGYOGII.md`. The graph was read twice, by eye and by pixel shade, with the same result.
+**Rule added (Sid, 14:08 IST).** YouTube times per weekday, reviewed monthly, on the 28th: "Posting times follow the viewers, day by day" in `teams/MAHADEV_YUGYOGII.md`. The graph was read twice, by eye and by pixel shade, with the same result.
