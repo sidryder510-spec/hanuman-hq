@@ -9,6 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       episodes: {description: "Episode ids, space separated (blank = every queued video without a passed report)", required: false, default: ""}
+      wait_until: {description: "Optional: start at this UTC time today, e.g. 08:05 when the free daily limit has reset (at most 5.5 hours away)", required: false, default: ""}
   push:
     branches: [main, "sound/**"]
     paths: ["teams/yugyogii/meta_queue.json", "teams/yugyogii/yt_queue.json", "teams/yugyogii/sound/run.txt"]
@@ -22,8 +23,15 @@ concurrency: {group: "yugyogii-sound-${{ github.ref }}", cancel-in-progress: fal
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 355
     steps:
+      - name: Wait for the free daily limit
+        if: inputs.wait_until != ''
+        env: {T: "${{ inputs.wait_until }}"}
+        run: |
+          s=$(( $(date -ud "$T" +%s) - $(date +%s) )); echo "waiting $s s"
+          [ "$s" -le 19800 ] || { echo "more than 5.5 hours away"; exit 1; }
+          [ "$s" -le 0 ] || sleep "$s"
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null && pip install --quiet numpy requests
       - name: The check must first catch every planted fault
