@@ -79,6 +79,8 @@ Details in `STATE.md` and the team files.
 **Mira Noir (Vishnu)** — stopped on 26 Dec. Pages stay up, nothing new is made, Kaggle and LivePortrait tests dropped.
 
 ## Last sessions
+- **31 Dec ~09:00 IST (Claude Duet thread, link reader sees and hears the whole video):** Sid: "Always look the entire video motion looks content music comments like share everything."
+  The reader now also returns motion, look, music, effects, views, reposts, about a dozen comments and the account's usual views, and lists what it couldn't read; shares are never public. How to study a link: `tools/linkreader/HOWTO.md`. No new key or cost, nothing posted.
 - **30 Dec ~17:40 IST (Claude Duet thread, YouTube playlists):** Sid "Yes, create them": five public story playlists on YugYogii (Ravana, Hanuman, Mahabharata and Gita, Mahadev, puja and tradition), each video in one, Shorts only.
   Plan and ids: `teams/yugyogii/playlists.json`; code `tools/yugyogii/playlists.py` + `yugyogii-playlists.yml`. The old "Ravan" playlist is private, not deleted. **By itself on 13 Jan:** the 20 test uploads join and two more open (Ramayana, Vishnu and Jagannath).
   **New Shorts:** a daily run (~20:50 IST, GitHub may start it late) adds each public Short to the first playlist with a match word in its title; "no playlist for" in the run's log means its title fits none. It only adds, never edits a video. How and where videos post is unchanged; no new key. Log: `teams/yugyogii/ROLE_LOG_playlists-2026-12-30.md`.

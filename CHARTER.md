@@ -33,7 +33,8 @@ cadence and audience are different for each channel and live in each team file.
 
 ## Studying a link Sid sends
 Run the link reader (`tools/linkreader/HOWTO.md`): it downloads the public video on a GitHub runner, transcribes it,
-pulls key frames and returns them as a 3-day artifact (never committed). For account-level numbers (channel size,
+pulls frames, motion sheets, sound, comments and counts, and returns them as a 3-day artifact (never committed). Study every part
+listed in the how-to and name what couldn't be read. For account-level numbers (channel size,
 breakout multiple, top comments) also add the link to `tools/scout/inbox.txt` (Instagram links need `@username` after
 them); the scout writes `data/scout/links-<date>.md`. If the reader can't download a post, ask Sid for the file.
 
