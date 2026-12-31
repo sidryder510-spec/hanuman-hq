@@ -2,11 +2,12 @@
  "episode": "yt-gilhari-v2",
  "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-gilhari-v2-puppet.mp4",
  "sha256": "05e85d5efbd968f3e6c6e720ec2d6ff3d2aa78f804f3d6043f950bf720bd6f89",
- "checked": "2026-12-31T08:11Z",
+ "checked": "2026-12-31T09:21Z",
  "faults": {},
  "words": {
-  "verdict": "NOT RUN",
-  "why": "ERROR gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To"
+  "verdict": "PASS",
+  "model": "gemini-3.8-flash",
+  "lines": []
  },
  "numbers": {
   "loudness_lufs": -15.3,
