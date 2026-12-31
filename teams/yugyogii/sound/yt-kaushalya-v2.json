@@ -1,13 +1,12 @@
 {
  "episode": "yt-kaushalya-v2",
  "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-kaushalya-v2-puppet.mp4",
- "sha256": "a0197ab7df2e1933f95c401d8d9d4139f2dda6752e56b339299f533ddc3df24e",
- "checked": "2026-12-31T02:40Z",
+ "sha256": "59478b93f133517e0a87dc86e8789b331d64f2e2c8a786bf6ae7448a3c97f3b9",
+ "checked": "2026-12-31T02:51Z",
  "faults": {},
  "words": {
-  "verdict": "PASS",
-  "model": "gemini-3-flash-preview",
-  "lines": []
+  "verdict": "NOT RUN",
+  "why": "ERROR gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To"
  },
  "numbers": {
   "loudness_lufs": -14.8,
