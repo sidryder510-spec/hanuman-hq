@@ -4,7 +4,7 @@ Facebook caption = the same text, last line "Page फ़ॉलो कीजि�
 ## ig-pehli-roti (Sun 3 Jan)
 Title: कुत्ता रोटी लेकर भागा, संत घी लेकर पीछे दौड़े
 Cover: संत कुत्ते के पीछे क्यों दौड़े? + pill: घी की कटोरी लेकर!
-On screen: लोक कथा label on line 1 and lines 4-6; मान्यता label on line 3 (Vishnu Purana stays in the caption only)
+On screen: लोक कथा label on the chase and the Namdev story; मान्यता label on the first-roti line (Vishnu Purana stays in the caption only)
 ```
 एक कुत्ता संत नामदेव की रोटी लेकर भागा, और वो घी की कटोरी लेकर उसके पीछे दौड़े 🚩
 
@@ -40,7 +40,7 @@ First comment: सच बताइए, आज आपकी थाली मे�
 ## ig-dehri (Tue 5 Jan)
 Title: घर की वो जगह, जो ना अंदर है, ना बाहर
 Cover: ना अंदर, ना बाहर + pill: आपके घर की ये जगह ढूँढिए
-On screen: "भागवत पुराण, स्कंध 7" on lines 4-6; "नरसिंह पुराण" on line 7; देहरी (चौखट, दहलीज़) on line 3
+On screen: "भागवत पुराण, स्कंध 7" from the boon to the pillar; "नरसिंह पुराण" on the evening part; देहरी (चौखट, दहलीज़) where the word is explained
 ```
 आपके घर में एक जगह है, जो ना अंदर है, ना बाहर। हिरण्यकशिपु की मौत ऐसी ही जगह पर हुई 🚩
 

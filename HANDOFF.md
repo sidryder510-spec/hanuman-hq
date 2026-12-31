@@ -336,6 +336,10 @@ Details in `STATE.md` and the team files.
   Waiting on Sid: Part 2 YouTube Studio read; share the YugYogii Page once in his own groups;
   confirm Mira's "AI-generated profile" label in Instagram Account Status by 19 Dec.
 
+### 31 Dec ~14:20 IST (YugYogii leather reels for 3 to 5 January thread)
+- Three drafts for the empty Instagram + Facebook evening slots: ig-pehli-roti (3 Jan), ig-ek-dana (4 Jan), ig-dehri (5 Jan). **Nothing queued, no posting OK.** Code, kit text and role log: `teams/yugyogii/drafts/2026-12-31-jan-3-5-leather/`; covers and voice in `teams/yugyogii/episodes/`. All on branch `claude/yugyogii-leather-reels-jan-3-5-2nsvp5`, not main.
+- Next: Sid watches the drafts; finals only after the 2 Jan reports (10:30 and 11:15 AM); then the word check, which needs the final file on the media branch, then his OK per reel. Never YouTube before the 12 Jan read.
+
 ### 22 Dec ~06:50 IST (YugYogii YouTube queue thread)
 - Sid "7.30 am today": Gotra re-cut (yKbHis2HaN8) slot moved to 22 Dec 07:30 IST; uploader run 50943050770 set publishAt 2026-12-22T02:00Z. Thumbs item posts its first comment once public; Sid pins in Studio.
 - Open: old parked copies TWD7-S1zp3Y (Gotra) and K6-r3XafvkE (Narak) private until Dec 2027; delete waits on Sid's yes. Voice yt-shishupal/tulsi/shanta after the 08:00Z Charon reset.
