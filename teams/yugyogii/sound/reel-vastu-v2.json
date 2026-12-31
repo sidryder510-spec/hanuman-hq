@@ -1,13 +1,12 @@
 {
  "episode": "reel-vastu-v2",
  "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/reel-vastu-v2-puppet.mp4",
- "sha256": "d9de51439ba1c31eb02da72f1c5c9376f0900667324f606b283a105e42015bd2",
- "checked": "2026-12-31T02:32Z",
+ "sha256": "e0d35168076ef2f4c8dc1e1b0564d41bb487dc2b96c66fc5432880837876b50c",
+ "checked": "2026-12-31T03:13Z",
  "faults": {},
  "words": {
-  "verdict": "PASS",
-  "model": "gemini-3-flash-preview",
-  "lines": []
+  "verdict": "NOT RUN",
+  "why": "ERROR gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To"
  },
  "numbers": {
   "loudness_lufs": -15.1,
