@@ -15,9 +15,10 @@ concurrency: {group: yugyogii-comments, cancel-in-progress: false}
 jobs:
   desk:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with: {fetch-depth: 0, filter: "blob:none"}  # a shallow clone made the pull below fetch all history (2-4 min) and hit the time limit
       - run: python tools/comments/test_comment_desk.py
       - run: python -u tools/comments/comment_desk.py teams/yugyogii/comments/desk.json --out teams/yugyogii/comments/waiting.json
         env:
@@ -30,4 +31,4 @@ jobs:
         run: |
           git add teams/yugyogii/comments/waiting.json && git diff --cached --quiet && exit 0
           git config user.name hanuman && git config user.email hanuman@users.noreply.github.com
-          git commit -m "yugyogii: comment list" && for i in 1 2 3 4 5 6; do git pull -q --rebase && git push && break; [ $i = 6 ] && exit 1; sleep $((i * 4)); done
+          git commit -m "yugyogii: comment list" && for i in 1 2 3 4 5 6; do git push && break; git pull -q --rebase; [ $i = 6 ] && exit 1; sleep $((i * 4)); done
