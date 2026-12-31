@@ -1,8 +1,8 @@
 {
  "episode": "reel-narad-shrap-v2",
  "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/reel-narad-shrap-v2-puppet.mp4",
- "sha256": "ac1ff46e63848b65eff65dadf48ce71880ffcd44f7055b4832a8993ddd8a3795",
- "checked": "2026-12-30T07:44Z",
+ "sha256": "9a94ae90b3f96e4c668f0d7115fd112f5f5be25c0142583b21041390fd7c9c37",
+ "checked": "2026-12-31T02:39Z",
  "faults": {},
  "words": {
   "verdict": "PASS",
