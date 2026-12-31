@@ -303,6 +303,7 @@ def test_keep_schedule():
     assert [p["id"] for p in puts] == ["VLOST"], puts
     want = dt.datetime.fromisoformat(es[0]["at"]).astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     assert puts[0]["status"]["publishAt"] == want and puts[0]["status"]["privacyStatus"] == "private", puts
+    assert puts[0]["status"]["containsSyntheticMedia"] is True, puts  # the read never returns the AI label; it must still be sent
 
 
 test_keep_schedule()

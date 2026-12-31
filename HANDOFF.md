@@ -79,6 +79,10 @@ Details in `STATE.md` and the team files.
 **Mira Noir (Vishnu)** — stopped on 26 Dec. Pages stay up, nothing new is made, Kaggle and LivePortrait tests dropped.
 
 ## Last sessions
+- **31 Dec ~14:45 IST (Claude Duet thread, YouTube mornings moved to the afternoon):** Sid sent YouTube Studio's "When your viewers are on YouTube" graph and asked to move the 7:30 AM slot to match it.
+  **YouTube only:** yt-kalawa 1 Jan, yt-puri-ekadashi 2 Jan, yt-anusuya 3 Jan and yt-bhishma-baan 4 Jan go out at **1 PM**, yt-makardhwaj 5 Jan at **2 PM**. The 7:30 PM uploads, Instagram and Facebook are unchanged. Decided, so don't ask Sid again.
+  **Reading the 20-video test (2, 9 and 12 Jan):** three groups, never mixed: 7:30 AM (27 to 31 Dec, 5 videos), afternoon (1 to 5 Jan, 5) and 7:30 PM (27 Dec to 5 Jan, 10). The pass mark stays: stop if only 0 or 1 of the 20 passes 600 views.
+  Also changed: the slot keeper starts the cover and first-comment job after YouTube-only slots too (before, only after Instagram/Facebook slots), the Telegram table counts 1 and 2 PM uploads ("Mid"), and moving a scheduled video now sends its AI label again. No video, title or description changed. Log: `teams/yugyogii/ROLE_LOG_afternoon-slot-2026-12-31.md`.
 - **31 Dec ~09:30 IST (Claude Duet thread, Hanuman's 12 names script):** Sid "Write the script" = script only. `teams/yugyogii/drafts/2026-12-31-hanuman-12-naam/` (lines, kit text, role log): facts pass, script and picture plan 9/10. For Instagram and Facebook after the 12 Jan read; the 2 Jan length decision may change it. Not voiced, made or queued; each of those waits for Sid.
 - **31 Dec ~09:00 IST (Claude Duet thread, link reader sees and hears the whole video):** Sid: "Always look the entire video motion looks content music comments like share everything."
   The reader now also returns motion, look, music, effects, views, reposts, about a dozen comments and the account's usual views, and lists what it couldn't read; shares are never public. How to study a link: `tools/linkreader/HOWTO.md`. No new key or cost, nothing posted.
