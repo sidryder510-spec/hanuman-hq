@@ -1,13 +1,12 @@
 {
  "episode": "reel-gilhari-v2",
  "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/reel-gilhari-v2-puppet.mp4",
- "sha256": "4b4577014f93a52a0c2d8705c11361b47428de89c4b636ccae6fd11912acf70a",
- "checked": "2026-12-31T02:36Z",
+ "sha256": "0573f6cf2156eeb3062f86fac3bf32b81a5f7bca840ff7a499336b3eb9f76fa4",
+ "checked": "2026-12-31T03:43Z",
  "faults": {},
  "words": {
-  "verdict": "PASS",
-  "model": "gemini-3-flash-preview",
-  "lines": []
+  "verdict": "NOT RUN",
+  "why": "ERROR gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To"
  },
  "numbers": {
   "loudness_lufs": -15.2,
