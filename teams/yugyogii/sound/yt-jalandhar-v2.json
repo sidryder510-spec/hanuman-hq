@@ -1,8 +1,8 @@
 {
  "episode": "yt-jalandhar-v2",
  "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-jalandhar-v2-puppet.mp4",
- "sha256": "93de091d930c6c79c26db7a6696661e561d3b023bbfa29832e10df4947b297a6",
- "checked": "2026-12-30T07:51Z",
+ "sha256": "763947dce148200ed02655fc7cea76f47227b4738623fe04fe6f52531deea6fb",
+ "checked": "2026-12-31T02:38Z",
  "faults": {},
  "words": {
   "verdict": "PASS",
