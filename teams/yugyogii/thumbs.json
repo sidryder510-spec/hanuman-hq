@@ -427,8 +427,10 @@
   "match": "कलावा बाँधते समय राजा बलि",
   "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-kalawa-puppet-thumb.png",
   "first_comment": "कलावे के मंत्र में राजा बलि का नाम आता है। आप कलावा किस हाथ में बाँधते हैं? 1 दाएँ हाथ, 2 बाएँ हाथ, या 3 नहीं बाँधते? जवाब के साथ येन बद्धो लिखिए 🚩\nरोज़ नई कथा के लिए चैनल सब्सक्राइब कीजिए 🔔",
-  "done": false,
-  "note": "yt-kalawa: YouTube long cut, 2027-01-01T13:00:00+05:30 (moved from 07:30, Sid 31 Dec); Sid approved (Sid 25 Dec 07:04 IST: Queue all 8); reviewer 9/10; YouTube direct upload"
+  "done": true,
+  "note": "yt-kalawa: YouTube long cut, 2027-01-01T13:00:00+05:30 (moved from 07:30, Sid 31 Dec); Sid approved (Sid 25 Dec 07:04 IST: Queue all 8); reviewer 9/10; YouTube direct upload",
+  "videoId": "OwMiP1C3CU0",
+  "commented": true
  },
  {
   "match": "जगन्नाथ जी की मूर्ति अधूरी",
