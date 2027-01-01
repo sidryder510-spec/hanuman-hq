@@ -5,7 +5,7 @@ Sid asks **Claude Code** to take over until it refreshes; then Claude Duet takes
 Neither can see the other's chats, so this file, `STATE.md` and the commit history are the only bridge.
 
 ## The rule for every session
-1. **Before acting:** read this file, then `STATE.md`, then `git log --oneline -30` and any open GitHub issues
+1. **Before acting:** read this file, the notes in `handoff/inbox/` (scheduled runs leave one small file each there instead of editing this file), then `STATE.md`, then `git log --oneline -30` and any open GitHub issues
    (missed-slot, Facebook Reel failed, YouTube locked-private alerts open there).
 2. **Before stopping** (credit out, session ending, hand-over): add a dated entry at the top of "Last sessions" below:
    what was done, what is in flight (runs started, PRs open), what is next, anything waiting on Sid. Update `STATE.md`
@@ -79,6 +79,7 @@ Details in `STATE.md` and the team files.
 **Mira Noir (Vishnu)** — stopped on 26 Dec. Pages stay up, nothing new is made, Kaggle and LivePortrait tests dropped.
 
 ## Last sessions
+- **1 Jan ~17:30 IST (Claude Duet thread, routines can write again):** Sid gave the GitHub connector app read and write on all his repos. A test write and delete through the connector worked. Scheduled runs still can't git push (no repo attached), so they save through the connector. Their HANDOFF line goes in a small file `handoff/inbox/<date>-<run>.md`, not in this big file; the next thread folds those in and deletes them.
 - **1 Jan ~17:45 IST (Claude Duet thread, Friday reviews saved; why routines can't push):** Both Friday reviews ran but couldn't save. Saved now, word for word from the runs: `teams/yugyogii/reviews/review-2027-01-01.md` (YouTube 7:30 PM working, median 888, 3 over 600; 7:30 AM not, median 75; IG/FB flat, FB watched 2-7 s; Monday 28 Dec niche study not found) and `teams/amm/reviews/review-2027-01-01.md` (Shorts 1-2 out, Short 1 at 108 YouTube / 57 Instagram views, none near 1,000, stayed % not in the pull yet; verdict 17 Jan).
   **Why:** scheduled routines start with no repository attached, so git push gets 403 from the proxy, and the GitHub connector's writes get 403 "Resource not accessible by integration". Reading works because the repo is public. Threads (repo attached) still push fine. Routines that write here: YugYogii Friday review, AMM Friday review, YugYogii Monday niche study, the 2 Jan 10 AM early check. Until fixed, those files won't save; their chat posts still go out.
 - **31 Dec ~15:00 IST (Claude Duet thread, posting-time rule):** Sid: posting times follow the viewers, day by day, reviewed as a recurring activity. YouTube times per weekday are in "Posting times follow the viewers, day by day" in `teams/MAHADEV_YUGYOGII.md`; use them for every YouTube video queued from now on (Wed and Fri evenings are 8:30 PM). The graph is reviewed once a month, on the 28th, when Sid sends it after a reminder. Queued videos, Instagram and Facebook keep their times.
