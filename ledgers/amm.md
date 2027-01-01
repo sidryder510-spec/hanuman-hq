@@ -80,3 +80,8 @@ HYPOTHESIS: G1 keeps 30%+ past the opening (judge 1 Jan at 48 h; under 100 views
 NOTE: 7d views 23 vs 1,279 is provisional (YouTube lag). Check Buffer/YouTube read-back for all five before 30 Dec 06:00 IST.
 
 2026-12-29 BRAHMA: YT 7d 10 views vs 1,267; IG (Buffer 22-29 Dec) 3 posts, 50 views, 3.0 s avg watch, 0 follows. Hypothesis unchanged: G1 keeps 30%+ past the opening (judge 1 Jan, <100 views = direction only). IG read route: Buffer get_aggregated_post_metrics. No stop verdict before 17 Jan.
+
+## 2027-01-01 — Brahma
+G1 read (Buffer): YT 108 views at about 33 h, IG 57 views at 6.45 s of 34 s. Correction: the 971-view gift-tax line in analytics is the 19 Dec Short, not G1. Bar unread (stayed % missing).
+HYPOTHESIS 2027-01-01: G1 YT stays 30%+ past the opening; judge on the 2 Jan pull (missing = re-check). Secondary: G2 stay% beats G1, judge 3 Jan at 100+ views.
+G4 1099-K threshold ($20,000 and 200 transactions) matches the IRS FAQ page updated 17 Nov 2026; no change.
