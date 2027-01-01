@@ -436,8 +436,10 @@
   "match": "जगन्नाथ जी की मूर्ति अधूरी",
   "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-jagannath-puppet-thumb.png",
   "first_comment": "दरवाज़ा जल्दी खुला, और प्रभु इसी रूप में रह गए। आप पुरी जा चुके हैं? 1 हाँ, या 2 अभी नहीं? जवाब के साथ जय जगन्नाथ लिखिए 🚩\nरोज़ नई कथा के लिए चैनल सब्सक्राइब कीजिए 🔔",
-  "done": false,
-  "note": "yt-jagannath: YouTube long cut, 2027-01-01T19:30:00+05:30; Sid approved (Sid 25 Dec 07:04 IST: Queue all 8); reviewer 9/10; YouTube direct upload"
+  "done": true,
+  "note": "yt-jagannath: YouTube long cut, 2027-01-01T19:30:00+05:30; Sid approved (Sid 25 Dec 07:04 IST: Queue all 8); reviewer 9/10; YouTube direct upload",
+  "videoId": "Hdcup98DQZc",
+  "commented": true
  },
  {
   "match": "एकादशी पर चावल मना, पर पुरी",
