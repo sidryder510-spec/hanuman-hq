@@ -1,22 +1,18 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "window": "last 7 days to today 00:00",
  "facebook": {
   "page": {
-   "id": "1500039859851414",
    "name": "YugYogii",
-   "fan_count": 141,
    "followers_count": 141,
+   "fan_count": 141,
    "instagram_business_account": {
     "id": "17841465964250799"
-   }
+   },
+   "id": "1500039859851414"
   },
   "last_7d": {
    "page_post_engagements": [
-    [
-     "2026-12-25",
-     3
-    ],
     [
      "2026-12-26",
      6
@@ -40,13 +36,13 @@
     [
      "2026-12-31",
      4
+    ],
+    [
+     "2027-01-01",
+     3
     ]
    ],
    "page_video_views": [
-    [
-     "2026-12-25",
-     37
-    ],
     [
      "2026-12-26",
      61
@@ -70,13 +66,13 @@
     [
      "2026-12-31",
      102
+    ],
+    [
+     "2027-01-01",
+     56
     ]
    ],
    "page_follows": [
-    [
-     "2026-12-25",
-     140
-    ],
     [
      "2026-12-26",
      140
@@ -100,13 +96,13 @@
     [
      "2026-12-31",
      141
+    ],
+    [
+     "2027-01-01",
+     141
     ]
    ],
    "page_daily_follows_unique": [
-    [
-     "2026-12-25",
-     0
-    ],
     [
      "2026-12-26",
      0
@@ -130,10 +126,92 @@
     [
      "2026-12-31",
      0
+    ],
+    [
+     "2027-01-01",
+     0
     ]
    ]
   },
   "recent_videos": [
+   {
+    "id": "1201612895603521",
+    "created_time": "2027-01-01T02:01:49+0000",
+    "length": 59.5,
+    "permalink_url": "/reel/1201612895603521/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       75
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       81
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       5119
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {
+        "COMMENT": 1
+       }
+      ]
+     ]
+    }
+   },
+   {
+    "id": "1160652016786684",
+    "created_time": "2026-12-31T14:01:56+0000",
+    "length": 62.8,
+    "permalink_url": "/reel/1160652016786684/",
+    "insights": {
+     "blue_reels_play_count": [
+      [
+       "",
+       131
+      ]
+     ],
+     "fb_reels_total_plays": [
+      [
+       "",
+       134
+      ]
+     ],
+     "post_video_avg_time_watched": [
+      [
+       "",
+       6473
+      ]
+     ],
+     "post_video_followers": [
+      [
+       "",
+       0
+      ]
+     ],
+     "post_video_social_actions": [
+      [
+       "",
+       {}
+      ]
+     ]
+    }
+   },
    {
     "id": "2635460110286156",
     "created_time": "2026-12-31T02:01:46+0000",
@@ -183,19 +261,19 @@
      "blue_reels_play_count": [
       [
        "",
-       182
+       183
       ]
      ],
      "fb_reels_total_plays": [
       [
        "",
-       187
+       188
       ]
      ],
      "post_video_avg_time_watched": [
       [
        "",
-       4714
+       4695
       ]
      ],
      "post_video_followers": [
@@ -426,100 +504,10 @@
      "post_video_followers": null,
      "post_video_social_actions": null
     }
-   },
-   {
-    "id": "1490883172465466",
-    "created_time": "2026-12-27T14:01:59+0000",
-    "length": 71.3,
-    "permalink_url": "/reel/1490883172465466/",
-    "insights": {
-     "blue_reels_play_count": [
-      [
-       "",
-       215
-      ]
-     ],
-     "fb_reels_total_plays": [
-      [
-       "",
-       224
-      ]
-     ],
-     "post_video_avg_time_watched": [
-      [
-       "",
-       3430
-      ]
-     ],
-     "post_video_followers": [
-      [
-       "",
-       0
-      ]
-     ],
-     "post_video_social_actions": [
-      [
-       "",
-       {
-        "COMMENT": 1
-       }
-      ]
-     ]
-    }
-   },
-   {
-    "id": "1792699438460473",
-    "created_time": "2026-12-27T02:01:46+0000",
-    "length": 60.8,
-    "permalink_url": "/reel/1792699438460473/",
-    "insights": {
-     "blue_reels_play_count": [
-      [
-       "",
-       180
-      ]
-     ],
-     "fb_reels_total_plays": [
-      [
-       "",
-       184
-      ]
-     ],
-     "post_video_avg_time_watched": [
-      [
-       "",
-       4128
-      ]
-     ],
-     "post_video_followers": [
-      [
-       "",
-       0
-      ]
-     ],
-     "post_video_social_actions": [
-      [
-       "",
-       {
-        "COMMENT": 1
-       }
-      ]
-     ]
-    }
    }
   ],
   "audience": {
    "views_by_followers_or_not": [
-    {
-     "end_time": "2026-12-25T08:00:00+0000",
-     "is_from_followers": "1",
-     "value": 2
-    },
-    {
-     "end_time": "2026-12-25T08:00:00+0000",
-     "is_from_followers": "0",
-     "value": 135
-    },
     {
      "end_time": "2026-12-26T08:00:00+0000",
      "is_from_followers": "1",
@@ -579,6 +567,16 @@
      "end_time": "2026-12-31T08:00:00+0000",
      "is_from_followers": "0",
      "value": 438
+    },
+    {
+     "end_time": "2027-01-01T08:00:00+0000",
+     "is_from_followers": "1",
+     "value": 1
+    },
+    {
+     "end_time": "2027-01-01T08:00:00+0000",
+     "is_from_followers": "0",
+     "value": 216
     }
    ],
    "ages": "data/analytics/yugyogii-meta-all-posts.json"
@@ -588,43 +586,43 @@
   "account": {
    "id": "17841465964250799",
    "followers_count": 6,
-   "media_count": 58,
+   "media_count": 60,
    "username": "yug.yogii"
   },
   "last_7d": {
-   "reach": 2130,
-   "views": 2408,
+   "reach": 2172,
+   "views": 2498,
    "accounts_engaged": 92,
-   "total_interactions": 153,
-   "likes": 119,
+   "total_interactions": 161,
+   "likes": 126,
    "comments": 14,
-   "shares": 7,
-   "saves": 7,
+   "shares": 9,
+   "saves": 8,
    "follows_and_unfollows": null,
    "profile_views": 2,
    "follower_count_daily": null
   },
   "recent_media": [
    {
-    "id": "17994822534069474",
-    "caption": "क्या भगवान सच में हमारा भोग खाते हैं? 🚩\nश्रीकृष्ण ने दुर्योधन के छप्पन भोग छोड़क",
+    "id": "18047502572848632",
+    "caption": "नए साल की पहली सुबह, कलाई पर कलावा? 🚩\nकलावा बाँधते समय येन बद्धो बलि राजा क्यों ",
     "comments_count": 1,
-    "like_count": 3,
+    "like_count": 6,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/DhmGwk_Pzol/",
-    "timestamp": "2026-12-31T02:01:35+0000",
+    "permalink": "https://www.instagram.com/reel/Dhorj0pRl_G/",
+    "timestamp": "2027-01-01T02:01:39+0000",
     "insights": {
      "views": [
       [
        "",
-       120
+       152
       ]
      ],
      "reach": [
       [
        "",
-       114
+       139
       ]
      ],
      "saved": [
@@ -636,103 +634,49 @@
      "shares": [
       [
        "",
-       0
+       2
       ]
      ],
      "total_interactions": [
       [
        "",
-       4
+       9
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       9015
+       11307
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1027782
+       1583032
       ]
      ]
     }
    },
    {
-    "id": "18392667259239562",
-    "caption": "जो लक्ष्मण रेखा हम बचपन से सुनते आए, वो वाल्मीकि रामायण में नहीं है 🚩\nअरण्य कांड",
-    "comments_count": 1,
-    "like_count": 4,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/Dhk0XdgsD23/",
-    "timestamp": "2026-12-30T14:01:42+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       122
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       112
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       0
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       0
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       5
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       9555
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       1060701
-      ]
-     ]
-    }
-   },
-   {
-    "id": "18207401269376855",
-    "caption": "बुधवार, गणेश जी का दिन: क्या उनका सिर शनि देव की नज़र से कटा था? 🚩\nब्रह्मवैवर्त ",
+    "id": "18275415724307414",
+    "caption": "मेहनत बेकार गई लगे, तो ये कथा सुनिए 🚩\nहनुमान जी सेतु के लिए जो पर्वत लाए, वही गो",
     "comments_count": 1,
     "like_count": 7,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/Dhjh9iBuhKQ/",
-    "timestamp": "2026-12-30T02:01:35+0000",
+    "permalink": "https://www.instagram.com/reel/DhnZKL2vSiJ/",
+    "timestamp": "2026-12-31T14:01:42+0000",
     "insights": {
      "views": [
       [
        "",
-       148
+       123
       ]
      ],
      "reach": [
       [
        "",
-       131
+       109
       ]
      ],
      "saved": [
@@ -756,13 +700,175 @@
      "ig_reels_avg_watch_time": [
       [
        "",
-       12478
+       46643
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1659702
+       5177443
+      ]
+     ]
+    }
+   },
+   {
+    "id": "17994822534069474",
+    "caption": "क्या भगवान सच में हमारा भोग खाते हैं? 🚩\nश्रीकृष्ण ने दुर्योधन के छप्पन भोग छोड़क",
+    "comments_count": 1,
+    "like_count": 4,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhmGwk_Pzol/",
+    "timestamp": "2026-12-31T02:01:35+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       123
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       117
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       5
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       9234
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       1089703
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18392667259239562",
+    "caption": "जो लक्ष्मण रेखा हम बचपन से सुनते आए, वो वाल्मीकि रामायण में नहीं है 🚩\nअरण्य कांड",
+    "comments_count": 1,
+    "like_count": 5,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/Dhk0XdgsD23/",
+    "timestamp": "2026-12-30T14:01:42+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       125
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       115
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       6
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       10079
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       1159165
+      ]
+     ]
+    }
+   },
+   {
+    "id": "18207401269376855",
+    "caption": "बुधवार, गणेश जी का दिन: क्या उनका सिर शनि देव की नज़र से कटा था? 🚩\nब्रह्मवैवर्त ",
+    "comments_count": 1,
+    "like_count": 8,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/Dhjh9iBuhKQ/",
+    "timestamp": "2026-12-30T02:01:35+0000",
+    "insights": {
+     "views": [
+      [
+       "",
+       150
+      ]
+     ],
+     "reach": [
+      [
+       "",
+       132
+      ]
+     ],
+     "saved": [
+      [
+       "",
+       0
+      ]
+     ],
+     "shares": [
+      [
+       "",
+       0
+      ]
+     ],
+     "total_interactions": [
+      [
+       "",
+       9
+      ]
+     ],
+     "ig_reels_avg_watch_time": [
+      [
+       "",
+       12788
+      ]
+     ],
+     "ig_reels_video_view_total_time": [
+      [
+       "",
+       1726436
       ]
      ]
     }
@@ -1149,7 +1255,7 @@
     "id": "18407993617204753",
     "caption": "संकष्टी का व्रत रखने वालों को भेजिए 🚩 चाँद पर ही व्रत क्यों खुलता है? शिव पुराण ",
     "comments_count": 1,
-    "like_count": 8,
+    "like_count": 9,
     "media_product_type": "REELS",
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/DhZQlFXIJoj/",
@@ -1158,13 +1264,13 @@
      "views": [
       [
        "",
-       131
+       133
       ]
      ],
      "reach": [
       [
        "",
-       127
+       128
       ]
      ],
      "saved": [
@@ -1182,19 +1288,19 @@
      "total_interactions": [
       [
        "",
-       10
+       11
       ]
      ],
      "ig_reels_avg_watch_time": [
       [
        "",
-       8722
+       9103
       ]
      ],
      "ig_reels_video_view_total_time": [
       [
        "",
-       1081566
+       1137970
       ]
      ]
     }
@@ -1306,114 +1412,6 @@
       ]
      ]
     }
-   },
-   {
-    "id": "18134644969828976",
-    "caption": "जो द्वारका जाना चाहता है, उसे भेजिए 🚩 समुद्र ने पूरी नगरी डुबोई, पर श्रीकृष्ण का",
-    "comments_count": 1,
-    "like_count": 7,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/DhVXoNrNSyW/",
-    "timestamp": "2026-12-24T14:02:04+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       132
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       123
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       0
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       0
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       8
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       12925
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       1589819
-      ]
-     ]
-    }
-   },
-   {
-    "id": "18134570723511061",
-    "caption": "जो खाने में नुक्स निकालता है, उसे भेजिए 🚩 तैत्तिरीय उपनिषद के अन्न के 4 नियम, और",
-    "comments_count": 1,
-    "like_count": 29,
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "permalink": "https://www.instagram.com/reel/DhUFRNOSBUL/",
-    "timestamp": "2026-12-24T02:02:23+0000",
-    "insights": {
-     "views": [
-      [
-       "",
-       1212
-      ]
-     ],
-     "reach": [
-      [
-       "",
-       1108
-      ]
-     ],
-     "saved": [
-      [
-       "",
-       9
-      ]
-     ],
-     "shares": [
-      [
-       "",
-       21
-      ]
-     ],
-     "total_interactions": [
-      [
-       "",
-       61
-      ]
-     ],
-     "ig_reels_avg_watch_time": [
-      [
-       "",
-       10373
-      ]
-     ],
-     "ig_reels_video_view_total_time": [
-      [
-       "",
-       11389791
-      ]
-     ]
-    }
    }
   ],
   "audience": {
@@ -1426,12 +1424,12 @@
    "follower_demographics/city": {},
    "follower_demographics/country": {},
    "reach/followers_or_not": {
-    "FOLLOWER": 3,
-    "NON_FOLLOWER": 2130
+    "FOLLOWER": 2,
+    "NON_FOLLOWER": 2172
    },
    "views/followers_or_not": {
-    "FOLLOWER": 19,
-    "NON_FOLLOWER": 2389
+    "NON_FOLLOWER": 2480,
+    "FOLLOWER": 18
    }
   }
  },
