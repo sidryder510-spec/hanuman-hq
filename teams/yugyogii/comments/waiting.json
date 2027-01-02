@@ -1,15 +1,17 @@
 {
- "checked_at": "2027-01-02T08:10+00:00",
+ "checked_at": "2027-01-02T12:28+00:00",
  "posting": true,
  "problems": [],
  "counts": {
-  "already answered": 5
+  "already answered": 5,
+  "everyday (answer)": 1
  },
  "replied": [
   "Ugy9EBxIyAnsQ3ttPJF4AaABAg",
   "UgyefqNg0-GdUh7QwsF4AaABAg",
   "UgxP_hPVzOB3w6wimQt4AaABAg",
-  "Ugwo2T9BSJzBirfBDep4AaABAg"
+  "Ugwo2T9BSJzBirfBDep4AaABAg",
+  "UgwnoJW2vel08fHEq0Z4AaABAg"
  ],
  "business": [],
  "waiting": []
