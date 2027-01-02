@@ -24,7 +24,7 @@
   },
   {
    "src": "-",
-   "text": "उसे मारने नहीं, खिलाने! और आपके घर में? आज तवे की पहली रोटी किसे मिली?"
+   "text": "और आपके घर में? आज तवे की पहली रोटी किसे मिली?"
   },
   {
    "src": "-",
@@ -32,7 +32,15 @@
   },
   {
    "src": "-",
-   "text": "और वो संत थे नामदेव। लोक कथा है, वो खाने बैठे ही थे कि एक कुत्ता रोटी उठा ले गया।"
+   "text": "और वो संत थे नामदेव।"
+  },
+  {
+   "src": "-",
+   "text": "कहते हैं, उन्हें हर जीव में भगवान दिखते थे।"
+  },
+  {
+   "src": "-",
+   "text": "लोक कथा है, वो खाने बैठे ही थे कि एक कुत्ता रोटी उठा ले गया।"
   },
   {
    "src": "-",
@@ -50,5 +58,6 @@
    "src": "-",
    "text": "रोज़ एक नई कथा। YugYogii को फ़ॉलो कीजिए।"
   }
- ]
+ ],
+ "note": "Final words. audio/voice.wav is cut from take.wav (and ig-jan-extra) by render/cutv.py; take.wav still holds the whole first recording, so sound_check.py skips its take comparison."
 }

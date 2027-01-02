@@ -20,7 +20,7 @@
  "lines": [
   {
    "src": "-",
-   "text": "आपकी थाली में छूटा चावल का एक दाना! महाभारत में इतने से ही दस हज़ार लोगों का पेट भर गया था।"
+   "text": "आपकी थाली में छूटा चावल का एक दाना! इतने से ही दस हज़ार लोगों का पेट भर गया था।"
   },
   {
    "src": "-",
@@ -58,5 +58,6 @@
    "src": "-",
    "text": "रोज़ एक नई कथा। YugYogii को फ़ॉलो कीजिए।"
   }
- ]
+ ],
+ "note": "Final words. audio/voice.wav is cut from take.wav (and ig-jan-extra) by render/cutv.py; take.wav still holds the whole first recording, so sound_check.py skips its take comparison."
 }

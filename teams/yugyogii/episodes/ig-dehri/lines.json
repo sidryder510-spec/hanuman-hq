@@ -24,10 +24,6 @@
   },
   {
    "src": "-",
-   "text": "अपने दरवाज़े के ठीक बीच में खड़े होकर देखिए। आप अंदर हैं, या बाहर?"
-  },
-  {
-   "src": "-",
    "text": "इसी को कहते हैं देहरी। और यही देहरी हिरण्यकशिपु को बहुत महँगी पड़ी।"
   },
   {
@@ -52,7 +48,12 @@
   },
   {
    "src": "-",
+   "text": "आज अपनी देहरी पार करें, तो याद रखिएगा।"
+  },
+  {
+   "src": "-",
    "text": "रोज़ एक नई कथा। YugYogii को फ़ॉलो कीजिए।"
   }
- ]
+ ],
+ "note": "Final words. audio/voice.wav is cut from take.wav (and ig-jan-extra) by render/cutv.py; take.wav still holds the whole first recording, so sound_check.py skips its take comparison."
 }
