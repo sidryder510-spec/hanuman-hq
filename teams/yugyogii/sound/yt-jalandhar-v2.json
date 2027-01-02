@@ -2,11 +2,12 @@
  "episode": "yt-jalandhar-v2",
  "url": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-jalandhar-v2-puppet.mp4",
  "sha256": "bd52c8db800acc801b81486db304fdb6c71623f7a9d76d48870500ea66f1a389",
- "checked": "2026-12-31T03:48Z",
+ "checked": "2026-12-31T09:33Z",
  "faults": {},
  "words": {
-  "verdict": "NOT RUN",
-  "why": "ERROR gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To"
+  "verdict": "PASS",
+  "model": "gemini-3-flash-preview",
+  "lines": []
  },
  "numbers": {
   "loudness_lufs": -15.1,

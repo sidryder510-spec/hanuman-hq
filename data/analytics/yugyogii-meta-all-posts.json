@@ -1,21 +1,13 @@
 {
-"date": "2026-12-30",
+"date": "2027-01-01",
 "week": {
-"since": "2026-12-23",
-"until": "2026-12-30"
+"since": "2026-12-25",
+"until": "2027-01-01"
 },
 "facebook": {
 "page_by_day": {
 "page_total_actions": [
 [
-"2026-12-24",
-0
-],
-[
-"2026-12-25",
-0
-],
-[
 "2026-12-26",
 0
 ],
@@ -33,56 +25,48 @@
 ],
 [
 "2026-12-30",
+0
+],
+[
+"2026-12-31",
+0
+],
+[
+"2027-01-01",
 0
 ]
 ],
 "page_post_engagements": [
 [
-"2026-12-24",
-0
-],
-[
-"2026-12-25",
-0
-],
-[
 "2026-12-26",
-0
+6
 ],
 [
 "2026-12-27",
-0
+5
 ],
 [
 "2026-12-28",
-0
+7
 ],
 [
 "2026-12-29",
-0
+4
 ],
 [
 "2026-12-30",
-0
+4
+],
+[
+"2026-12-31",
+4
+],
+[
+"2027-01-01",
+3
 ]
 ],
 "page_fan_adds_by_paid_non_paid_unique": [
-[
-"2026-12-24",
-{
-"total": 0,
-"paid": 0,
-"unpaid": 0
-}
-],
-[
-"2026-12-25",
-{
-"total": 0,
-"paid": 0,
-"unpaid": 0
-}
-],
 [
 "2026-12-26",
 {
@@ -122,17 +106,25 @@
 "paid": 0,
 "unpaid": 0
 }
+],
+[
+"2026-12-31",
+{
+"total": 0,
+"paid": 0,
+"unpaid": 0
+}
+],
+[
+"2027-01-01",
+{
+"total": 0,
+"paid": 0,
+"unpaid": 0
+}
 ]
 ],
 "page_lifetime_engaged_followers_unique": [
-[
-"2026-12-24",
-0
-],
-[
-"2026-12-25",
-0
-],
 [
 "2026-12-26",
 0
@@ -151,19 +143,19 @@
 ],
 [
 "2026-12-30",
+0
+],
+[
+"2026-12-31",
+0
+],
+[
+"2027-01-01",
 0
 ]
 ],
 "page_daily_follows": [
 [
-"2026-12-24",
-0
-],
-[
-"2026-12-25",
-0
-],
-[
 "2026-12-26",
 0
 ],
@@ -181,19 +173,19 @@
 ],
 [
 "2026-12-30",
+0
+],
+[
+"2026-12-31",
+0
+],
+[
+"2027-01-01",
 0
 ]
 ],
 "page_daily_follows_unique": [
 [
-"2026-12-24",
-0
-],
-[
-"2026-12-25",
-0
-],
-[
 "2026-12-26",
 0
 ],
@@ -212,17 +204,17 @@
 [
 "2026-12-30",
 0
+],
+[
+"2026-12-31",
+0
+],
+[
+"2027-01-01",
+0
 ]
 ],
 "page_daily_unfollows_unique": [
-[
-"2026-12-24",
-0
-],
-[
-"2026-12-25",
-0
-],
 [
 "2026-12-26",
 0
@@ -242,17 +234,47 @@
 [
 "2026-12-30",
 0
+],
+[
+"2026-12-31",
+0
+],
+[
+"2027-01-01",
+0
+]
+],
+"page_follows": [
+[
+"2026-12-26",
+140
+],
+[
+"2026-12-27",
+140
+],
+[
+"2026-12-28",
+140
+],
+[
+"2026-12-29",
+141
+],
+[
+"2026-12-30",
+141
+],
+[
+"2026-12-31",
+141
+],
+[
+"2027-01-01",
+141
 ]
 ],
 "page_media_view": [
-[
-"2026-12-24",
-73
-],
-[
-"2026-12-25",
-137
-],
 [
 "2026-12-26",
 263
@@ -267,52 +289,96 @@
 ],
 [
 "2026-12-29",
-321
+322
 ],
 [
 "2026-12-30",
 198
+],
+[
+"2026-12-31",
+438
+],
+[
+"2027-01-01",
+217
+]
+],
+"page_total_media_view_unique": [
+[
+"2026-12-26",
+243
+],
+[
+"2026-12-27",
+302
+],
+[
+"2026-12-28",
+415
+],
+[
+"2026-12-29",
+314
+],
+[
+"2026-12-30",
+190
+],
+[
+"2026-12-31",
+423
+],
+[
+"2027-01-01",
+207
 ]
 ],
 "page_actions_post_reactions_total": [
 [
-"2026-12-24",
-{}
-],
-[
-"2026-12-25",
-{}
-],
-[
 "2026-12-26",
-{}
+{
+"like": 4
+}
 ],
 [
 "2026-12-27",
-{}
+{
+"like": 2
+}
 ],
 [
 "2026-12-28",
-{}
+{
+"like": 4
+}
 ],
 [
 "2026-12-29",
-{}
+{
+"like": 1
+}
 ],
 [
 "2026-12-30",
-{}
+{
+"like": 1
+}
+],
+[
+"2026-12-31",
+{
+"like": 1
+}
+],
+[
+"2027-01-01",
+{
+"like": 2
+}
 ]
 ],
 "page_video_views": [
-[
-"2026-12-24",
-17
-],
-[
-"2026-12-25",
-37
-],
 [
 "2026-12-26",
 61
@@ -332,31 +398,17 @@
 [
 "2026-12-30",
 37
+],
+[
+"2026-12-31",
+102
+],
+[
+"2027-01-01",
+56
 ]
 ],
 "page_video_views_by_uploaded_hosted": [
-[
-"2026-12-24",
-{
-"page_uploaded": 17,
-"page_uploaded_from_crossposts": 0,
-"page_uploaded_from_shares": 0,
-"page_hosted_crosspost": 0,
-"page_hosted_share": 0,
-"page_owned": 17
-}
-],
-[
-"2026-12-25",
-{
-"page_uploaded": 37,
-"page_uploaded_from_crossposts": 0,
-"page_uploaded_from_shares": 0,
-"page_hosted_crosspost": 0,
-"page_hosted_share": 0,
-"page_owned": 37
-}
-],
 [
 "2026-12-26",
 {
@@ -411,17 +463,31 @@
 "page_hosted_share": 0,
 "page_owned": 37
 }
+],
+[
+"2026-12-31",
+{
+"page_uploaded": 102,
+"page_uploaded_from_crossposts": 0,
+"page_uploaded_from_shares": 0,
+"page_hosted_crosspost": 0,
+"page_hosted_share": 0,
+"page_owned": 102
+}
+],
+[
+"2027-01-01",
+{
+"page_uploaded": 56,
+"page_uploaded_from_crossposts": 0,
+"page_uploaded_from_shares": 0,
+"page_hosted_crosspost": 0,
+"page_hosted_share": 0,
+"page_owned": 56
+}
 ]
 ],
 "page_video_views_autoplayed": [
-[
-"2026-12-24",
-17
-],
-[
-"2026-12-25",
-37
-],
 [
 "2026-12-26",
 61
@@ -441,17 +507,17 @@
 [
 "2026-12-30",
 37
+],
+[
+"2026-12-31",
+102
+],
+[
+"2027-01-01",
+56
 ]
 ],
 "page_video_views_click_to_play": [
-[
-"2026-12-24",
-0
-],
-[
-"2026-12-25",
-0
-],
 [
 "2026-12-26",
 0
@@ -471,17 +537,17 @@
 [
 "2026-12-30",
 0
+],
+[
+"2026-12-31",
+0
+],
+[
+"2027-01-01",
+0
 ]
 ],
 "page_video_repeat_views": [
-[
-"2026-12-24",
-0
-],
-[
-"2026-12-25",
-0
-],
 [
 "2026-12-26",
 0
@@ -500,19 +566,19 @@
 ],
 [
 "2026-12-30",
+0
+],
+[
+"2026-12-31",
+0
+],
+[
+"2027-01-01",
 0
 ]
 ],
 "page_video_complete_views_30s": [
 [
-"2026-12-24",
-3
-],
-[
-"2026-12-25",
-4
-],
-[
 "2026-12-26",
 14
 ],
@@ -531,18 +597,18 @@
 [
 "2026-12-30",
 4
+],
+[
+"2026-12-31",
+12
+],
+[
+"2027-01-01",
+14
 ]
 ],
 "page_video_complete_views_30s_autoplayed": [
 [
-"2026-12-24",
-3
-],
-[
-"2026-12-25",
-4
-],
-[
 "2026-12-26",
 14
 ],
@@ -561,17 +627,17 @@
 [
 "2026-12-30",
 4
+],
+[
+"2026-12-31",
+12
+],
+[
+"2027-01-01",
+14
 ]
 ],
 "page_video_complete_views_30s_click_to_play": [
-[
-"2026-12-24",
-0
-],
-[
-"2026-12-25",
-0
-],
 [
 "2026-12-26",
 0
@@ -590,19 +656,19 @@
 ],
 [
 "2026-12-30",
+0
+],
+[
+"2026-12-31",
+0
+],
+[
+"2027-01-01",
 0
 ]
 ],
 "page_video_complete_views_30s_unique": [
 [
-"2026-12-24",
-3
-],
-[
-"2026-12-25",
-4
-],
-[
 "2026-12-26",
 14
 ],
@@ -621,17 +687,17 @@
 [
 "2026-12-30",
 4
+],
+[
+"2026-12-31",
+12
+],
+[
+"2027-01-01",
+14
 ]
 ],
 "page_video_complete_views_30s_repeat_views": [
-[
-"2026-12-24",
-0
-],
-[
-"2026-12-25",
-0
-],
 [
 "2026-12-26",
 0
@@ -651,17 +717,17 @@
 [
 "2026-12-30",
 0
+],
+[
+"2026-12-31",
+0
+],
+[
+"2027-01-01",
+0
 ]
 ],
 "page_video_view_time": [
-[
-"2026-12-24",
-304215
-],
-[
-"2026-12-25",
-628931
-],
 [
 "2026-12-26",
 1197234
@@ -676,22 +742,22 @@
 ],
 [
 "2026-12-29",
-656712
+657932
 ],
 [
 "2026-12-30",
 689757
+],
+[
+"2026-12-31",
+1785426
+],
+[
+"2027-01-01",
+1234533
 ]
 ],
 "page_views_total": [
-[
-"2026-12-24",
-6
-],
-[
-"2026-12-25",
-0
-],
 [
 "2026-12-26",
 0
@@ -710,25 +776,19 @@
 ],
 [
 "2026-12-30",
+0
+],
+[
+"2026-12-31",
+0
+],
+[
+"2027-01-01",
 0
 ]
 ],
 "content_monetization_earnings": [
 [
-"2026-12-24",
-{
-"currency": "USD",
-"microAmount": 0
-}
-],
-[
-"2026-12-25",
-{
-"currency": "USD",
-"microAmount": 0
-}
-],
-[
 "2026-12-26",
 {
 "currency": "USD",
@@ -758,6 +818,20 @@
 ],
 [
 "2026-12-30",
+{
+"currency": "USD",
+"microAmount": 0
+}
+],
+[
+"2026-12-31",
+{
+"currency": "USD",
+"microAmount": 0
+}
+],
+[
+"2027-01-01",
 {
 "currency": "USD",
 "microAmount": 0
@@ -766,14 +840,6 @@
 ],
 "monetization_approximate_earnings": [
 [
-"2026-12-24",
-0
-],
-[
-"2026-12-25",
-0
-],
-[
 "2026-12-26",
 0
 ],
@@ -792,17 +858,17 @@
 [
 "2026-12-30",
 0
-]
 ],
-"page_actions_post_reactions_like_total": [
 [
-"2026-12-24",
+"2026-12-31",
 0
 ],
 [
-"2026-12-25",
-1
+"2027-01-01",
+0
+]
 ],
+"page_actions_post_reactions_like_total": [
 [
 "2026-12-26",
 4
@@ -822,17 +888,17 @@
 [
 "2026-12-30",
 1
+],
+[
+"2026-12-31",
+1
+],
+[
+"2027-01-01",
+2
 ]
 ],
 "page_actions_post_reactions_love_total": [
-[
-"2026-12-24",
-0
-],
-[
-"2026-12-25",
-0
-],
 [
 "2026-12-26",
 0
@@ -851,19 +917,19 @@
 ],
 [
 "2026-12-30",
+0
+],
+[
+"2026-12-31",
+0
+],
+[
+"2027-01-01",
 0
 ]
 ],
 "page_actions_post_reactions_wow_total": [
 [
-"2026-12-24",
-0
-],
-[
-"2026-12-25",
-0
-],
-[
 "2026-12-26",
 0
 ],
@@ -881,19 +947,19 @@
 ],
 [
 "2026-12-30",
+0
+],
+[
+"2026-12-31",
+0
+],
+[
+"2027-01-01",
 0
 ]
 ],
 "page_actions_post_reactions_haha_total": [
 [
-"2026-12-24",
-0
-],
-[
-"2026-12-25",
-0
-],
-[
 "2026-12-26",
 0
 ],
@@ -911,19 +977,19 @@
 ],
 [
 "2026-12-30",
+0
+],
+[
+"2026-12-31",
+0
+],
+[
+"2027-01-01",
 0
 ]
 ],
 "page_actions_post_reactions_sorry_total": [
 [
-"2026-12-24",
-0
-],
-[
-"2026-12-25",
-0
-],
-[
 "2026-12-26",
 0
 ],
@@ -941,19 +1007,19 @@
 ],
 [
 "2026-12-30",
+0
+],
+[
+"2026-12-31",
+0
+],
+[
+"2027-01-01",
 0
 ]
 ],
 "page_actions_post_reactions_anger_total": [
 [
-"2026-12-24",
-0
-],
-[
-"2026-12-25",
-0
-],
-[
 "2026-12-26",
 0
 ],
@@ -972,17 +1038,17 @@
 [
 "2026-12-30",
 0
+],
+[
+"2026-12-31",
+0
+],
+[
+"2027-01-01",
+0
 ]
 ],
 "page_video_complete_views_30s_organic": [
-[
-"2026-12-24",
-3
-],
-[
-"2026-12-25",
-4
-],
 [
 "2026-12-26",
 14
@@ -1002,17 +1068,17 @@
 [
 "2026-12-30",
 4
+],
+[
+"2026-12-31",
+12
+],
+[
+"2027-01-01",
+14
 ]
 ],
 "page_video_complete_views_30s_paid": [
-[
-"2026-12-24",
-0
-],
-[
-"2026-12-25",
-0
-],
 [
 "2026-12-26",
 0
@@ -1032,25 +1098,17 @@
 [
 "2026-12-30",
 0
+],
+[
+"2026-12-31",
+0
+],
+[
+"2027-01-01",
+0
 ]
 ],
 "page_video_views_by_paid_non_paid": [
-[
-"2026-12-24",
-{
-"total": 17,
-"unpaid": 17,
-"paid": 0
-}
-],
-[
-"2026-12-25",
-{
-"total": 37,
-"unpaid": 37,
-"paid": 0
-}
-],
 [
 "2026-12-26",
 {
@@ -1090,17 +1148,25 @@
 "unpaid": 37,
 "paid": 0
 }
+],
+[
+"2026-12-31",
+{
+"total": 102,
+"unpaid": 102,
+"paid": 0
+}
+],
+[
+"2027-01-01",
+{
+"total": 56,
+"unpaid": 56,
+"paid": 0
+}
 ]
 ],
 "page_video_views_organic": [
-[
-"2026-12-24",
-17
-],
-[
-"2026-12-25",
-37
-],
 [
 "2026-12-26",
 61
@@ -1120,17 +1186,17 @@
 [
 "2026-12-30",
 37
+],
+[
+"2026-12-31",
+102
+],
+[
+"2027-01-01",
+56
 ]
 ],
 "page_video_views_paid": [
-[
-"2026-12-24",
-0
-],
-[
-"2026-12-25",
-0
-],
 [
 "2026-12-26",
 0
@@ -1150,13 +1216,21 @@
 [
 "2026-12-30",
 0
+],
+[
+"2026-12-31",
+0
+],
+[
+"2027-01-01",
+0
 ]
 ]
 },
 "page_now": {
 "followers_count": 141,
 "fan_count": 141,
-"talking_about_count": 28,
+"talking_about_count": 25,
 "id": "1500039859851414"
 },
 "ages_all_reels_pct_of_watch_time": {
@@ -1170,15 +1244,484 @@
 },
 "videos": [
 {
-"id": "1469206441594612",
-"created_time": "2026-12-30T02:01:47+0000",
-"length": 65.4,
-"views": 149,
-"title": "बुधवार, गणेश जी का दिन: क्या उनका सिर शनि देव की नज़र से कटा था? 🚩\nब्रह्मवैवर्त ",
-"blue_reels_play_count": 144,
+"id": "1201612895603521",
+"created_time": "2027-01-01T02:01:49+0000",
+"length": 59.5,
+"views": 81,
+"title": "नए साल की पहली सुबह, कलाई पर कलावा? 🚩\nकलावा बाँधते समय येन बद्धो बलि राजा क्यों ",
+"blue_reels_play_count": 75,
+"fb_reels_replay_count": 6,
+"fb_reels_total_plays": 81,
+"post_video_avg_time_watched": 5119,
+"post_video_followers": 0,
+"post_video_likes_by_reaction_type": {},
+"post_video_social_actions": {
+"COMMENT": 1
+},
+"post_video_view_time": 383953,
+"post_video_retention_graph": {
+"0": 1,
+"1": 1,
+"2": 1,
+"3": 0.6818,
+"4": 0.4091,
+"5": 0.2727,
+"6": 0.2727,
+"7": 0.2727,
+"8": 0.2727,
+"9": 0.2273,
+"10": 0.1818,
+"11": 0.1818,
+"12": 0.1818,
+"13": 0.1818,
+"14": 0.1364,
+"15": 0.1364,
+"16": 0.1364,
+"17": 0.1364,
+"18": 0.1364,
+"19": 0.1364,
+"20": 0.1364,
+"21": 0.1364,
+"22": 0.1364,
+"23": 0.1364,
+"24": 0.1364,
+"25": 0.1364,
+"26": 0.1818,
+"27": 0.1818,
+"28": 0.1364,
+"29": 0.1364,
+"30": 0.1364,
+"31": 0.1364,
+"32": 0.1364,
+"33": 0.1364,
+"34": 0.1364,
+"35": 0.1364,
+"36": 0.1364,
+"37": 0.0909,
+"38": 0.0455,
+"39": 0.0455,
+"40": 0.0455
+},
+"post_media_view": 81,
+"post_total_media_view_unique": 75,
+"post_clicks": 0,
+"post_clicks_by_type": {},
+"post_reactions_by_type_total": {},
+"post_activity_by_action_type": {
+"comment": 1
+},
+"post_activity_by_action_type_unique": {
+"comment": 1
+},
+"post_video_views": 22,
+"post_video_views_autoplayed": 22,
+"post_video_views_clicked_to_play": 0,
+"post_video_views_sound_on": 21,
+"post_video_views_15s": 4,
+"post_video_views_60s_excludes_shorter": 0,
+"post_video_complete_views_30s_organic": 3,
+"post_video_complete_views_30s_unique": 3,
+"post_video_complete_views_30s_autoplayed": 3,
+"post_video_complete_views_30s_clicked_to_play": 0,
+"post_video_complete_views_organic": 1,
+"post_video_complete_views_organic_unique": 1,
+"post_video_view_time_organic": 383953,
+"post_video_length": 59500,
+"post_video_retention_graph_autoplayed": {
+"0": 1,
+"1": 1,
+"2": 1,
+"3": 0.6818,
+"4": 0.4091,
+"5": 0.2727,
+"6": 0.2727,
+"7": 0.2727,
+"8": 0.2727,
+"9": 0.2273,
+"10": 0.1818,
+"11": 0.1818,
+"12": 0.1818,
+"13": 0.1818,
+"14": 0.1364,
+"15": 0.1364,
+"16": 0.1364,
+"17": 0.1364,
+"18": 0.1364,
+"19": 0.1364,
+"20": 0.1364,
+"21": 0.1364,
+"22": 0.1364,
+"23": 0.1364,
+"24": 0.1364,
+"25": 0.1364,
+"26": 0.1818,
+"27": 0.1818,
+"28": 0.1364,
+"29": 0.1364,
+"30": 0.1364,
+"31": 0.1364,
+"32": 0.1364,
+"33": 0.1364,
+"34": 0.1364,
+"35": 0.1364,
+"36": 0.1364,
+"37": 0.0909,
+"38": 0.0455,
+"39": 0.0455,
+"40": 0.0455
+},
+"post_video_retention_graph_clicked_to_play": {},
+"post_video_view_time_by_region_id": {},
+"post_video_view_time_by_country_id": {},
+"post_video_views_by_distribution_type": {
+"page_owned": 22
+},
+"post_video_view_time_by_distribution_type": {
+"page_owned": 383953
+},
+"post_video_social_actions_count_unique": 1,
+"content_monetization_earnings": {
+"currency": "USD",
+"microAmount": 0
+},
+"monetization_approximate_earnings": 0,
+"post_reactions_like_total": 0,
+"post_reactions_love_total": 0,
+"post_reactions_wow_total": 0,
+"post_reactions_haha_total": 0,
+"post_reactions_sorry_total": 0,
+"post_reactions_anger_total": 0,
+"post_video_complete_views_30s_paid": 0,
+"post_video_complete_views_paid": 0,
+"post_video_complete_views_paid_unique": 0,
+"post_video_views_live": 0,
+"post_video_views_organic": 22,
+"post_video_views_paid": 0
+},
+{
+"id": "1160652016786684",
+"created_time": "2026-12-31T14:01:56+0000",
+"length": 62.8,
+"views": 134,
+"title": "मेहनत बेकार गई लगे, तो ये कथा सुनिए 🚩\nहनुमान जी सेतु के लिए जो पर्वत लाए, वही गो",
+"blue_reels_play_count": 131,
+"fb_reels_replay_count": 3,
+"fb_reels_total_plays": 134,
+"post_video_avg_time_watched": 6473,
+"post_video_followers": 0,
+"post_video_likes_by_reaction_type": {
+"REACTION_LIKE": 2
+},
+"post_video_social_actions": {},
+"post_video_view_time": 847990,
+"post_video_retention_graph": {
+"0": 1,
+"1": 1,
+"2": 1,
+"3": 0.7647,
+"4": 0.7059,
+"5": 0.6765,
+"6": 0.5,
+"7": 0.3824,
+"8": 0.3529,
+"9": 0.3529,
+"10": 0.3529,
+"11": 0.3529,
+"12": 0.3529,
+"13": 0.3235,
+"14": 0.3235,
+"15": 0.3235,
+"16": 0.3235,
+"17": 0.3235,
+"18": 0.3235,
+"19": 0.3235,
+"20": 0.3235,
+"21": 0.2941,
+"22": 0.2647,
+"23": 0.2647,
+"24": 0.2353,
+"25": 0.2353,
+"26": 0.2353,
+"27": 0.2353,
+"28": 0.2353,
+"29": 0.2059,
+"30": 0.2059,
+"31": 0.2059,
+"32": 0.2059,
+"33": 0.2059,
+"34": 0.1765,
+"35": 0.1471,
+"36": 0.0588,
+"37": 0.0588,
+"38": 0.0588,
+"39": 0.0294,
+"40": 0.0294
+},
+"post_media_view": 134,
+"post_total_media_view_unique": 131,
+"post_clicks": 0,
+"post_clicks_by_type": {},
+"post_reactions_by_type_total": {
+"like": 2
+},
+"post_activity_by_action_type": {
+"like": 2
+},
+"post_activity_by_action_type_unique": {
+"like": 2
+},
+"post_video_views": 34,
+"post_video_views_autoplayed": 34,
+"post_video_views_clicked_to_play": 0,
+"post_video_views_sound_on": 34,
+"post_video_views_15s": 12,
+"post_video_views_60s_excludes_shorter": 2,
+"post_video_complete_views_30s_organic": 11,
+"post_video_complete_views_30s_unique": 11,
+"post_video_complete_views_30s_autoplayed": 11,
+"post_video_complete_views_30s_clicked_to_play": 0,
+"post_video_complete_views_organic": 2,
+"post_video_complete_views_organic_unique": 2,
+"post_video_view_time_organic": 847990,
+"post_video_length": 62800,
+"post_video_retention_graph_autoplayed": {
+"0": 1,
+"1": 1,
+"2": 1,
+"3": 0.7647,
+"4": 0.7059,
+"5": 0.6765,
+"6": 0.5,
+"7": 0.3824,
+"8": 0.3529,
+"9": 0.3529,
+"10": 0.3529,
+"11": 0.3529,
+"12": 0.3529,
+"13": 0.3235,
+"14": 0.3235,
+"15": 0.3235,
+"16": 0.3235,
+"17": 0.3235,
+"18": 0.3235,
+"19": 0.3235,
+"20": 0.3235,
+"21": 0.2941,
+"22": 0.2647,
+"23": 0.2647,
+"24": 0.2353,
+"25": 0.2353,
+"26": 0.2353,
+"27": 0.2353,
+"28": 0.2353,
+"29": 0.2059,
+"30": 0.2059,
+"31": 0.2059,
+"32": 0.2059,
+"33": 0.2059,
+"34": 0.1765,
+"35": 0.1471,
+"36": 0.0588,
+"37": 0.0588,
+"38": 0.0588,
+"39": 0.0294,
+"40": 0.0294
+},
+"post_video_retention_graph_clicked_to_play": {},
+"post_video_view_time_by_region_id": {},
+"post_video_view_time_by_country_id": {},
+"post_video_views_by_distribution_type": {
+"page_owned": 34
+},
+"post_video_view_time_by_distribution_type": {
+"page_owned": 847990
+},
+"post_video_social_actions_count_unique": 2,
+"content_monetization_earnings": {
+"currency": "USD",
+"microAmount": 0
+},
+"monetization_approximate_earnings": 0,
+"post_reactions_like_total": 2,
+"post_reactions_love_total": 0,
+"post_reactions_wow_total": 0,
+"post_reactions_haha_total": 0,
+"post_reactions_sorry_total": 0,
+"post_reactions_anger_total": 0,
+"post_video_complete_views_30s_paid": 0,
+"post_video_complete_views_paid": 0,
+"post_video_complete_views_paid_unique": 0,
+"post_video_views_live": 0,
+"post_video_views_organic": 34,
+"post_video_views_paid": 0
+},
+{
+"id": "2635460110286156",
+"created_time": "2026-12-31T02:01:46+0000",
+"length": 60.6,
+"views": 239,
+"title": "क्या भगवान सच में हमारा भोग खाते हैं? 🚩\nश्रीकृष्ण ने दुर्योधन के छप्पन भोग छोड़क",
+"blue_reels_play_count": 228,
+"fb_reels_replay_count": 11,
+"fb_reels_total_plays": 239,
+"post_video_avg_time_watched": 3877,
+"post_video_followers": 0,
+"post_video_likes_by_reaction_type": {},
+"post_video_social_actions": {
+"COMMENT": 1
+},
+"post_video_view_time": 884103,
+"post_video_retention_graph": {
+"0": 1,
+"1": 1,
+"2": 1,
+"3": 0.6935,
+"4": 0.5484,
+"5": 0.3871,
+"6": 0.3387,
+"7": 0.2742,
+"8": 0.2097,
+"9": 0.1774,
+"10": 0.129,
+"11": 0.1129,
+"12": 0.0968,
+"13": 0.0806,
+"14": 0.0806,
+"15": 0.0806,
+"16": 0.0806,
+"17": 0.0806,
+"18": 0.0806,
+"19": 0.0806,
+"20": 0.0806,
+"21": 0.0645,
+"22": 0.0645,
+"23": 0.0645,
+"24": 0.0645,
+"25": 0.0645,
+"26": 0.0645,
+"27": 0.0645,
+"28": 0.0645,
+"29": 0.0645,
+"30": 0.0645,
+"31": 0.0645,
+"32": 0.0645,
+"33": 0.0645,
+"34": 0.0484,
+"35": 0.0323,
+"36": 0.0323,
+"37": 0.0323,
+"38": 0.0323,
+"39": 0.0323,
+"40": 0.0161
+},
+"post_media_view": 239,
+"post_total_media_view_unique": 228,
+"post_clicks": 1,
+"post_clicks_by_type": {
+"other clicks": 1
+},
+"post_reactions_by_type_total": {},
+"post_activity_by_action_type": {
+"comment": 1
+},
+"post_activity_by_action_type_unique": {
+"comment": 1
+},
+"post_video_views": 62,
+"post_video_views_autoplayed": 62,
+"post_video_views_clicked_to_play": 0,
+"post_video_views_sound_on": 60,
+"post_video_views_15s": 8,
+"post_video_views_60s_excludes_shorter": 2,
+"post_video_complete_views_30s_organic": 5,
+"post_video_complete_views_30s_unique": 5,
+"post_video_complete_views_30s_autoplayed": 5,
+"post_video_complete_views_30s_clicked_to_play": 0,
+"post_video_complete_views_organic": 2,
+"post_video_complete_views_organic_unique": 2,
+"post_video_view_time_organic": 884103,
+"post_video_length": 60600,
+"post_video_retention_graph_autoplayed": {
+"0": 1,
+"1": 1,
+"2": 1,
+"3": 0.6935,
+"4": 0.5484,
+"5": 0.3871,
+"6": 0.3387,
+"7": 0.2742,
+"8": 0.2097,
+"9": 0.1774,
+"10": 0.129,
+"11": 0.1129,
+"12": 0.0968,
+"13": 0.0806,
+"14": 0.0806,
+"15": 0.0806,
+"16": 0.0806,
+"17": 0.0806,
+"18": 0.0806,
+"19": 0.0806,
+"20": 0.0806,
+"21": 0.0645,
+"22": 0.0645,
+"23": 0.0645,
+"24": 0.0645,
+"25": 0.0645,
+"26": 0.0645,
+"27": 0.0645,
+"28": 0.0645,
+"29": 0.0645,
+"30": 0.0645,
+"31": 0.0645,
+"32": 0.0645,
+"33": 0.0645,
+"34": 0.0484,
+"35": 0.0323,
+"36": 0.0323,
+"37": 0.0323,
+"38": 0.0323,
+"39": 0.0323,
+"40": 0.0161
+},
+"post_video_retention_graph_clicked_to_play": {},
+"post_video_view_time_by_region_id": {},
+"post_video_view_time_by_country_id": {},
+"post_video_views_by_distribution_type": {
+"page_owned": 62
+},
+"post_video_view_time_by_distribution_type": {
+"page_owned": 884103
+},
+"post_video_social_actions_count_unique": 1,
+"content_monetization_earnings": {
+"currency": "USD",
+"microAmount": 0
+},
+"monetization_approximate_earnings": 0,
+"post_reactions_like_total": 0,
+"post_reactions_love_total": 0,
+"post_reactions_wow_total": 0,
+"post_reactions_haha_total": 0,
+"post_reactions_sorry_total": 0,
+"post_reactions_anger_total": 0,
+"post_video_complete_views_30s_paid": 0,
+"post_video_complete_views_paid": 0,
+"post_video_complete_views_paid_unique": 0,
+"post_video_views_live": 0,
+"post_video_views_organic": 62,
+"post_video_views_paid": 0
+},
+{
+"id": "1809506757016188",
+"created_time": "2026-12-30T14:01:54+0000",
+"length": 66.5,
+"views": 188,
+"title": "जो लक्ष्मण रेखा हम बचपन से सुनते आए, वो वाल्मीकि रामायण में नहीं है 🚩\nअरण्य कांड",
+"blue_reels_play_count": 183,
 "fb_reels_replay_count": 5,
-"fb_reels_total_plays": 149,
-"post_video_avg_time_watched": 2992,
+"fb_reels_total_plays": 188,
+"post_video_avg_time_watched": 4695,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 1
@@ -1186,7 +1729,168 @@
 "post_video_social_actions": {
 "COMMENT": 1
 },
-"post_video_view_time": 427975,
+"post_video_view_time": 859202,
+"post_video_retention_graph": {
+"0": 0.9722,
+"1": 0.9722,
+"2": 0.8333,
+"3": 0.7222,
+"4": 0.6111,
+"5": 0.4722,
+"6": 0.3889,
+"7": 0.3056,
+"8": 0.2778,
+"9": 0.2778,
+"10": 0.2778,
+"11": 0.25,
+"12": 0.2778,
+"13": 0.2778,
+"14": 0.2778,
+"15": 0.2778,
+"16": 0.2222,
+"17": 0.2222,
+"18": 0.2222,
+"19": 0.2222,
+"20": 0.1944,
+"21": 0.1944,
+"22": 0.1944,
+"23": 0.1667,
+"24": 0.1667,
+"25": 0.1389,
+"26": 0.1389,
+"27": 0.1389,
+"28": 0.1389,
+"29": 0.1389,
+"30": 0.1389,
+"31": 0.1389,
+"32": 0.1389,
+"33": 0.1389,
+"34": 0.1389,
+"35": 0.1389,
+"36": 0.1389,
+"37": 0.1389,
+"38": 0.1111,
+"39": 0.0833,
+"40": 0.0278
+},
+"post_media_view": 188,
+"post_total_media_view_unique": 183,
+"post_clicks": 0,
+"post_clicks_by_type": {},
+"post_reactions_by_type_total": {
+"like": 1
+},
+"post_activity_by_action_type": {
+"like": 1,
+"comment": 1
+},
+"post_activity_by_action_type_unique": {
+"like": 1,
+"comment": 1
+},
+"post_video_views": 36,
+"post_video_views_autoplayed": 36,
+"post_video_views_clicked_to_play": 0,
+"post_video_views_sound_on": 35,
+"post_video_views_15s": 11,
+"post_video_views_60s_excludes_shorter": 5,
+"post_video_complete_views_30s_organic": 7,
+"post_video_complete_views_30s_unique": 7,
+"post_video_complete_views_30s_autoplayed": 7,
+"post_video_complete_views_30s_clicked_to_play": 0,
+"post_video_complete_views_organic": 3,
+"post_video_complete_views_organic_unique": 3,
+"post_video_view_time_organic": 859202,
+"post_video_length": 66500,
+"post_video_retention_graph_autoplayed": {
+"0": 0.9722,
+"1": 0.9722,
+"2": 0.8333,
+"3": 0.7222,
+"4": 0.6111,
+"5": 0.4722,
+"6": 0.3889,
+"7": 0.3056,
+"8": 0.2778,
+"9": 0.2778,
+"10": 0.2778,
+"11": 0.25,
+"12": 0.2778,
+"13": 0.2778,
+"14": 0.2778,
+"15": 0.2778,
+"16": 0.2222,
+"17": 0.2222,
+"18": 0.2222,
+"19": 0.2222,
+"20": 0.1944,
+"21": 0.1944,
+"22": 0.1944,
+"23": 0.1667,
+"24": 0.1667,
+"25": 0.1389,
+"26": 0.1389,
+"27": 0.1389,
+"28": 0.1389,
+"29": 0.1389,
+"30": 0.1389,
+"31": 0.1389,
+"32": 0.1389,
+"33": 0.1389,
+"34": 0.1389,
+"35": 0.1389,
+"36": 0.1389,
+"37": 0.1389,
+"38": 0.1111,
+"39": 0.0833,
+"40": 0.0278
+},
+"post_video_retention_graph_clicked_to_play": {},
+"post_video_view_time_by_region_id": {},
+"post_video_view_time_by_country_id": {},
+"post_video_views_by_distribution_type": {
+"page_owned": 36
+},
+"post_video_view_time_by_distribution_type": {
+"page_owned": 859202
+},
+"post_video_social_actions_count_unique": 2,
+"content_monetization_earnings": {
+"currency": "USD",
+"microAmount": 0
+},
+"monetization_approximate_earnings": 0,
+"post_reactions_like_total": 1,
+"post_reactions_love_total": 0,
+"post_reactions_wow_total": 0,
+"post_reactions_haha_total": 0,
+"post_reactions_sorry_total": 0,
+"post_reactions_anger_total": 0,
+"post_video_complete_views_30s_paid": 0,
+"post_video_complete_views_paid": 0,
+"post_video_complete_views_paid_unique": 0,
+"post_video_views_live": 0,
+"post_video_views_organic": 36,
+"post_video_views_paid": 0
+},
+{
+"id": "1469206441594612",
+"created_time": "2026-12-30T02:01:47+0000",
+"length": 65.4,
+"views": 153,
+"title": "बुधवार, गणेश जी का दिन: क्या उनका सिर शनि देव की नज़र से कटा था? 🚩\nब्रह्मवैवर्त ",
+"blue_reels_play_count": 148,
+"fb_reels_replay_count": 5,
+"fb_reels_total_plays": 153,
+"post_video_avg_time_watched": 2939,
+"post_video_followers": 0,
+"post_video_likes_by_reaction_type": {
+"REACTION_LIKE": 1
+},
+"post_video_social_actions": {
+"COMMENT": 1
+},
+"post_video_view_time": 434973,
 "post_video_retention_graph": {
 "0": 1,
 "1": 1,
@@ -1230,8 +1934,8 @@
 "39": 0,
 "40": 0
 },
-"post_media_view": 149,
-"post_total_media_view_unique": 141,
+"post_media_view": 153,
+"post_total_media_view_unique": 147,
 "post_clicks": 1,
 "post_clicks_by_type": {
 "other clicks": 1
@@ -1259,7 +1963,7 @@
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 0,
 "post_video_complete_views_organic_unique": 0,
-"post_video_view_time_organic": 427975,
+"post_video_view_time_organic": 434973,
 "post_video_length": 65400,
 "post_video_retention_graph_autoplayed": {
 "0": 1,
@@ -1311,7 +2015,7 @@
 "page_owned": 27
 },
 "post_video_view_time_by_distribution_type": {
-"page_owned": 427975
+"page_owned": 434973
 },
 "post_video_social_actions_count_unique": 2,
 "content_monetization_earnings": {
@@ -1336,63 +2040,63 @@
 "id": "2490287271717770",
 "created_time": "2026-12-29T14:02:00+0000",
 "length": 62.7,
-"views": 35,
+"views": 36,
 "title": "श्रीराम की बड़ी बहन शांता के बारे में जानते हैं? 🚩\nवाल्मीकि रामायण में शांता राज",
-"blue_reels_play_count": 35,
+"blue_reels_play_count": 36,
 "fb_reels_replay_count": 0,
-"fb_reels_total_plays": 35,
-"post_video_avg_time_watched": 5053,
+"fb_reels_total_plays": 36,
+"post_video_avg_time_watched": 5400,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {},
 "post_video_social_actions": {
 "COMMENT": 1
 },
-"post_video_view_time": 176868,
+"post_video_view_time": 194405,
 "post_video_retention_graph": {
 "0": 1,
 "1": 1,
 "2": 1,
-"3": 0.7,
-"4": 0.5,
-"5": 0.5,
-"6": 0.4,
-"7": 0.4,
-"8": 0.4,
-"9": 0.3,
-"10": 0.3,
-"11": 0.3,
-"12": 0.2,
-"13": 0.2,
-"14": 0.2,
-"15": 0.1,
-"16": 0.1,
-"17": 0.1,
-"18": 0.1,
-"19": 0.1,
-"20": 0.1,
-"21": 0.1,
-"22": 0.1,
-"23": 0.1,
-"24": 0.1,
-"25": 0.1,
-"26": 0.1,
-"27": 0.1,
-"28": 0.1,
-"29": 0.1,
-"30": 0.1,
-"31": 0.1,
-"32": 0.1,
-"33": 0.1,
-"34": 0.1,
-"35": 0.1,
-"36": 0.1,
-"37": 0.1,
-"38": 0.1,
-"39": 0.1,
+"3": 0.7273,
+"4": 0.5455,
+"5": 0.5455,
+"6": 0.4545,
+"7": 0.4545,
+"8": 0.4545,
+"9": 0.3636,
+"10": 0.3636,
+"11": 0.3636,
+"12": 0.1818,
+"13": 0.1818,
+"14": 0.1818,
+"15": 0.0909,
+"16": 0.0909,
+"17": 0.0909,
+"18": 0.0909,
+"19": 0.0909,
+"20": 0.0909,
+"21": 0.0909,
+"22": 0.0909,
+"23": 0.0909,
+"24": 0.0909,
+"25": 0.0909,
+"26": 0.0909,
+"27": 0.0909,
+"28": 0.0909,
+"29": 0.0909,
+"30": 0.0909,
+"31": 0.0909,
+"32": 0.0909,
+"33": 0.0909,
+"34": 0.0909,
+"35": 0.0909,
+"36": 0.0909,
+"37": 0.0909,
+"38": 0.0909,
+"39": 0.0909,
 "40": 0
 },
-"post_media_view": 35,
-"post_total_media_view_unique": 35,
+"post_media_view": 36,
+"post_total_media_view_unique": 36,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {},
@@ -1402,11 +2106,11 @@
 "post_activity_by_action_type_unique": {
 "comment": 1
 },
-"post_video_views": 10,
-"post_video_views_autoplayed": 10,
+"post_video_views": 11,
+"post_video_views_autoplayed": 11,
 "post_video_views_clicked_to_play": 0,
-"post_video_views_sound_on": 10,
-"post_video_views_15s": 3,
+"post_video_views_sound_on": 11,
+"post_video_views_15s": 4,
 "post_video_views_60s_excludes_shorter": 1,
 "post_video_complete_views_30s_organic": 1,
 "post_video_complete_views_30s_unique": 1,
@@ -1414,59 +2118,59 @@
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 1,
 "post_video_complete_views_organic_unique": 1,
-"post_video_view_time_organic": 176868,
+"post_video_view_time_organic": 194405,
 "post_video_length": 62700,
 "post_video_retention_graph_autoplayed": {
 "0": 1,
 "1": 1,
 "2": 1,
-"3": 0.7,
-"4": 0.5,
-"5": 0.5,
-"6": 0.4,
-"7": 0.4,
-"8": 0.4,
-"9": 0.3,
-"10": 0.3,
-"11": 0.3,
-"12": 0.2,
-"13": 0.2,
-"14": 0.2,
-"15": 0.1,
-"16": 0.1,
-"17": 0.1,
-"18": 0.1,
-"19": 0.1,
-"20": 0.1,
-"21": 0.1,
-"22": 0.1,
-"23": 0.1,
-"24": 0.1,
-"25": 0.1,
-"26": 0.1,
-"27": 0.1,
-"28": 0.1,
-"29": 0.1,
-"30": 0.1,
-"31": 0.1,
-"32": 0.1,
-"33": 0.1,
-"34": 0.1,
-"35": 0.1,
-"36": 0.1,
-"37": 0.1,
-"38": 0.1,
-"39": 0.1,
+"3": 0.7273,
+"4": 0.5455,
+"5": 0.5455,
+"6": 0.4545,
+"7": 0.4545,
+"8": 0.4545,
+"9": 0.3636,
+"10": 0.3636,
+"11": 0.3636,
+"12": 0.1818,
+"13": 0.1818,
+"14": 0.1818,
+"15": 0.0909,
+"16": 0.0909,
+"17": 0.0909,
+"18": 0.0909,
+"19": 0.0909,
+"20": 0.0909,
+"21": 0.0909,
+"22": 0.0909,
+"23": 0.0909,
+"24": 0.0909,
+"25": 0.0909,
+"26": 0.0909,
+"27": 0.0909,
+"28": 0.0909,
+"29": 0.0909,
+"30": 0.0909,
+"31": 0.0909,
+"32": 0.0909,
+"33": 0.0909,
+"34": 0.0909,
+"35": 0.0909,
+"36": 0.0909,
+"37": 0.0909,
+"38": 0.0909,
+"39": 0.0909,
 "40": 0
 },
 "post_video_retention_graph_clicked_to_play": {},
 "post_video_view_time_by_region_id": {},
 "post_video_view_time_by_country_id": {},
 "post_video_views_by_distribution_type": {
-"page_owned": 10
+"page_owned": 11
 },
 "post_video_view_time_by_distribution_type": {
-"page_owned": 176868
+"page_owned": 194405
 },
 "post_video_social_actions_count_unique": 1,
 "content_monetization_earnings": {
@@ -1484,19 +2188,19 @@
 "post_video_complete_views_paid": 0,
 "post_video_complete_views_paid_unique": 0,
 "post_video_views_live": 0,
-"post_video_views_organic": 10,
+"post_video_views_organic": 11,
 "post_video_views_paid": 0
 },
 {
 "id": "1068749989640846",
 "created_time": "2026-12-29T02:02:01+0000",
 "length": 55.7,
-"views": 103,
+"views": 104,
 "title": "मंगलवार को हनुमान जी के भोग में तुलसी क्यों? 🚩\nपूरी रसोई खाकर भी जो भूख नहीं मिट",
-"blue_reels_play_count": 100,
+"blue_reels_play_count": 101,
 "fb_reels_replay_count": 3,
-"fb_reels_total_plays": 103,
-"post_video_avg_time_watched": 2506,
+"fb_reels_total_plays": 104,
+"post_video_avg_time_watched": 2501,
 "post_video_followers": 1,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 1
@@ -1504,7 +2208,7 @@
 "post_video_social_actions": {
 "COMMENT": 1
 },
-"post_video_view_time": 250652,
+"post_video_view_time": 252641,
 "post_video_retention_graph": {
 "0": 1,
 "1": 1,
@@ -1548,7 +2252,7 @@
 "39": 0,
 "40": 0
 },
-"post_media_view": 103,
+"post_media_view": 104,
 "post_total_media_view_unique": 98,
 "post_clicks": 0,
 "post_clicks_by_type": {},
@@ -1575,7 +2279,7 @@
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 0,
 "post_video_complete_views_organic_unique": 0,
-"post_video_view_time_organic": 250652,
+"post_video_view_time_organic": 252641,
 "post_video_length": 55700,
 "post_video_retention_graph_autoplayed": {
 "0": 1,
@@ -1627,7 +2331,7 @@
 "page_owned": 24
 },
 "post_video_view_time_by_distribution_type": {
-"page_owned": 250652
+"page_owned": 252641
 },
 "post_video_social_actions_count_unique": 2,
 "content_monetization_earnings": {
@@ -1652,18 +2356,18 @@
 "id": "1829024058394419",
 "created_time": "2026-12-28T14:02:16+0000",
 "length": 63.4,
-"views": 230,
+"views": 231,
 "title": "कोई बार बार अपमान करे, तो कितना सहें? 🚩\nश्रीकृष्ण ने शिशुपाल की 100 गालियाँ क्यो",
-"blue_reels_play_count": 221,
+"blue_reels_play_count": 222,
 "fb_reels_replay_count": 9,
-"fb_reels_total_plays": 230,
-"post_video_avg_time_watched": 2230,
+"fb_reels_total_plays": 231,
+"post_video_avg_time_watched": 2226,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {},
 "post_video_social_actions": {
 "COMMENT": 1
 },
-"post_video_view_time": 493010,
+"post_video_view_time": 494230,
 "post_video_retention_graph": {
 "0": 1,
 "1": 1,
@@ -1707,8 +2411,8 @@
 "39": 0.05,
 "40": 0.05
 },
-"post_media_view": 230,
-"post_total_media_view_unique": 221,
+"post_media_view": 231,
+"post_total_media_view_unique": 222,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {},
@@ -1730,7 +2434,7 @@
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 1,
 "post_video_complete_views_organic_unique": 1,
-"post_video_view_time_organic": 493010,
+"post_video_view_time_organic": 494230,
 "post_video_length": 63400,
 "post_video_retention_graph_autoplayed": {
 "0": 1,
@@ -1782,7 +2486,7 @@
 "page_owned": 20
 },
 "post_video_view_time_by_distribution_type": {
-"page_owned": 493010
+"page_owned": 494230
 },
 "post_video_social_actions_count_unique": 1,
 "content_monetization_earnings": {
@@ -5965,12 +6669,12 @@
 "id": "1795879468144400",
 "created_time": "2026-12-15T14:01:51+0000",
 "length": 38.6,
-"views": 212,
+"views": 213,
 "title": "शनिवार को तेल चढ़ाते हैं? तो इसकी असली वजह भी जान लीजिए 🚩 लोक कथा के अनुसार रावण",
-"blue_reels_play_count": 202,
+"blue_reels_play_count": 203,
 "fb_reels_replay_count": 10,
-"fb_reels_total_plays": 212,
-"post_video_avg_time_watched": 3995,
+"fb_reels_total_plays": 213,
+"post_video_avg_time_watched": 3983,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 4
@@ -5978,7 +6682,7 @@
 "post_video_social_actions": {
 "COMMENT": 1
 },
-"post_video_view_time": 807127,
+"post_video_view_time": 808556,
 "post_video_retention_graph": {
 "0": 1,
 "1": 1,
@@ -6022,8 +6726,8 @@
 "39": 0.025,
 "40": 0.025
 },
-"post_media_view": 212,
-"post_total_media_view_unique": 201,
+"post_media_view": 213,
+"post_total_media_view_unique": 202,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {
@@ -6049,7 +6753,7 @@
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 1,
 "post_video_complete_views_organic_unique": 1,
-"post_video_view_time_organic": 807127,
+"post_video_view_time_organic": 808556,
 "post_video_length": 38600,
 "post_video_retention_graph_autoplayed": {
 "0": 1,
@@ -6143,7 +6847,7 @@
 "page_owned": 40
 },
 "post_video_view_time_by_distribution_type": {
-"page_owned": 807127
+"page_owned": 808556
 },
 "post_video_social_actions_count_unique": 4,
 "content_monetization_earnings": {
@@ -6478,23 +7182,23 @@
 "id": "1549358363704903",
 "created_time": "2026-12-14T02:05:42+0000",
 "length": 42.7,
-"views": 3,
+"views": 4,
 "title": "हनुमान जी ने सूर्य को ही गुरु क्यों बनाया? 🚩 हनुमान · भाग 5 | Hanuman Surya",
-"blue_reels_play_count": 2,
+"blue_reels_play_count": 3,
 "fb_reels_replay_count": 1,
-"fb_reels_total_plays": 3,
-"post_video_avg_time_watched": 3075,
+"fb_reels_total_plays": 4,
+"post_video_avg_time_watched": 3088,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {},
 "post_video_social_actions": {
 "COMMENT": 1
 },
-"post_video_view_time": 6151,
+"post_video_view_time": 9266,
 "post_video_retention_graph": {
 "0": 1,
 "1": 1,
 "2": 1,
-"3": 1,
+"3": 0.5,
 "4": 0,
 "5": 0,
 "6": 0,
@@ -6533,8 +7237,8 @@
 "39": 0,
 "40": 0
 },
-"post_media_view": 3,
-"post_total_media_view_unique": 1,
+"post_media_view": 4,
+"post_total_media_view_unique": 2,
 "post_clicks": 0,
 "post_clicks_by_type": {},
 "post_reactions_by_type_total": {},
@@ -6544,10 +7248,10 @@
 "post_activity_by_action_type_unique": {
 "comment": 1
 },
-"post_video_views": 1,
-"post_video_views_autoplayed": 1,
+"post_video_views": 2,
+"post_video_views_autoplayed": 2,
 "post_video_views_clicked_to_play": 0,
-"post_video_views_sound_on": 1,
+"post_video_views_sound_on": 2,
 "post_video_views_15s": 0,
 "post_video_views_60s_excludes_shorter": 0,
 "post_video_complete_views_30s_organic": 0,
@@ -6556,13 +7260,13 @@
 "post_video_complete_views_30s_clicked_to_play": 0,
 "post_video_complete_views_organic": 0,
 "post_video_complete_views_organic_unique": 0,
-"post_video_view_time_organic": 6151,
+"post_video_view_time_organic": 9266,
 "post_video_length": 42700,
 "post_video_retention_graph_autoplayed": {
 "0": 1,
 "1": 1,
 "2": 1,
-"3": 1,
+"3": 0.5,
 "4": 0,
 "5": 0,
 "6": 0,
@@ -6605,10 +7309,10 @@
 "post_video_view_time_by_region_id": {},
 "post_video_view_time_by_country_id": {},
 "post_video_views_by_distribution_type": {
-"page_owned": 1
+"page_owned": 2
 },
 "post_video_view_time_by_distribution_type": {
-"page_owned": 6151
+"page_owned": 9266
 },
 "post_video_social_actions_count_unique": 1,
 "content_monetization_earnings": {
@@ -6626,7 +7330,7 @@
 "post_video_complete_views_paid": 0,
 "post_video_complete_views_paid_unique": 0,
 "post_video_views_live": 0,
-"post_video_views_organic": 1,
+"post_video_views_organic": 2,
 "post_video_views_paid": 0
 },
 {
@@ -8659,18 +9363,18 @@
 "id": "2133022237321896",
 "created_time": "2026-11-28T14:00:16+0000",
 "length": 45.227,
-"views": 344,
+"views": 345,
 "title": "रावण ने नौ बार अपना सिर अग्नि में चढ़ाया। 🔥\nपर वरदान माँगते समय उसने एक नाम छोड़",
-"blue_reels_play_count": 309,
+"blue_reels_play_count": 310,
 "fb_reels_replay_count": 35,
-"fb_reels_total_plays": 344,
-"post_video_avg_time_watched": 15279,
+"fb_reels_total_plays": 345,
+"post_video_avg_time_watched": 15239,
 "post_video_followers": 0,
 "post_video_likes_by_reaction_type": {
 "REACTION_LIKE": 2
 },
 "post_video_social_actions": {},
-"post_video_view_time": 4721515,
+"post_video_view_time": 4724366,
 "post_video_retention_graph": {
 "0": 1,
 "1": 1,
@@ -8714,7 +9418,7 @@
 "39": 0.2112,
 "40": 0.0994
 },
-"post_media_view": 344,
+"post_media_view": 345,
 "post_total_media_view_unique": 308,
 "post_clicks": 0,
 "post_clicks_by_type": {},
@@ -8739,7 +9443,7 @@
 "post_video_complete_views_30s_clicked_to_play": 2,
 "post_video_complete_views_organic": 36,
 "post_video_complete_views_organic_unique": 36,
-"post_video_view_time_organic": 4721515,
+"post_video_view_time_organic": 4724366,
 "post_video_length": 45227,
 "post_video_retention_graph_autoplayed": {
 "0": 1,
@@ -8834,7 +9538,7 @@
 "F.25-34": 175236,
 "M.25-34": 1741659,
 "F.35-44": 188752,
-"M.35-44": 1391818,
+"M.35-44": 1394669,
 "F.45-54": 43428,
 "M.45-54": 529966,
 "F.55-64": 74618,
@@ -8855,8 +9559,8 @@
 "Bihar - India": 149906,
 "Karnataka - India": 107597,
 "Uttarakhand - India": 103914,
+"Chhattisgarh - India": 99725,
 "Bagmati Zone - Nepal": 98759,
-"Chhattisgarh - India": 96874,
 "Himachal Pradesh - India": 87991,
 "Ohio - United States": 64356,
 "Punjab - Pakistan": 60310,
@@ -8890,7 +9594,7 @@
 "Victoria - Australia": 4567
 },
 "post_video_view_time_by_country_id": {
-"India (IN)": 66,
+"India (IN)": 67,
 "Nepal (NP)": 2,
 "United States (US)": 2,
 "Australia (AU)": 1,
@@ -8921,7 +9625,7 @@
 "page_owned": 161
 },
 "post_video_view_time_by_distribution_type": {
-"page_owned": 4721515
+"page_owned": 4724366
 },
 "post_video_social_actions_count_unique": 2,
 "content_monetization_earnings": {
@@ -9775,46 +10479,46 @@
 },
 "instagram": {
 "account_7d": {
-"accounts_engaged": 142,
+"accounts_engaged": 92,
 "comments": 14,
 "comments/media_product_type": {
 "REEL": 14
 },
-"likes": 145,
+"likes": 126,
 "likes/media_product_type": {
-"REEL": 145
+"REEL": 126
 },
 "profile_links_taps": 0,
 "profile_links_taps/contact_button_type": 0,
-"reach": 3178,
+"reach": 2172,
 "reach/media_product_type": {
-"REEL": 3178
+"REEL": 2172
 },
 "reach/follow_type": {
-"FOLLOWER": 3,
-"NON_FOLLOWER": 3173
+"FOLLOWER": 2,
+"NON_FOLLOWER": 2172
 },
 "replies": 0,
-"reposts": 2,
-"saves": 18,
+"reposts": 1,
+"saves": 8,
 "saves/media_product_type": {
-"REEL": 18
+"REEL": 8
 },
-"shares": 28,
+"shares": 9,
 "shares/media_product_type": {
-"REEL": 28
+"REEL": 9
 },
-"total_interactions": 213,
+"total_interactions": 161,
 "total_interactions/media_product_type": {
-"REEL": 213
+"REEL": 161
 },
-"views": 3539,
+"views": 2498,
 "views/media_product_type": {
-"REEL": 3539
+"REEL": 2498
 },
 "views/follow_type": {
-"FOLLOWER": 22,
-"NON_FOLLOWER": 3517
+"NON_FOLLOWER": 2480,
+"FOLLOWER": 18
 },
 "profile_views": 2,
 "website_clicks": 0,
@@ -9823,24 +10527,108 @@
 },
 "media": [
 {
-"id": "18207401269376855",
-"timestamp": "2026-12-30T02:01:35+0000",
+"id": "18047502572848632",
+"timestamp": "2027-01-01T02:01:39+0000",
 "media_product_type": "REELS",
-"permalink": "https://www.instagram.com/reel/Dhjh9iBuhKQ/",
-"caption": "बुधवार, गणेश जी का दिन: क्या उनका सिर शनि देव की नज़र से कटा था? 🚩\nब्रह्मवैवर्त ",
-"views": 137,
-"reach": 122,
-"reels_skip_rate": 36.6,
-"ig_reels_avg_watch_time": 12666,
-"ig_reels_video_view_total_time": 1570697,
+"permalink": "https://www.instagram.com/reel/Dhorj0pRl_G/",
+"caption": "नए साल की पहली सुबह, कलाई पर कलावा? 🚩\nकलावा बाँधते समय येन बद्धो बलि राजा क्यों ",
+"views": 152,
+"reach": 141,
+"reels_skip_rate": 39.7,
+"ig_reels_avg_watch_time": 11307,
+"ig_reels_video_view_total_time": 1583032,
+"likes": 6,
+"comments": 1,
+"saved": 0,
+"shares": 2,
+"reposts": 0,
+"total_interactions": 9,
+"total_views": 152,
+"total_likes": 6,
+"total_comments": 1
+},
+{
+"id": "18275415724307414",
+"timestamp": "2026-12-31T14:01:42+0000",
+"media_product_type": "REELS",
+"permalink": "https://www.instagram.com/reel/DhnZKL2vSiJ/",
+"caption": "मेहनत बेकार गई लगे, तो ये कथा सुनिए 🚩\nहनुमान जी सेतु के लिए जो पर्वत लाए, वही गो",
+"views": 123,
+"reach": 109,
+"reels_skip_rate": 52.3,
+"ig_reels_avg_watch_time": 46643,
+"ig_reels_video_view_total_time": 5177443,
 "likes": 7,
 "comments": 1,
 "saved": 0,
 "shares": 0,
 "reposts": 0,
 "total_interactions": 8,
-"total_views": 137,
+"total_views": 123,
 "total_likes": 7,
+"total_comments": 1
+},
+{
+"id": "17994822534069474",
+"timestamp": "2026-12-31T02:01:35+0000",
+"media_product_type": "REELS",
+"permalink": "https://www.instagram.com/reel/DhmGwk_Pzol/",
+"caption": "क्या भगवान सच में हमारा भोग खाते हैं? 🚩\nश्रीकृष्ण ने दुर्योधन के छप्पन भोग छोड़क",
+"views": 123,
+"reach": 117,
+"reels_skip_rate": 47.4,
+"ig_reels_avg_watch_time": 9234,
+"ig_reels_video_view_total_time": 1089703,
+"likes": 4,
+"comments": 1,
+"saved": 0,
+"shares": 0,
+"reposts": 0,
+"total_interactions": 5,
+"total_views": 123,
+"total_likes": 4,
+"total_comments": 1
+},
+{
+"id": "18392667259239562",
+"timestamp": "2026-12-30T14:01:42+0000",
+"media_product_type": "REELS",
+"permalink": "https://www.instagram.com/reel/Dhk0XdgsD23/",
+"caption": "जो लक्ष्मण रेखा हम बचपन से सुनते आए, वो वाल्मीकि रामायण में नहीं है 🚩\nअरण्य कांड",
+"views": 125,
+"reach": 115,
+"reels_skip_rate": 51.3,
+"ig_reels_avg_watch_time": 10079,
+"ig_reels_video_view_total_time": 1159165,
+"likes": 5,
+"comments": 1,
+"saved": 0,
+"shares": 0,
+"reposts": 0,
+"total_interactions": 6,
+"total_views": 125,
+"total_likes": 5,
+"total_comments": 1
+},
+{
+"id": "18207401269376855",
+"timestamp": "2026-12-30T02:01:35+0000",
+"media_product_type": "REELS",
+"permalink": "https://www.instagram.com/reel/Dhjh9iBuhKQ/",
+"caption": "बुधवार, गणेश जी का दिन: क्या उनका सिर शनि देव की नज़र से कटा था? 🚩\nब्रह्मवैवर्त ",
+"views": 150,
+"reach": 132,
+"reels_skip_rate": 36.1,
+"ig_reels_avg_watch_time": 12788,
+"ig_reels_video_view_total_time": 1726436,
+"likes": 8,
+"comments": 1,
+"saved": 0,
+"shares": 0,
+"reposts": 0,
+"total_interactions": 9,
+"total_views": 150,
+"total_likes": 8,
 "total_comments": 1
 },
 {
@@ -9849,18 +10637,18 @@
 "media_product_type": "REELS",
 "permalink": "https://www.instagram.com/reel/DhiPkzISou_/",
 "caption": "श्रीराम की बड़ी बहन शांता के बारे में जानते हैं? 🚩\nवाल्मीकि रामायण में शांता राज",
-"views": 213,
-"reach": 191,
-"reels_skip_rate": 40.8,
-"ig_reels_avg_watch_time": 12712,
-"ig_reels_video_view_total_time": 2453435,
+"views": 219,
+"reach": 198,
+"reels_skip_rate": 41.1,
+"ig_reels_avg_watch_time": 12418,
+"ig_reels_video_view_total_time": 2471329,
 "likes": 7,
 "comments": 1,
 "saved": 0,
 "shares": 0,
 "reposts": 0,
 "total_interactions": 8,
-"total_views": 213,
+"total_views": 219,
 "total_likes": 7,
 "total_comments": 1
 },
@@ -9894,8 +10682,8 @@
 "views": 157,
 "reach": 144,
 "reels_skip_rate": 43.1,
-"ig_reels_avg_watch_time": 13310,
-"ig_reels_video_view_total_time": 1956654,
+"ig_reels_avg_watch_time": 13298,
+"ig_reels_video_view_total_time": 1968191,
 "likes": 7,
 "comments": 1,
 "saved": 1,
@@ -9915,8 +10703,8 @@
 "views": 586,
 "reach": 548,
 "reels_skip_rate": 45.5,
-"ig_reels_avg_watch_time": 9919,
-"ig_reels_video_view_total_time": 5426200,
+"ig_reels_avg_watch_time": 9902,
+"ig_reels_video_view_total_time": 5426727,
 "likes": 28,
 "comments": 1,
 "saved": 2,
@@ -9996,19 +10784,19 @@
 "media_product_type": "REELS",
 "permalink": "https://www.instagram.com/reel/DhZQlFXIJoj/",
 "caption": "संकष्टी का व्रत रखने वालों को भेजिए 🚩 चाँद पर ही व्रत क्यों खुलता है? शिव पुराण ",
-"views": 131,
-"reach": 127,
-"reels_skip_rate": 60.7,
-"ig_reels_avg_watch_time": 8722,
-"ig_reels_video_view_total_time": 1081566,
-"likes": 8,
+"views": 133,
+"reach": 128,
+"reels_skip_rate": 60.2,
+"ig_reels_avg_watch_time": 9103,
+"ig_reels_video_view_total_time": 1137970,
+"likes": 9,
 "comments": 1,
 "saved": 1,
 "shares": 0,
 "reposts": 0,
-"total_interactions": 10,
-"total_views": 131,
-"total_likes": 8,
+"total_interactions": 11,
+"total_views": 133,
+"total_likes": 9,
 "total_comments": 1
 },
 {
@@ -10209,16 +10997,16 @@
 "views": 139,
 "reach": 125,
 "reels_skip_rate": 47.7,
-"ig_reels_avg_watch_time": 7499,
-"ig_reels_video_view_total_time": 989886,
-"likes": 15,
+"ig_reels_avg_watch_time": 7807,
+"ig_reels_video_view_total_time": 1038339,
+"likes": 16,
 "comments": 1,
 "saved": 0,
 "shares": 0,
 "reposts": 0,
-"total_interactions": 16,
+"total_interactions": 17,
 "total_views": 139,
-"total_likes": 15,
+"total_likes": 16,
 "total_comments": 1
 },
 {
@@ -10763,7 +11551,7 @@
 "shares": 0,
 "reposts": 0,
 "total_interactions": 27,
-"total_views": 1903,
+"total_views": 1904,
 "total_likes": 27,
 "total_comments": 0
 },
@@ -10940,10 +11728,8 @@
 "refused": {
 "fb post 1500039859851414_3030437484002941 (2026-12-27)": "Unsupported get request. Object with ID '1500039859851414_3030437484002941' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
 "fb post 1500039859851414_1870340727627887 (2026-12-24)": "Unsupported get request. Object with ID '1500039859851414_1870340727627887' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API d",
-"ig media 17976168470533745 (2024-04-11)": "Invalid parameter",
 "ig media 17842836468200609 (2024-04-11)": "Invalid parameter",
-"ig media 17972139413574364 (2024-04-11)": "Invalid parameter",
-"fb page page_follows": "Page Insights is temporarily rate limited. Please try again later.",
-"fb page page_total_media_view_unique": "Page Insights is temporarily rate limited. Please try again later."
+"ig media 17976168470533745 (2024-04-11)": "Invalid parameter",
+"ig media 17972139413574364 (2024-04-11)": "Invalid parameter"
 }
 }
