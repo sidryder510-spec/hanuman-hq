@@ -1,0 +1,1 @@
+2 Jan YugYogii YouTube early check: recipe not failing (stayed median 65.8% on 7 uploads vs 47.8% all older, 61.7% older long cuts). Carries on to the 12 Jan read; nothing changed. Details: teams/yugyogii/reviews/2027-01-02-early-check.md
