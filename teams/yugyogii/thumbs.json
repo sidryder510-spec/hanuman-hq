@@ -445,8 +445,10 @@
   "match": "एकादशी पर चावल मना, पर पुरी",
   "image": "https://raw.githubusercontent.com/sidryder510-spec/hanuman-hq/media/yugyogi/yt-puri-ekadashi-puppet-thumb.png",
   "first_comment": "पुरी में महाप्रसाद एकादशी पर भी खाया जाता है। आप सफला एकादशी का व्रत रखेंगे? 1 हाँ, 2 नहीं, या 3 पहली बार रखूँगा? जवाब के साथ जय जगन्नाथ लिखिए 🚩\nरोज़ नई कथा के लिए चैनल सब्सक्राइब कीजिए 🔔",
-  "done": false,
-  "note": "yt-puri-ekadashi: YouTube long cut, 2027-01-02T13:00:00+05:30 (moved from 07:30, Sid 31 Dec); Sid approved (Sid 25 Dec 07:04 IST: Queue all 8); reviewer 9/10; YouTube direct upload"
+  "done": true,
+  "note": "yt-puri-ekadashi: YouTube long cut, 2027-01-02T13:00:00+05:30 (moved from 07:30, Sid 31 Dec); Sid approved (Sid 25 Dec 07:04 IST: Queue all 8); reviewer 9/10; YouTube direct upload",
+  "videoId": "sc0k-EfQUbs",
+  "commented": true
  },
  {
   "match": "हनुमान जी ने सीना क्यों चीरा",
